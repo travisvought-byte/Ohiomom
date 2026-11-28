@@ -19,7 +19,7 @@ _GONE = ('<script>(function(){if(Date.now()>=Date.parse("2027-01-18T05:00:00Z"))
 
 
 def card(eyebrow, angle, track='summit:card', style=''):
-    """The card: what it is, when and where, who it is for (the site's angle), and the free RSVP link."""
+    """The card: what it is, when and where, who it is for (the site's angle), and the RSVP link."""
     return (OPEN +
             '<section class="summit-promo" data-summit aria-labelledby="summit-promo-title" '
             'style="box-sizing:border-box;max-width:1100px;margin:18px auto;padding:16px 18px;background:#f3f8e6;'
@@ -32,11 +32,11 @@ def card(eyebrow, angle, track='summit:card', style=''):
             '<p style="margin:0 0 6px;color:#16221e"><strong>Saturday and Sunday, January 16–17, 2027, 10 AM to 4:20 PM</strong> · '
             'Crowne Plaza Columbus North-Worthington, Columbus, Ohio. Presented by Veteran Home Guardians.</p>'
             f'<p style="margin:0 0 6px;color:#16221e">{angle}</p>'
-            '<p style="margin:0 0 12px;color:#16221e">Free entry with RSVP. Family-friendly: kids are welcome with a parent or guardian. '
+            '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card, and for kids with a paying adult; $30 for both days or $20 a day otherwise. Family-friendly. '
             '50 community exhibitor booths.</p>'
             f'<a href="{SUMMIT_URL}" data-track="{track}" style="display:inline-flex;align-items:center;min-height:44px;'
             'padding:0 18px;border-radius:8px;background:#1d4a37;color:#fff;font-weight:700;text-decoration:underline">'
-            'RSVP free for High Ground</a></section>' + _GONE + CLOSE)
+            'RSVP for High Ground</a></section>' + _GONE + CLOSE)
 
 
 def place(html, snippet, after=None, before=None):
