@@ -42,7 +42,7 @@ ROW_ICONS = {
     'help/pregnancy-baby.html': {'coverage-and-prenatal-care': 'clinic', 'support-at-home': 'house-heart',
                                  'food-diapers-and-a-safe-place-to-sleep': 'bottle'},
     'help/kinship.html': {'start-here': 'phone', 'money': 'coins', 'health': 'clinic', 'papers': 'court', 'support': 'people'},
-    'wellbeing.html': {'someone-to-talk-to': 'cup', 'safe': 'phone'},
+    'wellbeing.html': {'someone-to-talk-to': 'cup', 'safe': 'phone', 'survivors': 'heart'},
 }
 PART_ICONS = {
     'help/family-inside.html': {'touch': 'pin', 'kids': 'blocks', 'home': 'house', 'you': 'cup'},
