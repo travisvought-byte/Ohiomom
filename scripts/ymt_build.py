@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ads  # noqa: E402
 import christmas_data as xmas  # noqa: E402
 import home_extras as extras  # noqa: E402
+import summit_promo  # noqa: E402
 import ymt_lib as lib  # noqa: E402
 from us_geo import STATE_FIPS  # noqa: E402
 
@@ -478,7 +479,10 @@ def build_index(data):
             'and you will get a short list of who to call. Free, private, no sign-up.')
     top = (f'<div class="herotop"><div class="herotext"><h1>Hi, mom. What do you need today?</h1>'
            f'<p class="lede">{lede}</p></div>{extras.scene_block(False, sayings, "affirmations.html", "help.html#take-care")}</div>')
-    body = (f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{pick}</div></section>')
+    # High Ground: Ohio Cannabis Summit (owner direction, November 28, 2026): one card at the foot of the question, so the
+    # front page stays one section; it removes itself after the event (scripts/summit_promo.py).
+    body = (f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{pick}'
+            f'{summit_promo.MOMS}</div></section>')
     desc = ('Free help for single moms, new moms and moms behind on bills: food, rent, child care, disability help and '
             'crisis lines in every U.S. state, and beyond.')
     about = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': f"https://{site['domain']}/#website", 'name': site['name'],
