@@ -39,8 +39,35 @@ TILES = [
     ('t6', '☕', 'Take care of me', 'Someone to talk to on the hard days.', 'help.html#take-care'),
     ('t8', '🔎', 'See everything', 'Every listing in one place, with a search box.', 'help.html#everything'),
 ]
+# The other free guides, for the footer of every page, the "I'm…" chooser, the "More help made for you" list on the
+# help page and a few lines where a guide fits a need. Owner direction, November 28, 2026: guides link to each other
+# by how visitors identify. (name, address, who it is for.) Abuse of Office covers Ohio, so its links say so.
+# No donate links on this site; Strip Club Etiquette is never linked from here.
+GUIDES = {
+    'vets': ('Veteran Resource Guide', 'https://guide.vethomeguard.org/', 'military and veteran families'),
+    'mob': ('Mobility Talk', 'https://mobilitytalk.org/', 'disability and mobility help'),
+    'nina': ("Nina's Map", 'https://ninas-map.com/', 'Native and Indigenous families'),
+    'aoo': ('Abuse of Office', 'https://abuseofoffice.org/', 'rights with police, jails and courts in Ohio'),
+    'reefer': ('The Reefer', 'https://the-reefer.com/', 'cannabis laws and help in every state'),
+    'earth': ('Earth Rules', 'https://earthrules.org/', 'everyday adult know-how'),
+    'bingo': ('Find Bingo', 'https://www.findbingo.org/', 'bingo games and senior centers near you'),
+}
+AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
+AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
+NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
+
+
+def guide_link(key, text=None):
+    name, url, _ = GUIDES[key]
+    return f'<a href="{url}">{esc(text or name)}</a>'
+
+
+# The footer line on every national page: every other guide, and who it is for.
+RELATED = ' · '.join(f'<a href="{url}">{esc(name)}</a> ({esc(who)})' for name, url, who in GUIDES.values())
+
 # "I'm…": the front page's second way in, by who she is rather than what she needs. Each points at a need or listing
-# that is already on the site; nothing here is a page of its own. (label, href)
+# that is already on the site; nothing here is a page of its own, except the choices that name another free guide
+# built for that person (GUIDES), which say the guide's name. (label, href)
 IAM = [
     ('a single mom', 'help.html#single-parent'),
     ('expecting, or just had a baby', 'help.html#pregnancy-baby'),
@@ -49,17 +76,46 @@ IAM = [
     ('about to lose my home', 'help.html#housing'),
     ('leaving an unsafe situation', 'help.html#us-ndvh'),
     ('a military or veteran family', 'help.html#military'),
+    ("a Native mom or family (Nina's Map)", GUIDES['nina'][1]),
     ('raising my grandkids', 'kinship.html'),
+    ('in family court or dealing with children services in Ohio (Abuse of Office)', AOO_FAMILY),
     ('missing someone in jail or prison', 'inside.html'),
+    ('facing an arrest or jail in Ohio (Abuse of Office)', AOO_RIGHTS),
     ('having a really hard time', 'help.html#take-care'),
     ('new here and want to meet moms', 'connect.html'),
+    ('new to adult life, with bills, renting and taxes (Earth Rules)', GUIDES['earth'][1]),
+    ('a grandparent looking for bingo or a senior center (Find Bingo)', GUIDES['bingo'][1]),
     ('raising kids outside the U.S.', 'world.html'),
 ]
+
+# "More help made for you" on the help page: how she identifies, and the guide built for her. (icon, who, link)
+MADE_FOR_YOU = [
+    ('pin', 'Native moms and families', guide_link('nina')),
+    ('star', 'Military and veteran families', guide_link('vets')),
+    ('blocks', 'Kids or parents with disabilities', guide_link('mob')),
+    ('court', 'Family court or children services in Ohio', f'<a href="{AOO_FAMILY}">Ohio Family Court Watch (Abuse of Office)</a>'),
+    ('scales', 'Arrested or jailed in Ohio, or someone you love is', f'<a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>'),
+    ('doc', 'New to adult life, with bills, renting and taxes', guide_link('earth')),
+    ('people', 'Grandparents and older relatives looking for bingo or a senior center', guide_link('bingo')),
+]
+
+# One line under a need, on the help page and every state page, for the guide built for the people that need serves.
+GUIDE_NOTES = {
+    'military': f'More for military and veteran families, from VA benefits to a family guide for every state: the {guide_link("vets")}.',
+    'kids-differently': f'For disability help for the whole family, parents with a disability included, {guide_link("mob")} covers rights, equipment and local programs in every state.',
+}
+
+
+def made_for_you(root=''):
+    items = ''.join(f'<li>{icon(ico, root)}{esc(who)}: {link}</li>' for ico, who, link in MADE_FOR_YOU)
+    return ('<section class="wrap" aria-labelledby="made-for-you"><div class="localbox"><h2 id="made-for-you">More help made for you</h2>'
+            '<p>Other free guides, each built for the people it names.</p>'
+            f'<ul class="iconlist" role="list">{items}</ul></div></section>')
 
 
 def iam_block(items, root=''):
     """The "I'm…" chooser: short links that each say who she is and go straight to the help for that."""
-    links = ''.join(f'<li><a href="{root}{h}">{esc(t)}</a></li>' for t, h in items)
+    links = ''.join(f'<li><a href="{h if h.startswith("https://") else root + h}">{esc(t)}</a></li>' for t, h in items)
     return f'<nav class="iam" aria-labelledby="iam-h"><h2 id="iam-h">I’m…</h2><ul>{links}</ul></nav>'
 
 
@@ -172,7 +228,8 @@ def page(data, path, title, desc, body, body_class='', head_extra='', canonical=
 <p class="footnav">{foot}</p>
 <p>Founded by {esc(site['founder'])}. See something out of date, or know a group we should list? <a href="{root}report.html">Report a problem</a>.</p>
 <p class="small">{esc(danger)} {esc(site['name'])} is an information directory, not an emergency service or a provider of legal, medical or financial advice. Contacts come from published official and organization sources and are not telephone-confirmed. No sign-up. We count visits without cookies, and nothing you type is sent. Any ad is labeled Advertisement. See <a href="{root}privacy.html">Privacy</a>.</p>
-<p class="small">Ohio mom? Visit <a href="{root}{esc(site['ohio_path'])}">OhioMom</a>. Mobility and disability resources: <a href="{esc(site['mobilitytalk_url'])}">Mobility Talk</a>. Military and veteran families: <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a>. Native families: <a href="https://ninas-map.com/">Nina's Map</a>.</p>
+<p class="small">Ohio mom? Visit <a href="{root}{esc(site['ohio_path'])}">OhioMom</a>.</p>
+<p class="small related">More free guides: {RELATED}</p>
 </footer>
 <script src="{root}assets/ymt.js"></script>{scripts}
 </body>
@@ -244,15 +301,16 @@ def cards(records, root='', prefix=None):
     return '<div class="cards">' + ''.join(card(r, root, (prefix or {}).get(r['id'])) for r in records) + '</div>'
 
 
-def need(sec, records, root='', prefix=None, extra=''):
+def need(sec, records, root='', prefix=None, extra='', note=''):
     """One need, closed until she asks for it: a row that opens to its short cards. extra: more cards, already
-    written, that go after the listings (the Toys for Tots campaigns of a state)."""
+    written, that go after the listings (the Toys for Tots campaigns of a state). note: a line after the cards."""
     n = len(records) + extra.count('<article class="card')
     count = f'{n} option{"s" if n != 1 else ""}'
     cls = 'need urgent' if sec['id'] == 'help-now' else 'need'
     return (f'<details class="{cls}" id="{sec["id"]}"><summary><span class="ico" aria-hidden="true">{sec["icon"]}</span>'
             f'<h2>{esc(sec["label"])}</h2><span class="nsum">{esc(sec["summary"])}</span>'
-            f'<span class="ncount">{count}</span></summary>{cards(records, root, prefix)[:-6]}{extra}</div></details>')
+            f'<span class="ncount">{count}</span></summary>{cards(records, root, prefix)[:-6]}{extra}</div>'
+            + (f'<p class="quiet">{note}</p>' if note else '') + '</details>')
 
 
 def needs(body):
@@ -269,13 +327,13 @@ def in_order(sid, records):
     return sorted(records, key=lambda r: first.index(kind(r)) if kind(r) in first else len(first))
 
 
-def row(sec, records, root='', extra=''):
+def row(sec, records, root='', extra='', note=''):
     """One need with everything that belongs under it. A listing filed under another need first is shown here as well."""
     sid = sec['id']
     primary = [r for r in records if r['section'] == sid]
     also = [r for r in records if sid in r.get('also', [])]
     prefix = {r['id']: f"{sid}--{r['id']}" for r in also}
-    return need(sec, in_order(sid, primary + also), root, prefix, extra)
+    return need(sec, in_order(sid, primary + also), root, prefix, extra, note)
 
 
 def campaigns_card(data, st, camps, cid=None):
@@ -480,13 +538,13 @@ def breadcrumbs(data, trail):
 def build_help(data):
     secs = [s for s in data['sections'] if not s.get('page')]
     # A listing that belongs under two needs is shown under both, so nobody has to hunt for it.
-    rows = [row(s, data['resources']) for s in secs]
+    rows = [row(s, data['resources'], note=GUIDE_NOTES.get(s['id'], '')) for s in secs]
     lede = ('Not sure where to start? Pick the one thing weighing on you most today, or search every listing. These work in '
             'every state. For your state\'s own offices, <a href="states.html">choose your state</a>. '
             'Someone you love in jail or prison? <a href="inside.html">Start here</a>.')
     glance = needs_glance(''.join(rows), 'At a glance: every need on this page')
     body = (hero('Find help', lede, glance) + finder('Search every listing', 'shelter, rent, WIC, child care…') + needs(''.join(rows))
-            + '<section class="wrap slim"><p>In danger right now? Call 911. Domestic violence shelter addresses are never listed here, for safety.</p></section>')
+            + made_for_you() + '<section class="wrap slim"><p>In danger right now? Call 911. Domestic violence shelter addresses are never listed here, for safety.</p></section>')
     return page(data, 'help.html', 'Find help for moms',
                 'Free national help for moms: crisis lines, housing and shelter, food and bills, pregnancy and baby, kids who learn differently and single parents.', body,
                 head_extra=structured_data(breadcrumbs(data, [('Find help', 'help.html')])), slots=('topic-help', 'topic'))
@@ -616,7 +674,8 @@ def build_inside(data):
     ohio = ('<section class="wrap"><div class="localbox"><strong>In Ohio?</strong> '
             '<a href="ohio/help/family-inside.html">A loved one in jail or prison, in Ohio</a> covers prison visits and video visits, '
             'calls and money through the state\'s provider, what every Ohio jail must offer, help for relatives raising the children, '
-            'and coming home.</div></section>')
+            f'and coming home. If they were just arrested or are held in an Ohio jail, <a href="{AOO_RIGHTS}">your rights when arrested '
+            'or jailed in Ohio (Abuse of Office)</a> sets out what the law says, right by right.</div></section>')
     body = (hero('🕊️ Someone I love is in jail or prison', lede, first) + finder('Search this page', 'visit, money, kids, release…')
             + needs(''.join(rows)) + ohio
             + '<section class="wrap slim"><p>In danger right now? Call 911. Having a really hard time? You can call or text 988 any hour.</p></section>')
@@ -672,14 +731,18 @@ def build_kinship(data):
               'A court can give you legal custody or guardianship, which lets you make those decisions. '
               'If children services placed the children with you, you can also ask about becoming a licensed foster parent, which comes with foster care payments. '
               'Each choice affects money, your rights and the parents\' rights differently, so talk with free legal aid before you sign anything. '
-              'Your <a href="https://grandfamilies.org/state-fact-sheets" rel="noopener">state\'s GrandFacts sheet</a> lists the options where you live.</div>'
+              'Your <a href="https://grandfamilies.org/state-fact-sheets" rel="noopener">state\'s GrandFacts sheet</a> lists the options where you live. '
+              'If the children are American Indian or Alaska Native, the Indian Child Welfare Act gives your family and their Nation a say in custody and foster care cases; '
+              f'<a href="{NINA_ICWA}">Nina\'s Map explains your family\'s rights under it</a>.</div>'
               + kinship_paths() + '</section>')
     parent = ('<section class="wrap"><div class="localbox"><strong>If a parent is struggling with addiction.</strong> Many grandparents are raising grandchildren because of opioids or other drugs. '
               'The <a href="#kin-you--us-samhsa">SAMHSA National Helpline</a> is free and private, any hour, for the parent or for you. '
               'Taking care of yourself is part of taking care of them.</div></section>')
     ohio = ('<section class="wrap"><div class="localbox"><strong>In Ohio?</strong> '
             '<a href="ohio/help/kinship.html">Raising a grandchild in Ohio</a> covers OhioKAN, Ohio\'s kinship programs, '
-            'the grandparent power of attorney and caretaker affidavit, cash help, Medicaid and school enrollment.</div></section>')
+            'the grandparent power of attorney and caretaker affidavit, cash help, Medicaid and school enrollment. '
+            f'If a family court or children services is involved, <a href="{AOO_FAMILY}">Ohio Family Court Watch (Abuse of Office)</a> '
+            'keeps a record of how Ohio\'s family courts and children services use their power.</div></section>')
     body = (hero('Raising a grandchild or a relative\'s child', lede)
             + finder('Search this page', 'custody, cash help, Medicaid…') + needs(''.join(rows)) + choose + parent + ohio
             + '<section class="wrap slim"><p>In danger right now? Call 911. To report a child in danger, call the Childhelp hotline at <a href="tel:8004224453">800-422-4453</a>.</p></section>')
@@ -804,7 +867,8 @@ def build_state(data, s):
     # The state's own offices first, then every national listing the state does not already have its own version of.
     everything = recs + [r for r in data['resources'] if REPLACED_BY_STATE.get(r['id']) not in have]
     camps = xmas.by_state().get(s['abbr'], [])
-    rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '')
+    rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
+                       GUIDE_NOTES.get(sid, ''))
                    for sid in STATE_SECTIONS)
     local = ''
     if s.get('local_site'):
@@ -1623,8 +1687,9 @@ def county_rows(data, st, fips, shard, x, root):
         rows.append(moms)
     legal = [sa for sa in c.get('lg', []) if sa in shard.get('lg', {})]
     rows.append(_crow('county-legal', '⚖️', 'Free legal help', f'Legal aid that serves {c["n"]}', len(legal), ('program', 'programs'),
-                      _clist(legal, lambda sa, _i: _legal_card(sa, shard['lg'][sa], ctx), 'lg', c['n'], shard['asof']) if legal else
-                      f'<p class="quiet">No legal aid program is listed for {esc(c["n"])}. Your state\'s legal help is in the last row.</p>'))
+                      (_clist(legal, lambda sa, _i: _legal_card(sa, shard['lg'][sa], ctx), 'lg', c['n'], shard['asof']) if legal else
+                       f'<p class="quiet">No legal aid program is listed for {esc(c["n"])}. Your state\'s legal help is in the last row.</p>')
+                      + (OHIO_COURTS if st == 'OH' else '')))
     health = c.get('health') or c.get('healthNear') or []
     rows.append(_crow('county-health', '🩺', 'Low-cost health care',
                       f'Health centers in {c["n"]}' if c.get('health') else f'Nearest health centers, outside {c["n"]}',
@@ -1654,6 +1719,12 @@ def county_rows(data, st, fips, shard, x, root):
                       '<p class="quiet">Your state has its own offices for SNAP, WIC, child care, health coverage and more.</p>'
                       f'<ul class="statelinks">{links}</ul>'))
     return ''.join(rows)
+
+
+# Under free legal help on an Ohio county page: the Ohio guide to rights and to the family courts (GUIDES).
+OHIO_COURTS = (f'<p class="quiet">In a family court or children services case in Ohio, <a href="{AOO_FAMILY}">Ohio Family Court Watch '
+               '(Abuse of Office)</a> keeps a record of how the state\'s family courts and children services use their power. '
+               f'If you or someone you love has been arrested or jailed, read <a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>.</p>')
 
 
 # The at-a-glance row of a county page: (row, icon, what one is called, what several are called). Christmas help is
