@@ -86,6 +86,7 @@ main>section .tile{border-color:var(--line);box-shadow:none}
 .card.urgent{border-left:6px solid var(--alert)}
 .card p{margin:.45rem 0}.org{color:var(--muted);font-size:.95rem}
 .card .short{margin:.2rem 0 .1rem}
+.featuredlist{list-style:none;padding:0}.featuredlist>li{margin:0}
 .actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.6rem!important}
 .more{margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.1rem}
 .more>summary{display:inline-block;cursor:pointer;color:var(--teal);font-weight:600;font-size:.92rem;list-style:none;padding:.45rem .6rem .45rem 0}

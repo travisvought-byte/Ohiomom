@@ -154,6 +154,9 @@ def main():
     import local_help  # noqa: E402
     errors += [f'local help: {e}' for e in local_help.check()]
 
+    # Highlighted local nonprofits (data/featured-nonprofits.json).
+    errors += lib.check_featured(data['featured'], data['counties'])
+
     if errors:
         print('\n'.join(errors))
         sys.exit(1)
