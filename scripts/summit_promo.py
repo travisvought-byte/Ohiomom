@@ -32,7 +32,7 @@ def card(eyebrow, angle, track='summit:card', style=''):
             '<p style="margin:0 0 6px;color:#16221e"><strong>Saturday and Sunday, January 16–17, 2027, 11 AM to 5 PM, VIP early entry at 10 AM</strong> · '
             'Crowne Plaza Columbus North-Worthington, Columbus, Ohio. Presented by Veteran Home Guardians with <a href="https://travisvought.com/" style="color:#1d4a37;text-decoration:underline">Travis Vought</a>, registered Libertarian.</p><p style="margin:0 0 8px;padding:6px 10px;border-left:4px solid #b8860b;background:#fff8e1;color:#16221e;font-weight:700;font-size:1.08rem"><span aria-hidden="true" style="color:#8a6400">★ </span>Same weekend, same hotel as the Libertarian Party of Ohio summit. All political affiliations welcome.</p>'
             f'<p style="margin:0 0 6px;color:#16221e">{angle}</p>'
-            '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card, and for kids with a paying adult; $30 for both days or $20 a day otherwise. Family-friendly. '
+            '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card, and for kids with a paying adult; $30 for both days or $20 a day otherwise. Limited to 500 attendees, free and paid together, so everyone RSVPs. Family-friendly. '
             '50 community exhibitor booths.</p>'
             f'<a href="{SUMMIT_URL}" data-track="{track}" style="display:inline-flex;align-items:center;min-height:44px;'
             'padding:0 18px;border-radius:8px;background:#1d4a37;color:#fff;font-weight:700;text-decoration:underline">'
