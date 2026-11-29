@@ -88,7 +88,8 @@ function open(now, kept, nav = {}) {
   assert.equal(p.d.activeElement, p.$('rc-score'));
   const share = p.$('rc-sharetext').textContent;
   assert.equal(share, 'Reality Check, day 2: 4/5\n✅❌✅✅✅\nhttps://www.yogamomtalk.com/trivia.html');
-  for (const x of q) assert(!share.includes(x.c[x.a]), 'the line to share gives away no answers');
+  // The exact line above is the check; this says why. (A number answer, like 4, can match the score, so only answers in words.)
+  for (const x of q) if (/[a-z]/i.test(x.c[x.a])) assert(!share.includes(x.c[x.a]), 'the line to share gives away no answers');
   assert.equal(p.$('rc-review').children.length, 5);
   assert(p.$('rc-review').textContent.includes(q[1].f));
   assert.equal(p.$('rc-streak').textContent, 'Play again tomorrow to start a streak.');
