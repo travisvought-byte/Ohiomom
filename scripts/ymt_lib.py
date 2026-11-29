@@ -15,6 +15,58 @@ MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
           'August', 'September', 'October', 'November', 'December']
 
 
+FEATURED = ROOT / 'data' / 'featured-nonprofits.json'
+EIN = re.compile(r'^\d{2}-\d{7}$')
+ISO_DAY = re.compile(r'^\d{4}-\d\d-\d\d$')
+
+
+def featured_shown(entries):
+    """The highlighted nonprofits a page may show: confirmed, with an EIN, the day it was found on the IRS search
+    and the day the organization confirmed. Anything short of that stays off the pages."""
+    return [e for e in entries if isinstance(e, dict) and e.get('status') == 'confirmed'
+            and all(str(e.get(k) or '').strip() for k in ('ein', 'irs_checked', 'confirmed'))]
+
+
+def check_featured(entries, counties):
+    """Problems with data/featured-nonprofits.json. counties: the county list from load()."""
+    from datetime import date
+    errors = []
+    names = {(c['state'], c['name']) for c in counties}
+    for i, e in enumerate(entries):
+        who = f"featured {e.get('name') or i}" if isinstance(e, dict) else f'featured {i}'
+        if not isinstance(e, dict):
+            errors.append(f'{who}: an entry is an object')
+            continue
+        for key in ('name', 'ein', 'state', 'city', 'url', 'summary', 'irs_checked', 'status'):
+            if not str(e.get(key) or '').strip():
+                errors.append(f'{who}: missing {key}')
+        if 'county' not in e:
+            errors.append(f'{who}: county is the county\'s name, or null for the state page')
+        if e.get('ein') and not EIN.match(str(e['ein'])):
+            errors.append(f'{who}: ein is NN-NNNNNNN')
+        if e.get('status') not in ('confirmed', 'pending'):
+            errors.append(f'{who}: status is confirmed or pending')
+        if e.get('status') == 'confirmed' and not e.get('confirmed'):
+            errors.append(f'{who}: a confirmed entry needs the day the organization confirmed')
+        st = e.get('state')
+        if not any(c['state'] == st for c in counties):
+            errors.append(f'{who}: state is two capital letters, like OH')
+        elif e.get('county') is not None and (st, e.get('county')) not in names:
+            errors.append(f'{who}: no county named {e.get("county")!r} in {st} (use the name its page shows, like Morrow County)')
+        if not str(e.get('url') or '').startswith('https://'):
+            errors.append(f'{who}: url must be https')
+        if len(str(e.get('summary') or '')) > 300:
+            errors.append(f'{who}: summary is 300 characters at most')
+        for key in ('irs_checked', 'confirmed'):
+            if e.get(key):
+                try:
+                    if not ISO_DAY.match(str(e[key])) or date.fromisoformat(e[key]) > date.today():
+                        raise ValueError
+                except ValueError:
+                    errors.append(f'{who}: {key} is a past day, YYYY-MM-DD')
+    return errors
+
+
 def read_json(name):
     return json.loads((DATA / name).read_text(encoding='utf-8'))
 
@@ -40,6 +92,9 @@ def load():
         # Google AdSense publisher ID (ca-pub-...). Empty until the owner's AdSense account exists; then scripts/ads.py
         # puts Google's ad code on the pages that may carry an ad and writes ads.txt.
         'adsense_client': json.loads((ROOT / 'data' / 'ads.json').read_text(encoding='utf-8')).get('adsense_client', '') if (ROOT / 'data' / 'ads.json').exists() else '',
+        # Registered 501(c)(3) nonprofits highlighted on a county or state page (data/featured-nonprofits.json, rules in
+        # its "_how"). Empty until an organization is checked on the IRS search and confirms it wants the listing.
+        'featured': json.loads(FEATURED.read_text(encoding='utf-8')).get('entries', []) if FEATURED.exists() else [],
     }
 
 

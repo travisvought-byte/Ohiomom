@@ -393,6 +393,32 @@ def closing(root, free=''):
             f'See something out of date? <a href="{root}report.html">Tell us</a>.</p></section>')
 
 
+FEATURED_ASK = 'https://travisvought.com/grants/featured.html?from=ohiomom'
+
+
+def featured_slot(data, st, place, county=None):
+    """Registered 501(c)(3) nonprofits highlighted on this state page (county None) or county page, from
+    data/featured-nonprofits.json: a card for each confirmed entry, then one plain line inviting others to ask.
+    With none confirmed, the line is all there is."""
+    want = county_slug(county) if county else None
+    shown = [e for e in lib.featured_shown(data.get('featured', [])) if e.get('state') == st
+             and (county_slug(e['county']) == want if county and e.get('county') else not county and e.get('county') is None)]
+    items = ''
+    for e in sorted(shown, key=lambda e: e['name'].lower()):
+        first, rest = split_first(e['summary'])
+        cid = 'nfp-' + re.sub(r'\D', '', e['ein'])
+        more = (f'<p>{esc(rest)}</p>' if rest else '') + (
+            f'<p class="src">EIN {esc(e["ein"])}, found as a 501(c)(3) on the IRS Tax Exempt Organization Search, checked '
+            f'{esc(lib.pretty_date(e["irs_checked"]))}. The organization asked to be highlighted here.</p>')
+        items += (f'<li><article class="card" id="{cid}"><h3><a href="{esc(e["url"])}" rel="noopener">{esc(e["name"])}</a></h3>'
+                  f'<p class="short">{esc(e["city"])}. Registered 501(c)(3). {esc(first)}</p>'
+                  f'<details class="more"><summary>More about this<span class="sr">: {esc(e["name"])}</span></summary>{more}</details>'
+                  '</article></li>')
+    cards_ = (f'<h2>Highlighted local nonprofits</h2><ul class="cards featuredlist">{items}</ul>') if items else ''
+    return (f'<section class="wrap slim featured" id="featured">{cards_}<p class="quiet">Registered 501(c)(3) doing good work in '
+            f'{esc(place)}? <a href="{FEATURED_ASK}" rel="noopener">Ask to be highlighted here</a>.</p></section>')
+
+
 def sec_map(data):
     return {s['id']: s for s in data['sections']}
 
@@ -888,7 +914,7 @@ def build_state(data, s):
             + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…') + needs(rows)
             + county_list(data, s)
             + '<section class="wrap slim"><p><strong>Meet other moms.</strong> Find a group near you or online. <a href="../connect.html">Meet moms</a></p></section>'
-            + kind_word('#take-care', '../') + closing('../'))
+            + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../') + closing('../'))
     path = f'states/{s["abbr"].lower()}.html'
     desc = state_desc(s)
     base = f"https://{data['site']['domain']}/"
@@ -1924,7 +1950,7 @@ def build_county_page(data, st, fips, shard, x):
     body = (top
             + finder(f'Search every listing for {c["n"]}', 'town, name, Section 8, dental…')
             + f'<section class="wrap needs" aria-label="Help in {esc(nice)}">{county_glance(rows, c["n"], root)}{local}{rows}</section>'
-            + kind_word(f'{root}help.html#take-care', root)
+            + featured_slot(data, st, c['n'], c['n']) + kind_word(f'{root}help.html#take-care', root)
             + f'<section class="wrap slim closing"><p>Listings come from federal directories and are not confirmed by phone. '
               f'A phone number or address may be out of date. <a href="{root}county.html#sources">Where these listings come from</a> · '
               f'<a href="{root}report.html">Report a problem</a>.</p></section>')
