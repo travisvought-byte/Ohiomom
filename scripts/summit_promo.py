@@ -57,5 +57,5 @@ def place(html, snippet, after=None, before=None):
 MOMS = card('Free family-friendly event · Columbus, Ohio',
             'Moms, bring the kids: children are welcome with a parent or guardian. Two days of cannabis education for moms and '
             'families, veterans, people with disabilities, patients and the cannabis community: learning, community education, '
-            'clearing a record (expungement) and healing.',
+            'record sealing and expungement and healing.',
             track='ymt:summit', style='margin:24px 0 0')
