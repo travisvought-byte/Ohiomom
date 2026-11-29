@@ -29,7 +29,7 @@ def card(eyebrow, angle, track='summit:card', style=''):
             '<h2 id="summit-promo-title" style="margin:0 0 6px;color:#16221e;font-size:1.35rem;line-height:1.25">'
             'High Ground: Ohio Cannabis Summit</h2>'
             '<p style="margin:0 0 6px;font-weight:700;color:#2b4d3c">A Cannabis Community Event</p>'
-            '<p style="margin:0 0 6px;color:#16221e"><strong>Saturday and Sunday, January 16–17, 2027, 10 AM to 4:20 PM</strong> · '
+            '<p style="margin:0 0 6px;color:#16221e"><strong>Saturday and Sunday, January 16–17, 2027, 11 AM to 5 PM, VIP early entry at 10 AM</strong> · '
             'Crowne Plaza Columbus North-Worthington, Columbus, Ohio. Presented by Veteran Home Guardians.</p>'
             f'<p style="margin:0 0 6px;color:#16221e">{angle}</p>'
             '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card, and for kids with a paying adult; $30 for both days or $20 a day otherwise. Family-friendly. '
