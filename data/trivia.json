@@ -1,0 +1,2706 @@
+{
+ "about": "Reality Check, the daily trivia on trivia.html: five questions a day about Survivor and Big Brother (US), the same five for everyone. Each day is two easy, two medium and one hard, and only days marked approved are ever written into a page. scripts/trivia.py checks this file and approves days.",
+ "start": null,
+ "days": [
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-03",
+     "show": "survivor",
+     "level": "easy",
+     "season": 49,
+     "q": "Who won Survivor 49, which ended in December 2025?",
+     "choices": [
+      "Savannah Louie",
+      "Sophi Balerdi",
+      "Sage Ahrens-Nichols",
+      "Eva Erickson"
+     ],
+     "answer": 0,
+     "fact": "Savannah won four individual immunity challenges, tying the women's record.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_49",
+     "source_name": "Wikipedia: Survivor 49"
+    },
+    {
+     "id": "bb-29",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 25,
+     "q": "Which Survivor star surprised fans by joining Big Brother 25 as a houseguest?",
+     "choices": [
+      "Cirie Fields",
+      "Parvati Shallow",
+      "Sandra Diaz-Twine",
+      "Rob Mariano"
+     ],
+     "answer": 0,
+     "fact": "Cirie, a four-time Survivor player, was the first former Survivor contestant to compete on the show.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_25_(American_season)",
+     "source_name": "Wikipedia: Big Brother 25 (American season)"
+    },
+    {
+     "id": "sb-26",
+     "show": "survivor",
+     "level": "medium",
+     "season": 39,
+     "q": "Which two past winners lived on the Island of the Idols during season 39?",
+     "choices": [
+      "Parvati Shallow and Tony Vlachos",
+      "Rob Mariano and Sandra Diaz-Twine",
+      "Kim Spradlin and Jeremy Collins",
+      "Tyson Apostol and Sarah Lacina"
+     ],
+     "answer": 1,
+     "fact": "Tommy Sheehan won the season, beating Dean Kowalski and Noura Salman 8-2-0.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Island_of_the_Idols",
+     "source_name": "Wikipedia: Survivor: Island of the Idols"
+    },
+    {
+     "id": "ba-21",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 5,
+     "q": "Big Brother 5's theme was Project DNA. What did DNA stand for?",
+     "choices": [
+      "Do Not Assume",
+      "Double or Nothing",
+      "Dare Not Ask",
+      "Deal, No Alliances"
+     ],
+     "answer": 0,
+     "fact": "In one twist, twins Adria and Natalie both played as Adria, switching places in the Diary Room.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_5_(American_season)",
+     "source_name": "Wikipedia: Big Brother 5 (American season)"
+    },
+    {
+     "id": "sb-34",
+     "show": "survivor",
+     "level": "hard",
+     "season": 41,
+     "q": "What was the merged tribe called on Survivor 41?",
+     "choices": [
+      "Viakana",
+      "Kula Kula",
+      "Gaia",
+      "Va Va"
+     ],
+     "answer": 0,
+     "fact": "The name comes from the Fijian phrase for 'hungry' and was suggested by winner Erika Casupanan.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_41",
+     "source_name": "Wikipedia: Survivor 41"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-03",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "Which TV network airs Survivor in the US?",
+     "choices": [
+      "NBC",
+      "ABC",
+      "Fox",
+      "CBS"
+     ],
+     "answer": 3,
+     "fact": "The American series premiered on May 31, 2000.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "bb-35",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 27,
+     "q": "Who won Big Brother 27?",
+     "choices": [
+      "Vince Panaro",
+      "Ashley Hollis",
+      "Morgan Pope",
+      "Ava Pearl"
+     ],
+     "answer": 1,
+     "fact": "Ashley beat runner-up Vince Panaro by a 6 to 1 jury vote after 83 days.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_27_(American_season)",
+     "source_name": "Wikipedia: Big Brother 27 (American season)"
+    },
+    {
+     "id": "sa-35",
+     "show": "survivor",
+     "level": "medium",
+     "season": 21,
+     "q": "Survivor: Nicaragua split its two starting tribes by what?",
+     "choices": [
+      "Gender",
+      "Job",
+      "Home state",
+      "Age"
+     ],
+     "answer": 3,
+     "fact": "Espada was players aged 40 and over, and La Flor was players aged 30 and younger.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Nicaragua",
+     "source_name": "Wikipedia: Survivor: Nicaragua"
+    },
+    {
+     "id": "bb-11",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 18,
+     "q": "How many former houseguests returned to play again on Big Brother 18?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "fact": "At the start, the houseguests formed four teams, each headed by one of the returnees.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_18_(American_season)",
+     "source_name": "Wikipedia: Big Brother 18 (American season)"
+    },
+    {
+     "id": "ba-34",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 5,
+     "q": "Big Brother 5 was the first season with a Fast Forward Week. What do later seasons call it?",
+     "choices": [
+      "Have-Not week",
+      "Double eviction week",
+      "Battle of the Block",
+      "Jury week"
+     ],
+     "answer": 1,
+     "fact": "BB5 was also the first season with a spy screen in the Head of Household room.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_5_(American_season)",
+     "source_name": "Wikipedia: Big Brother 5 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-21",
+     "show": "survivor",
+     "level": "easy",
+     "season": 7,
+     "q": "Survivor: Pearl Islands had what kind of theme?",
+     "choices": [
+      "Cowboys",
+      "Pirates",
+      "Knights",
+      "Vikings"
+     ],
+     "answer": 1,
+     "fact": "Pearl Islands is generally considered one of the show's best seasons.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Pearl_Islands",
+     "source_name": "Wikipedia: Survivor: Pearl Islands"
+    },
+    {
+     "id": "bb-36",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 27,
+     "q": "Which former winner was revealed as Big Brother 27's surprise 17th houseguest?",
+     "choices": [
+      "Dan Gheesling",
+      "Taylor Hale",
+      "Rachel Reilly",
+      "Derrick Levasseur"
+     ],
+     "answer": 2,
+     "fact": "Because the Big Brother 13 winner entered the game late, she got immunity from the first eviction.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_27_(American_season)",
+     "source_name": "Wikipedia: Big Brother 27 (American season)"
+    },
+    {
+     "id": "sb-22",
+     "show": "survivor",
+     "level": "medium",
+     "season": 34,
+     "q": "Who won Survivor: Game Changers?",
+     "choices": [
+      "Brad Culpepper",
+      "Troyzan Robertson",
+      "Sandra Diaz-Twine",
+      "Sarah Lacina"
+     ],
+     "answer": 3,
+     "fact": "Sarah beat Brad Culpepper 7-3, while Troyzan Robertson got no votes.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Game_Changers",
+     "source_name": "Wikipedia: Survivor: Game Changers"
+    },
+    {
+     "id": "ba-30",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 14,
+     "q": "Who won Big Brother 14, beating Dan Gheesling in the final jury vote?",
+     "choices": [
+      "Danielle Murphree",
+      "Ian Terry",
+      "Shane Meaney",
+      "Frank Eudy"
+     ],
+     "answer": 1,
+     "fact": "Ian won 6 to 1, making Dan the first person to reach the Final Two twice.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_14_(American_season)",
+     "source_name": "Wikipedia: Big Brother 14 (American season)"
+    },
+    {
+     "id": "sa-29",
+     "show": "survivor",
+     "level": "hard",
+     "season": 14,
+     "q": "Survivor: Fiji was the first season with an odd number of castaways. How many started?",
+     "choices": [
+      "17",
+      "19",
+      "21",
+      "23"
+     ],
+     "answer": 1,
+     "fact": "The merged tribe, Bula Bula, means welcome or hello in Fijian.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Fiji",
+     "source_name": "Wikipedia: Survivor: Fiji"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-05",
+     "show": "survivor",
+     "level": "easy",
+     "season": 47,
+     "q": "Who won Survivor 47?",
+     "choices": [
+      "Sam Phalen",
+      "Sue Smey",
+      "Rachel LaMont",
+      "Maryanne Oketch"
+     ],
+     "answer": 2,
+     "fact": "Rachel won four individual immunities, tying the all-time record for a woman.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_47",
+     "source_name": "Wikipedia: Survivor 47"
+    },
+    {
+     "id": "bb-27",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 24,
+     "q": "What theme did Big Brother 24 have?",
+     "choices": [
+      "Summer camp",
+      "Casino",
+      "Music festival",
+      "Space station"
+     ],
+     "answer": 2,
+     "fact": "One week the house split into two groups of five, called Big BroChella and Dyre Fest.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_24_(American_season)",
+     "source_name": "Wikipedia: Big Brother 24 (American season)"
+    },
+    {
+     "id": "sb-30",
+     "show": "survivor",
+     "level": "medium",
+     "season": 36,
+     "q": "On Survivor: Ghost Island, where did the idols and advantages come from?",
+     "choices": [
+      "Items misplayed in past seasons",
+      "Fan suggestions",
+      "Gifts from past winners",
+      "The players' own designs"
+     ],
+     "answer": 0,
+     "fact": "The 20 castaways started on two tribes, Malolo and Naviti.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Ghost_Island",
+     "source_name": "Wikipedia: Survivor: Ghost Island"
+    },
+    {
+     "id": "ba-27",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 12,
+     "q": "What was the name of the four-man alliance formed on Day 2 of Big Brother 12?",
+     "choices": [
+      "The Regiment",
+      "The Squad",
+      "The Brigade",
+      "The Legion"
+     ],
+     "answer": 2,
+     "fact": "Enzo, Hayden, Lane and Matt aimed to be the last four, and Hayden went on to win.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_12_(American_season)",
+     "source_name": "Wikipedia: Big Brother 12 (American season)"
+    },
+    {
+     "id": "bb-14",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 19,
+     "q": "On Big Brother 19, who became the third nominee after a Temptation Competition?",
+     "choices": [
+      "Whoever finished last",
+      "Whoever finished first",
+      "The HoH's pick",
+      "America's pick"
+     ],
+     "answer": 0,
+     "fact": "The winner of the Temptation Competition earned immunity for the week.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_19_(American_season)",
+     "source_name": "Wikipedia: Big Brother 19 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-12",
+     "show": "survivor",
+     "level": "easy",
+     "season": 29,
+     "q": "Survivor: San Juan del Sur was filmed in which country?",
+     "choices": [
+      "Costa Rica",
+      "Nicaragua",
+      "Panama",
+      "Guatemala"
+     ],
+     "answer": 1,
+     "fact": "Its two starting tribes, Coyopa and Hunahpu, were named after Mayan warrior gods.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_San_Juan_del_Sur",
+     "source_name": "Wikipedia: Survivor: San Juan del Sur"
+    },
+    {
+     "id": "bb-23",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 23,
+     "q": "Who won Big Brother 23?",
+     "choices": [
+      "Derek Frazier",
+      "Xavier Prather",
+      "Kyland Young",
+      "Azah Awasum"
+     ],
+     "answer": 1,
+     "fact": "Xavier beat Derek Frazier 9 to 0, only the third unanimous win in main Big Brother history.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_23_(American_season)",
+     "source_name": "Wikipedia: Big Brother 23 (American season)"
+    },
+    {
+     "id": "sb-28",
+     "show": "survivor",
+     "level": "medium",
+     "season": 43,
+     "q": "Who won Survivor 43?",
+     "choices": [
+      "Cassidy Clark",
+      "Owen Knight",
+      "Mike Gabler",
+      "Romeo Escobar"
+     ],
+     "answer": 2,
+     "fact": "The merged tribe was called Gaia, a name suggested by Cassidy Clark.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_43",
+     "source_name": "Wikipedia: Survivor 43"
+    },
+    {
+     "id": "ba-23",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 7,
+     "q": "Big Brother 7 was also known by what name?",
+     "choices": [
+      "Big Brother: Legends",
+      "Big Brother: Redemption",
+      "Big Brother: All-Stars",
+      "Big Brother: Champions"
+     ],
+     "answer": 2,
+     "fact": "Viewers voted in eight of its 14 houseguests from 20 candidates, and producers chose the other six.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_7_(American_season)",
+     "source_name": "Wikipedia: Big Brother 7 (American season)"
+    },
+    {
+     "id": "sb-35",
+     "show": "survivor",
+     "level": "hard",
+     "season": 27,
+     "q": "On Blood vs. Water, returning players started on Galang. What was their loved ones' tribe called?",
+     "choices": [
+      "Gota",
+      "Tandang",
+      "Solana",
+      "Tadhana"
+     ],
+     "answer": 3,
+     "fact": "The merged tribe was Kasama, which means 'companion' in Filipino.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Blood_vs._Water",
+     "source_name": "Wikipedia: Survivor: Blood vs. Water"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-12",
+     "show": "survivor",
+     "level": "easy",
+     "season": 1,
+     "q": "Who won the very first season of Survivor in 2000?",
+     "choices": [
+      "Richard Hatch",
+      "Kelly Wiglesworth",
+      "Rudy Boesch",
+      "Susan Hawk"
+     ],
+     "answer": 0,
+     "fact": "Hatch beat Kelly Wiglesworth by a narrow 4 to 3 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Borneo",
+     "source_name": "Wikipedia: Survivor: Borneo"
+    },
+    {
+     "id": "bb-37",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 27,
+     "q": "Big Brother 27's house became a hotel for what kind of theme?",
+     "choices": [
+      "Fairy tale",
+      "Space adventure",
+      "Wild West",
+      "Murder mystery"
+     ],
+     "answer": 3,
+     "fact": "The house was renamed the Hotel Mystère, and the finale revealed there were three Masterminds.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_27_(American_season)",
+     "source_name": "Wikipedia: Big Brother 27 (American season)"
+    },
+    {
+     "id": "sb-19",
+     "show": "survivor",
+     "level": "medium",
+     "season": 30,
+     "q": "What theme split the tribes on Survivor: Worlds Apart?",
+     "choices": [
+      "Brains, brawn and beauty",
+      "Heroes, healers and hustlers",
+      "Millennials and Gen X",
+      "White, blue and no collar"
+     ],
+     "answer": 3,
+     "fact": "Worlds Apart introduced the extra vote, letting one player vote twice at a single Tribal Council.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Worlds_Apart",
+     "source_name": "Wikipedia: Survivor: Worlds Apart"
+    },
+    {
+     "id": "ba-18",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 2,
+     "q": "Who won Big Brother 2 in 2001?",
+     "choices": [
+      "Hardy Ames-Hill",
+      "Will Kirby",
+      "Monica Bailey",
+      "Nicole Schaffrich"
+     ],
+     "answer": 1,
+     "fact": "Previously evicted houseguests returned to vote, and Will beat Nicole Schaffrich five to two.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_2_(American_season)",
+     "source_name": "Wikipedia: Big Brother 2 (American season)"
+    },
+    {
+     "id": "ba-37",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 12,
+     "q": "Who was revealed as Big Brother 12's original Saboteur, there to cause drama?",
+     "choices": [
+      "Annie Whittington",
+      "Monet Stunson",
+      "Kristen Bitting",
+      "Andrew Gordon"
+     ],
+     "answer": 0,
+     "fact": "On Day 13, Annie became the first houseguest evicted, by a unanimous vote of ten to zero.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_12_(American_season)",
+     "source_name": "Wikipedia: Big Brother 12 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-14",
+     "show": "survivor",
+     "level": "easy",
+     "season": 44,
+     "q": "Who won Survivor 44?",
+     "choices": [
+      "Heidi Lagares-Greenblatt",
+      "Yam Yam Arocho",
+      "Carolyn Wiger",
+      "Mike Gabler"
+     ],
+     "answer": 1,
+     "fact": "Yam Yam won with a 7-1-0 jury vote and became the second Puerto Rican winner.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_44",
+     "source_name": "Wikipedia: Survivor 44"
+    },
+    {
+     "id": "bb-32",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 26,
+     "q": "Who won Big Brother 26?",
+     "choices": [
+      "Makensy Manbeck",
+      "Cam Sullivan-Brown",
+      "Chelsie Baham",
+      "Rubina Bernabe"
+     ],
+     "answer": 2,
+     "fact": "Chelsie beat Makensy Manbeck 7 to 0, only the fourth unanimous winner in the show's history.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_26_(American_season)",
+     "source_name": "Wikipedia: Big Brother 26 (American season)"
+    },
+    {
+     "id": "sb-17",
+     "show": "survivor",
+     "level": "medium",
+     "season": 26,
+     "q": "Survivor: Caramoan put 10 new players against 10 returning players. What was its subtitle?",
+     "choices": [
+      "Fans vs. Favorites",
+      "Heroes vs. Villains",
+      "Game Changers",
+      "Second Chance"
+     ],
+     "answer": 0,
+     "fact": "John Cochran won the season with a unanimous 8-0-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Caramoan",
+     "source_name": "Wikipedia: Survivor: Caramoan"
+    },
+    {
+     "id": "ba-16",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": null,
+     "q": "The late-night show Big Brother: After Dark debuted in 2007 on which channel?",
+     "choices": [
+      "HBO",
+      "Bravo",
+      "MTV",
+      "Showtime 2"
+     ],
+     "answer": 3,
+     "fact": "It aired nightly from midnight to 3 a.m. ET, then moved to TVGN, now Pop, in 2013.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-14",
+     "show": "survivor",
+     "level": "hard",
+     "season": 1,
+     "q": "The Borneo finale set a franchise record for viewers. About how many tuned in on average?",
+     "choices": [
+      "28.3 million",
+      "36.4 million",
+      "44.9 million",
+      "51.7 million"
+     ],
+     "answer": 3,
+     "fact": "Borneo also drew the most reunion viewers of the franchise, at 37 million.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Borneo",
+     "source_name": "Wikipedia: Survivor: Borneo"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-02",
+     "show": "survivor",
+     "level": "easy",
+     "season": 50,
+     "q": "On Survivor 50: In the Hands of the Fans, what did fans get to vote on?",
+     "choices": [
+      "Who got voted out each week",
+      "Twists and production choices",
+      "Which past players got cast",
+      "The final jury vote"
+     ],
+     "answer": 1,
+     "fact": "With 24 returning players, Survivor 50 had the largest cast in the show's history.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_50:_In_the_Hands_of_the_Fans",
+     "source_name": "Wikipedia: Survivor 50: In the Hands of the Fans"
+    },
+    {
+     "id": "bb-26",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 24,
+     "q": "Who won Big Brother 24?",
+     "choices": [
+      "Taylor Hale",
+      "Monte Taylor",
+      "Brittany Hoopes",
+      "Michael Bruner"
+     ],
+     "answer": 0,
+     "fact": "Taylor beat Monte Taylor 8 to 1 and was the first winner to also be voted America's Favorite Houseguest.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_24_(American_season)",
+     "source_name": "Wikipedia: Big Brother 24 (American season)"
+    },
+    {
+     "id": "sa-25",
+     "show": "survivor",
+     "level": "medium",
+     "season": 11,
+     "q": "Which season first introduced the hidden immunity idol?",
+     "choices": [
+      "Palau",
+      "Guatemala",
+      "Vanuatu",
+      "Panama"
+     ],
+     "answer": 1,
+     "fact": "That first idol could only be played until four players remained.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Guatemala",
+     "source_name": "Wikipedia: Survivor: Guatemala"
+    },
+    {
+     "id": "ba-22",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 6,
+     "q": "In Big Brother 6's secret partners twist, what would the winner get if both partners made the final two?",
+     "choices": [
+      "$750,000",
+      "$1,000,000",
+      "$1,500,000",
+      "$2,000,000"
+     ],
+     "answer": 1,
+     "fact": "In that case, the runner-up would have taken home $250,000.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_6_(American_season)",
+     "source_name": "Wikipedia: Big Brother 6 (American season)"
+    },
+    {
+     "id": "ba-31",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 1,
+     "q": "In Big Brother 1, how much prize money did the runner-up receive?",
+     "choices": [
+      "$25,000",
+      "$50,000",
+      "$100,000",
+      "$250,000"
+     ],
+     "answer": 2,
+     "fact": "The second runner-up received $50,000, and the winner took home $500,000.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_1_(American_season)",
+     "source_name": "Wikipedia: Big Brother 1 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-13",
+     "show": "survivor",
+     "level": "easy",
+     "season": 33,
+     "q": "On Survivor: Millennials vs. Gen X, what decided which tribe a player started on?",
+     "choices": [
+      "Their job",
+      "Their home state",
+      "Their age",
+      "A random draw"
+     ],
+     "answer": 2,
+     "fact": "Players 33 and older formed Takali (Gen X), and those 31 and younger formed Vanua.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Millennials_vs._Gen_X",
+     "source_name": "Wikipedia: Survivor: Millennials vs. Gen X"
+    },
+    {
+     "id": "ba-07",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "The US version of Big Brother is based on a show from which country?",
+     "choices": [
+      "England",
+      "Sweden",
+      "The Netherlands",
+      "Australia"
+     ],
+     "answer": 2,
+     "fact": "The Dutch original was created by producer John de Mol Jr. and Ron Diesel in 1997.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-18",
+     "show": "survivor",
+     "level": "medium",
+     "season": 28,
+     "q": "Survivor: Cagayan sorted its three tribes by what?",
+     "choices": [
+      "Brains, brawn and beauty",
+      "Heroes and villains",
+      "Fans and favorites",
+      "Young and old"
+     ],
+     "answer": 0,
+     "fact": "Cagayan had a special hidden immunity idol that could be played after the votes were read.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Cagayan",
+     "source_name": "Wikipedia: Survivor: Cagayan"
+    },
+    {
+     "id": "ba-24",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 9,
+     "q": "Why did Big Brother 9 air in winter instead of the usual summer?",
+     "choices": [
+      "The Summer Olympics",
+      "A studio fire",
+      "A house remodel",
+      "A writers' strike"
+     ],
+     "answer": 3,
+     "fact": "It premiered February 12, 2008, the first Big Brother season to air during the winter.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_9_(American_season)",
+     "source_name": "Wikipedia: Big Brother 9 (American season)"
+    },
+    {
+     "id": "sb-31",
+     "show": "survivor",
+     "level": "hard",
+     "season": 25,
+     "q": "Which of these was a starting tribe on Survivor: Philippines?",
+     "choices": [
+      "Galang",
+      "Matsing",
+      "Bikal",
+      "Luzon"
+     ],
+     "answer": 1,
+     "fact": "The other starting tribes were Tandang and Kalabaw, and the merged tribe Dangrayne is a take on 'dang rain.'",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Philippines",
+     "source_name": "Wikipedia: Survivor: Philippines"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-22",
+     "show": "survivor",
+     "level": "easy",
+     "season": 8,
+     "q": "Survivor: All-Stars was the first season with a cast made up entirely of what?",
+     "choices": [
+      "Celebrities",
+      "Married couples",
+      "Former athletes",
+      "Returning players"
+     ],
+     "answer": 3,
+     "fact": "The 18 returning players were split into three tribes of six.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_All-Stars",
+     "source_name": "Wikipedia: Survivor: All-Stars"
+    },
+    {
+     "id": "ba-09",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "If a Big Brother eviction vote ends in a tie, who casts the deciding vote?",
+     "choices": [
+      "The Head of Household",
+      "The host",
+      "The Veto winner",
+      "Viewers at home"
+     ],
+     "answer": 0,
+     "fact": "Otherwise, the houseguest who receives a majority of the votes is evicted.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-29",
+     "show": "survivor",
+     "level": "medium",
+     "season": 45,
+     "q": "Survivor 45 was the first season whose regular episodes ran how long?",
+     "choices": [
+      "90 minutes",
+      "2 hours",
+      "45 minutes",
+      "75 minutes"
+     ],
+     "answer": 0,
+     "fact": "Its 18 castaways started on three tribes of six: Belo, Lulu and Reba.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_45",
+     "source_name": "Wikipedia: Survivor 45"
+    },
+    {
+     "id": "bb-01",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 15,
+     "q": "On Big Brother 15, viewers secretly picked one houseguest each week for what title?",
+     "choices": [
+      "Coach",
+      "H@cker",
+      "MVP",
+      "Camp Director"
+     ],
+     "answer": 2,
+     "fact": "The MVP's identity was kept from the other houseguests, and it was up to the MVP to reveal it.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_15_(American_season)",
+     "source_name": "Wikipedia: Big Brother 15 (American season)"
+    },
+    {
+     "id": "ba-36",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 8,
+     "q": "In Big Brother 8, which houseguest was America's Player, doing tasks chosen by viewers?",
+     "choices": [
+      "Zach Swerdzewski",
+      "Dustin Erikstrup",
+      "Nick Starcevic",
+      "Eric Stein"
+     ],
+     "answer": 3,
+     "fact": "Eric completed 20 out of 28 tasks, earning a total of $40,000.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_8_(American_season)",
+     "source_name": "Wikipedia: Big Brother 8 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-34",
+     "show": "survivor",
+     "level": "easy",
+     "season": 20,
+     "q": "Who became the first two-time Survivor winner on Heroes vs. Villains?",
+     "choices": [
+      "Sandra Diaz-Twine",
+      "Parvati Shallow",
+      "Russell Hantz",
+      "Rob Mariano"
+     ],
+     "answer": 0,
+     "fact": "Heroes vs. Villains marked the show's 10-year anniversary and its 20th season.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Heroes_vs._Villains",
+     "source_name": "Wikipedia: Survivor: Heroes vs. Villains"
+    },
+    {
+     "id": "ba-01",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Who has hosted Big Brother in the US since it began in 2000?",
+     "choices": [
+      "Julie Chen Moonves",
+      "Jeff Probst",
+      "Ryan Seacrest",
+      "Phil Keoghan"
+     ],
+     "answer": 0,
+     "fact": "From 2002 to 2010, she was also a co-anchor of The Early Show on CBS.",
+     "source": "https://en.wikipedia.org/wiki/Julie_Chen_Moonves",
+     "source_name": "Wikipedia: Julie Chen Moonves"
+    },
+    {
+     "id": "sa-28",
+     "show": "survivor",
+     "level": "medium",
+     "season": 14,
+     "q": "Who won Survivor: Fiji?",
+     "choices": [
+      "Cassandra Franklin",
+      "Dreamz Herd",
+      "Yau-Man Chan",
+      "Earl Cole"
+     ],
+     "answer": 3,
+     "fact": "The jury voted for him unanimously, the first unanimous vote in the show's history.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Fiji",
+     "source_name": "Wikipedia: Survivor: Fiji"
+    },
+    {
+     "id": "bb-12",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 19,
+     "q": "On Big Brother 19, what did the Pendant of Protection give the houseguest who took it?",
+     "choices": [
+      "The next HoH title",
+      "Safety for 3 evictions",
+      "A $10,000 prize",
+      "An extra jury vote"
+     ],
+     "answer": 1,
+     "fact": "The catch: another houseguest was cursed and had to volunteer as a third nominee for eviction.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_19_(American_season)",
+     "source_name": "Wikipedia: Big Brother 19 (American season)"
+    },
+    {
+     "id": "sa-33",
+     "show": "survivor",
+     "level": "hard",
+     "season": 19,
+     "q": "In Survivor: Samoa, how many players were left when the tribes merged?",
+     "choices": [
+      "10",
+      "11",
+      "12",
+      "13"
+     ],
+     "answer": 2,
+     "fact": "The merged tribe, Aiga, means family in Samoan.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Samoa",
+     "source_name": "Wikipedia: Survivor: Samoa"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-01",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "Who hosts Survivor on CBS?",
+     "choices": [
+      "Julie Chen",
+      "Phil Keoghan",
+      "Jeff Probst",
+      "Ryan Seacrest"
+     ],
+     "answer": 2,
+     "fact": "Probst is also an executive producer of the show, along with Mark Burnett and Charlie Parsons.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "bb-20",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 22,
+     "q": "Who was voted America's Favorite Houseguest on Big Brother 22?",
+     "choices": [
+      "Janelle Pierzina",
+      "Kevin Campbell",
+      "Da'Vonne Rogers",
+      "Tyler Crispen"
+     ],
+     "answer": 2,
+     "fact": "Da'Vonne, who first played on Big Brother 17 and 18, won the $25,000 prize.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_22_(American_season)",
+     "source_name": "Wikipedia: Big Brother 22 (American season)"
+    },
+    {
+     "id": "sa-27",
+     "show": "survivor",
+     "level": "medium",
+     "season": 13,
+     "q": "Survivor: Cook Islands was the first season to end with how many finalists?",
+     "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 1,
+     "fact": "Yul Kwon won, beating Ozzy Lusth and Becky Lee by a 5-4-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Cook_Islands",
+     "source_name": "Wikipedia: Survivor: Cook Islands"
+    },
+    {
+     "id": "ba-20",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 4,
+     "q": "Who won Big Brother 4?",
+     "choices": [
+      "Alison Irwin",
+      "Robert Roman",
+      "Erika Landin",
+      "Jun Song"
+     ],
+     "answer": 3,
+     "fact": "Jun was crowned on Day 82, beating Alison Irwin in a six to one vote.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_4_(American_season)",
+     "source_name": "Wikipedia: Big Brother 4 (American season)"
+    },
+    {
+     "id": "bb-25",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 23,
+     "q": "Big Brother 23 was the first season with two weeks in a row of what?",
+     "choices": [
+      "Triple evictions",
+      "Live HoH finales",
+      "Battle Backs",
+      "Double Eviction nights"
+     ],
+     "answer": 3,
+     "fact": "On premiere night, houseguests split into four teams of four, with two men and two women on each.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_23_(American_season)",
+     "source_name": "Wikipedia: Big Brother 23 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-02",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "What is the usual grand prize for winning Survivor?",
+     "choices": [
+      "$250,000",
+      "$1,000,000",
+      "$500,000",
+      "$750,000"
+     ],
+     "answer": 1,
+     "fact": "Some seasons, especially early ones, also offered extra prizes during the game, such as a car.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-13",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "In what year did Big Brother first air in the US?",
+     "choices": [
+      "2000",
+      "2002",
+      "2004",
+      "2006"
+     ],
+     "answer": 0,
+     "fact": "It premiered on July 5, 2000, with ten houseguests entering the house.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-24",
+     "show": "survivor",
+     "level": "medium",
+     "season": 37,
+     "q": "Who won Survivor: David vs. Goliath?",
+     "choices": [
+      "Mike White",
+      "Angelina Keeley",
+      "Nick Wilson",
+      "Wendell Holland"
+     ],
+     "answer": 2,
+     "fact": "Nick, from the David tribe, won the last three immunity challenges.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_David_vs._Goliath",
+     "source_name": "Wikipedia: Survivor: David vs. Goliath"
+    },
+    {
+     "id": "bb-24",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 23,
+     "q": "How much did Tiffany Mitchell win as Big Brother 23's America's Favorite Houseguest?",
+     "choices": [
+      "$10,000",
+      "$25,000",
+      "$50,000",
+      "$100,000"
+     ],
+     "answer": 2,
+     "fact": "Derek Xiao finished as the runner-up in the fan vote.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_23_(American_season)",
+     "source_name": "Wikipedia: Big Brother 23 (American season)"
+    },
+    {
+     "id": "sa-18",
+     "show": "survivor",
+     "level": "hard",
+     "season": 4,
+     "q": "At the Marquesas final four, how was a deadlocked vote finally broken?",
+     "choices": [
+      "A fire-making challenge",
+      "A coin flip",
+      "A trivia quiz",
+      "Drawing colored rocks"
+     ],
+     "answer": 3,
+     "fact": "Paschal drew the purple rock and went home, even though no votes had been cast against him all game.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Marquesas",
+     "source_name": "Wikipedia: Survivor: Marquesas"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-04",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "What is the gathering called where Survivor players vote someone out?",
+     "choices": [
+      "Tribal Council",
+      "Island Summit",
+      "Final Feast",
+      "Camp Meeting"
+     ],
+     "answer": 0,
+     "fact": "A tribe that loses the immunity challenge has to attend Tribal Council and vote off one of its own.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-14",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 1,
+     "q": "In Big Brother 1, who chose the winner from the final three?",
+     "choices": [
+      "A jury of evictees",
+      "Viewers at home",
+      "The host",
+      "The other finalists"
+     ],
+     "answer": 1,
+     "fact": "Viewers also banished nominated houseguests through a vote conducted by phone.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_1_(American_season)",
+     "source_name": "Wikipedia: Big Brother 1 (American season)"
+    },
+    {
+     "id": "sa-26",
+     "show": "survivor",
+     "level": "medium",
+     "season": 12,
+     "q": "How many tribes did Survivor: Panama start with?",
+     "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 2,
+     "fact": "One member from each of the original tribes made it to the final four.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Panama",
+     "source_name": "Wikipedia: Survivor: Panama"
+    },
+    {
+     "id": "ba-19",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 3,
+     "q": "Which competition was introduced in Big Brother 3?",
+     "choices": [
+      "Head of Household",
+      "Battle of the Block",
+      "Power of Veto",
+      "Block Buster"
+     ],
+     "answer": 2,
+     "fact": "On Day 63, houseguests learned of the Golden Power of Veto, which a nominee could use on themselves.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_3_(American_season)",
+     "source_name": "Wikipedia: Big Brother 3 (American season)"
+    },
+    {
+     "id": "ba-35",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 6,
+     "q": "Viewers voted which evicted houseguest back into Big Brother 6 with 82% of the vote?",
+     "choices": [
+      "Ashlea Evans",
+      "Michael Donnellan",
+      "Kaysar Ridha",
+      "Eric Littmann"
+     ],
+     "answer": 2,
+     "fact": "Maggie Ausburn went on to win the season in a jury vote of four to three.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_6_(American_season)",
+     "source_name": "Wikipedia: Big Brother 6 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-37",
+     "show": "survivor",
+     "level": "easy",
+     "season": 22,
+     "q": "Who won Survivor: Redemption Island?",
+     "choices": [
+      "Russell Hantz",
+      "Phillip Sheppard",
+      "Rob Mariano",
+      "Natalie Tenerelli"
+     ],
+     "answer": 2,
+     "fact": "Mariano beat Phillip Sheppard and Natalie Tenerelli in an 8-1-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Redemption_Island",
+     "source_name": "Wikipedia: Survivor: Redemption Island"
+    },
+    {
+     "id": "ba-05",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "What can the winner of the Power of Veto do?",
+     "choices": [
+      "Save a nominee from eviction",
+      "Evict any houseguest",
+      "Become Head of Household",
+      "Cast two eviction votes"
+     ],
+     "answer": 0,
+     "fact": "Six houseguests compete for it: the HOH, the nominees and other selected houseguests.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-21",
+     "show": "survivor",
+     "level": "medium",
+     "season": 32,
+     "q": "Who won Survivor: Kaôh Rōng?",
+     "choices": [
+      "Aubry Bracco",
+      "Michele Fitzgerald",
+      "Tai Trang",
+      "Natalie Anderson"
+     ],
+     "answer": 1,
+     "fact": "Michele beat Aubry Bracco and Tai Trang in a 5-2-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Kaôh_Rōng",
+     "source_name": "Wikipedia: Survivor: Kaôh Rōng"
+    },
+    {
+     "id": "bb-30",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 25,
+     "q": "Big Brother 25 set a record for the longest season. How many days did it last?",
+     "choices": [
+      "90",
+      "97",
+      "99",
+      "100"
+     ],
+     "answer": 3,
+     "fact": "Jag Bains won the season by a 5 to 2 jury vote over Matt Klotz.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_25_(American_season)",
+     "source_name": "Wikipedia: Big Brother 25 (American season)"
+    },
+    {
+     "id": "sb-32",
+     "show": "survivor",
+     "level": "hard",
+     "season": 28,
+     "q": "By what jury vote did Tony Vlachos beat Woo Hwang on Survivor: Cagayan?",
+     "choices": [
+      "5-4",
+      "7-2",
+      "9-0",
+      "8-1"
+     ],
+     "answer": 3,
+     "fact": "Tasha was the only juror who voted for Woo.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Cagayan",
+     "source_name": "Wikipedia: Survivor: Cagayan"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-20",
+     "show": "survivor",
+     "level": "easy",
+     "season": 6,
+     "q": "Survivor: The Amazon was the first season to split its tribes by what?",
+     "choices": [
+      "Gender",
+      "Age",
+      "Hometown",
+      "Job"
+     ],
+     "answer": 0,
+     "fact": "Jenna Morasca won the season, beating Matthew von Ertfelda by a 6 to 1 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_The_Amazon",
+     "source_name": "Wikipedia: Survivor: The Amazon"
+    },
+    {
+     "id": "bb-34",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 26,
+     "q": "What theme did Big Brother 26 have?",
+     "choices": [
+      "Artificial intelligence",
+      "Music festival",
+      "Summer camp",
+      "Murder mystery"
+     ],
+     "answer": 0,
+     "fact": "The premiere introduced an AI character named AINSLEY, who appeared throughout the season.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_26_(American_season)",
+     "source_name": "Wikipedia: Big Brother 26 (American season)"
+    },
+    {
+     "id": "sa-32",
+     "show": "survivor",
+     "level": "medium",
+     "season": 18,
+     "q": "Who won Survivor: Tocantins?",
+     "choices": [
+      "Stephen Fishbach",
+      "Coach Wade",
+      "Erinn Lobdell",
+      "J.T. Thomas"
+     ],
+     "answer": 3,
+     "fact": "J.T. was the first winner to get no votes against him all season plus a unanimous jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Tocantins",
+     "source_name": "Wikipedia: Survivor: Tocantins"
+    },
+    {
+     "id": "ba-29",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 14,
+     "q": "In Big Brother 14, four returning players first entered the house in what role?",
+     "choices": [
+      "Coaches",
+      "Saboteurs",
+      "Spies",
+      "Judges"
+     ],
+     "answer": 0,
+     "fact": "The coach of the season's winner would win a special $100,000 prize.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_14_(American_season)",
+     "source_name": "Wikipedia: Big Brother 14 (American season)"
+    },
+    {
+     "id": "ba-33",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 4,
+     "q": "Starting in Big Brother 4, the jury was cut to how many evicted houseguests?",
+     "choices": [
+      "Seven",
+      "Eight",
+      "Nine",
+      "Ten"
+     ],
+     "answer": 0,
+     "fact": "That season, jurors were also placed in a separate house.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_4_(American_season)",
+     "source_name": "Wikipedia: Big Brother 4 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-08",
+     "show": "survivor",
+     "level": "easy",
+     "season": 45,
+     "q": "Who won Survivor 45?",
+     "choices": [
+      "Austin Li Coon",
+      "Jake O'Kane",
+      "Dee Valladares",
+      "Emily Flippen"
+     ],
+     "answer": 2,
+     "fact": "Dee beat Austin Li Coon and Jake O'Kane 5-3-0, then returned to play Survivor 50.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_45",
+     "source_name": "Wikipedia: Survivor 45"
+    },
+    {
+     "id": "ba-03",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Which TV network airs Big Brother in the US?",
+     "choices": [
+      "NBC",
+      "ABC",
+      "CBS",
+      "Fox"
+     ],
+     "answer": 2,
+     "fact": "Fans can watch the houseguests on live feeds, which shut off during competitions and evictions.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-27",
+     "show": "survivor",
+     "level": "medium",
+     "season": 40,
+     "q": "Who won Survivor: Winners at War?",
+     "choices": [
+      "Natalie Anderson",
+      "Michele Fitzgerald",
+      "Sandra Diaz-Twine",
+      "Tony Vlachos"
+     ],
+     "answer": 3,
+     "fact": "Tony became the second two-time winner in Survivor history, winning 12-4-0.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Winners_at_War",
+     "source_name": "Wikipedia: Survivor: Winners at War"
+    },
+    {
+     "id": "bb-07",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 17,
+     "q": "Who won Big Brother 17?",
+     "choices": [
+      "Liz Nolan",
+      "Vanessa Rousso",
+      "Steve Moses",
+      "John McGuire"
+     ],
+     "answer": 2,
+     "fact": "Steve won a 6 to 3 jury vote after 98 days of competition.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_17_(American_season)",
+     "source_name": "Wikipedia: Big Brother 17 (American season)"
+    },
+    {
+     "id": "sb-36",
+     "show": "survivor",
+     "level": "hard",
+     "season": 33,
+     "q": "Adam Klein won Millennials vs. Gen X by what jury vote?",
+     "choices": [
+      "10-0-0",
+      "7-3-0",
+      "6-3-1",
+      "5-4-1"
+     ],
+     "answer": 0,
+     "fact": "Adam beat Ken McNickle and Hannah Shapiro after the tribes merged as Vinaka on Day 21.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Millennials_vs._Gen_X",
+     "source_name": "Wikipedia: Survivor: Millennials vs. Gen X"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-06",
+     "show": "survivor",
+     "level": "easy",
+     "season": 46,
+     "q": "Who won Survivor 46?",
+     "choices": [
+      "Kenzie Petty",
+      "Charlie Davis",
+      "Ben Katzman",
+      "Carolyn Wiger"
+     ],
+     "answer": 0,
+     "fact": "Kenzie beat Charlie Davis and Ben Katzman in a 5-3-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_46",
+     "source_name": "Wikipedia: Survivor 46"
+    },
+    {
+     "id": "bb-04",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 16,
+     "q": "Who won Big Brother 16?",
+     "choices": [
+      "Victoria Rafaeli",
+      "Derrick Levasseur",
+      "Donny Thompson",
+      "Zach Rance"
+     ],
+     "answer": 1,
+     "fact": "Derrick won by a 7 to 2 vote and got an extra $50,000 for being part of Team America.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_16_(American_season)",
+     "source_name": "Wikipedia: Big Brother 16 (American season)"
+    },
+    {
+     "id": "sb-25",
+     "show": "survivor",
+     "level": "medium",
+     "season": 38,
+     "q": "Chris Underwood won season 38 after coming back into the game from where?",
+     "choices": [
+      "Redemption Island",
+      "Exile Island",
+      "Ghost Island",
+      "Edge of Extinction"
+     ],
+     "answer": 3,
+     "fact": "Chris had been on the Edge since Day 8 before winning the final re-entry challenge.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Edge_of_Extinction",
+     "source_name": "Wikipedia: Survivor: Edge of Extinction"
+    },
+    {
+     "id": "ba-26",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 11,
+     "q": "In Big Brother 11, houseguests first played in groups based on what?",
+     "choices": [
+      "Zodiac signs",
+      "High school cliques",
+      "Home states",
+      "Job types"
+     ],
+     "answer": 1,
+     "fact": "The cliques were the Athletes, Brains, Offbeat and Popular.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_11_(American_season)",
+     "source_name": "Wikipedia: Big Brother 11 (American season)"
+    },
+    {
+     "id": "ba-38",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 13,
+     "q": "In Big Brother 13, what item guaranteed its holder a spot in the top ten?",
+     "choices": [
+      "Diamond Veto",
+      "Golden Key",
+      "Coup d'Etat",
+      "Pandora's Box"
+     ],
+     "answer": 1,
+     "fact": "Holders were immune from eviction but still had to vote on live eviction nights.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_13_(American_season)",
+     "source_name": "Wikipedia: Big Brother 13 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-06",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "Players voted out after the merge become part of what group?",
+     "choices": [
+      "The council",
+      "The elders",
+      "The panel",
+      "The jury"
+     ],
+     "answer": 3,
+     "fact": "At the Final Tribal Council, the jury votes for who should be the Sole Survivor and win the grand prize.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "bb-18",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 21,
+     "q": "Who won America's Favorite Houseguest on Big Brother 21?",
+     "choices": [
+      "Nicole Anthony",
+      "Cliff Hogg III",
+      "Tommy Bracco",
+      "Analyse Talavera"
+     ],
+     "answer": 0,
+     "fact": "The fan vote came with an extra $25,000, and every evicted houseguest was eligible.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_21_(American_season)",
+     "source_name": "Wikipedia: Big Brother 21 (American season)"
+    },
+    {
+     "id": "sa-15",
+     "show": "survivor",
+     "level": "medium",
+     "season": 2,
+     "q": "Who became the first woman to win Survivor, on The Australian Outback?",
+     "choices": [
+      "Elisabeth Filarski",
+      "Jerri Manthey",
+      "Tina Wesson",
+      "Kelly Wiglesworth"
+     ],
+     "answer": 2,
+     "fact": "Wesson beat Colby Donaldson in a 4 to 3 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_The_Australian_Outback",
+     "source_name": "Wikipedia: Survivor: The Australian Outback"
+    },
+    {
+     "id": "bb-05",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 16,
+     "q": "Which Big Brother 16 houseguest was voted America's Favorite Houseguest?",
+     "choices": [
+      "Zach Rance",
+      "Victoria Rafaeli",
+      "Jocasta Odom",
+      "Donny Thompson"
+     ],
+     "answer": 3,
+     "fact": "Donny took home $25,000 with over 5 million of the 10 million votes cast.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_16_(American_season)",
+     "source_name": "Wikipedia: Big Brother 16 (American season)"
+    },
+    {
+     "id": "sa-36",
+     "show": "survivor",
+     "level": "hard",
+     "season": 21,
+     "q": "How old was Jud 'Fabio' Birza when he won Survivor: Nicaragua?",
+     "choices": [
+      "21",
+      "22",
+      "23",
+      "25"
+     ],
+     "answer": 0,
+     "fact": "At 21 years and 6 months, he became the youngest person ever to win the game.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Nicaragua",
+     "source_name": "Wikipedia: Survivor: Nicaragua"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-15",
+     "show": "survivor",
+     "level": "easy",
+     "season": 42,
+     "q": "Who won Survivor 42?",
+     "choices": [
+      "Maryanne Oketch",
+      "Mike Turner",
+      "Romeo Escobar",
+      "Erika Casupanan"
+     ],
+     "answer": 0,
+     "fact": "Maryanne became the second Canadian winner, after Erika Casupanan of Survivor 41.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_42",
+     "source_name": "Wikipedia: Survivor 42"
+    },
+    {
+     "id": "ba-12",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "In which US state is the Big Brother house?",
+     "choices": [
+      "Nevada",
+      "New York",
+      "Florida",
+      "California"
+     ],
+     "answer": 3,
+     "fact": "The show is produced in Studio City, in a custom-built house under constant video surveillance.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-17",
+     "show": "survivor",
+     "level": "medium",
+     "season": 3,
+     "q": "Survivor: Africa was filmed in which country?",
+     "choices": [
+      "Tanzania",
+      "Kenya",
+      "South Africa",
+      "Namibia"
+     ],
+     "answer": 1,
+     "fact": "Ethan Zohn won the season, beating Kim Johnson by a 5 to 2 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Africa",
+     "source_name": "Wikipedia: Survivor: Africa"
+    },
+    {
+     "id": "bb-02",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 15,
+     "q": "Who was voted America's Favorite Houseguest on Big Brother 15?",
+     "choices": [
+      "Elissa Slater",
+      "Judd Daugherty",
+      "McCrae Olson",
+      "Jessie Kowalski"
+     ],
+     "answer": 0,
+     "fact": "Elissa, the sister of Big Brother 13 winner Rachel Reilly, won an extra $25,000 from the fan vote.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_15_(American_season)",
+     "source_name": "Wikipedia: Big Brother 15 (American season)"
+    },
+    {
+     "id": "bb-31",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 25,
+     "q": "Big Brother 25 winner Jag Bains set a single-season record with how many Power of Veto wins?",
+     "choices": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 1,
+     "fact": "Jag is the only winner ever voted out and then saved, when Matt Klotz's Power of Invincibility canceled his eviction.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_25_(American_season)",
+     "source_name": "Wikipedia: Big Brother 25 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-08",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "What title does the winner of Survivor earn?",
+     "choices": [
+      "Sole Survivor",
+      "Last Castaway",
+      "Island Champion",
+      "Ultimate Survivor"
+     ],
+     "answer": 0,
+     "fact": "The Final Tribal Council is held once the game is down to two or three players.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-11",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "What are the evicted houseguests who vote for the winner called?",
+     "choices": [
+      "Senators",
+      "Delegates",
+      "Jurors",
+      "Elders"
+     ],
+     "answer": 2,
+     "fact": "Before the finale, the jury agrees on three questions for each of the final two houseguests.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-30",
+     "show": "survivor",
+     "level": "medium",
+     "season": 16,
+     "q": "What was the subtitle of Survivor: Micronesia?",
+     "choices": [
+      "Fans vs. Favorites",
+      "Heroes vs. Villains",
+      "Old vs. Young",
+      "Rookies vs. Legends"
+     ],
+     "answer": 0,
+     "fact": "Micronesia was the first season with an even-numbered jury, with eight jurors instead of seven or nine.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Micronesia",
+     "source_name": "Wikipedia: Survivor: Micronesia"
+    },
+    {
+     "id": "ba-28",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 13,
+     "q": "Who won Big Brother 13?",
+     "choices": [
+      "Porsche Briggs",
+      "Adam Poch",
+      "Jordan Lloyd",
+      "Rachel Reilly"
+     ],
+     "answer": 3,
+     "fact": "Rachel defeated Porsche Briggs in a 4 to 3 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_13_(American_season)",
+     "source_name": "Wikipedia: Big Brother 13 (American season)"
+    },
+    {
+     "id": "sa-23",
+     "show": "survivor",
+     "level": "hard",
+     "season": 8,
+     "q": "What did the All-Stars name their merged tribe?",
+     "choices": [
+      "Yin Yang",
+      "Rattana",
+      "Chaboga Mogo",
+      "Soliantu"
+     ],
+     "answer": 2,
+     "fact": "The name combined the three original tribes: Chapera, Mogo Mogo and Saboga.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_All-Stars",
+     "source_name": "Wikipedia: Survivor: All-Stars"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-07",
+     "show": "survivor",
+     "level": "easy",
+     "season": 46,
+     "q": "Survivor 46 was filmed in which country?",
+     "choices": [
+      "Samoa",
+      "Fiji",
+      "Philippines",
+      "Nicaragua"
+     ],
+     "answer": 1,
+     "fact": "It was the 14th season in a row filmed in Fiji's Mamanuca Islands.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_46",
+     "source_name": "Wikipedia: Survivor 46"
+    },
+    {
+     "id": "bb-16",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 20,
+     "q": "Which Big Brother 20 runner-up was also voted America's Favorite Houseguest?",
+     "choices": [
+      "Sam Bledsoe",
+      "Tyler Crispen",
+      "Brett Robinson",
+      "Haleigh Broucher"
+     ],
+     "answer": 1,
+     "fact": "Tyler also won the season's very first Head of Household competition.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_20_(American_season)",
+     "source_name": "Wikipedia: Big Brother 20 (American season)"
+    },
+    {
+     "id": "sb-16",
+     "show": "survivor",
+     "level": "medium",
+     "season": 25,
+     "q": "Who won Survivor: Philippines?",
+     "choices": [
+      "Lisa Whelchel",
+      "Denise Stapley",
+      "Michael Skupin",
+      "Malcolm Freberg"
+     ],
+     "answer": 1,
+     "fact": "Denise was the first player to attend and survive every Tribal Council in a single game.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Philippines",
+     "source_name": "Wikipedia: Survivor: Philippines"
+    },
+    {
+     "id": "ba-25",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 10,
+     "q": "Who won Big Brother 10?",
+     "choices": [
+      "Dan Gheesling",
+      "Memphis Garrett",
+      "Jerry MacDonald",
+      "Keesha Smith"
+     ],
+     "answer": 0,
+     "fact": "On Day 71, Dan beat Memphis Garrett in a jury vote of seven to zero.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_10_(American_season)",
+     "source_name": "Wikipedia: Big Brother 10 (American season)"
+    },
+    {
+     "id": "bb-22",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 22,
+     "q": "What happened for the first time in US Big Brother history on Day 58 of Big Brother 22?",
+     "choices": [
+      "A double eviction",
+      "A live HoH finale",
+      "A fan-voted eviction",
+      "A triple eviction"
+     ],
+     "answer": 3,
+     "fact": "The live shows also had no studio audience, for the first time since Big Brother 9.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_22_(American_season)",
+     "source_name": "Wikipedia: Big Brother 22 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-07",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "What is it called when the tribes join together to live as one group?",
+     "choices": [
+      "The swap",
+      "The blend",
+      "The merge",
+      "The shuffle"
+     ],
+     "answer": 2,
+     "fact": "The merge marks the halfway point of the game.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-02",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "In Big Brother, what does HOH stand for?",
+     "choices": [
+      "Hall of Honor",
+      "Head of Household",
+      "House of Heroes",
+      "Holder of Honors"
+     ],
+     "answer": 1,
+     "fact": "The Head of Household competition was introduced in season 2 and is held at the start of each week.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-23",
+     "show": "survivor",
+     "level": "medium",
+     "season": 35,
+     "q": "On Heroes vs. Healers vs. Hustlers, how was the last finalist seat decided at the final four?",
+     "choices": [
+      "A jury vote",
+      "Drawing rocks",
+      "A fire-making challenge",
+      "An idol hunt"
+     ],
+     "answer": 2,
+     "fact": "Ben Driebergen won the season in a 5-2-1 jury vote over Chrissy Hofbeck and Ryan Ulrich.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Heroes_vs._Healers_vs._Hustlers",
+     "source_name": "Wikipedia: Survivor: Heroes vs. Healers vs. Hustlers"
+    },
+    {
+     "id": "bb-10",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 18,
+     "q": "On Big Brother 18, who became the first houseguest ever to return to the house twice in one season?",
+     "choices": [
+      "Da'Vonne Rogers",
+      "Michelle Meyer",
+      "Bridgette Dunning",
+      "Victor Arroyo"
+     ],
+     "answer": 3,
+     "fact": "Victor was also voted the season's America's Favorite Houseguest.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_18_(American_season)",
+     "source_name": "Wikipedia: Big Brother 18 (American season)"
+    },
+    {
+     "id": "sa-24",
+     "show": "survivor",
+     "level": "hard",
+     "season": 10,
+     "q": "Survivor: Palau is the only season that never had what?",
+     "choices": [
+      "A merged tribe",
+      "A jury",
+      "A reward challenge",
+      "A Final Tribal Council"
+     ],
+     "answer": 0,
+     "fact": "Palau began with 20 players, the most the show had ever started with up to that point.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Palau",
+     "source_name": "Wikipedia: Survivor: Palau"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-10",
+     "show": "survivor",
+     "level": "easy",
+     "season": 40,
+     "q": "Who made up the entire cast of Survivor: Winners at War?",
+     "choices": [
+      "Brand-new players",
+      "Fans and favorites",
+      "Players and loved ones",
+      "Past Survivor winners"
+     ],
+     "answer": 3,
+     "fact": "The season introduced fire tokens, a currency for buying food, comfort items and advantages.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Winners_at_War",
+     "source_name": "Wikipedia: Survivor: Winners at War"
+    },
+    {
+     "id": "ba-10",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Each week, what does the Head of Household get to do?",
+     "choices": [
+      "Evict anyone directly",
+      "Nominate houseguests for eviction",
+      "Win the Power of Veto",
+      "Choose the jury"
+     ],
+     "answer": 1,
+     "fact": "The HOH is immune from eviction, gets their own bedroom, and can't compete in the next HOH contest.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-38",
+     "show": "survivor",
+     "level": "medium",
+     "season": 24,
+     "q": "What was the big twist on Survivor: One World?",
+     "choices": [
+      "Players picked their own tribes",
+      "Both tribes lived on one beach",
+      "There was no merge",
+      "Fans voted for the winner"
+     ],
+     "answer": 1,
+     "fact": "The nine men formed the Manono tribe and the nine women formed the Salani tribe.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_One_World",
+     "source_name": "Wikipedia: Survivor: One World"
+    },
+    {
+     "id": "bb-13",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 19,
+     "q": "What could the Halting Hex do on Big Brother 19?",
+     "choices": [
+      "Steal the HoH title",
+      "Block 3 votes",
+      "Bring back a juror",
+      "Cancel one eviction"
+     ],
+     "answer": 3,
+     "fact": "Taking it unleashed the Temptation Competition on the house for the next three weeks.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_19_(American_season)",
+     "source_name": "Wikipedia: Big Brother 19 (American season)"
+    },
+    {
+     "id": "bb-28",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 24,
+     "q": "On Big Brother 24, Michael Bruner broke the single-season veto record with which win?",
+     "choices": [
+      "His 5th veto",
+      "His 6th veto",
+      "His 7th veto",
+      "His 8th veto"
+     ],
+     "answer": 1,
+     "fact": "Big Brother 24 had 16 houseguests and ran for 82 days.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_24_(American_season)",
+     "source_name": "Wikipedia: Big Brother 24 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-09",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "What does winning individual immunity do for a player?",
+     "choices": [
+      "Gives them extra food",
+      "Keeps them safe from the vote",
+      "Lets them skip a challenge",
+      "Gives them an extra vote"
+     ],
+     "answer": 1,
+     "fact": "Tribes also compete in challenges for rewards, such as food or luxuries.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-06",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Before season 23, how much did the Big Brother winner take home?",
+     "choices": [
+      "$250,000",
+      "$500,000",
+      "$750,000",
+      "$1,000,000"
+     ],
+     "answer": 1,
+     "fact": "Since season 23, the winner gets $750,000 and the runner-up gets $75,000.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sb-20",
+     "show": "survivor",
+     "level": "medium",
+     "season": 31,
+     "q": "How was the all-returnee cast of Survivor: Cambodia chosen?",
+     "choices": [
+      "By their former tribemates",
+      "By past winners",
+      "By an online fan vote",
+      "By a random draw"
+     ],
+     "answer": 2,
+     "fact": "Jeremy Collins won the season in a unanimous 10-0-0 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Cambodia",
+     "source_name": "Wikipedia: Survivor: Cambodia"
+    },
+    {
+     "id": "ba-17",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 1,
+     "q": "Who won the very first season of Big Brother in 2000?",
+     "choices": [
+      "Eddie McGee",
+      "Josh Souza",
+      "Curtis Kin",
+      "George Boswell"
+     ],
+     "answer": 0,
+     "fact": "The season lasted 88 days, and Josh Souza finished as runner-up.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_1_(American_season)",
+     "source_name": "Wikipedia: Big Brother 1 (American season)"
+    },
+    {
+     "id": "sb-37",
+     "show": "survivor",
+     "level": "hard",
+     "season": 38,
+     "q": "Survivor: Edge of Extinction started with two tribes. One was Manu. What was the other?",
+     "choices": [
+      "Lairo",
+      "Malolo",
+      "Kama",
+      "Vokai"
+     ],
+     "answer": 2,
+     "fact": "The tribes merged on Day 17 into one tribe called Vata.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Edge_of_Extinction",
+     "source_name": "Wikipedia: Survivor: Edge of Extinction"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-01",
+     "show": "survivor",
+     "level": "easy",
+     "season": 50,
+     "q": "Who won Survivor 50: In the Hands of the Fans in May 2026?",
+     "choices": [
+      "Jonathan Young",
+      "Joe Hunter",
+      "Dee Valladares",
+      "Aubry Bracco"
+     ],
+     "answer": 3,
+     "fact": "Aubry won 8-3-0, a decade after losing at Final Tribal Council to Michele Fitzgerald on Kaôh Rōng.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_50:_In_the_Hands_of_the_Fans",
+     "source_name": "Wikipedia: Survivor 50: In the Hands of the Fans"
+    },
+    {
+     "id": "bb-33",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 26,
+     "q": "Who was voted America's Favorite Houseguest on Big Brother 26?",
+     "choices": [
+      "Kimo Apaka",
+      "Leah Peters",
+      "Quinn Martin",
+      "Tucker Des Lauriers"
+     ],
+     "answer": 3,
+     "fact": "Tucker was the first houseguest evicted before the jury phase to win the fan prize.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_26_(American_season)",
+     "source_name": "Wikipedia: Big Brother 26 (American season)"
+    },
+    {
+     "id": "sa-10",
+     "show": "survivor",
+     "level": "medium",
+     "season": null,
+     "q": "The Survivor format grew out of a TV series from which country?",
+     "choices": [
+      "Japan",
+      "Brazil",
+      "Canada",
+      "Sweden"
+     ],
+     "answer": 3,
+     "fact": "That series, Expedition Robinson, was created by Charlie Parsons and premiered in 1997.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "bb-21",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 22,
+     "q": "Big Brother 22 was the show's second All-Stars edition. Which season was the first?",
+     "choices": [
+      "Season 7",
+      "Season 9",
+      "Season 11",
+      "Season 14"
+     ],
+     "answer": 0,
+     "fact": "All 16 houseguests were returning All-Stars, and the season ran for 85 days.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_22_(American_season)",
+     "source_name": "Wikipedia: Big Brother 22 (American season)"
+    },
+    {
+     "id": "bb-03",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 15,
+     "q": "Big Brother 15 made its jury bigger. How many jurors voted for the winner?",
+     "choices": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 3,
+     "fact": "Big Brother 15 started with 16 houseguests and lasted 90 days.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_15_(American_season)",
+     "source_name": "Wikipedia: Big Brother 15 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-11",
+     "show": "survivor",
+     "level": "easy",
+     "season": 27,
+     "q": "On Survivor: Blood vs. Water, returning players competed with and against whom?",
+     "choices": [
+      "Their loved ones",
+      "Olympic athletes",
+      "Military veterans",
+      "Celebrity guests"
+     ],
+     "answer": 0,
+     "fact": "The cast was 10 pairs, each with one new player and one returning player; Tyson Apostol won.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Blood_vs._Water",
+     "source_name": "Wikipedia: Survivor: Blood vs. Water"
+    },
+    {
+     "id": "ba-15",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 7,
+     "q": "What punishment food did Have-Nots first have to eat in Big Brother 7?",
+     "choices": [
+      "Plain rice",
+      "Oatmeal",
+      "Slop",
+      "Canned beans"
+     ],
+     "answer": 2,
+     "fact": "Before Big Brother 7, the punishment food had been peanut butter and jelly.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_7_(American_season)",
+     "source_name": "Wikipedia: Big Brother 7 (American season)"
+    },
+    {
+     "id": "sa-31",
+     "show": "survivor",
+     "level": "medium",
+     "season": 17,
+     "q": "Who won Survivor: Gabon?",
+     "choices": [
+      "Susie Smith",
+      "Sugar Kiper",
+      "Bob Crowley",
+      "Matty Whitmore"
+     ],
+     "answer": 2,
+     "fact": "At 57, the high school physics teacher from Maine became the oldest Survivor winner.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Gabon",
+     "source_name": "Wikipedia: Survivor: Gabon"
+    },
+    {
+     "id": "bb-06",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 16,
+     "q": "In Big Brother 16's Battle of the Block, what happened to an HoH whose nominees won?",
+     "choices": [
+      "They lost the HoH title",
+      "They were evicted that night",
+      "They won a cash prize",
+      "They got the Power of Veto"
+     ],
+     "answer": 0,
+     "fact": "Each week two HoHs named two nominees each, so four houseguests started on the block.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_16_(American_season)",
+     "source_name": "Wikipedia: Big Brother 16 (American season)"
+    },
+    {
+     "id": "sa-11",
+     "show": "survivor",
+     "level": "hard",
+     "season": null,
+     "q": "After the Emmy for best reality host began in 2008, how many times in a row did Jeff Probst win it?",
+     "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Six"
+     ],
+     "answer": 2,
+     "fact": "The series has earned 63 Emmy nominations and won for Outstanding Sound Mixing in 2001.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-04",
+     "show": "survivor",
+     "level": "easy",
+     "season": 48,
+     "q": "Who won Survivor 48?",
+     "choices": [
+      "Eva Erickson",
+      "Joe Hunter",
+      "Kyle Fraser",
+      "Charlie Davis"
+     ],
+     "answer": 2,
+     "fact": "Kyle beat Eva Erickson and Joe Hunter in a 5-2-1 jury vote.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_48",
+     "source_name": "Wikipedia: Survivor 48"
+    },
+    {
+     "id": "ba-04",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Big Brother takes its name from a character in which famous novel?",
+     "choices": [
+      "Brave New World",
+      "Fahrenheit 451",
+      "Animal Farm",
+      "Nineteen Eighty-Four"
+     ],
+     "answer": 3,
+     "fact": "The novel, by George Orwell, was published in 1949.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-19",
+     "show": "survivor",
+     "level": "medium",
+     "season": 5,
+     "q": "In Survivor: Thailand, who picked the players for the two starting tribes?",
+     "choices": [
+      "Jeff Probst",
+      "The two youngest players",
+      "The two oldest players",
+      "Viewers at home"
+     ],
+     "answer": 2,
+     "fact": "It was the first time the starting tribes were not preselected by the producers.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Thailand",
+     "source_name": "Wikipedia: Survivor: Thailand"
+    },
+    {
+     "id": "bb-19",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 21,
+     "q": "Big Brother 21 had a summer camp theme. On premiere night, houseguests voted for which role?",
+     "choices": [
+      "Head Counselor",
+      "Camp Director",
+      "Team Captain",
+      "MVP"
+     ],
+     "answer": 1,
+     "fact": "The Camp Director was safe from the first eviction but had to banish four houseguests.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_21_(American_season)",
+     "source_name": "Wikipedia: Big Brother 21 (American season)"
+    },
+    {
+     "id": "ba-32",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 3,
+     "q": "By what jury vote did Lisa Donahue win Big Brother 3?",
+     "choices": [
+      "4 to 3",
+      "5 to 2",
+      "6 to 1",
+      "9 to 1"
+     ],
+     "answer": 3,
+     "fact": "The vote earned Lisa the $500,000 grand prize over runner-up Danielle Reyes.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_3_(American_season)",
+     "source_name": "Wikipedia: Big Brother 3 (American season)"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sb-09",
+     "show": "survivor",
+     "level": "easy",
+     "season": 41,
+     "q": "The new era began with Survivor 41. How many days did its game last?",
+     "choices": [
+      "39",
+      "30",
+      "42",
+      "26"
+     ],
+     "answer": 3,
+     "fact": "Its 18 new players started on three tribes: Luvu, Ua and Yase.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_41",
+     "source_name": "Wikipedia: Survivor 41"
+    },
+    {
+     "id": "bb-15",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": 20,
+     "q": "Who won Big Brother 20?",
+     "choices": [
+      "Tyler Crispen",
+      "Haleigh Broucher",
+      "Kaycee Clark",
+      "Brett Robinson"
+     ],
+     "answer": 2,
+     "fact": "Kaycee won by a 5 to 4 jury vote after 99 days in the house.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_20_(American_season)",
+     "source_name": "Wikipedia: Big Brother 20 (American season)"
+    },
+    {
+     "id": "sa-13",
+     "show": "survivor",
+     "level": "medium",
+     "season": 1,
+     "q": "Survivor: Borneo was filmed on an island that belongs to which country?",
+     "choices": [
+      "Indonesia",
+      "Malaysia",
+      "Philippines",
+      "Thailand"
+     ],
+     "answer": 1,
+     "fact": "The island was Pulau Tiga, in the state of Sabah in the South China Sea.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Borneo",
+     "source_name": "Wikipedia: Survivor: Borneo"
+    },
+    {
+     "id": "bb-08",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 17,
+     "q": "Big Brother 17 twins Liz and Julia Nolan took turns as one houseguest. After how many evictions did they split?",
+     "choices": [
+      "3",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": 1,
+     "fact": "Once Julia joined on her own, the cast grew to 17, the most ever in an American season at the time.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_17_(American_season)",
+     "source_name": "Wikipedia: Big Brother 17 (American season)"
+    },
+    {
+     "id": "sb-33",
+     "show": "survivor",
+     "level": "hard",
+     "season": 36,
+     "q": "The Ghost Island jury split 5-5 between Wendell Holland and Domenick Abbate. How was the tie broken?",
+     "choices": [
+      "A fire-making challenge",
+      "Laurel Johnson cast a deciding vote",
+      "Host Jeff Probst decided",
+      "The jury voted again"
+     ],
+     "answer": 1,
+     "fact": "It was the first jury tie in Survivor history; Laurel, the third finalist with no votes, chose Wendell.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_Ghost_Island",
+     "source_name": "Wikipedia: Survivor: Ghost Island"
+    }
+   ]
+  },
+  {
+   "approved": false,
+   "questions": [
+    {
+     "id": "sa-05",
+     "show": "survivor",
+     "level": "easy",
+     "season": null,
+     "q": "Before the COVID era, how many days did a typical game of Survivor last?",
+     "choices": [
+      "30",
+      "39",
+      "45",
+      "60"
+     ],
+     "answer": 1,
+     "fact": "The Australian Outback ran 42 days, and seasons since COVID run 26 days.",
+     "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+     "source_name": "Wikipedia: Survivor (American TV series)"
+    },
+    {
+     "id": "ba-08",
+     "show": "bigbrother",
+     "level": "easy",
+     "season": null,
+     "q": "Where do houseguests go to privately cast their eviction votes?",
+     "choices": [
+      "The HOH room",
+      "The backyard",
+      "The kitchen",
+      "The Diary Room"
+     ],
+     "answer": 3,
+     "fact": "Everyone votes except the Head of Household and the nominees.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_(American_TV_series)",
+     "source_name": "Wikipedia: Big Brother (American TV series)"
+    },
+    {
+     "id": "sa-16",
+     "show": "survivor",
+     "level": "medium",
+     "season": 2,
+     "q": "The premiere of The Australian Outback aired right after what big TV event?",
+     "choices": [
+      "Super Bowl XXXV",
+      "The Academy Awards",
+      "The World Series",
+      "The Grammy Awards"
+     ],
+     "answer": 0,
+     "fact": "That opening episode drew more than 43 million viewers.",
+     "source": "https://en.wikipedia.org/wiki/Survivor:_The_Australian_Outback",
+     "source_name": "Wikipedia: Survivor: The Australian Outback"
+    },
+    {
+     "id": "bb-17",
+     "show": "bigbrother",
+     "level": "medium",
+     "season": 20,
+     "q": "Big Brother 20 had a tech theme. What could that season's H@cker do?",
+     "choices": [
+      "Pick the next HoH",
+      "Win $10,000",
+      "Bring back a houseguest",
+      "Replace an HoH nominee"
+     ],
+     "answer": 3,
+     "fact": "The H@cker could also pick one veto player and cancel one vote at the live eviction.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_20_(American_season)",
+     "source_name": "Wikipedia: Big Brother 20 (American season)"
+    },
+    {
+     "id": "bb-09",
+     "show": "bigbrother",
+     "level": "hard",
+     "season": 17,
+     "q": "Which TV host kicked off Big Brother 17's BB Takeover twist in the first week?",
+     "choices": [
+      "Phil Keoghan",
+      "Jeff Probst",
+      "Ryan Seacrest",
+      "Tom Bergeron"
+     ],
+     "answer": 0,
+     "fact": "A surprise guest was promised every week, but there were no takeovers after Week 3.",
+     "source": "https://en.wikipedia.org/wiki/Big_Brother_17_(American_season)",
+     "source_name": "Wikipedia: Big Brother 17 (American season)"
+    }
+   ]
+  }
+ ]
+}

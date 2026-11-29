@@ -19,6 +19,7 @@ import ads  # noqa: E402
 import christmas_data as xmas  # noqa: E402
 import home_extras as extras  # noqa: E402
 import summit_promo  # noqa: E402
+import trivia  # noqa: E402
 import ymt_lib as lib  # noqa: E402
 from us_geo import STATE_FIPS  # noqa: E402
 
@@ -200,6 +201,8 @@ def page(data, path, title, desc, body, body_class='', head_extra='', canonical=
     nav = ''.join(
         f'<a href="{root}{h}"' + (' aria-current="page"' if h == path else '') + f'>{esc(t)}</a>' for h, t in NAV)
     foot = ''.join(f'<a href="{root}{h}">{esc(t)}</a>' for h, t in FOOT)
+    if trivia.live():  # Reality Check, once a day of it is approved (scripts/trivia.py)
+        foot += f'<a href="{root}{trivia.PATH}">{trivia.NAME} trivia</a>'
     foot += f'<a href="{esc(help_lines or root + "help.html#help-now")}">Help lines</a>'
     exit_html = exit_link(body)
     return f'''<!doctype html>
@@ -549,6 +552,17 @@ def build_jokes_moved(data):
                 f'<p class="actions"><a class="btn big" href="{dest}">Go to the daily affirmations</a></p>')
     return page(data, 'jokes.html', 'Daily affirmations for moms', 'The jokes made way for a daily affirmation for moms.',
                 body, head_extra=head, canonical=dest)
+
+
+def build_trivia(data, days, start):
+    """Reality Check: five Survivor and Big Brother questions a day (scripts/trivia.py). The page carries no ad."""
+    site = data['site']
+    report = mail_href(site, f"{site['name']}: {trivia.NAME} answer")
+    return page(data, trivia.PATH, f'{trivia.NAME}: daily Survivor and Big Brother trivia',
+                'Five Survivor and Big Brother questions a day, the same five for everyone, with a fact after every answer. Free, no sign-up.',
+                trivia.body(days, start, report),
+                head_extra=structured_data(breadcrumbs(data, [(f'{trivia.NAME} trivia', trivia.PATH)])),
+                scripts=f'\n<script src="{trivia.JS}"></script>')
 
 
 def structured_data(*items):
@@ -2032,9 +2046,17 @@ def build_privacy(data):
     site = data['site']
     name = esc(site['name'])
     email = esc(site['corrections_email'])
-    updated = lib.pretty_date(PRIVACY_UPDATED)
+    # While Reality Check is up, this page says what it keeps, and is dated no earlier than its day 1.
+    rc = trivia.live() and trivia.load()['start']
+    when = max(PRIVACY_UPDATED, rc) if rc else PRIVACY_UPDATED
+    updated = lib.pretty_date(when)
     lede = (f'What this site collects, what it does not, and the choices you have. '
-            f'Last updated <time datetime="{PRIVACY_UPDATED}">{updated}</time>.')
+            f'Last updated <time datetime="{when}">{updated}</time>.')
+    stored = (f'Apart from the {trivia.NAME} scores below, the {name} pages store nothing of their own on your device.' if rc else
+              f'The {name} pages store nothing of their own on your device.')
+    trivia_line = (f'<li>The <a href="{trivia.PATH}">{trivia.NAME}</a> trivia page keeps your scores, day by day, in this browser only, '
+                   'so it can show your streak and pick up where you left off. They are never sent. Clearing this site\'s data in your '
+                   'browser erases them.</li>' if rc else '')
     body = hero('Privacy', lede) + f'''
 <section class="wrap"><div class="steps">
 {icon_summary('At a glance', [('lock', 'There is no sign-up and no account.'),
@@ -2044,7 +2066,7 @@ def build_privacy(data):
 <p>This page covers {name} at {esc(site["domain"])}, including the OhioMom pages and the Ohio family guide. It is run by Travis and Deborah Vought.</p>
 <h2 id="hosting">Who hosts the site</h2><p>The site is hosted on GitHub Pages. GitHub logs the internet address of each visitor for security purposes. The OhioMom pages also load a script from Wix, which runs their forms and may set a few cookies of its own. We do not control those. GitHub's and Wix's own privacy policies say what they collect.</p>
 <h2 id="counting">Visit counting</h2><p>We count visits with GoatCounter, a visit counter that does not use cookies and does not record who you are. For each page view it receives the address of the page (never a search or ZIP code you typed), the site that linked you here, your browser type and screen size, and a rough location (the country) worked out from your internet address. Your internet address itself is not stored. We use the totals to see which pages help people.</p>
-<h2 id="device">What stays on your device</h2><ul><li>The {name} pages store nothing of their own on your device. Pages that show Google ads load Google's ad code, which can set its own cookies (see Advertising below). Nothing you type in a search box or ZIP code box is sent or saved.</li><li>The OhioMom pages remember the area you pick, and which quick polls you have answered, in this browser only. Wix may set a few cookies of its own on the OhioMom pages.</li><li>The <strong>Leave this site</strong> button, shown while the Get help now listings are open, takes you to a weather search. It cannot erase your browser history.</li></ul>
+<h2 id="device">What stays on your device</h2><ul><li>{stored} Pages that show Google ads load Google's ad code, which can set its own cookies (see Advertising below). Nothing you type in a search box or ZIP code box is sent or saved.</li><li>The OhioMom pages remember the area you pick, and which quick polls you have answered, in this browser only. Wix may set a few cookies of its own on the OhioMom pages.</li>{trivia_line}<li>The <strong>Leave this site</strong> button, shown while the Get help now listings are open, takes you to a weather search. It cannot erase your browser history.</li></ul>
 <h2 id="forms">Sign-up and forms</h2><ul><li>There is no sign-up and no account.</li><li>The {name} pages have no forms. The Report a problem page opens your own email app, and nothing is sent until you send it from there.</li><li>The OhioMom pages have a few short forms: Report a problem, the message box and quick polls on Talk to us, and a question at the bottom of some pages, "Did you find what you came for?" What you send goes to our account on Wix, and we read it there. With a poll answer, a message or that question we also receive the page you were on and, if you picked one, your Ohio area. We ask for an email address only if you want a reply. Sending one saves an anonymous visitor ID in your browser so Wix can deliver it.</li><li>Please leave out private details about your situation. These forms are not watched for emergencies.</li></ul>
 <h2 id="ads">Advertising</h2><p>This site shows ads. Every ad is labeled "Advertisement" and kept apart from the resource listings. We use Google AdSense and ask Google to show only non-personalized ads, which are not chosen from your browsing on this or other sites. Google and its partners may still use cookies or similar technology to limit how often an ad is shown, to count ads and to stop fraud. Google's ad code never loads on the Find help, Christmas help or Worldwide pages, the OhioMom help pages, the family guide, or the About, Privacy, Terms and Report pages. You can turn off personalized ads at <a href="https://adssettings.google.com" rel="noopener">https://adssettings.google.com</a> and learn more at <a href="https://policies.google.com/technologies/ads" rel="noopener">https://policies.google.com/technologies/ads</a>, or opt out of many networks at <a href="https://optout.aboutads.info" rel="noopener">https://optout.aboutads.info</a>.</p><p>An ad never changes what is listed or the order of the listings. How we take ads is on the <a href="about.html#advertise">About page</a>.</p>
 <h2 id="selling">We do not sell your information</h2><p>We do not sell personal information.</p>
@@ -2176,6 +2198,9 @@ def build_all(data):
     if sayings:  # no page until the owner has approved a batch
         files['affirmations.html'] = build_affirmations(data, sayings)
         files['jokes.html'] = build_jokes_moved(data)
+    days = trivia.approved_days()
+    if days:  # no page until the owner has approved a day
+        files[trivia.PATH] = build_trivia(data, days, trivia.load()['start'])
     domain = data['site']['domain']
     pages = sorted(p for p in files if p != '404.html' and 'name="robots" content="noindex"' not in files[p])
     # Pages that only pass the visitor on (marked noindex) stay out of the sitemap.
