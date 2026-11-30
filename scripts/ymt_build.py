@@ -83,6 +83,8 @@ IAM = [
     ('a Black mom or family, or building Black community (Afromaps)', GUIDES['afro'][1]),
     ('raising my grandkids', 'kinship.html'),
     ('in family court or dealing with children services in Ohio (Abuse of Office)', AOO_FAMILY),
+    ('a teen mom or dad', 'help/teen-parents.html'),
+    ('an immigrant family', 'help/immigrant-families.html'),
     ('missing someone in jail or prison', 'inside.html'),
     ('facing an arrest or jail in Ohio (Abuse of Office)', AOO_RIGHTS),
     ('having a really hard time', 'help.html#take-care'),
@@ -555,7 +557,7 @@ def build_index(data):
            f'<p class="lede">{lede}</p></div>{extras.scene_block(False, sayings, "affirmations.html", "help.html#take-care")}</div>')
     # High Ground: Ohio Cannabis Summit (owner direction, November 28, 2026): one card at the foot of the question, so the
     # front page stays one section; it removes itself after the event (scripts/summit_promo.py).
-    body = (f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{pick}'
+    body = (f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
             f'{summit_promo.MOMS}</div></section>')
     desc = ('Free help for single moms, new moms and moms behind on bills: food, rent, child care, disability help and '
             'crisis lines in every U.S. state, and beyond.')
@@ -627,13 +629,13 @@ def breadcrumbs(data, trail):
 def build_help(data):
     secs = [s for s in data['sections'] if not s.get('page')]
     # A listing that belongs under two needs is shown under both, so nobody has to hunt for it.
-    rows = [row(s, data['resources'], note=GUIDE_NOTES.get(s['id'], '')) for s in secs]
+    rows = [row(s, data['resources'], note=with_topic_note(GUIDE_NOTES.get(s['id'], ''), data, s['id'])) for s in secs]
     lede = ('Not sure where to start? Pick the one thing weighing on you most today, or search every listing. These work in '
             'every state. For your state\'s own offices, <a href="states.html">choose your state</a>. '
             'Someone you love in jail or prison? <a href="inside.html">Start here</a>.')
     glance = needs_glance(''.join(rows), 'At a glance: every need on this page')
     body = (hero('Find help', lede, glance) + finder('Search every listing', 'shelter, rent, WIC, child care…') + needs(''.join(rows))
-            + made_for_you() + '<section class="wrap slim"><p>In danger right now? Call 911. Domestic violence shelter addresses are never listed here, for safety.</p></section>')
+            + topics_section(data) + made_for_you() + '<section class="wrap slim"><p>In danger right now? Call 911. Domestic violence shelter addresses are never listed here, for safety.</p></section>')
     return page(data, 'help.html', 'Find help for moms',
                 'Free national help for moms: crisis lines, housing and shelter, food and bills, pregnancy and baby, kids who learn differently and single parents.', body,
                 head_extra=structured_data(breadcrumbs(data, [('Find help', 'help.html')])), slots=('topic-help', 'topic'))
@@ -844,6 +846,135 @@ def build_kinship(data):
                 head_extra=structured_data(about, breadcrumbs(data, [('Find help', 'help.html'), ('Raising a grandchild', 'kinship.html')])),
                 slots=('topic-help', 'topic'))
 
+
+# ---------------------------------------------------------------- plain guides to programs (help/<slug>.html)
+# Added November 30, 2026, at the owner's request, after a review found no page of its own for WIC, school meals, child
+# support, pregnancy coverage, family tax credits, teen parents or immigrant families. Each guide is one page from
+# data/ymt/topics.json: what the program is, who qualifies, how to apply, where to go, the sister guide built for the
+# reader, and the agency pages every fact came from. The pages read as an ordinary resource guide: no crisis box and no
+# quick exit at the top (the owner's request, November 28, 2026).
+TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
+# Which guides are offered under which need, on the help page and every state page.
+TOPIC_NOTES = {
+    'food-bills': ['wic', 'school-meals', 'immigrant-families'],
+    'pregnancy-baby': ['pregnancy-coverage', 'wic'],
+    'single-parent': ['child-support', 'tax-credits', 'teen-parents'],
+}
+
+
+def topic_path(slug):
+    return f'help/{slug}.html'
+
+
+def topics(data):
+    return data.get('topics', {}).get('topics', [])
+
+
+def topic_href(target, root=''):
+    """Where a [label](target) link in data/ymt/topics.json goes: a sister guide (guide:<key>), Ohio Family Court Watch
+    (aoo-family), an outside https page, a phone number, a place on the same page (#id) or another page of this site."""
+    if target.startswith('guide:'):
+        return GUIDES[target[6:]][1]
+    if target == 'aoo-family':
+        return AOO_FAMILY
+    if target.startswith(('https://', 'tel:', '#')):
+        return target
+    return root + target
+
+
+def topic_text(text, root=''):
+    """Plain words from topics.json, escaped, with [label](target) made into links."""
+    out, last = [], 0
+    for m in TOPIC_LINK.finditer(text):
+        out.append(esc(text[last:m.start()]))
+        href = topic_href(m.group(2), root)
+        outside = m.group(2).startswith('https://')
+        out.append(f'<a href="{esc(href)}"' + (' rel="noopener"' if outside else '') + f'>{esc(m.group(1))}</a>')
+        last = m.end()
+    return ''.join(out) + esc(text[last:])
+
+
+def topic_note(data, sid, root=''):
+    """The line under a need that points to the plain guides for it."""
+    by = {t['slug']: t for t in topics(data)}
+    links = [f'<a href="{root}{topic_path(s)}">{esc(by[s]["nav"])}</a>' for s in TOPIC_NOTES.get(sid, []) if s in by]
+    return f'How these programs work, step by step: {" · ".join(links)}.' if links else ''
+
+
+def with_topic_note(note, data, sid, root=''):
+    return ' '.join(n for n in (note, topic_note(data, sid, root)) if n)
+
+
+def topics_section(data, root=''):
+    """Every plain guide as a tile with its icon, for the help page."""
+    items = ''.join(f'<li><a href="{root}{topic_path(t["slug"])}">{icon(t["icon"], root)}<span>{esc(t["nav"])}</span></a></li>'
+                    for t in topics(data))
+    if not items:
+        return ''
+    return ('<section class="wrap" aria-labelledby="guides-h"><h2 id="guides-h">How programs work, step by step</h2>'
+            '<p>Plain guides to one program or one kind of family each: who qualifies, how to apply and where to go, '
+            'checked on the agencies\' own pages.</p>'
+            f'<nav class="glance" aria-label="Plain guides to programs"><ul>{items}</ul></nav></section>')
+
+
+def topics_chips(data, root=''):
+    """The plain guides as short links, for the front page's question."""
+    links = ''.join(f'<li><a href="{root}{topic_path(t["slug"])}">{esc(t["nav"])}</a></li>' for t in topics(data))
+    return (f'<nav class="iam" aria-labelledby="guides-h"><h2 id="guides-h">How programs work</h2><ul>{links}</ul></nav>'
+            if links else '')
+
+
+def build_topic(data, t):
+    """One plain guide: what the program is and who it is for, the steps, where to go, the guide built for the reader,
+    the other guides, and the agency pages every fact came from."""
+    slug, root = t['slug'], '../'
+    path = topic_path(slug)
+    checked = data['topics']['checked_on']
+    nat = {r['id']: r for r in data['resources']}
+    glance = icon_summary('At a glance', [(i, topic_text(x, root)) for i, x in t['glance']], root)
+    top = (f'<section class="hero slim"><div class="wrap"><p class="crumbs"><a href="{root}help.html">Find help</a> '
+           f'<span aria-hidden="true">›</span> {esc(t["nav"])}</p><h1>{esc(t["h1"])}</h1>'
+           f'<p class="lede">{topic_text(t["lede"], root)}</p>{glance}</div></section>')
+    secs = ''
+    for s in t['sections']:
+        inner = ''.join(f'<p>{topic_text(p, root)}</p>' for p in s.get('paras', []))
+        if s.get('list'):
+            if s.get('list_intro'):
+                inner += f'<p>{topic_text(s["list_intro"], root)}</p>'
+            inner += '<ul>' + ''.join(f'<li>{topic_text(x, root)}</li>' for x in s['list']) + '</ul>'
+        inner += ''.join(f'<p>{topic_text(p, root)}</p>' for p in s.get('paras_after', []))
+        secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
+    steps = (f'<section class="wrap" id="steps"><h2>{esc(t["steps_h2"])}</h2><figure class="steps-fig">'
+             f'<figcaption class="sr">{esc(t["steps_h2"])}, step by step</figcaption>'
+             + flow([(i, topic_text(x, root)) for i, x in t['steps']], 'flow', root) + '</figure></section>')
+    listed = []
+    for c in t['cards']:
+        if 'use' in c:
+            listed.append(card(nat[c['use']], root, f'{slug}--{c["use"]}'))
+        else:
+            listed.append(card(dict(c, reviewed_on=checked), root))
+    where = (f'<section class="wrap" id="where"><h2>Where to go</h2><p class="quiet">Open "More about this" on a listing for '
+             f'the next step and where it was checked.</p><div class="cards">{"".join(listed)}</div></section>')
+    routes = ''.join(f'<li>{icon(i, root)}<strong>{esc(who)}.</strong> {topic_text(x, root)}</li>' for i, who, x in t['routes'])
+    routes = ('<section class="wrap" aria-labelledby="for-you"><div class="localbox"><h2 id="for-you">More help made for you</h2>'
+              f'<ul class="iconlist" role="list">{routes}</ul></div></section>')
+    by = {x['slug']: x for x in topics(data)}
+    related = ''.join(f'<li><a href="{root}{topic_path(r)}">{esc(by[r]["nav"])}</a></li>' for r in t['related'])
+    related = ('<section class="wrap slim" aria-labelledby="related-h"><h2 id="related-h">More plain guides</h2>'
+               f'<ul class="statelinks">{related}<li><a href="{root}help.html">Every need, in one place</a></li>'
+               f'<li><a href="{root}states.html">Help in your state</a></li></ul></section>')
+    srcs = ''.join(f'<li><a href="{esc(u)}" rel="noopener">{esc(label)}</a></li>' for u, label in t['sources'])
+    sources = (f'<section class="wrap slim" id="sources"><h2>Sources</h2><p class="quiet">Checked {esc(lib.pretty_date(checked))} '
+               'on each agency\'s own website. Rules and amounts change, so the agency has the last word. '
+               f'See something out of date? <a href="{root}report.html">Tell us</a>.</p><ul>{srcs}</ul></section>')
+    body = top + secs + steps + where + routes + related + sources
+    base = f"https://{data['site']['domain']}/"
+    about = {'@type': 'WebPage', '@id': base + path, 'url': base + path, 'name': t['h1'], 'description': t['desc'],
+             'inLanguage': 'en', 'isPartOf': {'@id': base + '#website'}, 'lastReviewed': checked}
+    return page(data, path, t['title'], t['desc'], body,
+                head_extra=structured_data(about, breadcrumbs(data, [('Find help', 'help.html'), (t['nav'], path)])))
+
+
 def build_connect(data):
     prim = [r for r in data['resources'] if r['section'] == 'connect']
     also = [r for r in data['resources'] if 'connect' in r.get('also', [])]
@@ -958,7 +1089,7 @@ def build_state(data, s):
     camps = xmas.by_state().get(s['abbr'], [])
     notes = state_guide_notes(s)
     rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
-                       notes.get(sid, GUIDE_NOTES.get(sid, '')))
+                       with_topic_note(notes.get(sid, GUIDE_NOTES.get(sid, '')), data, sid, '../'))
                    for sid in STATE_SECTIONS)
     local = ''
     if s.get('local_site'):
@@ -1818,9 +1949,12 @@ def county_rows(data, st, fips, shard, x, root):
                       '<p class="quiet">No open Head Start location is listed within 60 miles. Dial 211 and ask about free child care and preschool.</p>'))
     secs = sec_map(data)
     links = ''.join(f'<li><a href="{root}states/{code}.html#{sid}">{esc(secs[sid]["label"])}</a></li>' for sid in STATE_SECTIONS)
+    guides = ''.join(f'<li><a href="{root}{topic_path(t["slug"])}">{esc(t["nav"])}</a></li>' for t in topics(data))
     rows.append(_crow('county-state', '📍', f'Help across {sname}', 'SNAP, WIC, child care, health coverage and more', None, None,
                       '<p class="quiet">Your state has its own offices for SNAP, WIC, child care, health coverage and more.</p>'
-                      f'<ul class="statelinks">{links}</ul>'))
+                      f'<ul class="statelinks">{links}</ul>'
+                      + (f'<p class="quiet">How these programs work, step by step, in every state:</p><ul class="statelinks">{guides}</ul>'
+                         if guides else '')))
     return ''.join(rows)
 
 
@@ -2244,6 +2378,8 @@ def build_all(data):
         'report.html': build_report(data), '404.html': build_404(data), 'county.html': build_county(data),
         'privacy.html': build_privacy(data), 'terms.html': build_terms(data),
     }
+    for t in topics(data):
+        files[topic_path(t['slug'])] = build_topic(data, t)
     for s in data['states']:
         files[f'states/{s["abbr"].lower()}.html'] = build_state(data, s)
     files.update(build_county_pages(data))

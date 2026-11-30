@@ -85,6 +85,8 @@ def load():
         'templates': tmpl['templates'],
         # Built by scripts/county_data.py from Census files: every county with its code, state and population.
         'counties': read_json('counties.json') if (DATA / 'counties.json').exists() else [],
+        # Plain guides to one program or one kind of family each (help/<slug>.html), checked on the agencies' own pages.
+        'topics': read_json('topics.json') if (DATA / 'topics.json').exists() else {'topics': []},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.

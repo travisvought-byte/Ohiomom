@@ -536,13 +536,13 @@ class SiteTests(unittest.TestCase):
         expected = {path: 'assets/share.jpg' for path in PAGES}
         expected.update({path: 'ohio/assets/share.jpg' for path in ohio})
         expected[ROOT / 'family-guide.html'] = 'assets/share-family-guide.jpg'
-        # 65 national pages (christmas.html, inside.html, kinship.html and terms.html among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
+        # 72 national pages (christmas.html, inside.html, kinship.html, terms.html and the seven plain guides under help/ among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
         # and the old address of the jokes that passes visitors on to it, once an affirmation is approved; 46 Ohio pages (26 in English, and the
         # Ohio help hub and four help pages in Spanish, Somali, Haitian Creole and Nepali, scripts/ohio_i18n.py);
         # the family guide; and one page for every U.S. county
         world = 1 + len(lib.load()['world']['countries'])
         counties = len(lib.load()['counties'])
-        self.assertEqual(len(expected), 65 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties)
+        self.assertEqual(len(expected), 72 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties)
         for path, picture in expected.items():
             p = parse(path)
             meta = {a.get('property') or a.get('name'): a.get('content') for t, a in p.tags if t == 'meta'}

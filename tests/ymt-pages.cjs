@@ -60,6 +60,12 @@ for (const f of fs.readdirSync('states').filter((f) => f.endsWith('.html'))) che
 // Christmas help: four needs and the Toys for Tots campaigns of every state.
 checkNeeds('christmas.html', 5);
 checkCards(load('connect.html').d, 'connect.html');
+// The plain guides to programs (help/<slug>.html): reused and new listings are cards like any other.
+for (const f of fs.readdirSync('help').filter((f) => f.endsWith('.html') && !/http-equiv="refresh"/i.test(fs.readFileSync('help/' + f, 'utf8')))) {
+  const { d } = load('help/' + f);
+  assert(all(d, 'article.card').length >= 1, `help/${f}: has listings`);
+  checkCards(d, 'help/' + f);
+}
 
 // 4. Choosing a need on the front page opens that need, and only that one.
 {
@@ -274,6 +280,7 @@ const staticPages = ['index.html', 'help.html', 'connect.html', 'states.html', '
   .concat(fs.readdirSync('states').filter((f) => f.endsWith('.html')).map((f) => 'states/' + f))
   .concat(fs.readdirSync('ohio').filter((f) => f.endsWith('.html')).map((f) => 'ohio/' + f))
   .concat(fs.readdirSync('ohio/help').filter((f) => f.endsWith('.html')).map((f) => 'ohio/help/' + f))
+  .concat(fs.readdirSync('help').filter((f) => f.endsWith('.html')).map((f) => 'help/' + f))
   .concat(counties)
   // One written county page per state (states/<state>/<county>.html), the first of each state's list.
   .concat(fs.readdirSync('states', { withFileTypes: true }).filter((e) => e.isDirectory())

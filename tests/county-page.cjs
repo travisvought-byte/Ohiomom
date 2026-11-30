@@ -133,8 +133,13 @@ function checkCards(d, label) {
     assert(new JSDOM(fs.readFileSync('states/oh.html', 'utf8')).window.document.getElementById('oh-ei'), 'the early intervention card is there');
     assert.equal(d.querySelector('.localbox a').getAttribute('href'), '../../ohio/counties/morrow.html');
     const ohio = new JSDOM(fs.readFileSync('states/oh.html', 'utf8')).window.document;
-    const links = all(d, '#county-state .statelinks a');
+    const [needList, guideList] = all(d, '#county-state ul.statelinks');
+    const links = all(needList, 'a');
     assert.equal(links.length, 9);
+    // Then the plain guides to programs (help/<slug>.html), which hold in every state.
+    const guides = all(guideList, 'a').map((a) => a.getAttribute('href'));
+    assert.equal(guides.length, 7);
+    for (const g of guides) assert(/^\.\.\/\.\.\/help\/[a-z-]+\.html$/.test(g) && fs.existsSync(g.slice(6)), g);
     for (const a of links) {
       const [page, frag] = a.getAttribute('href').split('#');
       assert.equal(page, '../../states/oh.html');

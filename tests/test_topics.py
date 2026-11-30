@@ -1,0 +1,177 @@
+"""Checks for the plain guides to programs (help/<slug>.html, from data/ymt/topics.json): each page is built and
+linked from where a reader looks for it, every outside link goes to an agency's own website and is listed under the
+page's sources, the page reads as an ordinary guide (no crisis box or quick exit), and its headings and links work.
+Run: python3 -m unittest discover tests"""
+import copy
+import io
+import re
+import sys
+import unittest
+from contextlib import redirect_stdout
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import ymt_build  # noqa: E402
+import ymt_lib as lib  # noqa: E402
+import ymt_validate  # noqa: E402
+
+DATA = lib.load()
+TOPICS = ymt_build.topics(DATA)
+WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families'}
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.headings, self.links, self.ids, self.text = [], [], set(), []
+        self._h = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if a.get('id'):
+            self.ids.add(a['id'])
+        if re.fullmatch(r'h[1-6]', tag):
+            self._h = [int(tag[1]), '']
+        if tag == 'a' and a.get('href'):
+            self.links.append(a['href'])
+
+    def handle_endtag(self, tag):
+        if self._h and tag == f'h{self._h[0]}':
+            self.headings.append(tuple(self._h))
+            self._h = None
+
+    def handle_data(self, data):
+        if self._h:
+            self._h[1] += data
+        self.text.append(data)
+
+
+def read(rel):
+    return (ROOT / rel).read_text(encoding='utf-8')
+
+
+def parse(rel):
+    p = Page()
+    p.feed(read(rel))
+    return p
+
+
+class TopicPageTests(unittest.TestCase):
+    def test_every_wanted_guide_is_built(self):
+        self.assertEqual({t['slug'] for t in TOPICS}, WANTED)
+        files = ymt_build.build_all(DATA)
+        for t in TOPICS:
+            path = ymt_build.topic_path(t['slug'])
+            with self.subTest(page=path):
+                self.assertIn(path, files)
+                self.assertEqual(read(path), files[path], f'{path} is out of date: run python3 scripts/ymt_build.py')
+
+    def test_linked_from_help_home_states_counties_and_sitemap(self):
+        help_page, home = read('help.html'), read('index.html')
+        sitemap = read('sitemap.xml')
+        county = read('states/oh/morrow-county.html')
+        for t in TOPICS:
+            path = ymt_build.topic_path(t['slug'])
+            with self.subTest(page=path):
+                self.assertIn(f'href="{path}"', help_page)
+                self.assertIn(f'href="{path}"', home)
+                self.assertIn(f'href="../../{path}"', county)
+                self.assertIn(f'<loc>https://www.yogamomtalk.com/{path}</loc><lastmod>{DATA["topics"]["checked_on"]}</lastmod>', sitemap)
+        # Each state page offers the guides under the need they belong to.
+        for s in DATA['states']:
+            text = read(f'states/{s["abbr"].lower()}.html')
+            for sid, slugs in ymt_build.TOPIC_NOTES.items():
+                row = re.search(rf'<details class="need" id="{sid}">.*?(?=<details class="need"|</main>)', text, re.S).group(0)
+                for slug in slugs:
+                    self.assertIn(f'href="../help/{slug}.html"', row, f'{s["abbr"]} {sid} {slug}')
+
+    def test_outside_links_are_agency_sites_listed_as_sources(self):
+        for t in TOPICS:
+            path = ymt_build.topic_path(t['slug'])
+            p = parse(path)
+            main = re.search(r'<main id="main">(.*)</main>', read(path), re.S).group(1)
+            sources = re.search(r'<section class="wrap slim" id="sources">(.*?)</section>', main, re.S)
+            self.assertIsNotNone(sources, path)
+            self.assertIn(f'Checked {lib.pretty_date(DATA["topics"]["checked_on"])}', sources.group(1))
+            listed = set(re.findall(r'href="(https://[^"]+)"', sources.group(1)))
+            guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY}
+            reused = {r['url'] for r in DATA['resources']} | {u for r in DATA['resources'] for u in r['sources']}
+            reused |= {link['url'] for r in DATA['resources'] for link in r.get('links', [])}
+            for href in re.findall(r'href="(https://[^"]+)"', main):
+                with self.subTest(page=path, href=href):
+                    if href in guides or href in reused:
+                        continue  # a sister guide, or a listing already on the site with its own sources
+                    self.assertIn(urlparse(href).hostname, ymt_validate.TOPIC_HOSTS)
+                    self.assertIn(href, listed)
+            self.assertGreaterEqual(len(listed), 2, path)
+            self.assertTrue(any(h in p.links for h in guides), f'{path}: routes the reader to a sister guide')
+
+    def test_reads_as_an_ordinary_guide(self):
+        """No quick exit and no crisis box at the top (the owner's request, November 28, 2026)."""
+        for t in TOPICS:
+            text = read(ymt_build.topic_path(t['slug']))
+            with self.subTest(page=t['slug']):
+                self.assertNotIn('data-exit', text)
+                self.assertNotIn('class="need urgent"', text)
+                hero = re.search(r'<section class="hero slim">.*?</section>', text, re.S).group(0)
+                self.assertNotRegex(hero, r'(?i)crisis|988|911|hotline')
+                self.assertNotIn('name="robots" content="noindex"', text)
+
+    def test_headings_links_and_icons(self):
+        for t in TOPICS:
+            path = ymt_build.topic_path(t['slug'])
+            p, text = parse(path), read(path)
+            with self.subTest(page=path):
+                levels = [h for h, _ in p.headings]
+                self.assertEqual(levels.count(1), 1)
+                last = 0
+                for level in levels:
+                    self.assertLessEqual(level, last + 1, f'{path}: heading jumps from h{last} to h{level}')
+                    last = level
+                for href in p.links:
+                    if href.startswith('#'):
+                        self.assertIn(href[1:], p.ids, f'{path}: {href}')
+                    elif not href.startswith(('https://', 'tel:', 'mailto:')):
+                        target = (ROOT / path).parent / href.split('#')[0]
+                        self.assertTrue(target.resolve().is_file(), f'{path}: {href}')
+                for tag in re.findall(r'<svg\b[^>]*>', text):
+                    self.assertIn('aria-hidden="true"', tag)
+                for label in re.findall(r'<a [^>]*>([^<]*)</a>', text):
+                    self.assertNotIn(label.strip().lower(), ('click here', 'here', 'link', 'more'), path)
+                self.assertTrue(ymt_build.fits(t['desc']))
+
+    def test_validator_refuses_links_off_agency_sites(self):
+        """A link to a site other than an agency's own, or one not listed under the page's sources, is refused."""
+        def problems(data):
+            errors = []
+            ymt_validate.check_topics(data, errors)
+            return errors
+        self.assertEqual(problems(DATA), [])
+        bad = copy.deepcopy(DATA)
+        bad['topics']['topics'][0]['lede'] += ' See [this](https://example.com/page).'
+        bad['topics']['topics'][1]['cards'].append({'id': 'x', 'name': 'x', 'org': 'x', 'what': 'x', 'how': 'x',
+                                                   'url': 'https://www.irs.gov/not-a-source', 'sources': ['https://www.irs.gov/not-a-source']})
+        bad['topics']['topics'][2]['routes'].append(['pin', 'x', '[x](guide:nowhere)'])
+        found = '\n'.join(problems(bad))
+        self.assertIn("https://example.com/page is not an agency's own website", found)
+        self.assertIn('https://www.irs.gov/not-a-source is linked but not listed', found)
+        self.assertIn('no sister guide guide:nowhere', found)
+
+    def test_tax_figures_are_for_tax_year_2026(self):
+        """The amounts on the tax credits guide are the 2026 ones the IRS published (Rev. Proc. 2025-32 and its EITC
+        tables), and the page says which year they are for."""
+        text = re.sub(r'<[^>]+>', ' ', read('help/tax-credits.html'))
+        for figure in ('$4,427', '$7,316', '$8,231', '$664', '$2,200', '$1,700', '$12,200'):
+            self.assertIn(figure, text)
+        self.assertIn('tax year 2026', text)
+
+    def test_validator_passes(self):
+        with redirect_stdout(io.StringIO()):
+            ymt_validate.main()
+
+
+if __name__ == '__main__':
+    unittest.main()

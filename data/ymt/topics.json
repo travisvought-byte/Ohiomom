@@ -1,0 +1,1141 @@
+{
+  "_how": "Plain guides to one program or one kind of family each, built into help/<slug>.html by scripts/ymt_build.py (build_topic). Every fact and every link comes from the agency's own page, read on checked_on, and every page lists those pages under Sources. Text is plain words; [label](target) makes a link, where target is a full https address (it must also be one of the page's sources), guide:<key> (a sister guide in GUIDES), aoo-family (Ohio Family Court Watch), help/<slug>.html or another page of this site, or #id on the same page. cards are listings in the same shape as data/ymt/resources.json, or {\"use\": \"<national listing id>\"} to show a listing that is already on the site. Leave out anything the agency's own page does not say. After a change: python3 scripts/ymt_validate.py, then python3 scripts/ymt_build.py.",
+  "checked_on": "2026-11-30",
+  "topics": [
+    {
+      "slug": "wic",
+      "nav": "WIC",
+      "icon": "basket",
+      "h1": "WIC: food and support for pregnancy, babies and kids under 5",
+      "title": "WIC for moms: who qualifies, what you get and how to apply",
+      "desc": "How WIC works: who qualifies, what it gives, what to bring and how to find the WIC office for your state, territory or tribe.",
+      "lede": "WIC helps with healthy food, nutrition advice and breastfeeding support while you are pregnant, after your baby comes, and until your child turns 5. It is free.",
+      "glance": [
+        [
+          "people",
+          "For women who are pregnant, recently pregnant or breastfeeding, and for babies and children up to their fifth birthday."
+        ],
+        [
+          "basket",
+          "Foods like produce, baby food, milk, eggs, beans and cheese, on an eWIC card you use at approved stores and farmers' markets."
+        ],
+        [
+          "coins",
+          "If you or your children get SNAP, Medicaid or TANF, you may already meet the income rule."
+        ],
+        [
+          "clinic",
+          "Everyone who applies gets a free, simple health check from WIC staff before enrolling."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Who can get WIC",
+          "paras": [
+            "WIC serves women who are pregnant, postpartum (up to 6 months after the end of a pregnancy) or breastfeeding (up to the baby's first birthday). It also serves infants, and children up to their fifth birthday.",
+            "You apply through a WIC agency in the area where you live. Families stationed overseas, including service members and military families, use the WIC Overseas Program instead.",
+            "If you or the children in your care get Medicaid, SNAP or TANF, you may already be income eligible. Otherwise your household's income must be at or below WIC's limit: 185 percent of the federal poverty guidelines. From July 1, 2026 through June 30, 2027, that is $61,050 a year for a household of four in the 48 contiguous states and D.C. If you are pregnant, you may count one more person in your household for each baby you are expecting."
+          ],
+          "list_intro": "What counts as income, and what does not:",
+          "list": [
+            "Counted: wages and tips, Social Security, child support and alimony, unemployment, workers' compensation, retirement and disability benefits.",
+            "Not counted: loans, AmeriCorps pay, and some military pay, such as Basic Allowance for Housing, combat pay and Overseas Housing Allowance."
+          ]
+        },
+        {
+          "id": "what",
+          "h2": "What WIC gives",
+          "list": [
+            "Healthy foods, such as produce, baby food, milk, eggs, beans and cheese, on an eWIC card.",
+            "One-on-one nutrition advice: shopping, meals for kids, picky eaters, allergies and special diets.",
+            "Breastfeeding support from trained staff.",
+            "Connections to other help, such as medical and mental health care and food banks."
+          ],
+          "paras_after": [
+            "All of it is at no cost to you."
+          ]
+        }
+      ],
+      "steps_h2": "How to apply",
+      "steps": [
+        [
+          "doc",
+          "Check whether you are likely to qualify with USDA's [WIC Eligibility Tool](https://www.fna.usda.gov/wic/eligibility-tool). It takes less than 5 minutes. It is not an application."
+        ],
+        [
+          "pin",
+          "Find the WIC agency for your state, territory or tribe with the [WIC locator](https://www.fna.usda.gov/wic/locator), and get in touch by phone or online."
+        ],
+        [
+          "calendar",
+          "The agency sets up an appointment, in person or by video, and tells you what to bring."
+        ],
+        [
+          "people",
+          "Bring everyone who is enrolling, an ID for each person, proof of your address, and proof of SNAP, Medicaid or TANF, or proof of income such as recent pay stubs."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "wic-locator",
+          "name": "Find WIC near you",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "USDA's WIC locator lists the WIC agency for each state and territory, and the tribes that run their own WIC programs. Choosing your place shows its local WIC details.",
+          "how": "Choose your state or territory, or your tribe, then contact that WIC agency by phone or online.",
+          "url": "https://www.fna.usda.gov/wic/locator",
+          "sources": [
+            "https://www.fna.usda.gov/wic/locator",
+            "https://www.fna.usda.gov/wic/apply"
+          ]
+        },
+        {
+          "id": "wic-tool",
+          "name": "Am I likely to qualify? The WIC Eligibility Tool",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "A few questions that tell you whether you are likely to be eligible for WIC. It takes less than 5 minutes and does not sign you up.",
+          "how": "Answer the questions, then apply with a WIC agency near you to find out for sure.",
+          "url": "https://www.fna.usda.gov/wic/eligibility-tool",
+          "sources": [
+            "https://www.fna.usda.gov/wic/eligibility-tool"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "pin",
+          "Native families",
+          "Many tribes run their own WIC programs, and the WIC locator lists them. [Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ],
+        [
+          "star",
+          "Military families",
+          "Stationed overseas? Ask about the WIC Overseas Program. For more help built for military and veteran families, see the [Veteran Resource Guide](guide:vets)."
+        ],
+        [
+          "blocks",
+          "Kids or parents with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and rights in every state."
+        ]
+      ],
+      "related": [
+        "pregnancy-coverage",
+        "school-meals",
+        "immigrant-families"
+      ],
+      "sources": [
+        [
+          "https://www.fna.usda.gov/wic/apply",
+          "WIC: How to Apply (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/wic/eligibility",
+          "WIC Eligibility (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/wic/benefits",
+          "WIC Benefits (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/wic/locator",
+          "Find WIC Near You (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/wic/eligibility-tool",
+          "WIC Eligibility Tool (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/wic/fr-042926",
+          "WIC Income Eligibility Guidelines 2026-2027 (USDA)"
+        ]
+      ]
+    },
+    {
+      "slug": "school-meals",
+      "nav": "School meals and summer food",
+      "icon": "book",
+      "h1": "Free school meals and summer food for your kids",
+      "title": "Free and reduced-price school meals and summer food for kids",
+      "desc": "Free and reduced-price school meals: who qualifies, schools where every child eats free, summer meal sites and Summer EBT grocery money.",
+      "lede": "Breakfast and lunch at school can be free or cost less, and in summer there are free meals and grocery money for kids. Here is who qualifies and how to ask.",
+      "glance": [
+        [
+          "basket",
+          "If your family gets SNAP, all your children in school get free meals. TANF qualifies them too."
+        ],
+        [
+          "coins",
+          "Otherwise, free meals are for incomes at or below 130 percent of the federal poverty guidelines, and reduced-price meals at or below 185 percent."
+        ],
+        [
+          "book",
+          "At a school that uses community eligibility, every student eats breakfast and lunch free, with no application."
+        ],
+        [
+          "calendar",
+          "In summer: free meals for kids 18 and under, and $120 in grocery money per eligible child where Summer EBT runs."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Who gets free or reduced-price meals",
+          "paras": [
+            "If your household gets SNAP, all of your children who attend school automatically qualify for free school meals. Getting TANF makes them automatically eligible too. Families who get unemployment benefits or WIC may also qualify.",
+            "Other families qualify by income. From July 1, 2026 through June 30, 2027, free meals are for households at or below 130 percent of the federal poverty guidelines, and reduced-price meals for households at or below 185 percent. Local school or district officials review each application before approving free or reduced-price meals."
+          ]
+        },
+        {
+          "id": "everyone-free",
+          "h2": "Schools where every child eats free",
+          "paras": [
+            "Schools and districts in low-income areas can use the Community Eligibility Provision. A school that does serves breakfast and lunch at no cost to every enrolled student, without collecting household applications. USDA keeps [a state-by-state list of the schools and districts that may use it](https://www.fna.usda.gov/cn/cep/state-status)."
+          ]
+        },
+        {
+          "id": "summer",
+          "h2": "Summer: free meals and Summer EBT",
+          "paras": [
+            "The Summer Food Service Program gives free meals and snacks to kids 18 and under at schools, parks and other places. USDA's [summer meal site finder](https://www.fna.usda.gov/sfsp/sitefinder) shows sites near you, with directions, hours and a contact. USDA says to check back in 2027 for next summer's sites. You can also call the USDA National Hunger Hotline at [1-866-348-6479](tel:+18663486479), Monday through Friday, 8 a.m. to 8 p.m. Eastern.",
+            "Summer EBT gives $120 in grocery money for the summer for each eligible school-age child ($40 a month in the 48 contiguous states and D.C.; amounts differ in Alaska, Hawaii and the territories). It may go by another name where you live. Not every state, territory or Tribal Nation offers it; [USDA's map](https://www.fna.usda.gov/sebt/participating) shows which do and how to apply.",
+            "School-age children whose families get SNAP, TANF, FDPIR or certain other income-based benefits are enrolled automatically, and children approved for free or reduced-price school meals may be too. Other children may still qualify by household income: apply directly to the agency that runs Summer EBT in your state, tribe or territory. The application asks for your child's name and date of birth, school, home address and household income."
+          ]
+        }
+      ],
+      "steps_h2": "How to ask for school meals",
+      "steps": [
+        [
+          "phone",
+          "Contact your child's school or district and ask whether you need to fill out a meal application."
+        ],
+        [
+          "doc",
+          "Fill it out if asked. School or district officials review it before approving free or reduced-price meals."
+        ],
+        [
+          "calendar",
+          "Before summer, check [USDA's Summer EBT map](https://www.fna.usda.gov/sebt/participating) for your state, and look for summer meal sites near you."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "meals-contacts",
+          "name": "School meal programs: your state's contact",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "USDA's map of the state agencies that run the National School Lunch Program. Your child's school or district is the first place to ask about a meal application.",
+          "how": "Choose your state on the map, or from the list under it, to see its contacts.",
+          "url": "https://www.fna.usda.gov/nslp/program-contacts",
+          "sources": [
+            "https://www.fna.usda.gov/nslp/program-contacts",
+            "https://www.fna.usda.gov/nslp/household"
+          ]
+        },
+        {
+          "id": "meals-cep",
+          "name": "Schools where every student eats free, by state",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "Links to each state's list of the schools and districts that may use community eligibility, where breakfast and lunch are free for every student with no application.",
+          "how": "Open your state's list and look for your child's school or district.",
+          "url": "https://www.fna.usda.gov/cn/cep/state-status",
+          "sources": [
+            "https://www.fna.usda.gov/cn/cep/state-status",
+            "https://www.fna.usda.gov/cn/cep"
+          ]
+        },
+        {
+          "id": "meals-summer-sites",
+          "name": "Free summer meal sites for kids 18 and under",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "USDA's summer meal site finder shows free meal sites at schools, parks and other places, with directions, hours and a contact. USDA says to check back in 2027 for next summer's sites.",
+          "how": "Open the site finder when summer comes, or call the USDA National Hunger Hotline on weekdays.",
+          "url": "https://www.fna.usda.gov/sfsp/sitefinder",
+          "phone": "866-348-6479",
+          "phone_label": "USDA National Hunger Hotline, 1-866-3-HUNGRY, Monday through Friday, 8 a.m. to 8 p.m. Eastern",
+          "sources": [
+            "https://www.fna.usda.gov/sfsp/sitefinder",
+            "https://www.fna.usda.gov/summer"
+          ]
+        },
+        {
+          "id": "meals-sebt",
+          "name": "Summer EBT: grocery money for the summer",
+          "org": "U.S. Department of Agriculture, Food and Nutrition Administration",
+          "what": "Summer EBT gives $120 in grocery money for each eligible school-age child when school is out. Many children are enrolled automatically; others can apply where it is offered.",
+          "how": "Open the map, choose your state, territory or Tribal Nation, and follow its steps to apply.",
+          "url": "https://www.fna.usda.gov/sebt/participating",
+          "sources": [
+            "https://www.fna.usda.gov/sebt/participating",
+            "https://www.fna.usda.gov/sebt/household",
+            "https://www.fna.usda.gov/sebt/fr-042226"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "pin",
+          "Native families",
+          "Several Tribal Nations run their own Summer EBT program, and USDA's map lists them. [Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ],
+        [
+          "blocks",
+          "Kids with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) has help built for military and veteran families in every state."
+        ]
+      ],
+      "related": [
+        "wic",
+        "immigrant-families",
+        "tax-credits"
+      ],
+      "sources": [
+        [
+          "https://www.fna.usda.gov/nslp/household",
+          "National School Lunch Program: Families and Caregivers (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/schoolmeals/fr-040926",
+          "Child Nutrition Programs: Income Eligibility Guidelines 2026-2027 (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/nslp/program-contacts",
+          "National School Lunch Program Contacts (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/cn/cep",
+          "Community Eligibility Provision (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/cn/cep/state-status",
+          "Community Eligibility Provision: Status by State (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/summer",
+          "Summer Nutrition Programs (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/sfsp/sitefinder",
+          "Summer Meals Site Finder (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/sebt/household",
+          "Summer EBT for Households (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/sebt/participating",
+          "Summer EBT Participating Areas (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/sebt/fr-042226",
+          "Summer EBT: 2026 Benefit Levels (USDA)"
+        ]
+      ]
+    },
+    {
+      "slug": "child-support",
+      "nav": "Child support",
+      "icon": "scales",
+      "h1": "Child support: opening a case, paternity, collecting and changing an order",
+      "title": "Child support for moms: open a case, paternity, collecting and changes",
+      "desc": "How child support works: opening a case, establishing paternity, setting the order, collecting past-due support and asking for a change.",
+      "lede": "Every state and many tribes run a child support program that can find the other parent, establish paternity, set an order, collect the payments and review the order later. Here is how it works.",
+      "glance": [
+        [
+          "doc",
+          "Sign up at any local, state or tribal child support office. The application fee is $25 at most, and some states pay it for you."
+        ],
+        [
+          "people",
+          "Paternity can be set with a form signed at the hospital, or with genetic testing."
+        ],
+        [
+          "coins",
+          "Every order includes income withholding, and past-due support can be collected from tax refunds, licenses and passports."
+        ],
+        [
+          "refresh",
+          "Either parent can ask for a review at least every three years, or after a big change."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "open",
+          "h2": "Opening a case",
+          "paras": [
+            "You can sign up through any local, state or tribal child support office, and an attorney can apply for you. The office may charge an application fee of up to $25; some states pay all or part of it, or collect it from the other parent. A $35 yearly fee may be charged once the state has collected and paid out $550 for you in a year.",
+            "If you don't know where the other parent is, the office can search state records and, if needed, other states and the Federal Parent Locator Service. Once the parent is found, the office usually finds their employer too, to send an income withholding order."
+          ]
+        },
+        {
+          "id": "paternity",
+          "h2": "Establishing paternity",
+          "paras": [
+            "States let a father sign a voluntary acknowledgment that he is the birth father. The form is available at the hospital or from your state's vital records office.",
+            "If paternity is in question, either parent can ask for genetic testing of the child and the man named as the father. A parent who disputes the result can ask for, and pay for, a second test."
+          ]
+        },
+        {
+          "id": "order",
+          "h2": "Setting the order",
+          "paras": [
+            "Each state has guidelines that weigh the child's needs and each parent's ability to pay, and the office checks income and assets before the order is final. The state child support agency must ask the court to include medical support, meaning health coverage for the child, in every order."
+          ]
+        },
+        {
+          "id": "enforce",
+          "h2": "When support isn't paid",
+          "list_intro": "Every order includes income withholding, and employers must follow a withholding notice. When support is past due, the program can also use:",
+          "list": [
+            "Tax refund offsets, liens and property attachment.",
+            "Reports of past-due support to credit bureaus.",
+            "Suspension of driver's, professional and recreational licenses.",
+            "Passport denial when more than $2,500 is owed.",
+            "Federal prosecution in some cases, such as a parent who crosses state lines to avoid paying."
+          ]
+        },
+        {
+          "id": "change",
+          "h2": "Changing an order",
+          "paras": [
+            "Either parent can ask for the order to be reviewed at least every three years. An order can also be changed after a significant change in circumstances, such as a change in income, a parent going to jail or prison, or a child's special needs. Your local child support office can tell you how it works in your case."
+          ]
+        }
+      ],
+      "steps_h2": "Where to start",
+      "steps": [
+        [
+          "pin",
+          "Find your state's child support program through [your state's page](#child-support--us-childcare) below, or contact your tribe if it runs its own program."
+        ],
+        [
+          "doc",
+          "Sign up for services. Ask about the application fee; it is $25 at most."
+        ],
+        [
+          "people",
+          "If paternity isn't set yet, ask the office about the acknowledgment form or genetic testing."
+        ],
+        [
+          "refresh",
+          "Once there is an order, ask for a review if your situation changes, or at least every three years."
+        ]
+      ],
+      "cards": [
+        {
+          "use": "us-childcare"
+        },
+        {
+          "id": "cs-how",
+          "name": "How child support works",
+          "org": "Office of Child Support Services, U.S. Department of Health and Human Services",
+          "what": "The federal child support office explains each service step by step: opening a case, finding the other parent, paternity, setting the order, collecting it and reviewing it.",
+          "how": "Read the step that fits where you are, then call your local child support office with your questions.",
+          "url": "https://www.acf.hhs.gov/css/parents/understanding-child-support/how-it-works",
+          "sources": [
+            "https://www.acf.hhs.gov/css/parents/understanding-child-support/how-it-works"
+          ]
+        },
+        {
+          "id": "cs-tribal",
+          "name": "Tribal child support programs",
+          "org": "Office of Child Support Services, U.S. Department of Health and Human Services",
+          "what": "Many tribes run their own child support programs and handle cases in a culturally appropriate way. If your tribe has no program, you can apply through your state.",
+          "how": "Contact your tribe to apply, or open this page for the federal list of tribal child support programs.",
+          "url": "https://www.acf.hhs.gov/css/parents/how-do-you-get-child-support/tribal-cases",
+          "sources": [
+            "https://www.acf.hhs.gov/css/parents/how-do-you-get-child-support/tribal-cases"
+          ]
+        },
+        {
+          "use": "us-legal-aid"
+        }
+      ],
+      "routes": [
+        [
+          "court",
+          "Custody or family court trouble in Ohio",
+          "[Ohio Family Court Watch (Abuse of Office)](aoo-family) keeps a record of how Ohio's family courts and children services use their power."
+        ],
+        [
+          "pin",
+          "Native families",
+          "Your tribe may run its own child support program. [Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) has help built for military and veteran families in every state."
+        ]
+      ],
+      "related": [
+        "tax-credits",
+        "teen-parents",
+        "pregnancy-coverage"
+      ],
+      "sources": [
+        [
+          "https://www.acf.hhs.gov/css/parents/understanding-child-support/how-it-works",
+          "How It Works (Office of Child Support Services)"
+        ],
+        [
+          "https://www.acf.hhs.gov/css/parents/how-do-you-get-child-support/tribal-cases",
+          "Tribal Cases (Office of Child Support Services)"
+        ]
+      ]
+    },
+    {
+      "slug": "pregnancy-coverage",
+      "nav": "Health coverage in pregnancy",
+      "icon": "bottle",
+      "h1": "Health coverage while you're pregnant and after the baby comes",
+      "title": "Pregnancy Medicaid and CHIP: coverage in pregnancy and after birth",
+      "desc": "Health coverage in pregnancy: Medicaid, CHIP and Marketplace plans, coverage after the baby comes, and how to apply any time of year.",
+      "lede": "Being pregnant is a reason to look at your health coverage again. Medicaid and CHIP take applications all year, and having a baby lets you change Marketplace coverage.",
+      "glance": [
+        [
+          "clinic",
+          "All Marketplace and Medicaid plans cover pregnancy and childbirth."
+        ],
+        [
+          "calendar",
+          "You can apply for Medicaid or CHIP any time of year, not only during Open Enrollment."
+        ],
+        [
+          "bottle",
+          "Having a baby opens a Special Enrollment Period for Marketplace coverage. Being pregnant alone does not."
+        ],
+        [
+          "heart",
+          "States can give 12 months of full coverage after pregnancy. Ask your state's Medicaid agency how long yours lasts."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "pregnant",
+          "h2": "Coverage while you're pregnant",
+          "paras": [
+            "Medicaid and CHIP give free or low-cost coverage to eligible people with low income, and you might qualify especially if you have children or are pregnant. CHIP covers children and pregnant women in families that earn too much to qualify for Medicaid. Income limits depend on your state.",
+            "Some states also use CHIP to cover prenatal care and pregnancy-related care for the unborn child from conception, regardless of the parent's citizenship or immigration status. Your state's Medicaid agency can tell you whether yours does."
+          ]
+        },
+        {
+          "id": "after",
+          "h2": "After the baby comes",
+          "paras": [
+            "Since April 1, 2022, states have had the option to keep people covered by Medicaid and CHIP for 12 months after pregnancy, with full benefits, whatever changes in the meantime. A state that chooses it for Medicaid must also choose it for CHIP. Ask your state's Medicaid agency how long coverage lasts after your pregnancy.",
+            "Having a baby qualifies you for a Special Enrollment Period, so you can sign up for or change a Marketplace plan and add your baby."
+          ]
+        },
+        {
+          "id": "marketplace",
+          "h2": "If you already have a Marketplace plan",
+          "paras": [
+            "If you want to keep your current Marketplace plan, don't report your pregnancy to the Marketplace. If you have no coverage, reporting it may help you and your family get the most affordable coverage."
+          ]
+        }
+      ],
+      "steps_h2": "How to apply",
+      "steps": [
+        [
+          "doc",
+          "Apply through [HealthCare.gov](https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/), which sends your information to your state if you look eligible, or apply directly with your state's Medicaid agency."
+        ],
+        [
+          "pin",
+          "Find your state's agency on [Medicaid.gov's state map](https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip)."
+        ],
+        [
+          "bottle",
+          "After your baby is born, add the baby to your coverage, and ask how long your own coverage lasts."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "preg-state-agency",
+          "name": "Your state's Medicaid and CHIP agency",
+          "org": "Medicaid.gov, Centers for Medicare & Medicaid Services",
+          "what": "Choose your state to get its Medicaid agency's website and phone numbers, to apply, check on an application or get a new card.",
+          "how": "Pick your state on the map or from the list, then apply or call the number it gives.",
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "sources": [
+            "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip"
+          ]
+        },
+        {
+          "id": "preg-healthcare-gov",
+          "name": "Apply for Medicaid, CHIP or a Marketplace plan",
+          "org": "HealthCare.gov, Centers for Medicare & Medicaid Services",
+          "what": "One application checks you for Marketplace savings, Medicaid and CHIP. If you look eligible for Medicaid or CHIP, your information goes to your state.",
+          "how": "Open the Medicaid and CHIP page, choose your state, and apply online or through your state's agency.",
+          "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+          "sources": [
+            "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+            "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/"
+          ]
+        },
+        {
+          "use": "us-health-centers"
+        },
+        {
+          "use": "us-insure-kids"
+        }
+      ],
+      "routes": [
+        [
+          "blocks",
+          "Parents or babies with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and rights in every state."
+        ],
+        [
+          "pin",
+          "Native families",
+          "[Nina's Map](guide:nina) lists Indian health clinics and tribal help state by state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers health care for military and veteran families."
+        ]
+      ],
+      "related": [
+        "wic",
+        "immigrant-families",
+        "teen-parents"
+      ],
+      "sources": [
+        [
+          "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+          "Health coverage if you're pregnant, plan to get pregnant, or recently gave birth (HealthCare.gov)"
+        ],
+        [
+          "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+          "Medicaid and CHIP coverage (HealthCare.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+          "CHIP Eligibility and Enrollment (Medicaid.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21007.pdf",
+          "Improving Maternal Health and Extending Postpartum Coverage in Medicaid and CHIP, letter SHO 21-007, December 7, 2021 (Medicaid.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "Where Can People Get Help With Medicaid and CHIP? (Medicaid.gov)"
+        ]
+      ]
+    },
+    {
+      "slug": "tax-credits",
+      "nav": "Tax credits for families",
+      "icon": "coins",
+      "h1": "Tax credits for families: EITC, Child Tax Credit and child care",
+      "title": "Tax credits for families: EITC, Child Tax Credit and the child care credit",
+      "desc": "The 2026 Earned Income Tax Credit, Child Tax Credit and Child and Dependent Care Credit for families, and where to get free help filing.",
+      "lede": "Tax credits can mean a bigger refund for working families. These are the amounts for tax year 2026, the return you file in 2027, from the IRS's own pages.",
+      "glance": [
+        [
+          "coins",
+          "Earned Income Tax Credit: up to $4,427 with one child, $7,316 with two and $8,231 with three or more."
+        ],
+        [
+          "people",
+          "Child Tax Credit: up to $2,200 for each child under 17, and up to $1,700 of it can come back as a refund."
+        ],
+        [
+          "house-heart",
+          "Child and Dependent Care Credit: 20 to 50 percent of up to $3,000 in care costs for one child, or $6,000 for two or more."
+        ],
+        [
+          "doc",
+          "Free help filing from IRS-certified volunteers, for people who generally make about $70,244 or less."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "eitc",
+          "h2": "Earned Income Tax Credit (EITC)",
+          "paras": [
+            "The EITC helps workers and families with low to moderate income. It can lower the tax you owe and raise your refund. For tax year 2026, the most you can get is $4,427 with one qualifying child, $7,316 with two, $8,231 with three or more, and $664 with none. Your investment income must be $12,200 or less."
+          ],
+          "list_intro": "For tax year 2026, your adjusted gross income must be below:",
+          "list": [
+            "One child: $51,593, or $58,863 if you are married filing jointly.",
+            "Two children: $58,629, or $65,899 married filing jointly.",
+            "Three or more children: $62,974, or $70,244 married filing jointly.",
+            "No children: $19,540, or $26,820 married filing jointly. Without a qualifying child, you must be at least 25 and under 65 at the end of the year."
+          ],
+          "paras_after": [
+            "You need earned income, a valid Social Security number by the due date of your return, and to be a U.S. citizen or resident alien all year. By law, the IRS waits until mid-February to send refunds that include the EITC."
+          ]
+        },
+        {
+          "id": "ctc",
+          "h2": "Child Tax Credit",
+          "paras": [
+            "For tax year 2026 the Child Tax Credit is up to $2,200 for each qualifying child, and up to $1,700 of it per child can be refunded, depending on your income. The child must be under 17 at the end of the year. You (or your spouse, if you file jointly) and each child need a Social Security number that is valid for work in the U.S. and issued before the return's due date.",
+            "You get the full credit with income up to $200,000, or $400,000 on a joint return, and a smaller credit above that. For other dependents, the Credit for Other Dependents is up to $500 each."
+          ]
+        },
+        {
+          "id": "care",
+          "h2": "Child and Dependent Care Credit",
+          "paras": [
+            "If you paid someone to care for your child under 13, or for a spouse or dependent who can't care for themselves, so that you could work or look for work, this credit lowers your tax. For tax year 2026 it counts up to $3,000 in care costs for one person, or $6,000 for two or more. The credit is 50 percent of those costs if your income is $15,000 or less, and goes down step by step as income rises, never below 20 percent. The 50 percent top rate is new for 2026; it was 35 percent before."
+          ]
+        },
+        {
+          "id": "free-help",
+          "h2": "Free help filing",
+          "paras": [
+            "IRS-certified volunteers prepare returns for free through VITA, for people who generally make about $70,244 or less, people with disabilities and people who speak limited English. Some sites set their own income limits. Tax Counseling for the Elderly helps people 60 and older in particular. Find a site with the IRS locator or call [800-906-9887](tel:+18009069887). The locator is updated from February through April.",
+            "IRS Free File lets you file your own return with guided software for free if your adjusted gross income is $95,000 or less. It reopens in January 2027."
+          ]
+        }
+      ],
+      "steps_h2": "Getting ready to file",
+      "steps": [
+        [
+          "doc",
+          "Check whether you qualify for the EITC with the IRS's [EITC Assistant](https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant)."
+        ],
+        [
+          "people",
+          "Gather a Social Security number for yourself, your spouse and each child you will claim."
+        ],
+        [
+          "pin",
+          "Find free help at a VITA or TCE site, or use IRS Free File when it opens in January 2027."
+        ],
+        [
+          "calendar",
+          "Expect a refund with the EITC no earlier than mid-February."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "tax-vita",
+          "name": "Free tax help near you (VITA and TCE)",
+          "org": "Internal Revenue Service",
+          "what": "IRS-certified volunteers prepare and file returns for free for people who generally make about $70,244 or less, people with disabilities, people who speak limited English and people 60 and older.",
+          "how": "Open the page and use the VITA/TCE locator, or call, to find a site. Check the IRS list of what to bring before you go.",
+          "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+          "phone": "800-906-9887",
+          "phone_label": "IRS free tax help site locator line",
+          "sources": [
+            "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers"
+          ]
+        },
+        {
+          "id": "tax-eitc-assistant",
+          "name": "Do I qualify for the EITC? The EITC Assistant",
+          "org": "Internal Revenue Service",
+          "what": "The IRS's EITC Assistant tells you whether you are likely eligible for the EITC and estimates how much your credit could be.",
+          "how": "Answer the questions for the tax year you are filing, then claim the credit on your return.",
+          "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
+          "sources": [
+            "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
+            "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc"
+          ]
+        },
+        {
+          "id": "tax-free-file",
+          "name": "IRS Free File: file your own return free",
+          "org": "Internal Revenue Service",
+          "what": "Free guided tax software for people with adjusted gross income of $95,000 or less, through a partnership between the IRS and private companies. It is closed now and reopens in January 2027.",
+          "how": "Come back in January 2027 and start from this IRS page.",
+          "url": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "sources": [
+            "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "doc",
+          "New to taxes and bills",
+          "[Earth Rules](guide:earth) explains everyday adult know-how, taxes included."
+        ],
+        [
+          "blocks",
+          "Caring for someone with a disability",
+          "The child care credit can count care for a spouse or dependent who can't care for themselves. [Mobility Talk](guide:mob) covers disability programs in every state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers benefits for military and veteran families."
+        ]
+      ],
+      "related": [
+        "child-support",
+        "school-meals",
+        "teen-parents"
+      ],
+      "sources": [
+        [
+          "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+          "Earned Income and Earned Income Tax Credit (EITC) Tables (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+          "Earned Income Tax Credit (EITC) (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
+          "Use the EITC Assistant (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+          "Who Qualifies for the Earned Income Tax Credit (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "Child Tax Credit (IRS)"
+        ],
+        [
+          "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "Revenue Procedure 2025-32: 2026 inflation adjustments (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information",
+          "Child and Dependent Care Credit Information (IRS)"
+        ],
+        [
+          "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+          "Free Tax Return Preparation for Qualifying Taxpayers (IRS)"
+        ],
+        [
+          "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+          "IRS Free File (IRS)"
+        ]
+      ]
+    },
+    {
+      "slug": "teen-parents",
+      "nav": "Teen parents",
+      "icon": "people",
+      "h1": "Teen parents: staying in school, child care and health care",
+      "title": "Teen moms and dads: your rights at school, child care and health care",
+      "desc": "For pregnant and parenting teens: your rights at school under Title IX, free early learning for your baby, and health coverage for you both.",
+      "lede": "You can finish school and raise your baby. The law protects pregnant and parenting students, and there is help with child care, health care and food.",
+      "glance": [
+        [
+          "book",
+          "Your school can't keep you out of classes, honors, sports or activities because you are pregnant or a parent."
+        ],
+        [
+          "calendar",
+          "Absences for pregnancy and childbirth must be excused for as long as your doctor says they are medically needed."
+        ],
+        [
+          "house-heart",
+          "Early Head Start serves pregnant women, babies and toddlers, at no cost to families with low income."
+        ],
+        [
+          "clinic",
+          "Medicaid and CHIP cover pregnancy, and CHIP covers uninsured children under 19 in families within the state's income range."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "school",
+          "h2": "Your rights at school",
+          "paras": [
+            "Title IX, a federal civil rights law, bars a school from discriminating against a student because of pregnancy, childbirth, false pregnancy, termination of pregnancy, or recovery from any of them. A school also can't apply a rule about a student's parental, family or marital status that treats students differently because of their sex."
+          ],
+          "list_intro": "Under the U.S. Department of Education's guidance for pregnant and parenting students:",
+          "list": [
+            "Your school can't exclude you from any part of its program, including honors classes, sports and leadership roles.",
+            "Absences because of pregnancy or childbirth must be excused for as long as your doctor says they are medically necessary.",
+            "When you come back, you return to the same academic and extracurricular standing as before your leave.",
+            "Your school can't make you bring a doctor's note to stay in school unless it asks the same of every student under a doctor's care.",
+            "A separate program or school for pregnant students must be your choice, and as good as the regular program.",
+            "If your school offers homebound teaching or tutoring to students with a temporary medical condition, it must offer them to you too."
+          ],
+          "paras_after": [
+            "If you think your school broke these rules, you can file a complaint with the Education Department's Office for Civil Rights, usually within 180 days of what happened."
+          ]
+        },
+        {
+          "id": "care",
+          "h2": "Child care and early learning",
+          "paras": [
+            "Early Head Start serves pregnant women, infants and toddlers, and Head Start serves children 3 to 5. Both are free for children from families with low income, and children experiencing homelessness or in foster care are eligible too. For help paying for other child care, your state's child care page below is the place to start."
+          ]
+        },
+        {
+          "id": "health",
+          "h2": "Health care and food for you and your baby",
+          "paras": [
+            "Medicaid and CHIP cover pregnancy and childbirth, and CHIP covers uninsured children under 19 whose family income is within the state's CHIP range. See [health coverage in pregnancy](help/pregnancy-coverage.html) for how to apply. [WIC](help/wic.html) gives healthy food and breastfeeding support while you are pregnant and until your child turns 5. If you need child support or to establish paternity, see [child support](help/child-support.html)."
+          ]
+        }
+      ],
+      "steps_h2": "Where to start",
+      "steps": [
+        [
+          "book",
+          "Know [your rights at school](#school), and keep a copy of any doctor's note about absences."
+        ],
+        [
+          "house-heart",
+          "Look for an Early Head Start program near you, or ask your state about help paying for child care."
+        ],
+        [
+          "clinic",
+          "Apply for [health coverage](help/pregnancy-coverage.html) for yourself and your baby, and for [WIC](help/wic.html)."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "teen-ocr",
+          "name": "File a complaint with the Office for Civil Rights",
+          "org": "Office for Civil Rights, U.S. Department of Education",
+          "what": "If your school treated you unfairly because you are pregnant or a parent, the Office for Civil Rights takes complaints by its online form, by email to ocr@ed.gov, by mail or by fax.",
+          "how": "File within 180 days of the last thing that happened. Open the page for the steps.",
+          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr",
+          "sources": [
+            "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+          ]
+        },
+        {
+          "use": "us-head-start"
+        },
+        {
+          "use": "us-childcare"
+        },
+        {
+          "use": "us-insure-kids"
+        }
+      ],
+      "routes": [
+        [
+          "court",
+          "Custody or family court trouble in Ohio",
+          "[Ohio Family Court Watch (Abuse of Office)](aoo-family) keeps a record of how Ohio's family courts and children services use their power."
+        ],
+        [
+          "blocks",
+          "Teen parents or babies with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "pin",
+          "Native teens and families",
+          "[Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ]
+      ],
+      "related": [
+        "pregnancy-coverage",
+        "wic",
+        "child-support"
+      ],
+      "sources": [
+        [
+          "https://www2.ed.gov/about/offices/list/ocr/docs/pregnancy.html",
+          "Supporting the Academic Success of Pregnant and Parenting Students Under Title IX (U.S. Department of Education)"
+        ],
+        [
+          "https://www2.ed.gov/about/offices/list/ocr/frontpage/pro-students/issues/sex-issue03.html",
+          "Pregnancy or Parental Status (U.S. Department of Education, Office for Civil Rights)"
+        ],
+        [
+          "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr",
+          "How to File a Discrimination Complaint with OCR (U.S. Department of Education)"
+        ],
+        [
+          "https://www.acf.hhs.gov/ohs/about/head-start",
+          "Head Start Programs (Administration for Children and Families)"
+        ],
+        [
+          "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+          "CHIP Eligibility and Enrollment (Medicaid.gov)"
+        ],
+        [
+          "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+          "Health coverage if you're pregnant (HealthCare.gov)"
+        ]
+      ]
+    },
+    {
+      "slug": "immigrant-families",
+      "nav": "Immigrant families",
+      "icon": "house-heart",
+      "h1": "Immigrant families: health care, food and other help for your children",
+      "title": "Immigrant families: health care, food and help your children can get",
+      "desc": "For immigrant and mixed-status families: health coverage, school and summer meals, tax credits, and what changed in the public charge rule in 2026.",
+      "lede": "In many families, some members are citizens and some are not. Your children may be able to get help based on their own status. Here is what the agencies say, and where to get advice for your own case.",
+      "glance": [
+        [
+          "people",
+          "When only some family members apply for health coverage, the others aren't asked about their immigration status."
+        ],
+        [
+          "clinic",
+          "Many states cover lawfully residing children and pregnant women in Medicaid or CHIP without a five-year wait."
+        ],
+        [
+          "book",
+          "At schools that use community eligibility, every student eats free with no application, and summer meal sites serve kids 18 and under."
+        ],
+        [
+          "scales",
+          "The public charge rule changed on September 18, 2026. Get advice about your own case before you decide."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "health",
+          "h2": "Health coverage",
+          "paras": [
+            "U.S. citizens, U.S. nationals and lawfully present immigrants can get Marketplace coverage if they are otherwise eligible. Undocumented immigrants can't get Marketplace coverage, but they may apply for coverage for family members who have documents. Mixed-status families can apply for premium tax credits for the dependents who qualify.",
+            "Family members who aren't applying for coverage for themselves won't be asked about their immigration status, and the Marketplace and state Medicaid and CHIP agencies can't require it.",
+            "States can choose to cover children and pregnant women who are lawfully residing in the U.S. in Medicaid and CHIP during their first five years with that status, instead of making them wait. [Medicaid.gov keeps the list of states that do](https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women). Some states also use CHIP to cover prenatal care for the unborn child from conception, regardless of the parent's citizenship or immigration status."
+          ]
+        },
+        {
+          "id": "food",
+          "h2": "Food",
+          "paras": [
+            "If some members of a household can't get SNAP, the state must still decide whether the others who are asking for help are eligible. USDA says it is updating its SNAP pages for changes in the law, so ask your state's SNAP office about your family.",
+            "At a school that uses community eligibility, every enrolled student eats breakfast and lunch free, and no household application is collected. In summer, meal sites at schools, parks and other places serve free meals to kids 18 and under. See [school meals and summer food](help/school-meals.html) and [WIC](help/wic.html)."
+          ]
+        },
+        {
+          "id": "taxes",
+          "h2": "Tax credits",
+          "paras": [
+            "To claim the Child Tax Credit, you (or your spouse, if you file jointly) and each child need a Social Security number that is valid for work in the U.S. and issued before the return's due date. The Earned Income Tax Credit also needs a valid Social Security number, and you must be a U.S. citizen or resident alien all year. See [tax credits for families](help/tax-credits.html)."
+          ]
+        },
+        {
+          "id": "public-charge",
+          "h2": "Public charge: what changed in 2026",
+          "paras": [
+            "Public charge is a test that can come up in some immigration applications. A Department of Homeland Security rule that took effect on September 18, 2026 ended the 2022 public charge rule, including its limits on which benefits could be considered. Under the new rule, officers consider an applicant's receipt of means-tested public benefits along with the other factors the law lists. Benefits received before September 18, 2026 are looked at under the 2022 rule.",
+            "The law exempts some groups of immigrants from the public charge test. Because it depends on the person and the kind of case, talk with an immigration legal service you trust before you decide to apply for, turn down or stop a benefit for your family."
+          ]
+        }
+      ],
+      "steps_h2": "Where to start",
+      "steps": [
+        [
+          "people",
+          "Apply for the family members who qualify. The others don't have to give their immigration status."
+        ],
+        [
+          "scales",
+          "Before you decide anything that could affect an immigration case, get advice from one of the [organizations the Justice Department recognizes](https://www.justice.gov/eoir/recognition-accreditation-roster-reports) in immigration cases."
+        ],
+        [
+          "book",
+          "Ask your child's school about free meals, and look for summer meal sites when school is out."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "imm-legal",
+          "name": "Organizations the Justice Department recognizes in immigration cases",
+          "org": "Executive Office for Immigration Review, U.S. Department of Justice",
+          "what": "The Justice Department's Recognition and Accreditation Program publishes lists of the organizations it recognizes and their accredited representatives, including a list by state.",
+          "how": "Open the page, choose the list by state, and contact an organization near you.",
+          "url": "https://www.justice.gov/eoir/recognition-accreditation-roster-reports",
+          "sources": [
+            "https://www.justice.gov/eoir/recognition-accreditation-roster-reports"
+          ]
+        },
+        {
+          "id": "imm-coverage",
+          "name": "Health coverage for immigrant families",
+          "org": "HealthCare.gov, Centers for Medicare & Medicaid Services",
+          "what": "HealthCare.gov explains how mixed-status families can apply for the members who qualify, and that members who aren't applying won't be asked their immigration status.",
+          "how": "Read the page, then apply for the family members who qualify.",
+          "url": "https://www.healthcare.gov/immigrants/immigrant-families/",
+          "sources": [
+            "https://www.healthcare.gov/immigrants/immigrant-families/",
+            "https://www.healthcare.gov/immigrants/"
+          ]
+        },
+        {
+          "id": "imm-lawful",
+          "name": "States that cover lawfully residing children and pregnant women",
+          "org": "Medicaid.gov, Centers for Medicare & Medicaid Services",
+          "what": "A table of the states that cover lawfully residing children and pregnant women in Medicaid or CHIP without the five-year wait, updated April 2, 2026.",
+          "how": "Find your state in the table, then apply with your state's Medicaid agency.",
+          "url": "https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women",
+          "sources": [
+            "https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "blocks",
+          "Kids or parents with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and rights in every state."
+        ],
+        [
+          "people",
+          "Black families and communities",
+          "[Afromaps](guide:afro) gathers organizing, land, funding and help for Black communities."
+        ]
+      ],
+      "related": [
+        "pregnancy-coverage",
+        "school-meals",
+        "tax-credits"
+      ],
+      "sources": [
+        [
+          "https://www.healthcare.gov/immigrants/",
+          "Coverage for immigrants (HealthCare.gov)"
+        ],
+        [
+          "https://www.healthcare.gov/immigrants/immigrant-families/",
+          "Information for immigrant families (HealthCare.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women",
+          "Medicaid and CHIP Coverage of Lawfully Residing Children and Pregnant Women (Medicaid.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+          "CHIP Eligibility and Enrollment (Medicaid.gov)"
+        ],
+        [
+          "https://www.fna.usda.gov/snap/recipient/eligibility",
+          "SNAP Eligibility (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/cn/cep",
+          "Community Eligibility Provision (USDA)"
+        ],
+        [
+          "https://www.fna.usda.gov/summer",
+          "Summer Nutrition Programs (USDA)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "Child Tax Credit (IRS)"
+        ],
+        [
+          "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+          "Who Qualifies for the Earned Income Tax Credit (IRS)"
+        ],
+        [
+          "https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility",
+          "Public Charge Ground of Inadmissibility, final rule, July 20, 2026 (Federal Register, U.S. Citizenship and Immigration Services)"
+        ],
+        [
+          "https://www.justice.gov/eoir/recognition-accreditation-roster-reports",
+          "Recognition and Accreditation Program rosters (U.S. Department of Justice)"
+        ]
+      ]
+    }
+  ]
+}
