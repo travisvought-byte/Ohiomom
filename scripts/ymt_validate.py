@@ -18,6 +18,91 @@ def check_url(rid, u, errors):
         errors.append(f'{rid}: link must be https: {u}')
 
 
+# The plain guides (data/ymt/topics.json) take facts and links only from the agencies' own websites.
+TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.healthcare.gov', 'www.irs.gov', 'www.ed.gov',
+               'www2.ed.gov', 'www.uscis.gov', 'www.benefits.gov', 'www.federalregister.gov', 'www.justice.gov'}
+TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
+              'routes', 'related', 'sources')
+
+
+def check_topics(data, errors):
+    """Problems with data/ymt/topics.json: missing parts, links to anything but an agency's own website, a link that is
+    not among the page's own sources, a sister guide or listing that does not exist."""
+    import ymt_build  # noqa: E402
+    from urllib.parse import urlparse
+    block = data.get('topics', {})
+    topics = block.get('topics', [])
+    if not topics:
+        return
+    try:
+        if date.fromisoformat(block.get('checked_on', '')) > date.today():
+            errors.append('topics: checked_on is in the future')
+    except ValueError:
+        errors.append('topics: checked_on is YYYY-MM-DD')
+    slugs = [t.get('slug') for t in topics]
+    if len(set(slugs)) != len(slugs):
+        errors.append('topics: duplicate slug')
+    national = {r['id'] for r in data['resources']}
+    icons = ymt_build.icon_names()
+    for t in topics:
+        who = f"topic {t.get('slug', '?')}"
+        for key in TOPIC_KEYS:
+            if not t.get(key):
+                errors.append(f'{who}: missing {key}')
+        if not re.fullmatch(r'[a-z0-9-]+', t.get('slug', '')):
+            errors.append(f'{who}: slug is lower-case words and hyphens')
+        if not ymt_build.fits(t.get('desc', '')):
+            errors.append(f'{who}: desc is too long for a search result (158 characters at most)')
+        sources = [u for u, _label in t.get('sources', [])]
+        texts = [t.get('lede', '')] + [x for _i, x in t.get('glance', [])] + [x for _i, x in t.get('steps', [])]
+        texts += [x for _i, _w, x in t.get('routes', [])]
+        for s in t.get('sections', []):
+            if not s.get('id') or not s.get('h2'):
+                errors.append(f'{who}: a section needs an id and an h2')
+            texts += s.get('paras', []) + s.get('list', []) + s.get('paras_after', []) + [s.get('list_intro', '')]
+        used = [i for i, _x in t.get('glance', []) + t.get('steps', [])] + [r[0] for r in t.get('routes', [])] + [t.get('icon')]
+        for i in used:
+            if i not in icons:
+                errors.append(f'{who}: no icon {i} in assets/icons.svg')
+        links = []
+        for text in texts:
+            for _label, target in ymt_build.TOPIC_LINK.findall(text):
+                if target.startswith('guide:') and target[6:] not in ymt_build.GUIDES:
+                    errors.append(f'{who}: no sister guide {target}')
+                elif target.startswith('https://'):
+                    links.append(target)
+                elif not target.startswith(('guide:', 'aoo-family', 'tel:', '#')) and not (
+                        target.startswith('help/') and target[5:-5] in slugs) and not (ROOT / target).is_file():
+                    errors.append(f'{who}: no page {target}')
+        for c in t.get('cards', []):
+            if 'use' in c:
+                if c['use'] not in national:
+                    errors.append(f"{who}: no national listing {c['use']}")
+                continue
+            for key in ('id', 'name', 'org', 'what', 'how', 'sources'):
+                if not c.get(key):
+                    errors.append(f"{who} card {c.get('id', '?')}: missing {key}")
+            if not c.get('url') and not c.get('phone'):
+                errors.append(f"{who} card {c.get('id', '?')}: needs a website or a phone number")
+            if c.get('phone') and not lib.PHONE.match(c['phone']):
+                errors.append(f"{who} card {c.get('id')}: phone must be NNN-NNN-NNNN")
+            links += ([c['url']] if c.get('url') else []) + c.get('sources', [])
+        for u in links + sources:
+            check_url(who, u, errors)
+            if urlparse(u).hostname not in TOPIC_HOSTS:
+                errors.append(f'{who}: {u} is not an agency\'s own website')
+        for u in links:
+            if u not in sources:
+                errors.append(f'{who}: {u} is linked but not listed under the page\'s sources')
+        for r in t.get('related', []):
+            if r not in slugs or r == t.get('slug'):
+                errors.append(f'{who}: related guide {r} does not exist')
+    for sid, guides in ymt_build.TOPIC_NOTES.items():
+        for g in guides:
+            if g not in slugs:
+                errors.append(f'TOPIC_NOTES {sid}: no guide {g}')
+
+
 def main():
     data = lib.load()
     errors, seen = [], set()
@@ -153,6 +238,9 @@ def main():
     # Help for moms and babies: the mined table, its county index and its source registry (scripts/local_help.py).
     import local_help  # noqa: E402
     errors += [f'local help: {e}' for e in local_help.check()]
+
+    # The plain guides to programs (data/ymt/topics.json).
+    check_topics(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])
