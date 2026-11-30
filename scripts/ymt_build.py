@@ -278,7 +278,7 @@ def page(data, path, title, desc, body, body_class='', head_extra='', canonical=
 <footer class="foot">
 <p class="footnav">{foot}</p>
 <p>Founded by {esc(site['founder'])}. See something out of date, or know a group we should list? <a href="{root}report.html">Report a problem</a>.</p>
-<p class="small">{esc(danger)} {esc(site['name'])} is an information directory, not an emergency service or a provider of legal, medical or financial advice. Contacts come from published official and organization sources and are not telephone-confirmed. No sign-up. We count visits without cookies, and nothing you type is sent. Any ad is labeled Advertisement. See <a href="{root}privacy.html">Privacy</a>.</p>
+<p class="small">{esc(danger)} {esc(site['name'])} is an information directory, not an emergency service or a provider of legal, medical or financial advice. Contacts come from published official and organization sources and are not telephone-confirmed. No sign-up. We count visits without cookies, and nothing you type is sent. Any ad comes from Google, may use cookies, and is labeled Advertisement. See <a href="{root}privacy.html">Privacy</a>.</p>
 <p class="small">Ohio mom? Visit <a href="{root}{esc(site['ohio_path'])}">OhioMom</a>.</p>
 <p class="small related">More free guides: {RELATED}</p>
 </footer>
