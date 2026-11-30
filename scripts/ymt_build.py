@@ -53,6 +53,7 @@ GUIDES = {
     'reefer': ('The Reefer', 'https://the-reefer.com/', 'cannabis laws and help in every state'),
     'earth': ('Earth Rules', 'https://earthrules.org/', 'everyday adult know-how'),
     'bingo': ('Find Bingo', 'https://www.findbingo.org/', 'bingo games and senior centers near you'),
+    'afro': ('Afromaps', 'https://afromaps.org/', 'organizing, land, funding and help for Black communities'),
 }
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
@@ -79,6 +80,7 @@ IAM = [
     ('leaving an unsafe situation', 'help.html#us-ndvh'),
     ('a military or veteran family', 'help.html#military'),
     ("a Native mom or family (Nina's Map)", GUIDES['nina'][1]),
+    ('a Black mom or family, or building Black community (Afromaps)', GUIDES['afro'][1]),
     ('raising my grandkids', 'kinship.html'),
     ('in family court or dealing with children services in Ohio (Abuse of Office)', AOO_FAMILY),
     ('missing someone in jail or prison', 'inside.html'),
@@ -93,6 +95,7 @@ IAM = [
 # "More help made for you" on the help page: how she identifies, and the guide built for her. (icon, who, link)
 MADE_FOR_YOU = [
     ('pin', 'Native moms and families', guide_link('nina')),
+    ('people', 'Black moms, families and communities', guide_link('afro')),
     ('star', 'Military and veteran families', guide_link('vets')),
     ('blocks', 'Kids or parents with disabilities', guide_link('mob')),
     ('court', 'Family court or children services in Ohio', f'<a href="{AOO_FAMILY}">Ohio Family Court Watch (Abuse of Office)</a>'),
