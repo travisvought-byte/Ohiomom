@@ -35,6 +35,11 @@ class Page(HTMLParser):
             self.h1 += 1
 
 
+def is_spanish(path):
+    """A page of the national Spanish section (es/), built in Spanish with lang="es"."""
+    return path.relative_to(ROOT).parts[0] == 'es'
+
+
 def parse(path):
     p = Page()
     p.feed(path.read_text(encoding='utf-8'))
@@ -107,8 +112,10 @@ class SiteTests(unittest.TestCase):
             if '<footer class="foot">' not in text:
                 continue
             foot = text[text.index('<footer class="foot">'):]
-            self.assertEqual(foot.count('>Help lines</a>'), 1, path)
-            href = re.search(r'<a href="([^"]+)">Help lines</a>', foot).group(1)
+            # A Spanish page (es/) names the link in Spanish.
+            label = 'Líneas de ayuda' if is_spanish(path) else 'Help lines'
+            self.assertEqual(foot.count(f'>{label}</a>'), 1, path)
+            href = re.search(rf'<a href="([^"]+)">{label}</a>', foot).group(1)
             if href == '#help-now':
                 self.assertIn('id="help-now"', text, f'{path}: the link goes to this page\'s own Get help now')
             else:
@@ -126,7 +133,7 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(p.h1, 1, f'{path}: exactly one h1')
             self.assertEqual(len(p.ids), len(set(p.ids)), f'{path}: duplicate ids')
             html_tag = [a for t, a in p.tags if t == 'html'][0]
-            self.assertEqual(html_tag.get('lang'), 'en', path)
+            self.assertEqual(html_tag.get('lang'), 'es' if is_spanish(path) else 'en', path)
             self.assertTrue([1 for t, a in p.tags if t == 'title'], path)
 
     ADSENSE = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='
@@ -134,8 +141,8 @@ class SiteTests(unittest.TestCase):
     def test_no_third_party_loading_or_tracking(self):
         for path in PAGES:
             for tag, a in parse(path).tags:
-                if tag == 'link' and a.get('rel') == 'canonical':
-                    continue  # a canonical link names the page itself; it loads nothing
+                if tag == 'link' and a.get('rel') in ('canonical', 'alternate'):
+                    continue  # a canonical link names the page itself, an alternate its twin in another language; neither loads anything
                 if tag in ('script', 'link', 'img', 'iframe', 'source', 'video', 'audio', 'form', 'input'):
                     ref = a.get('src') or (a.get('href') if tag == 'link' else '') or ''
                     if tag == 'script' and lib.load()['adsense_client'] and ref == self.ADSENSE + lib.load()['adsense_client']:
@@ -536,13 +543,14 @@ class SiteTests(unittest.TestCase):
         expected = {path: 'assets/share.jpg' for path in PAGES}
         expected.update({path: 'ohio/assets/share.jpg' for path in ohio})
         expected[ROOT / 'family-guide.html'] = 'assets/share-family-guide.jpg'
-        # 72 national pages (christmas.html, inside.html, kinship.html, terms.html and the seven plain guides under help/ among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
+        # 80 national pages (christmas.html, inside.html, kinship.html, terms.html, the seven plain guides under help/, and
+        # their seven Spanish twins under es/help/ with the Spanish landing page es/help.html among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
         # and the old address of the jokes that passes visitors on to it, once an affirmation is approved; 46 Ohio pages (26 in English, and the
         # Ohio help hub and four help pages in Spanish, Somali, Haitian Creole and Nepali, scripts/ohio_i18n.py);
         # the family guide; and one page for every U.S. county
         world = 1 + len(lib.load()['world']['countries'])
         counties = len(lib.load()['counties'])
-        self.assertEqual(len(expected), 72 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties)
+        self.assertEqual(len(expected), 80 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties)
         for path, picture in expected.items():
             p = parse(path)
             meta = {a.get('property') or a.get('name'): a.get('content') for t, a in p.tags if t == 'meta'}

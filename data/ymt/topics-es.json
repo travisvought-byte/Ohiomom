@@ -1,0 +1,683 @@
+{
+  "_how": "The Spanish layer of the plain guides (data/ymt/topics.json), built into es/help/<slug>.html and the landing page es/help.html by scripts/ymt_build.py (build_topic_es, build_es_home). Each topic here has the same slug, the same sections (same ids, same order) and as many glance points, steps and routes as its English twin; icons, phone numbers and the order of things come from the English data. Every figure (dollar amounts, percentages, ages, dates) is copied from the English data, which cites the agencies' pages; never add a figure that is not there. Links work as in topics.json, with two differences: a link to another plain guide is es/help/<slug>.html, and an outside link may also go to the agency's own page in Spanish. spanish_pages lists every agency page confirmed to be in Spanish, each with the English page it stands for (null when it is an extra, such as a Spanish home page); any outside link not listed there is shown with \"(en inglés)\". cards hold the Spanish words for the English cards, by id; listings hold the Spanish words for the national listings a guide reuses ({\"use\": id}). After a change: python3 scripts/ymt_validate.py, then python3 scripts/ymt_build.py.",
+  "checked_on": "2026-11-30",
+  "spanish_pages": {
+    "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit-eitc": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+    "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
+    "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+    "https://www.irs.gov/es/credits-deductions/individuals/child-tax-credit": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+    "https://www.irs.gov/es/individuals/free-tax-return-preparation-for-qualifying-taxpayers": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+    "https://www.irs.gov/es/filing/irs-free-file-do-your-taxes-for-free": "https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free",
+    "https://www.cuidadodesalud.gov/es/what-if-im-pregnant-or-plan-to-get-pregnant/": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+    "https://www.cuidadodesalud.gov/es/medicaid-chip/getting-medicaid-chip/": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "https://www.cuidadodesalud.gov/es/immigrants/": "https://www.healthcare.gov/immigrants/",
+    "https://www.cuidadodesalud.gov/es/immigrants/immigrant-families/": "https://www.healthcare.gov/immigrants/immigrant-families/",
+    "https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf": null,
+    "https://espanol.insurekidsnow.gov/coverage": "https://www.insurekidsnow.gov/coverage",
+    "https://espanol.insurekidsnow.gov/": "https://www.insurekidsnow.gov/",
+    "https://headstart.gov/es": null
+  },
+  "landing": {
+    "nav": "Guías en español",
+    "title": "Guías en español para mamás: WIC, comidas escolares, manutención y más",
+    "desc": "Guías sencillas en español para mamás en EE. UU.: WIC, comidas escolares, manutención, seguro médico en el embarazo, créditos de impuestos y más.",
+    "h1": "Ayuda para mamás, en español",
+    "lede": "Guías sencillas sobre programas que ayudan a las familias en todo Estados Unidos: quién califica, cómo solicitar y adónde ir. Cada dato viene de la página oficial de la agencia, y le avisamos cuando un enlace lleva a una página en inglés."
+  },
+  "guides_who": {
+    "vets": "familias militares y de veteranos",
+    "mob": "ayuda para la discapacidad y la movilidad",
+    "nina": "familias nativas e indígenas",
+    "aoo": "derechos ante la policía, las cárceles y los tribunales en Ohio",
+    "reefer": "leyes y ayuda sobre el cannabis en cada estado",
+    "earth": "cosas prácticas de la vida adulta",
+    "bingo": "bingo y centros para personas mayores cerca de usted",
+    "afro": "organización, tierras, fondos y ayuda para comunidades negras"
+  },
+  "listings": {
+    "us-childcare": {
+      "name": "Ayuda con el cuidado de niños, licencias y manutención: la página de su estado",
+      "org": "ChildCare.gov, Departamento de Salud y Servicios Humanos de EE. UU.",
+      "what": "Hay una página por estado con enlaces para encontrar cuidado de niños con licencia, ayuda para pagarlo, manutención de los hijos, seguro médico y más.",
+      "how": "Abra la lista de estados y elija el suyo. Use el enlace a la búsqueda de cuidado de niños de su estado para encontrar proveedores cerca de usted."
+    },
+    "us-legal-aid": {
+      "name": "Ayuda legal gratis: custodia, divorcio, vivienda y beneficios",
+      "org": "Legal Services Corporation y LawHelp.org",
+      "what": "Las oficinas de ayuda legal ayudan gratis a personas de bajos ingresos con asuntos de familia, desalojos, beneficios y más. Quién califica depende de cada oficina.",
+      "how": "Use el buscador de Legal Services Corporation para encontrar el programa de su zona. LawHelp.org también tiene guías, formularios y contactos locales, estado por estado.",
+      "links": [{"label": "LawHelp.org", "url": "https://www.lawhelp.org/"}]
+    },
+    "us-health-centers": {
+      "name": "Atención prenatal de bajo costo en un centro de salud comunitario",
+      "org": "Centros de salud de HRSA, Departamento de Salud y Servicios Humanos de EE. UU.",
+      "what": "Los centros de salud financiados por HRSA cobran según una escala de tarifas que depende de sus ingresos, así que puede recibir atención aunque no tenga seguro o no pueda pagar. También es posible que el departamento de salud de su zona ofrezca atención prenatal gratis o a menor costo.",
+      "how": "Busque por código postal en el sitio de HRSA, llame al centro y pregunte si ofrece atención prenatal y cuánto le cobrarían según la escala. O llame al 1-800-311-BABY para encontrar el departamento de salud de su zona.",
+      "phone_label": "1-800-311-BABY"
+    },
+    "us-insure-kids": {
+      "name": "Seguro médico para su hijo: Medicaid y CHIP",
+      "org": "Insure Kids Now, Departamento de Salud y Servicios Humanos de EE. UU.",
+      "what": "Medicaid y el Programa de Seguro Médico para Niños (CHIP) cubren a muchos niños de familias con ingresos bajos o moderados. Cada estado pone sus propias reglas.",
+      "how": "Abra la página de cobertura, elija su estado y siga los pasos para solicitar. Si tiene preguntas, puede llamar a la línea nacional.",
+      "phone_label": "1-877-KIDS-NOW",
+      "url": "https://espanol.insurekidsnow.gov/coverage",
+      "sources": ["https://espanol.insurekidsnow.gov/"]
+    },
+    "us-head-start": {
+      "name": "Head Start y Early Head Start: educación temprana gratis",
+      "org": "Oficina de Head Start, Departamento de Salud y Servicios Humanos de EE. UU.",
+      "what": "Aprendizaje y desarrollo gratis para niños desde que nacen hasta los 5 años, en familias que califican. Early Head Start atiende a bebés y niños pequeños, y algunos programas también atienden a mujeres embarazadas. Todos los programas reciben a niños con discapacidad.",
+      "how": "Use el localizador de centros, llame al programa que aparece y pregunte cómo inscribir a su hijo. Si no hay lugar, pida que lo pongan en la lista de espera.",
+      "links": [{"label": "HeadStart.gov en español", "url": "https://headstart.gov/es"}]
+    }
+  },
+  "topics": [
+    {
+      "slug": "wic",
+      "nav": "WIC",
+      "h1": "WIC: comida y apoyo durante el embarazo, para bebés y para niños menores de 5 años",
+      "title": "WIC para mamás: quién califica, qué recibe y cómo solicitarlo",
+      "desc": "Cómo funciona WIC: quién califica, qué ofrece, qué llevar y cómo encontrar la oficina de WIC de su estado, territorio o tribu.",
+      "lede": "WIC le ayuda con comida sana, consejos de nutrición y apoyo para amamantar durante el embarazo, después de que nace su bebé y hasta que su hijo cumple 5 años. Es gratis.",
+      "glance": [
+        "Para mujeres embarazadas, que estuvieron embarazadas hace poco o que están amamantando, y para bebés y niños hasta que cumplen 5 años.",
+        "Alimentos como frutas y verduras, comida para bebé, leche, huevos, frijoles y queso, en una tarjeta eWIC que se usa en tiendas aprobadas y mercados de agricultores.",
+        "Si usted o sus hijos reciben SNAP, Medicaid o TANF, es posible que ya cumpla con el requisito de ingresos.",
+        "Todas las personas que solicitan reciben un chequeo de salud sencillo y gratis del personal de WIC antes de inscribirse."
+      ],
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Quién puede recibir WIC",
+          "paras": [
+            "WIC atiende a mujeres embarazadas, en posparto (hasta 6 meses después de terminar un embarazo) o que están amamantando (hasta el primer cumpleaños del bebé). También atiende a bebés y a niños hasta que cumplen 5 años.",
+            "Usted solicita en una agencia de WIC de la zona donde vive. Las familias destinadas fuera del país, incluidos los miembros del servicio militar y sus familias, usan en su lugar el Programa WIC en el Extranjero (WIC Overseas Program).",
+            "Si usted o los niños a su cargo reciben Medicaid, SNAP o TANF, es posible que ya califique por ingresos. Si no, los ingresos de su hogar deben estar en el límite de WIC o por debajo: el 185 por ciento de las pautas federales de pobreza. Del 1 de julio de 2026 al 30 de junio de 2027, eso es $61,050 al año para un hogar de cuatro personas en los 48 estados contiguos y D.C. Si está embarazada, puede contar a una persona más en su hogar por cada bebé que espera."
+          ],
+          "list_intro": "Qué cuenta como ingreso y qué no:",
+          "list": [
+            "Cuenta: sueldos y propinas, Seguro Social, manutención de los hijos y pensión alimenticia, desempleo, compensación por accidentes de trabajo, y beneficios de jubilación y de discapacidad.",
+            "No cuenta: préstamos, el pago de AmeriCorps y algunos pagos militares, como el Subsidio Básico para Vivienda (BAH), el pago por combate y el Subsidio de Vivienda en el Extranjero (OHA)."
+          ]
+        },
+        {
+          "id": "what",
+          "h2": "Qué ofrece WIC",
+          "list": [
+            "Alimentos sanos, como frutas y verduras, comida para bebé, leche, huevos, frijoles y queso, en una tarjeta eWIC.",
+            "Consejos de nutrición solo para usted: cómo hacer las compras, comidas para niños, niños que no quieren comer, alergias y dietas especiales.",
+            "Apoyo para amamantar de personal capacitado.",
+            "Conexión con otras ayudas, como atención médica y de salud mental, y bancos de alimentos."
+          ],
+          "paras_after": [
+            "Todo esto es sin costo para usted."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo solicitar",
+      "steps": [
+        "Vea si es probable que califique con la [Herramienta de Elegibilidad de WIC del USDA](https://www.fna.usda.gov/wic/eligibility-tool). Toma menos de 5 minutos. No es una solicitud.",
+        "Encuentre la agencia de WIC de su estado, territorio o tribu con el [localizador de WIC](https://www.fna.usda.gov/wic/locator), y comuníquese por teléfono o en línea.",
+        "La agencia le da una cita, en persona o por video, y le dice qué debe llevar.",
+        "Lleve a todas las personas que se van a inscribir, una identificación de cada una, un comprobante de su dirección y un comprobante de SNAP, Medicaid o TANF, o de sus ingresos, como talones de pago recientes."
+      ],
+      "cards": {
+        "wic-locator": {
+          "name": "Encuentre WIC cerca de usted",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "El localizador de WIC del USDA muestra la agencia de WIC de cada estado y territorio, y las tribus que tienen su propio programa de WIC. Al elegir su lugar, verá los datos de WIC de su zona.",
+          "how": "Elija su estado o territorio, o su tribu, y comuníquese con esa agencia de WIC por teléfono o en línea."
+        },
+        "wic-tool": {
+          "name": "¿Es probable que califique? La Herramienta de Elegibilidad de WIC",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "Unas cuantas preguntas que le dicen si es probable que califique para WIC. Toma menos de 5 minutos y no es una inscripción.",
+          "how": "Conteste las preguntas y luego solicite en una agencia de WIC cercana para saberlo con seguridad."
+        }
+      },
+      "routes": [
+        ["Familias nativas", "Muchas tribus tienen su propio programa de WIC, y el localizador de WIC las incluye. [Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."],
+        ["Familias militares", "¿Su familia está destinada fuera del país? Pregunte por el Programa WIC en el Extranjero. Para más ayuda pensada para familias militares y de veteranos, vea la [Veteran Resource Guide](guide:vets)."],
+        ["Niños o padres con discapacidad", "[Mobility Talk](guide:mob) explica programas, equipo y derechos para personas con discapacidad en cada estado."]
+      ],
+      "sources": [
+        ["https://www.fna.usda.gov/wic/apply", "WIC: cómo solicitar (USDA)"],
+        ["https://www.fna.usda.gov/wic/eligibility", "Quién califica para WIC (USDA)"],
+        ["https://www.fna.usda.gov/wic/benefits", "Beneficios de WIC (USDA)"],
+        ["https://www.fna.usda.gov/wic/locator", "Encuentre WIC cerca de usted (USDA)"],
+        ["https://www.fna.usda.gov/wic/eligibility-tool", "Herramienta de Elegibilidad de WIC (USDA)"],
+        ["https://www.fna.usda.gov/wic/fr-042926", "Pautas de ingresos de WIC 2026-2027 (USDA)"]
+      ]
+    },
+    {
+      "slug": "school-meals",
+      "nav": "Comidas escolares y de verano",
+      "h1": "Comidas escolares gratis y comida en el verano para sus hijos",
+      "title": "Comidas escolares gratis o a precio reducido y comida de verano para niños",
+      "desc": "Comidas escolares gratis o a precio reducido: quién califica, escuelas donde todos comen gratis, sitios de comida de verano y Summer EBT.",
+      "lede": "El desayuno y el almuerzo en la escuela pueden ser gratis o costar menos, y en el verano hay comidas gratis y dinero para comprar comida para los niños. Aquí le explicamos quién califica y cómo pedirlo.",
+      "glance": [
+        "Si su familia recibe SNAP, todos sus hijos en la escuela reciben comidas gratis. Recibir TANF también les da derecho.",
+        "Si no, las comidas gratis son para ingresos de hasta el 130 por ciento de las pautas federales de pobreza, y las de precio reducido para ingresos de hasta el 185 por ciento.",
+        "En una escuela que usa la elegibilidad comunitaria, todos los estudiantes desayunan y almuerzan gratis, sin solicitud.",
+        "En el verano: comidas gratis para niños de 18 años o menos, y $120 para comprar comida por cada niño que califique donde hay Summer EBT."
+      ],
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Quién recibe comidas gratis o a precio reducido",
+          "paras": [
+            "Si su hogar recibe SNAP, todos sus hijos que van a la escuela califican automáticamente para comidas escolares gratis. Recibir TANF también les da derecho automáticamente. Las familias que reciben beneficios de desempleo o WIC también podrían calificar.",
+            "Otras familias califican por sus ingresos. Del 1 de julio de 2026 al 30 de junio de 2027, las comidas gratis son para hogares con ingresos de hasta el 130 por ciento de las pautas federales de pobreza, y las de precio reducido para hogares de hasta el 185 por ciento. Los encargados de la escuela o del distrito revisan cada solicitud antes de aprobar comidas gratis o a precio reducido."
+          ]
+        },
+        {
+          "id": "everyone-free",
+          "h2": "Escuelas donde todos los niños comen gratis",
+          "paras": [
+            "Las escuelas y los distritos de zonas de bajos ingresos pueden usar la Disposición de Elegibilidad Comunitaria (Community Eligibility Provision). Una escuela que la usa sirve desayuno y almuerzo sin costo a todos sus estudiantes, sin pedir solicitudes a las familias. El USDA tiene [una lista, estado por estado, de las escuelas y los distritos que pueden usarla](https://www.fna.usda.gov/cn/cep/state-status)."
+          ]
+        },
+        {
+          "id": "summer",
+          "h2": "Verano: comidas gratis y Summer EBT",
+          "paras": [
+            "El Programa de Servicio de Alimentos de Verano da comidas y meriendas gratis a niños de 18 años o menos en escuelas, parques y otros lugares. El USDA tiene un [buscador de sitios de comida de verano](https://www.fna.usda.gov/sfsp/sitefinder) que muestra los sitios cercanos, con indicaciones para llegar, horarios y un contacto. El USDA dice que vuelva a consultar en 2027 para ver los sitios del próximo verano. También puede llamar a la Línea Nacional contra el Hambre del USDA al [1-866-348-6479](tel:+18663486479), de lunes a viernes, de 8 a.m. a 8 p.m., hora del Este.",
+            "Summer EBT da $120 para comprar comida durante el verano por cada niño en edad escolar que califique ($40 al mes en los 48 estados contiguos y D.C.; las cantidades son distintas en Alaska, Hawái y los territorios). Puede tener otro nombre donde usted vive. No todos los estados, territorios o Naciones Tribales lo ofrecen; [el mapa del USDA](https://www.fna.usda.gov/sebt/participating) muestra cuáles sí y cómo solicitar.",
+            "Los niños en edad escolar cuyas familias reciben SNAP, TANF, FDPIR o algunos otros beneficios según los ingresos se inscriben automáticamente, y es posible que también los niños aprobados para comidas escolares gratis o a precio reducido. Otros niños pueden calificar por los ingresos del hogar: solicite directamente a la agencia que administra Summer EBT en su estado, tribu o territorio. La solicitud pide el nombre y la fecha de nacimiento de su hijo, su escuela, la dirección de su casa y los ingresos del hogar."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo pedir las comidas escolares",
+      "steps": [
+        "Comuníquese con la escuela o el distrito de su hijo y pregunte si necesita llenar una solicitud de comidas.",
+        "Llénela si se la piden. Los encargados de la escuela o del distrito la revisan antes de aprobar comidas gratis o a precio reducido.",
+        "Antes del verano, revise [el mapa de Summer EBT del USDA](https://www.fna.usda.gov/sebt/participating) para su estado, y busque sitios de comida de verano cerca de usted."
+      ],
+      "cards": {
+        "meals-contacts": {
+          "name": "Programas de comidas escolares: el contacto de su estado",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "El mapa del USDA de las agencias estatales que administran el Programa Nacional de Almuerzos Escolares. La escuela o el distrito de su hijo es el primer lugar para preguntar por una solicitud de comidas.",
+          "how": "Elija su estado en el mapa, o en la lista que está debajo, para ver sus contactos."
+        },
+        "meals-cep": {
+          "name": "Escuelas donde todos los estudiantes comen gratis, por estado",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "Enlaces a la lista de cada estado de las escuelas y los distritos que pueden usar la elegibilidad comunitaria, donde el desayuno y el almuerzo son gratis para todos los estudiantes, sin solicitud.",
+          "how": "Abra la lista de su estado y busque la escuela o el distrito de su hijo."
+        },
+        "meals-summer-sites": {
+          "name": "Sitios de comida de verano gratis para niños de 18 años o menos",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "El buscador de sitios de comida de verano del USDA muestra sitios de comidas gratis en escuelas, parques y otros lugares, con indicaciones, horarios y un contacto. El USDA dice que vuelva a consultar en 2027 para ver los sitios del próximo verano.",
+          "how": "Abra el buscador cuando llegue el verano, o llame a la Línea Nacional contra el Hambre del USDA entre semana.",
+          "phone_label": "Línea Nacional contra el Hambre del USDA, 1-866-3-HUNGRY, de lunes a viernes, de 8 a.m. a 8 p.m., hora del Este"
+        },
+        "meals-sebt": {
+          "name": "Summer EBT: dinero para comida en el verano",
+          "org": "Departamento de Agricultura de EE. UU. (USDA), Administración de Alimentos y Nutrición",
+          "what": "Summer EBT da $120 para comprar comida por cada niño en edad escolar que califique cuando no hay clases. Muchos niños se inscriben automáticamente; otros pueden solicitar donde se ofrece.",
+          "how": "Abra el mapa, elija su estado, territorio o Nación Tribal, y siga sus pasos para solicitar."
+        }
+      },
+      "routes": [
+        ["Familias nativas", "Varias Naciones Tribales tienen su propio programa de Summer EBT, y el mapa del USDA las incluye. [Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."],
+        ["Niños con discapacidad", "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."],
+        ["Familias militares y de veteranos", "La [Veteran Resource Guide](guide:vets) tiene ayuda pensada para familias militares y de veteranos en cada estado."]
+      ],
+      "sources": [
+        ["https://www.fna.usda.gov/nslp/household", "Programa Nacional de Almuerzos Escolares: familias y cuidadores (USDA)"],
+        ["https://www.fna.usda.gov/schoolmeals/fr-040926", "Programas de nutrición infantil: pautas de ingresos 2026-2027 (USDA)"],
+        ["https://www.fna.usda.gov/nslp/program-contacts", "Contactos del Programa Nacional de Almuerzos Escolares (USDA)"],
+        ["https://www.fna.usda.gov/cn/cep", "Disposición de Elegibilidad Comunitaria (USDA)"],
+        ["https://www.fna.usda.gov/cn/cep/state-status", "Elegibilidad comunitaria: situación por estado (USDA)"],
+        ["https://www.fna.usda.gov/summer", "Programas de nutrición de verano (USDA)"],
+        ["https://www.fna.usda.gov/sfsp/sitefinder", "Buscador de sitios de comida de verano (USDA)"],
+        ["https://www.fna.usda.gov/sebt/household", "Summer EBT para familias (USDA)"],
+        ["https://www.fna.usda.gov/sebt/participating", "Lugares que participan en Summer EBT (USDA)"],
+        ["https://www.fna.usda.gov/sebt/fr-042226", "Summer EBT: montos de los beneficios de 2026 (USDA)"]
+      ]
+    },
+    {
+      "slug": "child-support",
+      "nav": "Manutención de los hijos",
+      "h1": "Manutención de los hijos: abrir un caso, establecer la paternidad, cobrar y cambiar una orden",
+      "title": "Manutención de los hijos: abrir un caso, paternidad, cobros y cambios",
+      "desc": "Cómo funciona la manutención de los hijos: abrir un caso, establecer la paternidad, fijar la orden, cobrar lo atrasado y pedir un cambio.",
+      "lede": "Todos los estados y muchas tribus tienen un programa de manutención de los hijos que puede encontrar al otro padre, establecer la paternidad, fijar una orden, cobrar los pagos y revisar la orden más adelante. Así funciona.",
+      "glance": [
+        "Inscríbase en cualquier oficina local, estatal o tribal de manutención de los hijos. La cuota de solicitud es de $25 como máximo, y algunos estados la pagan por usted.",
+        "La paternidad se puede establecer con un formulario firmado en el hospital o con una prueba genética.",
+        "Toda orden incluye la retención de ingresos, y la manutención atrasada se puede cobrar de reembolsos de impuestos, licencias y pasaportes.",
+        "Cualquiera de los padres puede pedir una revisión al menos cada tres años, o después de un cambio grande."
+      ],
+      "sections": [
+        {
+          "id": "open",
+          "h2": "Cómo abrir un caso",
+          "paras": [
+            "Puede inscribirse en cualquier oficina local, estatal o tribal de manutención de los hijos, y un abogado puede solicitar por usted. La oficina puede cobrar una cuota de solicitud de hasta $25; algunos estados pagan toda la cuota o una parte, o se la cobran al otro padre. Se puede cobrar una cuota anual de $35 una vez que el estado haya cobrado y le haya pagado $550 en un año.",
+            "Si no sabe dónde está el otro padre, la oficina puede buscar en los registros del estado y, si hace falta, en otros estados y en el Servicio Federal de Localización de Padres. Cuando lo encuentran, la oficina normalmente encuentra también a su empleador, para enviarle una orden de retención de ingresos."
+          ]
+        },
+        {
+          "id": "paternity",
+          "h2": "Cómo establecer la paternidad",
+          "paras": [
+            "Los estados permiten que el padre firme un reconocimiento voluntario de que es el padre biológico. El formulario está disponible en el hospital o en la oficina de registros vitales de su estado.",
+            "Si hay dudas sobre la paternidad, cualquiera de los padres puede pedir una prueba genética del niño y del hombre señalado como padre. El padre o la madre que no esté de acuerdo con el resultado puede pedir y pagar una segunda prueba."
+          ]
+        },
+        {
+          "id": "order",
+          "h2": "Cómo se fija la orden",
+          "paras": [
+            "Cada estado tiene pautas que toman en cuenta las necesidades del niño y lo que cada padre puede pagar, y la oficina revisa los ingresos y los bienes antes de que la orden sea final. La agencia estatal de manutención debe pedirle al tribunal que incluya en cada orden la manutención médica, es decir, el seguro de salud del niño."
+          ]
+        },
+        {
+          "id": "enforce",
+          "h2": "Cuando no se paga la manutención",
+          "list_intro": "Toda orden incluye la retención de ingresos, y los empleadores deben cumplir un aviso de retención. Cuando hay manutención atrasada, el programa también puede usar:",
+          "list": [
+            "Retención de reembolsos de impuestos, gravámenes y embargo de bienes.",
+            "Reportes de la manutención atrasada a las agencias de crédito.",
+            "Suspensión de licencias de manejo, profesionales y recreativas.",
+            "Negación del pasaporte cuando se deben más de $2,500.",
+            "Juicio federal en algunos casos, como el de un padre que se va a otro estado para no pagar."
+          ]
+        },
+        {
+          "id": "change",
+          "h2": "Cómo cambiar una orden",
+          "paras": [
+            "Cualquiera de los padres puede pedir que se revise la orden al menos cada tres años. Una orden también se puede cambiar después de un cambio importante en la situación, como un cambio de ingresos, que uno de los padres vaya a la cárcel o a prisión, o las necesidades especiales de un niño. Su oficina local de manutención puede explicarle cómo funciona en su caso."
+          ]
+        }
+      ],
+      "steps_h2": "Por dónde empezar",
+      "steps": [
+        "Encuentre el programa de manutención de su estado en [la página de su estado](#child-support--us-childcare), más abajo, o comuníquese con su tribu si tiene su propio programa.",
+        "Inscríbase para recibir los servicios. Pregunte por la cuota de solicitud; es de $25 como máximo.",
+        "Si todavía no se ha establecido la paternidad, pregunte en la oficina por el formulario de reconocimiento o por la prueba genética.",
+        "Cuando ya haya una orden, pida una revisión si su situación cambia, o al menos cada tres años."
+      ],
+      "cards": {
+        "cs-how": {
+          "name": "Cómo funciona la manutención de los hijos",
+          "org": "Oficina de Servicios de Manutención de Menores, Departamento de Salud y Servicios Humanos de EE. UU.",
+          "what": "La oficina federal de manutención de los hijos explica cada servicio paso a paso: abrir un caso, encontrar al otro padre, la paternidad, fijar la orden, cobrarla y revisarla.",
+          "how": "Lea el paso que corresponde a su situación y luego llame a su oficina local de manutención con sus preguntas."
+        },
+        "cs-tribal": {
+          "name": "Programas tribales de manutención de los hijos",
+          "org": "Oficina de Servicios de Manutención de Menores, Departamento de Salud y Servicios Humanos de EE. UU.",
+          "what": "Muchas tribus tienen su propio programa de manutención y atienden los casos de una manera que respeta su cultura. Si su tribu no tiene programa, puede solicitar a través de su estado.",
+          "how": "Comuníquese con su tribu para solicitar, o abra esta página para ver la lista federal de programas tribales de manutención."
+        }
+      },
+      "routes": [
+        ["Problemas de custodia o con el tribunal de familia en Ohio", "[Ohio Family Court Watch (Abuse of Office)](aoo-family) lleva un registro de cómo usan su poder los tribunales de familia y los servicios para niños de Ohio."],
+        ["Familias nativas", "Es posible que su tribu tenga su propio programa de manutención. [Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."],
+        ["Familias militares y de veteranos", "La [Veteran Resource Guide](guide:vets) tiene ayuda pensada para familias militares y de veteranos en cada estado."]
+      ],
+      "sources": [
+        ["https://www.acf.hhs.gov/css/parents/understanding-child-support/how-it-works", "Cómo funciona (Oficina de Servicios de Manutención de Menores)"],
+        ["https://www.acf.hhs.gov/css/parents/how-do-you-get-child-support/tribal-cases", "Casos tribales (Oficina de Servicios de Manutención de Menores)"]
+      ]
+    },
+    {
+      "slug": "pregnancy-coverage",
+      "nav": "Seguro médico en el embarazo",
+      "h1": "Seguro médico durante el embarazo y después de que nace el bebé",
+      "title": "Medicaid y CHIP en el embarazo: cobertura durante el embarazo y después del parto",
+      "desc": "Seguro médico en el embarazo: Medicaid, CHIP y planes del Mercado, la cobertura después del parto y cómo solicitar en cualquier época del año.",
+      "lede": "Estar embarazada es una buena razón para revisar otra vez su seguro médico. Medicaid y CHIP reciben solicitudes todo el año, y tener un bebé le permite cambiar su cobertura del Mercado.",
+      "glance": [
+        "Todos los planes del Mercado y de Medicaid cubren el embarazo y el parto.",
+        "Puede solicitar Medicaid o CHIP en cualquier época del año, no solo durante la Inscripción Abierta.",
+        "Tener un bebé abre un Período Especial de Inscripción para la cobertura del Mercado. Estar embarazada, por sí solo, no lo abre.",
+        "Los estados pueden dar 12 meses de cobertura completa después del embarazo. Pregunte en la agencia de Medicaid de su estado cuánto dura la suya."
+      ],
+      "sections": [
+        {
+          "id": "pregnant",
+          "h2": "Cobertura durante el embarazo",
+          "paras": [
+            "Medicaid y CHIP dan cobertura gratis o de bajo costo a las personas de bajos ingresos que califican, y usted podría calificar, sobre todo si tiene hijos o está embarazada. CHIP cubre a niños y mujeres embarazadas de familias que ganan demasiado para calificar para Medicaid. Los límites de ingresos dependen de su estado.",
+            "Algunos estados también usan CHIP para cubrir la atención prenatal y la atención relacionada con el embarazo del bebé por nacer desde la concepción, sin importar la ciudadanía ni el estatus migratorio de la madre o el padre. La agencia de Medicaid de su estado puede decirle si su estado lo hace."
+          ]
+        },
+        {
+          "id": "after",
+          "h2": "Después de que nace el bebé",
+          "paras": [
+            "Desde el 1 de abril de 2022, los estados tienen la opción de mantener la cobertura de Medicaid y CHIP durante 12 meses después del embarazo, con todos los beneficios, pase lo que pase mientras tanto. Un estado que la elige para Medicaid también debe elegirla para CHIP. Pregunte en la agencia de Medicaid de su estado cuánto dura la cobertura después de su embarazo.",
+            "Tener un bebé le da derecho a un Período Especial de Inscripción, así que puede inscribirse en un plan del Mercado o cambiar de plan, y agregar a su bebé."
+          ]
+        },
+        {
+          "id": "marketplace",
+          "h2": "Si ya tiene un plan del Mercado",
+          "paras": [
+            "Si quiere quedarse con su plan actual del Mercado, no reporte su embarazo al Mercado. Si no tiene cobertura, reportarlo puede ayudarle a usted y a su familia a conseguir la cobertura más económica."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo solicitar",
+      "steps": [
+        "Solicite en [CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/medicaid-chip/getting-medicaid-chip/), que envía su información a su estado si parece que usted califica, o solicite directamente en la agencia de Medicaid de su estado.",
+        "Encuentre la agencia de su estado en [el mapa de estados de Medicaid.gov](https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip).",
+        "Cuando nazca su bebé, agréguelo a su cobertura y pregunte cuánto dura su propia cobertura."
+      ],
+      "cards": {
+        "preg-state-agency": {
+          "name": "La agencia de Medicaid y CHIP de su estado",
+          "org": "Medicaid.gov, Centros de Servicios de Medicare y Medicaid",
+          "what": "Elija su estado para ver el sitio web y los teléfonos de su agencia de Medicaid, para solicitar, revisar una solicitud o pedir una tarjeta nueva.",
+          "how": "Escoja su estado en el mapa o en la lista, y luego solicite o llame al número que aparece.",
+          "links": [{"label": "Esta página en español (PDF)", "url": "https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf"}],
+          "sources": ["https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip", "https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf"]
+        },
+        "preg-healthcare-gov": {
+          "name": "Solicite Medicaid, CHIP o un plan del Mercado",
+          "org": "CuidadoDeSalud.gov, Centros de Servicios de Medicare y Medicaid",
+          "what": "Una sola solicitud revisa si califica para ahorros del Mercado, Medicaid y CHIP. Si parece que califica para Medicaid o CHIP, su información se envía a su estado.",
+          "how": "Abra la página de Medicaid y CHIP, elija su estado y solicite en línea o en la agencia de su estado.",
+          "url": "https://www.cuidadodesalud.gov/es/medicaid-chip/getting-medicaid-chip/",
+          "sources": ["https://www.cuidadodesalud.gov/es/medicaid-chip/getting-medicaid-chip/", "https://www.cuidadodesalud.gov/es/what-if-im-pregnant-or-plan-to-get-pregnant/"]
+        }
+      },
+      "routes": [
+        ["Padres o bebés con discapacidad", "[Mobility Talk](guide:mob) explica programas, equipo y derechos para personas con discapacidad en cada estado."],
+        ["Familias nativas", "[Nina's Map](guide:nina) muestra clínicas del Servicio de Salud Indígena y ayuda tribal, estado por estado."],
+        ["Familias militares y de veteranos", "La [Veteran Resource Guide](guide:vets) explica la atención médica para familias militares y de veteranos."]
+      ],
+      "sources": [
+        ["https://www.cuidadodesalud.gov/es/what-if-im-pregnant-or-plan-to-get-pregnant/", "Cobertura de salud si está embarazada, piensa quedar embarazada o dio a luz recientemente (CuidadoDeSalud.gov)"],
+        ["https://www.cuidadodesalud.gov/es/medicaid-chip/getting-medicaid-chip/", "Medicaid y CHIP (CuidadoDeSalud.gov)"],
+        ["https://www.medicaid.gov/chip/chip-eligibility-enrollment", "Elegibilidad e inscripción en CHIP (Medicaid.gov)"],
+        ["https://www.medicaid.gov/federal-policy-guidance/downloads/sho21007.pdf", "Mejorar la salud materna y extender la cobertura de posparto en Medicaid y CHIP, carta SHO 21-007, 7 de diciembre de 2021 (Medicaid.gov)"],
+        ["https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip", "¿Dónde pueden las personas obtener ayuda con Medicaid y CHIP? (Medicaid.gov)"],
+        ["https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf", "¿Dónde las personas pueden obtener ayuda con Medicaid y CHIP?, traducción al español (Medicaid.gov, PDF)"]
+      ]
+    },
+    {
+      "slug": "tax-credits",
+      "nav": "Créditos de impuestos para familias",
+      "h1": "Créditos de impuestos para familias: EITC, crédito por hijos y cuidado de niños",
+      "title": "Créditos de impuestos para familias: EITC, crédito por hijos y crédito por cuidado de niños",
+      "desc": "El crédito por ingreso del trabajo (EITC), el crédito por hijos y el crédito por cuidado de niños de 2026, y dónde conseguir ayuda gratis para declarar.",
+      "lede": "Los créditos de impuestos pueden significar un reembolso más grande para las familias que trabajan. Estas son las cantidades del año tributario 2026, la declaración que se presenta en 2027, tomadas de las páginas del IRS.",
+      "glance": [
+        "Crédito tributario por ingreso del trabajo: hasta $4,427 con un hijo, $7,316 con dos y $8,231 con tres o más.",
+        "Crédito tributario por hijos: hasta $2,200 por cada hijo menor de 17 años, y hasta $1,700 de esa cantidad puede volverle como reembolso.",
+        "Crédito por cuidado de hijos y dependientes: del 20 al 50 por ciento de hasta $3,000 en gastos de cuidado para un hijo, o $6,000 para dos o más.",
+        "Ayuda gratis para declarar con voluntarios certificados por el IRS, para personas que por lo general ganan unos $70,244 o menos."
+      ],
+      "sections": [
+        {
+          "id": "eitc",
+          "h2": "Crédito tributario por ingreso del trabajo (EITC)",
+          "paras": [
+            "El EITC ayuda a trabajadores y familias de ingresos bajos a moderados. Puede bajar el impuesto que debe y aumentar su reembolso. Para el año tributario 2026, lo más que puede recibir es $4,427 con un hijo que califica, $7,316 con dos, $8,231 con tres o más y $664 sin hijos. Sus ingresos de inversiones deben ser de $12,200 o menos."
+          ],
+          "list_intro": "Para el año tributario 2026, su ingreso bruto ajustado debe ser menor de:",
+          "list": [
+            "Un hijo: $51,593, o $58,863 si son casados que declaran en conjunto.",
+            "Dos hijos: $58,629, o $65,899 si son casados que declaran en conjunto.",
+            "Tres hijos o más: $62,974, o $70,244 si son casados que declaran en conjunto.",
+            "Sin hijos: $19,540, o $26,820 si son casados que declaran en conjunto. Sin un hijo que califica, debe tener por lo menos 25 años y menos de 65 al final del año."
+          ],
+          "paras_after": [
+            "Necesita tener ingresos del trabajo, un número de Seguro Social válido para la fecha de vencimiento de su declaración, y ser ciudadano estadounidense o extranjero residente todo el año. Por ley, el IRS espera hasta mediados de febrero para enviar los reembolsos que incluyen el EITC."
+          ]
+        },
+        {
+          "id": "ctc",
+          "h2": "Crédito tributario por hijos",
+          "paras": [
+            "Para el año tributario 2026, el Crédito tributario por hijos es de hasta $2,200 por cada hijo que califica, y hasta $1,700 por hijo se le puede reembolsar, según sus ingresos. El hijo debe tener menos de 17 años al final del año. Usted (o su cónyuge, si declaran en conjunto) y cada hijo necesitan un número de Seguro Social válido para trabajar en EE. UU. y emitido antes de la fecha de vencimiento de la declaración.",
+            "Recibe el crédito completo con ingresos de hasta $200,000, o $400,000 en una declaración conjunta, y un crédito menor por encima de eso. Para otros dependientes, el Crédito por otros dependientes es de hasta $500 por cada uno."
+          ]
+        },
+        {
+          "id": "care",
+          "h2": "Crédito por cuidado de hijos y dependientes",
+          "paras": [
+            "Si le pagó a alguien para cuidar a su hijo menor de 13 años, o a un cónyuge o dependiente que no puede cuidarse solo, para poder trabajar o buscar trabajo, este crédito baja su impuesto. Para el año tributario 2026 cuenta hasta $3,000 en gastos de cuidado para una persona, o $6,000 para dos o más. El crédito es el 50 por ciento de esos gastos si sus ingresos son de $15,000 o menos, y baja poco a poco a medida que suben los ingresos, nunca por debajo del 20 por ciento. La tasa máxima del 50 por ciento es nueva para 2026; antes era del 35 por ciento."
+          ]
+        },
+        {
+          "id": "free-help",
+          "h2": "Ayuda gratis para declarar",
+          "paras": [
+            "Voluntarios certificados por el IRS preparan declaraciones gratis a través de VITA para personas que por lo general ganan unos $70,244 o menos, personas con discapacidad y personas que hablan poco inglés. Algunos centros fijan sus propios límites de ingresos. El programa de Asesoramiento Tributario para Personas de Edad Avanzada (TCE) ayuda en especial a personas de 60 años o más. Encuentre un centro con el localizador del IRS o llame al [800-906-9887](tel:+18009069887). El localizador se actualiza de febrero a abril.",
+            "Free File del IRS le permite presentar su propia declaración gratis con un programa que le guía paso a paso, si su ingreso bruto ajustado es de $95,000 o menos. Vuelve a abrir en enero de 2027."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo prepararse para declarar",
+      "steps": [
+        "Vea si califica para el EITC con el [Asistente EITC del IRS](https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant).",
+        "Junte el número de Seguro Social de usted, de su cónyuge y de cada hijo que va a reclamar.",
+        "Busque ayuda gratis en un centro VITA o TCE, o use Free File del IRS cuando abra en enero de 2027.",
+        "Si reclama el EITC, espere su reembolso no antes de mediados de febrero."
+      ],
+      "cards": {
+        "tax-vita": {
+          "name": "Ayuda gratis con sus impuestos cerca de usted (VITA y TCE)",
+          "org": "Servicio de Impuestos Internos (IRS)",
+          "what": "Voluntarios certificados por el IRS preparan y presentan declaraciones gratis para personas que por lo general ganan unos $70,244 o menos, personas con discapacidad, personas que hablan poco inglés y personas de 60 años o más.",
+          "how": "Abra la página y use el localizador de VITA/TCE, o llame, para encontrar un centro. Antes de ir, revise la lista del IRS de lo que debe llevar.",
+          "phone_label": "Línea del IRS para encontrar un centro de ayuda gratis con los impuestos",
+          "url": "https://www.irs.gov/es/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+          "sources": ["https://www.irs.gov/es/individuals/free-tax-return-preparation-for-qualifying-taxpayers"]
+        },
+        "tax-eitc-assistant": {
+          "name": "¿Califico para el EITC? El Asistente EITC",
+          "org": "Servicio de Impuestos Internos (IRS)",
+          "what": "El Asistente EITC del IRS le dice si es probable que califique para el EITC y calcula cuánto podría ser su crédito.",
+          "how": "Conteste las preguntas para el año tributario que va a declarar, y luego reclame el crédito en su declaración.",
+          "url": "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
+          "sources": ["https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant", "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit-eitc"]
+        },
+        "tax-free-file": {
+          "name": "Free File del IRS: presente su propia declaración gratis",
+          "org": "Servicio de Impuestos Internos (IRS)",
+          "what": "Programas gratis que le guían para hacer sus impuestos, para personas con un ingreso bruto ajustado de $95,000 o menos, gracias a un acuerdo entre el IRS y empresas privadas. Ahora está cerrado y vuelve a abrir en enero de 2027.",
+          "how": "Vuelva en enero de 2027 y empiece desde esta página del IRS.",
+          "url": "https://www.irs.gov/es/filing/irs-free-file-do-your-taxes-for-free",
+          "sources": ["https://www.irs.gov/es/filing/irs-free-file-do-your-taxes-for-free"]
+        }
+      },
+      "routes": [
+        ["Primeros pasos con impuestos y cuentas", "[Earth Rules](guide:earth) explica cosas prácticas de la vida adulta, incluidos los impuestos."],
+        ["Si cuida a alguien con discapacidad", "El crédito por cuidado puede contar el cuidado de un cónyuge o dependiente que no puede cuidarse solo. [Mobility Talk](guide:mob) explica programas para personas con discapacidad en cada estado."],
+        ["Familias militares y de veteranos", "La [Veteran Resource Guide](guide:vets) explica los beneficios para familias militares y de veteranos."]
+      ],
+      "sources": [
+        ["https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables", "Tablas del ingreso del trabajo y del EITC, con las cantidades de 2026 (IRS)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit-eitc", "Crédito tributario por ingreso del trabajo (EITC) (IRS)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant", "Utilice el Asistente EITC (IRS)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc", "¿Quién califica para el Crédito tributario por ingreso del trabajo (EITC)? (IRS)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/child-tax-credit", "Crédito tributario por hijos (IRS)"],
+        ["https://www.irs.gov/pub/irs-drop/rp-25-32.pdf", "Procedimiento Tributario 2025-32: ajustes por inflación de 2026 (IRS)"],
+        ["https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information", "Información sobre el Crédito por cuidado de hijos y dependientes (IRS)"],
+        ["https://www.irs.gov/es/individuals/free-tax-return-preparation-for-qualifying-taxpayers", "Preparación gratuita de la declaración de impuestos para contribuyentes calificados (IRS)"],
+        ["https://www.irs.gov/es/filing/irs-free-file-do-your-taxes-for-free", "Free File del IRS: haga sus impuestos gratuitamente (IRS)"]
+      ]
+    },
+    {
+      "slug": "teen-parents",
+      "nav": "Mamás y papás adolescentes",
+      "h1": "Mamás y papás adolescentes: seguir en la escuela, cuidado de niños y atención médica",
+      "title": "Mamás y papás adolescentes: tus derechos en la escuela, cuidado de niños y salud",
+      "desc": "Para adolescentes embarazadas o con hijos: tus derechos en la escuela bajo el Título IX, educación temprana gratis para tu bebé y seguro médico para los dos.",
+      "lede": "Puedes terminar la escuela y criar a tu bebé. La ley protege a los estudiantes embarazadas o con hijos, y hay ayuda con el cuidado de niños, la atención médica y la comida.",
+      "glance": [
+        "Tu escuela no puede dejarte fuera de clases, clases avanzadas, deportes ni actividades por estar embarazada o por ser mamá o papá.",
+        "Las faltas por embarazo y parto deben justificarse durante el tiempo que tu médico diga que son médicamente necesarias.",
+        "Early Head Start atiende a mujeres embarazadas, bebés y niños pequeños, sin costo para familias de bajos ingresos.",
+        "Medicaid y CHIP cubren el embarazo, y CHIP cubre a niños menores de 19 años sin seguro en familias dentro del rango de ingresos del estado."
+      ],
+      "sections": [
+        {
+          "id": "school",
+          "h2": "Tus derechos en la escuela",
+          "paras": [
+            "El Título IX, una ley federal de derechos civiles, prohíbe que una escuela discrimine a un estudiante por embarazo, parto, embarazo falso, interrupción del embarazo o la recuperación de cualquiera de estos. Una escuela tampoco puede aplicar una regla sobre si un estudiante es padre o madre, o sobre su situación familiar o matrimonial, que trate a los estudiantes de forma distinta por su sexo."
+          ],
+          "list_intro": "Según la guía del Departamento de Educación de EE. UU. para estudiantes embarazadas o con hijos:",
+          "list": [
+            "Tu escuela no puede excluirte de ninguna parte de su programa, incluidas las clases avanzadas, los deportes y los puestos de liderazgo.",
+            "Las faltas por embarazo o parto deben justificarse durante el tiempo que tu médico diga que son médicamente necesarias.",
+            "Cuando regreses, vuelves a la misma situación académica y extracurricular que tenías antes de tu ausencia.",
+            "Tu escuela no puede pedirte una nota del médico para seguir en la escuela, a menos que se la pida a todos los estudiantes que están bajo el cuidado de un médico.",
+            "Un programa o una escuela aparte para estudiantes embarazadas tiene que ser tu decisión, y tan bueno como el programa regular.",
+            "Si tu escuela ofrece clases en casa o tutorías a estudiantes con un problema de salud temporal, también tiene que ofrecértelas a ti."
+          ],
+          "paras_after": [
+            "Si crees que tu escuela rompió estas reglas, puedes presentar una queja ante la Oficina de Derechos Civiles del Departamento de Educación, normalmente dentro de los 180 días después de lo que pasó."
+          ]
+        },
+        {
+          "id": "care",
+          "h2": "Cuidado de niños y educación temprana",
+          "paras": [
+            "Early Head Start atiende a mujeres embarazadas, bebés y niños pequeños, y Head Start atiende a niños de 3 a 5 años. Los dos son gratis para niños de familias de bajos ingresos, y los niños sin hogar o en cuidado de crianza (foster care) también califican. Para recibir ayuda para pagar otro cuidado de niños, la página de cuidado de niños de tu estado, más abajo, es el lugar para empezar."
+          ]
+        },
+        {
+          "id": "health",
+          "h2": "Atención médica y comida para ti y tu bebé",
+          "paras": [
+            "Medicaid y CHIP cubren el embarazo y el parto, y CHIP cubre a niños menores de 19 años sin seguro cuyos ingresos familiares están dentro del rango de CHIP del estado. Mira [seguro médico en el embarazo](es/help/pregnancy-coverage.html) para saber cómo solicitar. [WIC](es/help/wic.html) da comida sana y apoyo para amamantar durante el embarazo y hasta que tu hijo cumple 5 años. Si necesitas manutención o establecer la paternidad, mira [manutención de los hijos](es/help/child-support.html)."
+          ]
+        }
+      ],
+      "steps_h2": "Por dónde empezar",
+      "steps": [
+        "Conoce [tus derechos en la escuela](#school), y guarda una copia de cualquier nota del médico sobre tus faltas.",
+        "Busca un programa de Early Head Start cerca de ti, o pregunta en tu estado por ayuda para pagar el cuidado de niños.",
+        "Solicita [seguro médico](es/help/pregnancy-coverage.html) para ti y tu bebé, y [WIC](es/help/wic.html)."
+      ],
+      "cards": {
+        "teen-ocr": {
+          "name": "Presenta una queja ante la Oficina de Derechos Civiles",
+          "org": "Oficina de Derechos Civiles, Departamento de Educación de EE. UU.",
+          "what": "Si tu escuela te trató injustamente por estar embarazada o por ser mamá o papá, la Oficina de Derechos Civiles recibe quejas por su formulario en línea, por correo electrónico a ocr@ed.gov, por correo postal o por fax.",
+          "how": "Preséntala dentro de los 180 días después de lo último que pasó. Abre la página para ver los pasos."
+        }
+      },
+      "routes": [
+        ["Problemas de custodia o con el tribunal de familia en Ohio", "[Ohio Family Court Watch (Abuse of Office)](aoo-family) lleva un registro de cómo usan su poder los tribunales de familia y los servicios para niños de Ohio."],
+        ["Padres adolescentes o bebés con discapacidad", "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."],
+        ["Adolescentes y familias nativas", "[Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."]
+      ],
+      "sources": [
+        ["https://www2.ed.gov/about/offices/list/ocr/docs/pregnancy.html", "Apoyo al éxito académico de estudiantes embarazadas o con hijos bajo el Título IX (Departamento de Educación de EE. UU.)"],
+        ["https://www2.ed.gov/about/offices/list/ocr/frontpage/pro-students/issues/sex-issue03.html", "Embarazo o situación de padre o madre (Departamento de Educación de EE. UU., Oficina de Derechos Civiles)"],
+        ["https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr", "Cómo presentar una queja por discriminación ante la OCR (Departamento de Educación de EE. UU.)"],
+        ["https://www.acf.hhs.gov/ohs/about/head-start", "Programas Head Start (Administración para Niños y Familias)"],
+        ["https://www.medicaid.gov/chip/chip-eligibility-enrollment", "Elegibilidad e inscripción en CHIP (Medicaid.gov)"],
+        ["https://www.cuidadodesalud.gov/es/what-if-im-pregnant-or-plan-to-get-pregnant/", "Cobertura de salud si está embarazada (CuidadoDeSalud.gov)"]
+      ]
+    },
+    {
+      "slug": "immigrant-families",
+      "nav": "Familias inmigrantes",
+      "h1": "Familias inmigrantes: atención médica, comida y otras ayudas para sus hijos",
+      "title": "Familias inmigrantes: atención médica, comida y ayudas que pueden recibir sus hijos",
+      "desc": "Para familias inmigrantes y de estatus mixto: seguro médico, comidas escolares y de verano, créditos de impuestos y los cambios de 2026 en la carga pública.",
+      "lede": "En muchas familias, algunos miembros son ciudadanos y otros no. Es posible que sus hijos puedan recibir ayuda según su propio estatus. Esto es lo que dicen las agencias, y dónde pedir consejo para su propio caso.",
+      "glance": [
+        "Cuando solo algunos miembros de la familia solicitan seguro médico, a los demás no se les pregunta su estatus migratorio.",
+        "Muchos estados cubren en Medicaid o CHIP a niños y mujeres embarazadas con residencia legal, sin esperar cinco años.",
+        "En las escuelas que usan la elegibilidad comunitaria, todos los estudiantes comen gratis sin solicitud, y los sitios de comida de verano atienden a niños de 18 años o menos.",
+        "La regla de carga pública cambió el 18 de septiembre de 2026. Pida consejo sobre su propio caso antes de decidir."
+      ],
+      "sections": [
+        {
+          "id": "health",
+          "h2": "Seguro médico",
+          "paras": [
+            "Los ciudadanos de EE. UU., los nacionales de EE. UU. y los inmigrantes con presencia legal pueden obtener cobertura del Mercado si cumplen los demás requisitos. Los inmigrantes indocumentados no pueden obtener cobertura del Mercado, pero pueden solicitarla para familiares que tienen documentos. Las familias de estatus mixto pueden solicitar créditos fiscales para la prima para los dependientes que califican.",
+            "A los familiares que no solicitan cobertura para sí mismos no se les preguntará su estatus migratorio, y ni el Mercado ni las agencias estatales de Medicaid y CHIP pueden exigirlo.",
+            "Los estados pueden decidir cubrir en Medicaid y CHIP a niños y mujeres embarazadas que residen legalmente en EE. UU. durante sus primeros cinco años con ese estatus, en lugar de hacerlos esperar. [Medicaid.gov tiene la lista de los estados que lo hacen](https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women). Algunos estados también usan CHIP para cubrir la atención prenatal del bebé por nacer desde la concepción, sin importar la ciudadanía ni el estatus migratorio de la madre o el padre."
+          ]
+        },
+        {
+          "id": "food",
+          "h2": "Comida",
+          "paras": [
+            "Si algunos miembros de un hogar no pueden recibir SNAP, el estado igual debe decidir si los demás que piden ayuda califican. El USDA dice que está actualizando sus páginas de SNAP por cambios en la ley, así que pregunte en la oficina de SNAP de su estado sobre su familia.",
+            "En una escuela que usa la elegibilidad comunitaria, todos los estudiantes inscritos desayunan y almuerzan gratis, y no se le pide ninguna solicitud a la familia. En el verano, los sitios de comida en escuelas, parques y otros lugares sirven comidas gratis a niños de 18 años o menos. Vea [comidas escolares y de verano](es/help/school-meals.html) y [WIC](es/help/wic.html)."
+          ]
+        },
+        {
+          "id": "taxes",
+          "h2": "Créditos de impuestos",
+          "paras": [
+            "Para reclamar el Crédito tributario por hijos, usted (o su cónyuge, si declaran en conjunto) y cada hijo necesitan un número de Seguro Social válido para trabajar en EE. UU. y emitido antes de la fecha de vencimiento de la declaración. El Crédito tributario por ingreso del trabajo también pide un número de Seguro Social válido, y usted debe ser ciudadano estadounidense o extranjero residente todo el año. Vea [créditos de impuestos para familias](es/help/tax-credits.html)."
+          ]
+        },
+        {
+          "id": "public-charge",
+          "h2": "Carga pública: qué cambió en 2026",
+          "paras": [
+            "La carga pública es una prueba que puede aplicarse en algunas solicitudes de inmigración. Una regla del Departamento de Seguridad Nacional que entró en vigor el 18 de septiembre de 2026 terminó la regla de carga pública de 2022, incluidos sus límites sobre qué beneficios se podían tomar en cuenta. Con la nueva regla, los funcionarios toman en cuenta si la persona que solicita recibió beneficios públicos que dependen de los ingresos, junto con los demás factores que indica la ley. Los beneficios recibidos antes del 18 de septiembre de 2026 se evalúan con la regla de 2022.",
+            "La ley exime a algunos grupos de inmigrantes de la prueba de carga pública. Como depende de la persona y del tipo de caso, hable con un servicio legal de inmigración de su confianza antes de decidir si solicita, rechaza o deja un beneficio para su familia."
+          ]
+        }
+      ],
+      "steps_h2": "Por dónde empezar",
+      "steps": [
+        "Solicite para los familiares que califican. Los demás no tienen que dar su estatus migratorio.",
+        "Antes de decidir algo que pueda afectar un caso de inmigración, pida consejo a una de las [organizaciones reconocidas por el Departamento de Justicia](https://www.justice.gov/eoir/recognition-accreditation-roster-reports) en casos de inmigración.",
+        "Pregunte en la escuela de su hijo por las comidas gratis, y busque sitios de comida de verano cuando no haya clases."
+      ],
+      "cards": {
+        "imm-legal": {
+          "name": "Organizaciones reconocidas por el Departamento de Justicia en casos de inmigración",
+          "org": "Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR), Departamento de Justicia de EE. UU.",
+          "what": "El Programa de Reconocimiento y Acreditación del Departamento de Justicia publica listas de las organizaciones que reconoce y de sus representantes acreditados, incluida una lista por estado.",
+          "how": "Abra la página, elija la lista por estado y comuníquese con una organización cercana."
+        },
+        "imm-coverage": {
+          "name": "Seguro médico para familias inmigrantes",
+          "org": "CuidadoDeSalud.gov, Centros de Servicios de Medicare y Medicaid",
+          "what": "CuidadoDeSalud.gov explica cómo las familias de estatus mixto pueden solicitar para los miembros que califican, y que a los miembros que no solicitan no se les preguntará su estatus migratorio.",
+          "how": "Lea la página y luego solicite para los familiares que califican.",
+          "url": "https://www.cuidadodesalud.gov/es/immigrants/immigrant-families/",
+          "sources": ["https://www.cuidadodesalud.gov/es/immigrants/immigrant-families/", "https://www.cuidadodesalud.gov/es/immigrants/"]
+        },
+        "imm-lawful": {
+          "name": "Estados que cubren a niños y mujeres embarazadas con residencia legal",
+          "org": "Medicaid.gov, Centros de Servicios de Medicare y Medicaid",
+          "what": "Una tabla de los estados que cubren en Medicaid o CHIP a niños y mujeres embarazadas con residencia legal sin la espera de cinco años, actualizada el 2 de abril de 2026.",
+          "how": "Busque su estado en la tabla y luego solicite en la agencia de Medicaid de su estado."
+        }
+      },
+      "routes": [
+        ["Niños o padres con discapacidad", "[Mobility Talk](guide:mob) explica programas, equipo y derechos para personas con discapacidad en cada estado."],
+        ["Familias y comunidades negras", "[Afromaps](guide:afro) reúne organización comunitaria, tierras, fondos y ayuda para comunidades negras."]
+      ],
+      "sources": [
+        ["https://www.cuidadodesalud.gov/es/immigrants/", "Cobertura para inmigrantes (CuidadoDeSalud.gov)"],
+        ["https://www.cuidadodesalud.gov/es/immigrants/immigrant-families/", "Información para familias inmigrantes (CuidadoDeSalud.gov)"],
+        ["https://www.medicaid.gov/medicaid/enrollment-strategies/medicaid-and-chip-coverage-of-lawfully-residing-children-pregnant-women", "Cobertura de Medicaid y CHIP para niños y mujeres embarazadas con residencia legal (Medicaid.gov)"],
+        ["https://www.medicaid.gov/chip/chip-eligibility-enrollment", "Elegibilidad e inscripción en CHIP (Medicaid.gov)"],
+        ["https://www.fna.usda.gov/snap/recipient/eligibility", "Quién califica para SNAP (USDA)"],
+        ["https://www.fna.usda.gov/cn/cep", "Disposición de Elegibilidad Comunitaria (USDA)"],
+        ["https://www.fna.usda.gov/summer", "Programas de nutrición de verano (USDA)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/child-tax-credit", "Crédito tributario por hijos (IRS)"],
+        ["https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc", "¿Quién califica para el Crédito tributario por ingreso del trabajo (EITC)? (IRS)"],
+        ["https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility", "Motivo de inadmisibilidad por carga pública, regla final, 20 de julio de 2026 (Federal Register, Servicio de Ciudadanía e Inmigración de EE. UU.)"],
+        ["https://www.justice.gov/eoir/recognition-accreditation-roster-reports", "Listas del Programa de Reconocimiento y Acreditación (Departamento de Justicia de EE. UU.)"]
+      ]
+    }
+  ]
+}

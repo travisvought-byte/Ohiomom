@@ -87,6 +87,9 @@ def load():
         'counties': read_json('counties.json') if (DATA / 'counties.json').exists() else [],
         # Plain guides to one program or one kind of family each (help/<slug>.html), checked on the agencies' own pages.
         'topics': read_json('topics.json') if (DATA / 'topics.json').exists() else {'topics': []},
+        # The same guides in Spanish (es/help/<slug>.html and es/help.html): words only; figures, icons and phone
+        # numbers come from topics.json.
+        'topics_es': read_json('topics-es.json') if (DATA / 'topics-es.json').exists() else {'topics': []},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.
@@ -103,6 +106,16 @@ def load():
 def pretty_date(iso):
     y, m, d = (int(x) for x in iso.split('-'))
     return f'{MONTHS[m - 1]} {d}, {y}'
+
+
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre',
+         'noviembre', 'diciembre']
+
+
+def fecha(iso):
+    """A date as Spanish writes it: 30 de noviembre de 2026."""
+    y, m, d = (int(x) for x in iso.split('-'))
+    return f'{d} de {MESES[m - 1]} de {y}'
 
 
 def _fill(value, state):
