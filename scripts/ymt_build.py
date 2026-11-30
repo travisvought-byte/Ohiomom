@@ -111,6 +111,48 @@ GUIDE_NOTES = {
 }
 
 
+# The same state on the sister guides built for the reader (each page checked to exist in that guide's repository,
+# November 30, 2026). Mobility Talk and Nina's Map name a state page by the state's name; the Veteran Resource Guide by
+# its two letters, and its Ohio page is its home page.
+def state_slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+
+
+def mob_state(s):
+    return f'https://mobilitytalk.org/states/{state_slug(s["name"])}.html'
+
+
+def nina_state(s):
+    return f'https://ninas-map.com/states/{state_slug(s["name"])}.html'
+
+
+def vets_state(s):
+    return 'https://guide.vethomeguard.org/?state=OH' if s['abbr'] == 'OH' else f'https://guide.vethomeguard.org/{s["abbr"].lower()}.html'
+
+
+def state_guide_notes(s):
+    """GUIDE_NOTES for one state's page: the same lines, pointed at that state's page on each guide."""
+    n = esc(s['name'])
+    return {
+        'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>.',
+        'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}.',
+    }
+
+
+def native_line(s, cls='wrap slim'):
+    """One plain line for Native families, pointing at the state's page on Nina's Map."""
+    n = esc(s['name'])
+    return (f'<section class="{cls}"><p><strong>Native families.</strong> <a href="{nina_state(s)}">Nina\'s Map: {n}</a> '
+            f'lists tribal Nations, Indian health clinics and Native help in {n}.</p></section>')
+
+
+# Words in a county page's own listings that show tribal or Native help there (an Indian health clinic, a tribal Head
+# Start or housing authority). A county page that has them also gets the Native families line.
+NATIVE_WORDS = re.compile(r'\b(tribes?|tribal|indian health|indian community|indian nation|indian reservation|indian tribe|'
+                          r'native american|american indian|alaska native|native village|navajo(?! (st|ave|rd|dr|trl)\b)|'
+                          r'pueblo of [a-z]+|rancheria|band of [a-z]+ indians|nation of [a-z]+)\b', re.I)
+
+
 def made_for_you(root=''):
     items = ''.join(f'<li>{icon(ico, root)}{esc(who)}: {link}</li>' for ico, who, link in MADE_FOR_YOU)
     return ('<section class="wrap" aria-labelledby="made-for-you"><div class="localbox"><h2 id="made-for-you">More help made for you</h2>'
@@ -914,8 +956,9 @@ def build_state(data, s):
     # The state's own offices first, then every national listing the state does not already have its own version of.
     everything = recs + [r for r in data['resources'] if REPLACED_BY_STATE.get(r['id']) not in have]
     camps = xmas.by_state().get(s['abbr'], [])
+    notes = state_guide_notes(s)
     rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
-                       GUIDE_NOTES.get(sid, ''))
+                       notes.get(sid, GUIDE_NOTES.get(sid, '')))
                    for sid in STATE_SECTIONS)
     local = ''
     if s.get('local_site'):
@@ -929,7 +972,7 @@ def build_state(data, s):
                       f'<a href="../countries/{c["slug"]}.html">{esc(c["name"])}</a>.')
     body = (hero(f'{esc(s["name"])}: help for moms', intro, county_pick(data, s) + local, 'slim')
             + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…') + needs(rows)
-            + county_list(data, s)
+            + county_list(data, s) + native_line(s)
             + '<section class="wrap slim"><p><strong>Meet other moms.</strong> Find a group near you or online. <a href="../connect.html">Meet moms</a></p></section>'
             + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../') + closing('../'))
     path = f'states/{s["abbr"].lower()}.html'
@@ -1159,6 +1202,14 @@ def country_desc(c):
     return d if fits(d) else f'Free help for moms in {in_name(c)}: emergency {c["emergency"]["number"]}, crisis lines and family support.'
 
 
+# Countries Nina's Map has a guide for (ninas-map.com/world/<slug>.html, checked to exist November 30, 2026).
+NINA_WORLD = {k: k for k in ('argentina', 'australia', 'bangladesh', 'bolivia', 'botswana', 'brazil', 'cambodia', 'canada', 'chile',
+                             'colombia', 'costa-rica', 'ecuador', 'guatemala', 'india', 'indonesia', 'japan', 'kenya', 'malaysia',
+                             'mexico', 'namibia', 'nepal', 'panama', 'paraguay', 'peru', 'philippines', 'south-africa', 'taiwan',
+                             'tanzania', 'thailand')}
+NINA_WORLD['new-zealand'] = 'aotearoa-new-zealand'
+
+
 def build_country(data, c):
     world = data['world']
     mine = [dict(r, scope=c['code']) for r in c['resources']]
@@ -1170,7 +1221,10 @@ def build_country(data, c):
                   f'<a href="../states/{st["abbr"].lower()}.html">{esc(st["name"])}, U.S. state</a>.')
     body = (hero(f'<span aria-hidden="true">{c["flag"]}</span> {esc(c["name"])}: help for moms', intro, '', 'slim')
             + finder(f'Search every listing for {in_name(c)}', 'helpline, benefit, breastfeeding…', NO_MATCH_WORLD)
-            + needs(world_rows(data, everything, '../', c))
+            + needs(world_rows(data, everything, '../', c)
+                    + (f'<p><strong>Indigenous families.</strong> <a href="https://ninas-map.com/world/{NINA_WORLD[c["slug"]]}.html">'
+                       f'Nina\'s Map: {esc(c["name"])}</a> lists help and community for Indigenous peoples in {esc(in_name(c))}.</p>'
+                       if c['slug'] in NINA_WORLD else ''))
             + kind_word('#take-care', '../', c.get('lang'))
             + closing('../', 'Numbers are free to call unless the listing says otherwise. '))
     path = f'countries/{c["slug"]}.html'
@@ -1748,7 +1802,9 @@ def county_rows(data, st, fips, shard, x, root):
     intro = ('<p class="quiet">From age 3, children can get special education free through the public schools, even before kindergarten. '
              'If you think your child has a delay or disability, call your school district and ask for an evaluation. If the district '
              'decides not to evaluate, it has to tell you why in writing. For a child under 3, ask '
-             f'<a href="{root}states/{code}.html#{code}-ei">early intervention in {esc(sname)}</a> instead.</p>')
+             f'<a href="{root}states/{code}.html#{code}-ei">early intervention in {esc(sname)}</a> instead.</p>'
+             f'<p class="quiet">For disability help for your child or for you, <a href="https://mobilitytalk.org/states/{state_slug(sname)}.html">'
+             f'Mobility Talk: {esc(sname)}</a> lists disability programs, equipment and rights help across the state.</p>')
     rows.append(_crow('county-schools', '🧩', 'Free evaluation for your child',
                       f'School districts in {c["n"]}, for children 3 and up' if c.get('sd') else f'Nearest school districts, outside {c["n"]}',
                       len(sd), ('district', 'districts'),
@@ -1964,10 +2020,11 @@ def build_county_page(data, st, fips, shard, x):
         local = (f'<div class="localbox"><strong>We have a local guide for {esc(c["n"])}.</strong> <a href="{root}{esc(c["pg"])}">'
                  f'Open the {esc(c["n"])} guide</a> for hand-checked listings, then come back here for the rest.</div>')
     rows = county_rows(data, st, fips, shard, x, root)
+    native = native_line(s, 'wrap slim native') if NATIVE_WORDS.search(re.sub(r'<[^>]+>', ' ', rows)) else ''
     body = (top
             + finder(f'Search every listing for {c["n"]}', 'town, name, Section 8, dental…')
             + f'<section class="wrap needs" aria-label="Help in {esc(nice)}">{county_glance(rows, c["n"], root)}{local}{rows}</section>'
-            + featured_slot(data, st, c['n'], c['n']) + kind_word(f'{root}help.html#take-care', root)
+            + native + featured_slot(data, st, c['n'], c['n']) + kind_word(f'{root}help.html#take-care', root)
             + f'<section class="wrap slim closing"><p>Listings come from federal directories and are not confirmed by phone. '
               f'A phone number or address may be out of date. <a href="{root}county.html#sources">Where these listings come from</a> · '
               f'<a href="{root}report.html">Report a problem</a>.</p></section>')
