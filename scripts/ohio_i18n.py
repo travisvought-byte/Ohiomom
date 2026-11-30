@@ -14,6 +14,8 @@ still reaches the English page it pointed to.
   between <!-- i18n --> markers. Each translated page ends with a short line, in its own language, inviting
   corrections through the site's own report page.
 - Ads are never copied into a translated page.
+- A language whose file has a __national__ line (Spanish) also points to the site's national guides in that
+  language (es/help.html), for the programs the Ohio pages don't cover.
 
 Run after changing any of the English pages or a translation file:
     python3 scripts/ohio_i18n.py            write the pages
@@ -167,6 +169,16 @@ def fix_line(lang, table, out_page):
             f'<a href="{rel(out_page, "report.html")}">{html.escape(words["link"])}</a></p></section><!-- /i18n -->')
 
 
+def national_line(table, out_page):
+    """On the Spanish pages: the national guides in the same language (es/help.html), for the programs the Ohio pages
+    don't cover. Only a language with a __national__ entry in its translation file gets the line."""
+    words = table.get('__national__') or {}
+    if not words:
+        return ''
+    return (f'<!-- i18n --><section class="wrap i18n-national"><p>{html.escape(words["line"])} '
+            f'<a href="{rel(out_page, "../es/help.html")}">{html.escape(words["link"])}</a></p></section><!-- /i18n -->')
+
+
 def english_page(page):
     """The English page with its hreflang links and language switch brought up to date."""
     text = MARK.sub('', (OHIO / page).read_text(encoding='utf-8'))
@@ -231,7 +243,7 @@ def translated_page(page, lang, table):
     text = ''.join(parts)
     text = text.replace('<link rel="canonical"', alternates(page) + '\n<link rel="canonical"', 1)
     text = text.replace('<main id="main">\n', '<main id="main">\n' + switch(page, out_page, lang) + '\n', 1)
-    text = text.replace('\n</main>', '\n' + fix_line(lang, table, out_page) + '\n</main>', 1)
+    text = text.replace('\n</main>', '\n' + national_line(table, out_page) + fix_line(lang, table, out_page) + '\n</main>', 1)
     return text
 
 
@@ -243,6 +255,7 @@ def build():
         table = load(code)
         strings_table = {k: v for k, v in table.items() if not k.startswith('__')}
         strings_table['__fix__'] = table.get('__fix__')
+        strings_table['__national__'] = table.get('__national__')
         for page in PAGES:
             files[f'ohio/{target(code, page)}'] = translated_page(page, code, strings_table)
     return files

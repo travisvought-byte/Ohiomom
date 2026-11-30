@@ -416,5 +416,9 @@
  "Afromaps": "Afromaps",
  "In an Ohio custody, child support or children services case,": "En un caso de custodia, manutención de hijos o servicios para niños en Ohio,",
  "Ohio Family Court Watch (Abuse of Office)": "Ohio Family Court Watch (Abuse of Office)",
- "keeps a record of how Ohio's family courts and children services use their power.": "lleva un registro de cómo los tribunales de familia y los servicios para niños de Ohio usan su poder."
+ "keeps a record of how Ohio's family courts and children services use their power.": "lleva un registro de cómo los tribunales de familia y los servicios para niños de Ohio usan su poder.",
+ "__national__": {
+  "line": "¿Busca WIC, comidas escolares, manutención de los hijos, seguro médico en el embarazo, créditos de impuestos, o ayuda para mamás y papás adolescentes o para familias inmigrantes?",
+  "link": "Vea nuestras guías nacionales en español"
+ }
 }

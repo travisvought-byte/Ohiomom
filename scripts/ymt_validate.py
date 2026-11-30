@@ -103,6 +103,139 @@ def check_topics(data, errors):
                 errors.append(f'TOPIC_NOTES {sid}: no guide {g}')
 
 
+# The Spanish guides may also link to the agencies' own Spanish sites.
+TOPIC_HOSTS_ES = TOPIC_HOSTS | {'www.cuidadodesalud.gov', 'espanol.insurekidsnow.gov', 'headstart.gov'}
+FIGURE = re.compile(r'\$[\d,]+|\b\d[\d,]*(?= por ciento| percent)|\b(?:19|20)\d\d\b')
+TOPIC_ES_KEYS = ('slug', 'nav', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'routes', 'sources')
+
+
+def topic_words(t):
+    """Every sentence of a guide, English or Spanish, as a list."""
+    texts = [t.get('lede', '')] + [x if isinstance(x, str) else x[-1] for x in t.get('glance', []) + t.get('steps', [])]
+    texts += [r[-1] for r in t.get('routes', [])]
+    for s in t.get('sections', []):
+        texts += s.get('paras', []) + s.get('list', []) + s.get('paras_after', []) + [s.get('list_intro', '')]
+    return texts
+
+
+def figures(text):
+    return sorted(set(FIGURE.findall(re.sub(r'\(tel:[^)]*\)', '', text))))
+
+
+def check_topics_es(data, errors):
+    """Problems with data/ymt/topics-es.json: a guide with no Spanish twin, a part that does not match its English
+    guide, a figure the English guide does not give, an outside link that is not the agency's own page or not among
+    the page's sources, and an English source with neither itself nor its Spanish page listed."""
+    import ymt_build  # noqa: E402
+    from urllib.parse import urlparse
+    block = data.get('topics_es', {})
+    if not block.get('topics'):
+        return
+    en = {t['slug']: t for t in data['topics']['topics']}
+    es = {t.get('slug'): t for t in block['topics']}
+    spanish = block.get('spanish_pages', {})
+    listings = block.get('listings', {})
+    if block.get('checked_on') != data['topics'].get('checked_on'):
+        errors.append('topics-es: checked_on differs from topics.json')
+    for u, twin in spanish.items():
+        check_url('topics-es spanish_pages', u, errors)
+        if urlparse(u).hostname not in TOPIC_HOSTS_ES:
+            errors.append(f"topics-es: {u} is not an agency's own website")
+    for slug in en:
+        if slug not in es:
+            errors.append(f'topic {slug}: no Spanish twin in topics-es.json')
+    for slug, w in es.items():
+        who = f'topic-es {slug}'
+        t = en.get(slug)
+        if not t:
+            errors.append(f'{who}: no English guide with this slug')
+            continue
+        for key in TOPIC_ES_KEYS:
+            if not w.get(key):
+                errors.append(f'{who}: missing {key}')
+        if not ymt_build.fits(w.get('desc', '')):
+            errors.append(f'{who}: desc is too long for a search result (158 characters at most)')
+        for key in ('glance', 'steps', 'routes'):
+            if len(w.get(key, [])) != len(t.get(key, [])):
+                errors.append(f'{who}: {key} has {len(w.get(key, []))} items, the English guide {len(t.get(key, []))}')
+        if [s.get('id') for s in w.get('sections', [])] != [s['id'] for s in t['sections']]:
+            errors.append(f'{who}: sections differ from the English guide (same ids, same order)')
+        for s_en, s_es in zip(t['sections'], w.get('sections', [])):
+            for key in ('paras', 'list', 'paras_after', 'list_intro'):
+                if bool(s_en.get(key)) != bool(s_es.get(key)) or (
+                        isinstance(s_en.get(key), list) and len(s_en[key]) != len(s_es.get(key, []))):
+                    errors.append(f'{who} section {s_en["id"]}: {key} does not match the English guide')
+        # Figures are never translated from memory: every amount, percentage and year is the English guide's.
+        en_figs, es_figs = figures(' '.join(topic_words(t))), figures(' '.join(topic_words(w)))
+        if en_figs != es_figs:
+            errors.append(f'{who}: figures differ from the English guide: only in English {sorted(set(en_figs) - set(es_figs))}, '
+                          f'only in Spanish {sorted(set(es_figs) - set(en_figs))}')
+        sources = [u for u, _label in w.get('sources', [])]
+        for u in [u for u, _label in t['sources']]:
+            if u not in sources and not any(spanish.get(x) == u for x in sources):
+                errors.append(f'{who}: English source {u} is listed neither itself nor as its Spanish page')
+        links = []
+        for text in topic_words(w):
+            for _label, target in ymt_build.TOPIC_LINK.findall(text):
+                if target.startswith('guide:') and target[6:] not in ymt_build.GUIDES:
+                    errors.append(f'{who}: no sister guide {target}')
+                elif target.startswith('https://'):
+                    links.append(target)
+                elif target.startswith('help/'):
+                    errors.append(f'{who}: {target} is the English guide; link es/{target}')
+                elif not target.startswith(('guide:', 'aoo-family', 'tel:', '#')) and not (
+                        target.startswith('es/help/') and target[8:-5] in es) and not (ROOT / target).is_file():
+                    errors.append(f'{who}: no page {target}')
+        cards = w.get('cards', {})
+        for c in t['cards']:
+            if 'use' in c:
+                if c['use'] not in listings:
+                    errors.append(f"{who}: no Spanish words for the listing {c['use']} (topics-es.json listings)")
+                continue
+            words = cards.get(c['id'])
+            if not words:
+                errors.append(f"{who}: no Spanish words for the card {c['id']}")
+                continue
+            for key in ('name', 'org', 'what', 'how'):
+                if not words.get(key):
+                    errors.append(f"{who} card {c['id']}: missing {key}")
+            if c.get('phone_label') and not words.get('phone_label'):
+                errors.append(f"{who} card {c['id']}: missing phone_label")
+            if figures(words.get('what', '')) != figures(c['what']):
+                errors.append(f"{who} card {c['id']}: figures differ from the English card")
+            url = words.get('url', c.get('url'))
+            if url and url != c.get('url') and spanish.get(url) != c.get('url'):
+                errors.append(f"{who} card {c['id']}: {url} is neither the English link nor its Spanish page")
+            links += ([url] if url else []) + words.get('sources', c['sources']) + [x['url'] for x in words.get('links', [])]
+        for u in links + sources:
+            check_url(who, u, errors)
+            if urlparse(u).hostname not in TOPIC_HOSTS_ES:
+                errors.append(f"{who}: {u} is not an agency's own website")
+        for u in links:
+            if u not in sources:
+                errors.append(f"{who}: {u} is linked but not listed under the page's sources")
+    national = {r['id']: r for r in data['resources']}
+    for rid, words in listings.items():
+        r = national.get(rid)
+        if not r:
+            errors.append(f'topics-es listing {rid}: no national listing with this id')
+            continue
+        for key in ('name', 'org', 'what', 'how'):
+            if not words.get(key):
+                errors.append(f'topics-es listing {rid}: missing {key}')
+        if r.get('phone_label') and not words.get('phone_label'):
+            errors.append(f'topics-es listing {rid}: missing phone_label')
+        for u in [words['url']] if words.get('url') else []:
+            if spanish.get(u) != r.get('url'):
+                errors.append(f'topics-es listing {rid}: {u} is not the Spanish page of {r.get("url")}')
+        for u in words.get('sources', []):
+            if spanish.get(u) not in r['sources']:
+                errors.append(f'topics-es listing {rid}: source {u} is not the Spanish page of one of its sources')
+        for link in words.get('links', []):
+            if link['url'] not in [x['url'] for x in r.get('links', [])] + list(spanish):
+                errors.append(f"topics-es listing {rid}: {link['url']} is neither its own link nor a checked Spanish page")
+
+
 def main():
     data = lib.load()
     errors, seen = [], set()
@@ -241,6 +374,8 @@ def main():
 
     # The plain guides to programs (data/ymt/topics.json).
     check_topics(data, errors)
+    # The same guides in Spanish (data/ymt/topics-es.json).
+    check_topics_es(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])

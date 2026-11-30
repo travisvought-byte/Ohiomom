@@ -557,7 +557,8 @@ def build_index(data):
            f'<p class="lede">{lede}</p></div>{extras.scene_block(False, sayings, "affirmations.html", "help.html#take-care")}</div>')
     # High Ground: Ohio Cannabis Summit (owner direction, November 28, 2026): one card at the foot of the question, so the
     # front page stays one section; it removes itself after the event (scripts/summit_promo.py).
-    body = (f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
+    langs = (lang_switch('index.html', ES_HOME, 'en', es_label='En español: guías para mamás') if topics_es(data) else '')
+    body = (langs + f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
             f'{summit_promo.MOMS}</div></section>')
     desc = ('Free help for single moms, new moms and moms behind on bills: food, rent, child care, disability help and '
             'crisis lines in every U.S. state, and beyond.')
@@ -914,7 +915,9 @@ def topics_section(data, root=''):
     return ('<section class="wrap" aria-labelledby="guides-h"><h2 id="guides-h">How programs work, step by step</h2>'
             '<p>Plain guides to one program or one kind of family each: who qualifies, how to apply and where to go, '
             'checked on the agencies\' own pages.</p>'
-            f'<nav class="glance" aria-label="Plain guides to programs"><ul>{items}</ul></nav></section>')
+            f'<nav class="glance" aria-label="Plain guides to programs"><ul>{items}</ul></nav>'
+            + (f'<p lang="es"><a href="{root}{ES_HOME}" hreflang="es">Estas guías en español</a></p>' if topics_es(data) else '')
+            + '</section>')
 
 
 def topics_chips(data, root=''):
@@ -967,12 +970,274 @@ def build_topic(data, t):
     sources = (f'<section class="wrap slim" id="sources"><h2>Sources</h2><p class="quiet">Checked {esc(lib.pretty_date(checked))} '
                'on each agency\'s own website. Rules and amounts change, so the agency has the last word. '
                f'See something out of date? <a href="{root}report.html">Tell us</a>.</p><ul>{srcs}</ul></section>')
-    body = top + secs + steps + where + routes + related + sources
+    twin = slug in topics_es(data)
+    switch = lang_switch(f'{slug}.html', f'../{es_topic_path(slug)}', 'en') if twin else ''
+    body = switch + top + secs + steps + where + routes + related + sources
     base = f"https://{data['site']['domain']}/"
     about = {'@type': 'WebPage', '@id': base + path, 'url': base + path, 'name': t['h1'], 'description': t['desc'],
              'inLanguage': 'en', 'isPartOf': {'@id': base + '#website'}, 'lastReviewed': checked}
     return page(data, path, t['title'], t['desc'], body,
-                head_extra=structured_data(about, breadcrumbs(data, [('Find help', 'help.html'), (t['nav'], path)])))
+                head_extra=(hreflang_links(data, slug) if twin else '')
+                + structured_data(about, breadcrumbs(data, [('Find help', 'help.html'), (t['nav'], path)])))
+
+
+# ---------------------------------------------------------------- the plain guides in Spanish (es/)
+# Added November 30, 2026, at the owner's request: a national Spanish section, es/help.html and es/help/<slug>.html,
+# one page for each plain guide. The words come from data/ymt/topics-es.json; icons, phone numbers, figures and the
+# shape of each page come from the English guide (data/ymt/topics.json), so the two pages say the same thing. Outside
+# links go to the agency's own page in Spanish where it has one (topics-es.json "spanish_pages", each checked), and
+# say "(en inglés)" where it has none. Each English guide and its Spanish twin name each other with hreflang links
+# and a link at the top of the page. Like the English guides, these read as ordinary guides: no crisis box, no quick
+# exit and no ads; the footer keeps the line about Google ads and cookies, in Spanish.
+ES_HOME = 'es/help.html'
+EN = ' (en inglés)'
+NAV_ES = [('es/help.html', 'Guías en español'), ('ohio/es/help.html', 'Ohio en español'), ('christmas.html', 'Navidad'),
+          ('help.html', 'Buscar ayuda'), ('states.html', 'Por estado')]
+FOOT_ES = [('es/help.html', 'Guías en español'), ('ohio/es/help.html', 'OhioMom en español'), ('help.html', 'Buscar ayuda'),
+           ('states.html', 'Por estado'), ('about.html', 'Quiénes somos'), ('privacy.html', 'Privacidad'),
+           ('report.html', 'Reportar un problema')]
+
+
+def es_topic_path(slug):
+    return f'es/help/{slug}.html'
+
+
+def topics_es(data):
+    """The Spanish words for each plain guide, by slug."""
+    return {t['slug']: t for t in data.get('topics_es', {}).get('topics', [])}
+
+
+def spanish_page(data, url):
+    """True when an outside page is in Spanish (checked, and listed in topics-es.json)."""
+    return url in data.get('topics_es', {}).get('spanish_pages', {})
+
+
+def in_spanish(href):
+    """A page of this site that is in Spanish."""
+    return href.startswith(('es/', 'ohio/es/'))
+
+
+def hreflang_links(data, slug):
+    """The English guide and its Spanish twin, named in the head of both."""
+    base = f"https://{data['site']['domain']}/"
+    en, es = base + topic_path(slug), base + es_topic_path(slug)
+    return (f'\n<link rel="alternate" hreflang="en" href="{en}">\n<link rel="alternate" hreflang="es" href="{es}">'
+            f'\n<link rel="alternate" hreflang="x-default" href="{en}">')
+
+
+def lang_switch(en_href, es_href, current, es_label='En español'):
+    """The language link at the top of <main>: the page in the other language, each name in its own language."""
+    if current == 'en':
+        return (f'<nav class="langs" aria-label="Language"><div class="wrap"><a lang="en" hreflang="en" href="{en_href}" '
+                f'aria-current="page">English</a><a lang="es" hreflang="es" href="{es_href}">{esc(es_label)}</a></div></nav>')
+    return (f'<nav class="langs" aria-label="Idioma"><div class="wrap"><a lang="es" hreflang="es" href="{es_href}" '
+            f'aria-current="page">Español</a><a lang="en" hreflang="en" href="{en_href}">In English</a></div></nav>')
+
+
+def es_href(target, root=''):
+    """Where a [label](target) link in topics-es.json goes (as topic_href), and whether that page is in English."""
+    href = topic_href(target, root)
+    english = not (target.startswith(('#', 'tel:')) or in_spanish(target))
+    return href, english
+
+
+def es_text(data, text, root=''):
+    """Plain words from topics-es.json, escaped, with [label](target) made into links. A link to a page in English says so."""
+    out, last = [], 0
+    for m in TOPIC_LINK.finditer(text):
+        out.append(esc(text[last:m.start()]))
+        target = m.group(2)
+        href, english = es_href(target, root)
+        if target.startswith('https://') and spanish_page(data, target):
+            english = False
+        attrs = ' rel="noopener"' if target.startswith('https://') else ''
+        if english:
+            attrs += ' hreflang="en"'
+        if target.startswith('guide:') or target == 'aoo-family':
+            attrs += ' lang="en"'  # a sister guide's own name
+        out.append(f'<a href="{esc(href)}"{attrs}>{esc(m.group(1))}</a>' + (EN if english else ''))
+        last = m.end()
+    return ''.join(out) + esc(text[last:])
+
+
+def es_listing(data, r, words):
+    """A national or guide listing with its Spanish words. Phone numbers stay; a Spanish page may replace a link."""
+    out = dict(r)
+    out.update({k: v for k, v in words.items() if k in ('name', 'org', 'what', 'how', 'phone_label', 'url', 'links', 'sources')})
+    if 'url' in words or 'sources' in words:  # re-checked in Spanish on that day
+        out['reviewed_on'] = data['topics_es']['checked_on']
+    return out
+
+
+def es_card(data, r, root='', cid=None):
+    """A short card in Spanish, the same shape as card(): the name, one line, and the buttons; the rest folded."""
+    rid = esc(cid or r['id'])
+    short, rest = split_first(r['what'])
+    out = [f'<article class="card" id="{rid}"><h3>{esc(r["name"])}</h3><p class="short">{esc(short)}</p>']
+    acts = []
+    if r.get('phone'):
+        acts.append(f'<a class="btn call" href="{dial_href(r)}">Llamar al {esc(r["phone"])}</a>')
+    if r.get('url'):
+        english = not spanish_page(data, r['url'])
+        acts.append(f'<a class="btn" href="{esc(r["url"])}" rel="noopener"' + (' hreflang="en"' if english else '')
+                    + f'>Sitio web{EN if english else ""}</a>')
+    out.append('<p class="actions">' + ''.join(acts) + '</p>')
+    more = [f'<p class="org">{esc(r["org"])}</p>']
+    if rest:
+        more.append(f'<p>{esc(rest)}</p>')
+    more.append(f'<p><strong>Siguiente paso:</strong> {esc(r["how"])}</p>')
+    if r.get('phone') and r.get('phone_label'):
+        more.append(f'<p class="note">Teléfono: {esc(r["phone_label"])}</p>')
+    if r.get('links'):
+        more.append('<p class="actions">' + ''.join(
+            f'<a class="btn plain" href="{esc(link["url"])}" rel="noopener"'
+            + ('' if spanish_page(data, link['url']) else ' hreflang="en"')
+            + f'>{esc(link["label"])}{"" if spanish_page(data, link["url"]) else EN}</a>' for link in r['links']) + '</p>')
+    srcs = ', '.join(f'<a href="{esc(u)}" rel="noopener">{i}</a>' + ('' if spanish_page(data, u) else EN)
+                     for i, u in enumerate(r['sources'], 1))
+    more.append(f'<p class="src">Revisado el {esc(lib.fecha(r["reviewed_on"]))}. Fuentes: {srcs}</p>')
+    out.append(f'<details class="more"><summary>Más sobre esto<span class="sr">: {esc(r["name"])}</span></summary>'
+               f'{"".join(more)}</details></article>')
+    return ''.join(out)
+
+
+def page_es(data, path, title, desc, body, head_extra=''):
+    """The page around a Spanish guide: the same look as page(), in Spanish, with lang="es". These pages take no ads,
+    so no ad code loads on them; the footer still says how Google ads use cookies on the rest of the site."""
+    site = data['site']
+    root = '../' * path.count('/')
+    url = f"https://{site['domain']}/{path}"
+    full_title = f"{title} | {site['name']}"
+    nav = ''.join(f'<a href="{root}{h}"' + (' aria-current="page"' if h == path else '')
+                  + ('' if in_spanish(h) else ' hreflang="en"') + f'>{esc(t)}</a>' for h, t in NAV_ES)
+    foot = ''.join(f'<a href="{root}{h}">{esc(t)}</a>' for h, t in FOOT_ES)
+    foot += f'<a href="{root}help.html#help-now">Líneas de ayuda</a>'
+    who = data['topics_es'].get('guides_who', {})
+    related = ' · '.join(f'<a href="{url_}" lang="en" hreflang="en">{esc(name)}</a> ({esc(who.get(k, w))})'
+                         for k, (name, url_, w) in GUIDES.items())
+    return f'''<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(site['name'])}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:locale" content="es_US">
+{share_tags(f"https://{site['domain']}/assets/share.jpg", f"{site['name']}: ayuda para mamás en los 50 estados. Gratis y sin registrarse.", root)}
+<link rel="stylesheet" href="{root}assets/ymt.css">{head_extra}
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><a class="logo" href="{root}index.html" hreflang="en">{logo_html(site['name'])}</a><nav class="mainnav" aria-label="Principal">{nav}</nav></header>
+<main id="main">
+{body}
+</main>
+<footer class="foot">
+<p class="footnav">{foot}</p>
+<p>Fundado por {esc(site['founder'])}. ¿Ve algo desactualizado, o conoce un grupo que deberíamos incluir? <a href="{root}report.html">Repórtelo aquí</a>; puede escribirnos en español.</p>
+<p class="small">¿Está en peligro ahora mismo? Llame al 911. {esc(site['name'])} es un directorio de información, no un servicio de emergencia ni un proveedor de asesoría legal, médica o financiera. Los contactos vienen de fuentes oficiales y de organizaciones publicadas, y no se confirman por teléfono. No hace falta registrarse. Contamos las visitas sin cookies, y nada de lo que escribe se envía. Cualquier anuncio viene de Google, puede usar cookies y lleva la etiqueta Anuncio. Vea <a href="{root}privacy.html" hreflang="en">Privacidad</a>{EN}.</p>
+<p class="small">¿Mamá en Ohio? Vea <a href="{root}ohio/es/help.html">OhioMom en español</a>.</p>
+<p class="small related">Más guías gratis, en inglés: {related}</p>
+</footer>
+<script src="{root}assets/ymt.js"></script>
+</body>
+</html>
+'''
+
+
+def es_topic_links(data, root):
+    """Every Spanish guide as a tile with its icon, for the landing page (es/help.html, so the guides are help/<slug>.html)."""
+    es = topics_es(data)
+    return ''.join(f'<li><a href="help/{t["slug"]}.html">{icon(t["icon"], root)}<span>{esc(es[t["slug"]]["nav"])}</span></a></li>'
+                   for t in topics(data) if t['slug'] in es)
+
+
+def build_topic_es(data, t, w):
+    """The Spanish twin of build_topic: the same parts in the same order, t for the shape and w for the words."""
+    slug, root = t['slug'], '../../'
+    path = es_topic_path(slug)
+    checked = data['topics_es']['checked_on']
+    words = data['topics_es'].get('listings', {})
+    nat = {r['id']: r for r in data['resources']}
+    glance = icon_summary('De un vistazo', [(i, es_text(data, x, root)) for (i, _), x in zip(t['glance'], w['glance'])], root)
+    top = (f'<section class="hero slim"><div class="wrap"><p class="crumbs"><a href="../help.html">Guías en español</a> '
+           f'<span aria-hidden="true">›</span> {esc(w["nav"])}</p><h1>{esc(w["h1"])}</h1>'
+           f'<p class="lede">{es_text(data, w["lede"], root)}</p>{glance}</div></section>')
+    secs = ''
+    for s in w['sections']:
+        inner = ''.join(f'<p>{es_text(data, p, root)}</p>' for p in s.get('paras', []))
+        if s.get('list'):
+            if s.get('list_intro'):
+                inner += f'<p>{es_text(data, s["list_intro"], root)}</p>'
+            inner += '<ul>' + ''.join(f'<li>{es_text(data, x, root)}</li>' for x in s['list']) + '</ul>'
+        inner += ''.join(f'<p>{es_text(data, p, root)}</p>' for p in s.get('paras_after', []))
+        secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
+    steps = (f'<section class="wrap" id="steps"><h2>{esc(w["steps_h2"])}</h2><figure class="steps-fig">'
+             f'<figcaption class="sr">{esc(w["steps_h2"])}, paso a paso</figcaption>'
+             + flow([(i, es_text(data, x, root)) for (i, _), x in zip(t['steps'], w['steps'])], 'flow', root) + '</figure></section>')
+    listed = []
+    for c in t['cards']:
+        if 'use' in c:
+            listed.append(es_card(data, es_listing(data, nat[c['use']], words[c['use']]), root, f'{slug}--{c["use"]}'))
+        else:
+            listed.append(es_card(data, es_listing(data, dict(c, reviewed_on=checked), w['cards'][c['id']]), root))
+    where = (f'<section class="wrap" id="where"><h2>Adónde ir</h2><p class="quiet">Abra «Más sobre esto» en cada opción para '
+             f'ver el siguiente paso y dónde se revisó.</p><div class="cards">{"".join(listed)}</div></section>')
+    routes = ''.join(f'<li>{icon(i, root)}<strong>{esc(who)}.</strong> {es_text(data, x, root)}</li>'
+                     for (i, _, _), (who, x) in zip(t['routes'], w['routes']))
+    routes = ('<section class="wrap" aria-labelledby="for-you"><div class="localbox"><h2 id="for-you">Más ayuda pensada para usted</h2>'
+              f'<ul class="iconlist" role="list">{routes}</ul></div></section>')
+    es = topics_es(data)
+    related = ''.join(f'<li><a href="{r}.html">{esc(es[r]["nav"])}</a></li>' for r in t['related'] if r in es)
+    related = ('<section class="wrap slim" aria-labelledby="related-h"><h2 id="related-h">Más guías sencillas</h2>'
+               f'<ul class="statelinks">{related}<li><a href="../help.html">Todas las guías en español</a></li>'
+               f'<li><a href="{root}states.html" hreflang="en">Ayuda en su estado{EN}</a></li></ul></section>')
+    when = esc(lib.fecha(checked))
+    srcs = ''.join(f'<li><a href="{esc(u)}" rel="noopener"' + ('' if spanish_page(data, u) else ' hreflang="en"')
+                   + f'>{esc(label)}</a>{"" if spanish_page(data, u) else EN}, revisado el {when}</li>' for u, label in w['sources'])
+    sources = (f'<section class="wrap slim" id="sources"><h2>Fuentes</h2><p class="quiet">Revisamos cada dato en el sitio web '
+               'de la agencia. Las reglas y las cantidades cambian, así que la agencia tiene la última palabra. Cuando la agencia '
+               'no tiene la página en español, el enlace dice «en inglés». ¿Ve algo desactualizado? '
+               f'<a href="{root}report.html">Díganos</a>; puede escribir en español.</p><ul>{srcs}</ul></section>')
+    switch = lang_switch(f'{root}{topic_path(slug)}', f'{slug}.html', 'es')
+    body = switch + top + secs + steps + where + routes + related + sources
+    base = f"https://{data['site']['domain']}/"
+    about = {'@type': 'WebPage', '@id': base + path, 'url': base + path, 'name': w['h1'], 'description': w['desc'],
+             'inLanguage': 'es', 'isPartOf': {'@id': base + '#website'}, 'lastReviewed': checked}
+    trail = [(data['topics_es']['landing']['nav'], ES_HOME), (w['nav'], path)]
+    return page_es(data, path, w['title'], w['desc'], body,
+                   head_extra=hreflang_links(data, slug) + structured_data(about, breadcrumbs(data, trail)))
+
+
+def build_es_home(data):
+    """es/help.html: the Spanish guides, OhioMom in Spanish, and the rest of the site, which is in English."""
+    land = data['topics_es']['landing']
+    root = '../'
+    guides = ('<section class="wrap" aria-labelledby="guides-h"><h2 id="guides-h">Guías paso a paso</h2>'
+              '<p>Cada guía explica un programa o un tipo de familia: quién califica, cómo solicitar y adónde ir. '
+              f'Revisado el {esc(lib.fecha(data["topics_es"]["checked_on"]))} en los sitios web de las agencias.</p>'
+              f'<nav class="glance" aria-label="Guías en español"><ul>{es_topic_links(data, root)}</ul></nav></section>')
+    ohio = ('<section class="wrap slim" aria-labelledby="ohio-h"><div class="localbox"><h2 id="ohio-h">¿Vive en Ohio?</h2>'
+            '<p>OhioMom tiene páginas en español sobre vivienda, ayuda con las cuentas, embarazo y bebé, y para mamás que '
+            f'crían solas: <a href="{root}ohio/es/help.html">OhioMom en español</a>.</p></div></section>')
+    more = ('<section class="wrap slim" aria-labelledby="more-h"><h2 id="more-h">Más ayuda en el sitio, en inglés</h2>'
+            '<p>El resto del sitio está en inglés por ahora.</p><ul class="statelinks">'
+            f'<li><a href="{root}help.html" hreflang="en">Toda la ayuda en un solo lugar{EN}</a></li>'
+            f'<li><a href="{root}states.html" hreflang="en">Ayuda en su estado{EN}</a></li>'
+            f'<li><a href="{root}christmas.html" hreflang="en">Ayuda para Navidad{EN}</a></li></ul></section>')
+    body = hero(esc(land['h1']), esc(land['lede'])) + guides + ohio + more
+    base = f"https://{data['site']['domain']}/"
+    about = {'@type': 'CollectionPage', '@id': base + ES_HOME, 'url': base + ES_HOME, 'name': land['h1'],
+             'description': land['desc'], 'inLanguage': 'es', 'isPartOf': {'@id': base + '#website'}}
+    return page_es(data, ES_HOME, land['title'], land['desc'], body,
+                   head_extra=structured_data(about, breadcrumbs(data, [(land['nav'], ES_HOME)])))
 
 
 def build_connect(data):
@@ -2352,6 +2617,8 @@ MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'Augus
 # "Updated November 23, 2026" and the family guide's "checked 2026-11-08". Deadlines ("postmarked by December 5") don't count.
 DATED = re.compile(r'\b(?:checked|copied|as of|updated|published sources)\W{0,3}(?:(' + '|'.join(MONTHS)
                    + r') (\d{1,2}), (\d{4})|(\d{4})-(\d\d)-(\d\d))\b', re.I)
+# The same on a Spanish page: "revisado el 30 de noviembre de 2026".
+FECHADO = re.compile(r'\brevisad[oa] el (\d{1,2}) de (' + '|'.join(lib.MESES) + r') de (\d{4})\b', re.I)
 TRANSLATED = re.compile(r'^ohio/(?:es|so|ht|ne)/')
 
 
@@ -2368,6 +2635,8 @@ def lastmod(html):
             dates.append(f'{d.group(3)}-{MONTHS.index(d.group(1).capitalize()) + 1:02d}-{int(d.group(2)):02d}')
         else:
             dates.append(f'{d.group(4)}-{d.group(5)}-{d.group(6)}')
+    for d in FECHADO.finditer(text):
+        dates.append(f'{d.group(3)}-{lib.MESES.index(d.group(2).lower()) + 1:02d}-{int(d.group(1)):02d}')
     return max(dates) if dates else None
 
 
@@ -2380,6 +2649,12 @@ def build_all(data):
     }
     for t in topics(data):
         files[topic_path(t['slug'])] = build_topic(data, t)
+    es = topics_es(data)
+    if es:  # the same guides in Spanish, and their landing page
+        files[ES_HOME] = build_es_home(data)
+        for t in topics(data):
+            if t['slug'] in es:
+                files[es_topic_path(t['slug'])] = build_topic_es(data, t, es[t['slug']])
     for s in data['states']:
         files[f'states/{s["abbr"].lower()}.html'] = build_state(data, s)
     files.update(build_county_pages(data))
