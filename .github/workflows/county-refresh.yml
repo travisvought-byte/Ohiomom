@@ -1,9 +1,9 @@
 name: Monthly county data refresh
 # Downloads the six federal directories behind the county pages (HRSA health centers, Head Start, HUD housing
 # counselors, HUD public housing agencies, NCES school districts, LSC legal aid), checks every website address
-# on them again, rebuilds assets/us/ and the pages, and runs every check. When anything changed it opens a pull
-# request (or, if this repository does not let workflows open pull requests, an issue naming the branch).
-# Nothing goes live until that is merged and the site is published (README, "Publishing to Wix").
+# on them again, rebuilds assets/us/ and the pages, and runs every check. When anything changed and every check
+# passed it commits to main.
+# yogamomtalk.com picks it up from main; the Wix copy still publishes by hand (README, "Publishing to Wix").
 # A run started by hand on another branch is a trial: it rebuilds and checks, and opens nothing.
 on:
   schedule:
@@ -11,8 +11,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pull-requests: write
-  issues: write
 concurrency:
   group: county-refresh
   cancel-in-progress: false
@@ -54,34 +52,21 @@ jobs:
           python3 scripts/christmas_data.py --check
           python3 -m unittest discover tests
           npm test
-      - name: Open a pull request when anything changed
+      - name: Commit to main when anything changed
+        # Every check above passed, so the refresh goes straight to main and yogamomtalk.com picks it up.
+        # (This repository does not let workflows open pull requests, so the old pull-request step only left a
+        # branch and an issue waiting for someone.)
         if: github.ref == 'refs/heads/main'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           month="$(date +%B\ %Y)"
-          branch="data/county-refresh-$(date +%Y-%m)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "$branch"
           git add -A
+          git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
           git commit -m "Refresh the county pages from the federal directories ($month)"
-          git push --force origin "$branch"
-          {
-            echo "The monthly refresh of the county pages' federal data."
-            echo
-            echo "Every check ran in [this job](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}) and passed before this was opened. A pull request opened by a workflow does not start the usual checks by itself."
-            echo
-            echo '```'
-            cat "$RUNNER_TEMP/coverage.txt"
-            echo '```'
-            echo
-            echo "Merging does not publish. See README, \"Publishing to Wix\"."
-          } > "$RUNNER_TEMP/body.md"
-          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
-          gh pr create --base main --head "$branch" --title "County data refresh ($month)" --body-file "$RUNNER_TEMP/body.md" \
-            || gh issue create --title "County data refresh ready to review: $branch ($month)" --body-file "$RUNNER_TEMP/body.md"
+          git pull --rebase origin main
+          git push origin HEAD:main
