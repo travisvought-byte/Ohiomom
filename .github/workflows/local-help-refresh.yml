@@ -2,8 +2,8 @@ name: Monthly local help for moms refresh
 # Mines every active source in data/ymt/local-help/registry.json (WIC offices, health departments, home visiting,
 # diaper banks, breastfeeding groups), normalizes the rows into data/ymt/local-help/listings.csv, places them in
 # counties, writes the coverage report, checks each listing's website, rebuilds the pages and runs every check (scripts/local_help.py; README,
-# "Local help for moms"). When anything changed it opens a pull request (or, if this repository does not let
-# workflows open pull requests, an issue naming the branch).
+# "Local help for moms"). When anything changed and every check passed it commits to
+# main.
 # A run started by hand on another branch is a trial: it mines, rebuilds and checks, prints what it found in the log
 # and the run summary, and opens nothing.
 on:
@@ -12,8 +12,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pull-requests: write
-  issues: write
 concurrency:
   group: local-help-refresh
   cancel-in-progress: false
@@ -60,32 +58,21 @@ jobs:
           python3 scripts/christmas_data.py --check
           python3 -m unittest discover tests
           npm test
-      - name: Open a pull request when anything changed
+      - name: Commit to main when anything changed
+        # Every check above passed, so the refresh goes straight to main and yogamomtalk.com picks it up.
+        # (This repository does not let workflows open pull requests, so the old pull-request step only left a
+        # branch and an issue waiting for someone.)
         if: github.ref == 'refs/heads/main'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           month="$(date +%B\ %Y)"
-          branch="data/local-help-$(date +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "$branch"
           git add -A
+          git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
           git commit -m "Refresh local help for moms from its sources ($month)"
-          git push --force origin "$branch"
-          {
-            echo "The refresh of local help for moms on the county pages (WIC offices, health departments, home visiting, diaper banks, breastfeeding groups)."
-            echo
-            echo "Every check ran in [this job](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}) and passed before this was opened. A pull request opened by a workflow does not start the usual checks by itself."
-            echo
-            echo '```'
-            cat data/ymt/local-help/last-run.json
-            echo '```'
-            sed -n '1,30p' data/ymt/local-help/coverage.md
-          } > "$RUNNER_TEMP/body.md"
-          gh pr create --base main --head "$branch" --title "Local help for moms refresh ($month)" --body-file "$RUNNER_TEMP/body.md" \
-            || gh issue create --title "Local help for moms refresh ready to review: $branch ($month)" --body-file "$RUNNER_TEMP/body.md"
+          git pull --rebase origin main
+          git push origin HEAD:main
