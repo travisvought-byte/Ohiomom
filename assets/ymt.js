@@ -85,15 +85,16 @@
       row.hidden = searching && !any;
       if (searching) { row.open = any; } else if (was || showAll) { row.open = showAll; }
     });
-    allButton.textContent = showAll ? 'Close all' : 'Show everything';
+    var es = finder.getAttribute('data-lang') === 'es';
+    allButton.textContent = showAll ? (es ? 'Cerrar todo' : 'Close all') : (es ? 'Mostrar todo' : 'Show everything');
     allButton.setAttribute('aria-pressed', showAll ? 'true' : 'false');
     allButton.hidden = searching;
     var total = countKeys(cards);
     if (!searching) {
-      countLine.textContent = total + ' listings in ' + rows.length + ' groups.';
+      countLine.textContent = es ? total + ' resultados en ' + rows.length + ' secciones.' : total + ' listings in ' + rows.length + ' groups.';
     } else if (hits.length) {
       var n = countKeys(hits);
-      countLine.textContent = n + ' of ' + total + ' listings match.';
+      countLine.textContent = es ? n + ' de ' + total + ' resultados coinciden.' : n + ' of ' + total + ' listings match.';
     } else {
       // The page says what to suggest (a page outside the U.S. does not send anyone to 211).
       countLine.textContent = finder.getAttribute('data-none') || 'Nothing matches. Try another word, or dial 211 and say what you need.';

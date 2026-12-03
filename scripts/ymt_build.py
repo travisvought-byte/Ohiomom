@@ -8,6 +8,7 @@ Edit data or this script, never the built pages. The Ohio pages under ohio/ are 
 """
 import json
 import re
+from collections import defaultdict
 import sys
 import unicodedata
 import urllib.parse
@@ -141,11 +142,12 @@ def state_guide_notes(s):
     }
 
 
-def native_line(s, cls='wrap slim'):
-    """One plain line for Native families, pointing at the state's page on Nina's Map."""
+def native_line(s, cls='wrap slim', extra=''):
+    """One plain line for Native families, pointing at the state's page on Nina's Map. extra: more lines in the same
+    block (the Latino and AAPI lines on a state page), so every state page keeps the same blocks."""
     n = esc(s['name'])
     return (f'<section class="{cls}"><p><strong>Native families.</strong> <a href="{nina_state(s)}">Nina\'s Map: {n}</a> '
-            f'lists tribal Nations, Indian health clinics and Native help in {n}.</p></section>')
+            f'lists tribal Nations, Indian health clinics and Native help in {n}.</p>{extra}</section>')
 
 
 # Words in a county page's own listings that show tribal or Native help there (an Indian health clinic, a tribal Head
@@ -156,10 +158,25 @@ NATIVE_WORDS = re.compile(r'\b(tribes?|tribal|indian health|indian community|ind
 
 
 def made_for_you(root=''):
-    items = ''.join(f'<li>{icon(ico, root)}{esc(who)}: {link}</li>' for ico, who, link in MADE_FOR_YOU)
+    made = list(MADE_FOR_YOU)
+    for sec, who, ico in (('latino', 'Latino and Hispanic families', 'people'),
+                          ('aapi', 'Asian American, Native Hawaiian and Pacific Islander families', 'people')):
+        if community(sec):
+            made.insert(2, (ico, who, f'<a href="{root}{sec}/index.html">{esc(COMMUNITY[sec]["en"]["title"])} in every state</a>'))
+    items = ''.join(f'<li>{icon(ico, root)}{esc(who)}: {link}</li>' for ico, who, link in made)
     return ('<section class="wrap" aria-labelledby="made-for-you"><div class="localbox"><h2 id="made-for-you">More help made for you</h2>'
             '<p>Other free guides, each built for the people it names.</p>'
             f'<ul class="iconlist" role="list">{items}</ul></div></section>')
+
+
+def iam_items():
+    """IAM, with the Latino and AAPI sections after the Black families line once their data is built."""
+    items = list(IAM)
+    at = next(i for i, (t, _) in enumerate(items) if t.startswith('a Black mom')) + 1
+    for sec in reversed(list(COMMUNITY)):
+        if community(sec):
+            items.insert(at, (COMMUNITY[sec]['en']['iam'], f'{sec}/index.html'))
+    return items
 
 
 def iam_block(items, root=''):
@@ -558,7 +575,7 @@ def build_index(data):
     # High Ground: Ohio Cannabis Summit (owner direction, November 28, 2026): one card at the foot of the question, so the
     # front page stays one section; it removes itself after the event (scripts/summit_promo.py).
     langs = (lang_switch('index.html', ES_HOME, 'en', es_label='En español: guías para mamás') if topics_es(data) else '')
-    body = (langs + f'<section class="hero home"><div class="wrap">{top}{iam_block(IAM)}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
+    body = (langs + f'<section class="hero home"><div class="wrap">{top}{iam_block(iam_items())}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
             f'{summit_promo.MOMS}</div></section>')
     desc = ('Free help for single moms, new moms and moms behind on bills: food, rent, child care, disability help and '
             'crisis lines in every U.S. state, and beyond.')
@@ -1232,7 +1249,12 @@ def build_es_home(data):
             f'<li><a href="{root}help.html" hreflang="en">Toda la ayuda en un solo lugar{EN}</a></li>'
             f'<li><a href="{root}states.html" hreflang="en">Ayuda en su estado{EN}</a></li>'
             f'<li><a href="{root}christmas.html" hreflang="en">Ayuda para Navidad{EN}</a></li></ul></section>')
-    body = hero(esc(land['h1']), esc(land['lede'])) + guides + ohio + more
+    latino = ''
+    if community('latino'):
+        latino = ('<section class="wrap slim" aria-labelledby="latino-h"><div class="localbox"><h2 id="latino-h">Grupos latinos '
+                  'cerca de usted</h2><p>Centros comunitarios, ayuda en español, becas, cultura y cámaras de comercio hispanas, '
+                  f'en todos los estados: <a href="{root}es/latino/index.html">Familias latinas e hispanas</a>.</p></div></section>')
+    body = hero(esc(land['h1']), esc(land['lede'])) + guides + latino + ohio + more
     base = f"https://{data['site']['domain']}/"
     about = {'@type': 'CollectionPage', '@id': base + ES_HOME, 'url': base + ES_HOME, 'name': land['h1'],
              'description': land['desc'], 'inLanguage': 'es', 'isPartOf': {'@id': base + '#website'}}
@@ -1274,7 +1296,7 @@ US_TILES = [
 ]
 
 
-def state_grid(data):
+def state_grid(data, href=None):
     """Every state and D.C. as one tile with its two letters, each a link to its page. Plain links in a list, in reading
     order (row by row), so it works with no script, from the keyboard and with a screen reader, which reads each
     tile's full name after its letters."""
@@ -1282,7 +1304,8 @@ def state_grid(data):
     missing = sorted(set(names) - {a for a, _, _ in US_TILES})
     if missing:
         sys.exit(f'scripts/ymt_build.py: no tile in US_TILES for {", ".join(missing)}')
-    tiles = ''.join(f'<li style="grid-area:{r + 1}/{c + 1}"><a href="states/{a.lower()}.html" title="{esc(names[a])}">'
+    href = href or (lambda a: f'states/{a.lower()}.html')
+    tiles = ''.join(f'<li style="grid-area:{r + 1}/{c + 1}"><a href="{href(a)}" title="{esc(names[a])}">'
                     f'{a}<span class="sr"> {esc(names[a])}</span></a></li>' for a, r, c in US_TILES if a in names)
     return f'<ul class="usgrid" aria-label="Map of the states">{tiles}</ul>'
 
@@ -1368,7 +1391,7 @@ def build_state(data, s):
                       f'<a href="../countries/{c["slug"]}.html">{esc(c["name"])}</a>.')
     body = (hero(f'{esc(s["name"])}: help for moms', intro, county_pick(data, s) + local, 'slim')
             + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…') + needs(rows)
-            + county_list(data, s) + native_line(s)
+            + county_list(data, s) + native_line(s, extra=community_lines(s))
             + '<section class="wrap slim"><p><strong>Meet other moms.</strong> Find a group near you or online. <a href="../connect.html">Meet moms</a></p></section>'
             + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../') + closing('../'))
     path = f'states/{s["abbr"].lower()}.html'
@@ -2640,6 +2663,415 @@ def lastmod(html):
     return max(dates) if dates else None
 
 
+# ---------------------------------------------------------------- Latino and Hispanic, and AAPI families
+# Added December 3, 2026 at the owner's request ("Build both"): a section for Latino and Hispanic families (latino/,
+# with its Spanish twin es/latino/) and one for Asian American, Native Hawaiian and Pacific Islander families (aapi/),
+# each with a national page and a page per state. Every local listing comes from scripts/communities.py, which builds
+# data/ymt/communities/<section>.json from IRS and NCES files; the national groups are data/ymt/communities.json,
+# shown only when that script saw their own page load and name them. No file yet, no section.
+COMMUNITY_DIR = ROOT / 'data' / 'ymt' / 'communities'
+NTEE_WHAT = {
+    'A': ('Arts, culture and heritage', 'Arte, cultura y tradiciones'), 'B': ('Education', 'Educación'),
+    'E': ('Health care', 'Atención médica'), 'F': ('Mental health and counseling', 'Salud mental y consejería'),
+    'G': ('Health', 'Salud'), 'I': ('Legal help and safety', 'Ayuda legal y seguridad'),
+    'J': ('Jobs and job training', 'Empleo y capacitación'), 'K': ('Food', 'Alimentos'), 'L': ('Housing', 'Vivienda'),
+    'N': ('Sports and recreation', 'Deportes y recreación'), 'O': ('Youth programs', 'Programas para jóvenes'),
+    'P': ('Family and community services', 'Servicios para familias y la comunidad'),
+    'Q': ('Community and ties abroad', 'Comunidad y lazos con el país de origen'),
+    'R': ('Civil rights and advocacy', 'Derechos civiles y defensa'), 'S': ('Community building', 'Desarrollo comunitario'),
+    'T': ('Grants and scholarships', 'Becas y donaciones'), 'W': ('Civic life', 'Vida cívica'),
+}
+COMMUNITY = {
+    'latino': {
+        'en': {
+            'title': 'Latino and Hispanic families', 'iam': 'a Latino or Hispanic family',
+            'lede': ('Groups run by and for Latino and Hispanic families, in every state: community centers and help in Spanish, '
+                     'programs and scholarships for kids and students, culture and heritage, and Hispanic chambers. Pick your state.'),
+            'state_title': 'Latino and Hispanic families in {name}',
+            'state_lede': ('Groups by and for Latino and Hispanic families in {name}, from community centers and help in Spanish '
+                           'to scholarships, culture and business. Search by town, or open a row.'),
+            'ask': 'whether someone there speaks Spanish',
+            'college': 'About {share}% of undergraduates here are Hispanic or Latino (fall {year}).',
+            'state_line': ('<strong>Latino and Hispanic families.</strong> {link} lists {n} groups by and for Latino families '
+                           'in {name}, with help in Spanish, scholarships and Hispanic chambers.'),
+        },
+        'es': {
+            'title': 'Familias latinas e hispanas',
+            'lede': ('Grupos dirigidos por y para familias latinas e hispanas en todos los estados: centros comunitarios y ayuda '
+                     'en español, programas y becas para niños y estudiantes, cultura y tradiciones, y cámaras de comercio '
+                     'hispanas. Elija su estado.'),
+            'state_title': 'Familias latinas e hispanas en {name}',
+            'state_lede': ('Grupos por y para familias latinas e hispanas en {name}: centros comunitarios, ayuda en español, '
+                           'becas, cultura y negocios. Busque por ciudad o abra una sección.'),
+            'ask': 'si alguien habla español',
+            'college': 'Cerca del {share}% de los estudiantes universitarios aquí son hispanos o latinos (otoño de {year}).',
+        },
+        'rows': {
+            'national': ('🇺🇸', ('National groups', 'Grupos nacionales'),
+                         ('Help, rights, scholarships and chambers, nationwide', 'Ayuda, derechos, becas y cámaras en todo el país')),
+            'help': ('🤝', ('Help and community', 'Ayuda y comunidad'),
+                     ('Community centers, family services, legal and health help', 'Centros comunitarios, servicios para familias, ayuda legal y de salud')),
+            'youth': ('🎓', ('Kids, students and scholarships', 'Niños, estudiantes y becas'),
+                      ('Youth programs, schools and scholarships', 'Programas para jóvenes, escuelas y becas')),
+            'culture': ('🎉', ('Culture and heritage', 'Cultura y tradiciones'),
+                        ('Arts, festivals, dance and heritage groups', 'Arte, festivales, baile y tradiciones')),
+            'business': ('💼', ('Business and professional groups', 'Negocios y profesionales'),
+                         ('Hispanic chambers and professional associations', 'Cámaras de comercio hispanas y asociaciones profesionales')),
+            'college': ('🏫', ('Colleges with many Latino students', 'Universidades con muchos estudiantes latinos'),
+                        ('Where at least a quarter of undergraduates are Hispanic or Latino',
+                         'Donde al menos una cuarta parte de los estudiantes es hispana o latina')),
+        },
+    },
+    'aapi': {
+        'en': {
+            'title': 'Asian American and Pacific Islander families', 'iam': 'an Asian American, Native Hawaiian or Pacific Islander family',
+            'lede': ('Groups run by and for Asian American, Native Hawaiian and Pacific Islander families, in every state: '
+                     'community centers and help in your language, programs and scholarships for kids and students, culture and '
+                     'heritage, and business groups. Pick your state.'),
+            'state_title': 'Asian American and Pacific Islander families in {name}',
+            'state_lede': ('Groups by and for Asian American, Native Hawaiian and Pacific Islander families in {name}, from '
+                           'community centers and help in your language to scholarships, culture and business. Search by town '
+                           'or name, or open a row.'),
+            'ask': 'which languages staff speak',
+            'college': 'About {share}% of undergraduates here are Asian American, Native Hawaiian or Pacific Islander (fall {year}).',
+            'state_line': ('<strong>Asian American and Pacific Islander families.</strong> {link} lists {n} groups by and for '
+                           'Asian American, Native Hawaiian and Pacific Islander families in {name}.'),
+        },
+        'rows': {
+            'national': ('🇺🇸', ('National groups', ''), ('Help, rights, health, scholarships and business, nationwide', '')),
+            'help': ('🤝', ('Help and community', ''), ('Community centers, family services, legal and health help', '')),
+            'youth': ('🎓', ('Kids, students and scholarships', ''), ('Youth programs, language schools and scholarships', '')),
+            'culture': ('🎉', ('Culture and heritage', ''), ('Arts, festivals, language and heritage groups', '')),
+            'business': ('💼', ('Business and professional groups', ''), ('Chambers and professional associations', '')),
+            'college': ('🏫', ('Colleges with many AAPI students', ''),
+                        ('Where at least one in ten undergraduates is Asian American, Native Hawaiian or Pacific Islander', '')),
+        },
+    },
+}
+COMMUNITY_ROWS = ('help', 'youth', 'culture', 'business', 'college', 'national')
+IRS_BMF = 'https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf'
+IRS_BULK = 'https://www.irs.gov/charities-non-profits/tax-exempt-organization-search-bulk-data-downloads'
+IPEDS_DATA = 'https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx'
+
+
+def community(sec):
+    """The built data for one section, with its national groups filled in, or None before the first build."""
+    cache = community.__dict__.setdefault('cache', {})
+    if sec not in cache:
+        path = COMMUNITY_DIR / f'{sec}.json'
+        cache[sec] = None
+        if path.exists():
+            d = json.loads(path.read_text(encoding='utf-8'))
+            curated = json.loads((ROOT / 'data' / 'ymt' / 'communities.json').read_text(encoding='utf-8'))[sec]['national']
+            keep = set(d.get('national', []))
+            d['national_rows'] = [n for n in curated if n['id'] in keep]
+            cache[sec] = d
+    return cache[sec]
+
+
+def community_count(sec, st):
+    d = community(sec)
+    return len(d['groups'].get(st, [])) + len(d['colleges'].get(st, [])) if d else 0
+
+
+def _group_what(row, city, lang):
+    i = 1 if lang == 'es' else 0
+    ntee, bucket = row[6], row[5]
+    name = row[0].lower()
+    if bucket == 'business' and 'chamber' in name:
+        kind = ('A chamber of commerce', 'Una cámara de comercio')[i]
+    elif bucket == 'business':
+        kind = ('A business or professional group', 'Un grupo de negocios o profesional')[i]
+    elif ntee in NTEE_WHAT:
+        kind = NTEE_WHAT[ntee][i]
+    else:
+        kind = ('A community group', 'Un grupo comunitario')[i]
+    where = (f' en {city}' if lang == 'es' else f' in {city}') if city else ''
+    return f'{kind}{where}.'
+
+
+def _community_card(r, lang):
+    """A card in the shape of card(), in English or Spanish. A group's own site may be in any language, so its
+    Website button carries no language label."""
+    es = lang == 'es'
+    out = [f'<article class="card" id="{esc(r["id"])}"><h3>{esc(r["name"])}</h3><p class="short">{esc(r["what"])}</p>']
+    acts = ''
+    if r.get('phone'):
+        acts += f'<a class="btn call" href="{tel(r["phone"])}">{"Llamar al" if es else "Call"} {esc(r["phone"])}</a>'
+    if r.get('url'):
+        acts += f'<a class="btn" href="{esc(r["url"])}" rel="noopener">{"Sitio web" if es else "Website"}</a>'
+    out.append(f'<p class="actions">{acts}</p>')
+    srcs = ' '.join(f'<a href="{esc(u)}" rel="noopener"' + (' hreflang="en"' if es else '') + f'>{i}</a>'
+                    for i, u in enumerate(r['sources'], 1))
+    more = (f'<p class="org">{esc(r["org"])}</p><p><strong>{"Siguiente paso" if es else "Next step"}:</strong> {esc(r["how"])}</p>'
+            + (f'<p class="src">Revisado el {esc(lib.fecha(r["reviewed_on"]))}. Fuentes{EN}: {srcs}</p>' if es else
+               f'<p class="src">Checked {esc(lib.pretty_date(r["reviewed_on"]))}. Sources: {srcs}</p>'))
+    out.append(f'<details class="more"><summary>{"Más sobre esto" if es else "More about this"}'
+               f'<span class="sr">: {esc(r["name"])}</span></summary>{more}</details></article>')
+    return ''.join(out)
+
+
+def _community_records(sec, st, lang, names):
+    """{row: [card records]} for one state: local groups by row, then colleges."""
+    d = community(sec)
+    cfg = COMMUNITY[sec][lang]
+    es = lang == 'es'
+    on = d['built_on']
+    out = defaultdict(list)
+    for row in d['groups'].get(st, []):
+        name, city, _zip, phone, url, bucket, _ntee, ein = row
+        place = f'{city}, {st}' if city else names[st]
+        how = (f'Llame o visite el sitio web y pregunte qué ofrecen, si atienden donde usted vive y {cfg["ask"]}.' if es else
+               f'Call or visit the website and ask what they offer, whether they serve where you live, and {cfg["ask"]}.')
+        org = (f'Registrado ante el IRS como organización exenta de impuestos en {place}.' if es else
+               f'Registered with the IRS as a tax-exempt group in {place}.')
+        out[bucket].append({'id': f'g{ein}', 'name': name, 'what': _group_what(row, city, lang), 'phone': phone, 'url': url,
+                            'org': org, 'how': how, 'sources': [IRS_BMF, IRS_BULK], 'reviewed_on': on})
+    for c in d['colleges'].get(st, []):
+        name, city, phone, url, share, uid = c
+        how = ('Pregunte por los programas para estudiantes latinos, la ayuda financiera y las becas.' if es and sec == 'latino' else
+               'Ask about programs for students like you, financial aid and scholarships.')
+        org = f'{city}, {st}.'
+        out['college'].append({'id': f'c{uid}', 'name': name, 'what': cfg['college'].format(share=share, year=d['college_year']),
+                               'phone': phone, 'url': url, 'org': org, 'how': how, 'sources': [IPEDS_DATA], 'reviewed_on': on})
+    return out
+
+
+def _national_records(sec, lang):
+    d = community(sec)
+    es = lang == 'es'
+    return [{'id': f'n-{n["id"]}', 'name': n['name'], 'what': n['what'] if not es else n.get('what_es', n['what']),
+             'url': n['url'], 'phone': '', 'org': n['name'],
+             'how': ('Visite el sitio web para buscar ayuda o el grupo local más cercano.' if es else
+                     'Visit the website to find help or the local chapter nearest you.'),
+             'sources': [n['url']], 'reviewed_on': d['built_on']} for n in d['national_rows']]
+
+
+def _community_rows(sec, lang, groups):
+    i = 1 if lang == 'es' else 0
+    rows = ''
+    for rid in COMMUNITY_ROWS:
+        records = groups.get(rid, [])
+        if not records:
+            continue
+        emoji, label, summary = COMMUNITY[sec]['rows'][rid]
+        n = len(records)
+        count = (f'{n} opci{"ones" if n != 1 else "ón"}' if lang == 'es' else f'{n} option{"s" if n != 1 else ""}')
+        rows += (f'<details class="need" id="{rid}"><summary><span class="ico" aria-hidden="true">{emoji}</span>'
+                 f'<h2>{esc(label[i])}</h2><span class="nsum">{esc(summary[i])}</span><span class="ncount">{count}</span>'
+                 f'</summary><div class="cards">{"".join(_community_card(r, lang) for r in records)}</div></details>')
+    return needs(rows)
+
+
+def _community_finder(lang, n, place):
+    if lang != 'es':
+        return finder(f'Search the {n} listings for {place}', 'town or name…',
+                      'Nothing matches. Try another town or word, or dial 211 and say what you need.')
+    return (f'<section class="wrap finder" id="everything" data-finder data-lang="es" '
+            f'data-none="No hay resultados. Pruebe otra ciudad o palabra, o llame al 211 y diga qué necesita." hidden>'
+            f'<label for="q">Buscar en los {n} grupos de {esc(place)}</label>'
+            f'<div class="finderrow"><input id="q" type="search" placeholder="ciudad o nombre…" autocomplete="off" '
+            f'enterkeyhint="search"><button type="button" class="btn" data-show-all aria-pressed="false">Mostrar todo</button></div>'
+            f'<p class="quiet" data-count role="status"></p><p class="quiet">Nada de lo que escribe aquí se envía ni se guarda.</p></section>')
+
+
+def _community_how(sec, lang, root):
+    d = community(sec)
+    when = lib.fecha(d['built_on']) if lang == 'es' else lib.pretty_date(d['built_on'])
+    if lang == 'es':
+        return ('<section class="wrap slim" id="how"><h2>Cómo hacemos esta lista</h2><p>Los grupos locales vienen de las listas '
+                'públicas del IRS: cada grupo exento de impuestos cuyo nombre dice que es latino o hispano, que está al día con el IRS, '
+                'que ha presentado declaraciones desde 2022 y que no es una iglesia. Lo listamos cuando su sitio web carga o cuando '
+                'dio un teléfono al IRS. Las universidades vienen del Departamento de Educación (NCES). Los grupos nacionales se '
+                f'muestran solo cuando su propio sitio carga y lleva su nombre. Revisado el {esc(when)}.</p><p>Fuentes{EN}: '
+                f'<a href="{IRS_BMF}" hreflang="en">IRS, lista de organizaciones exentas</a>, '
+                f'<a href="{IRS_BULK}" hreflang="en">IRS, datos de los formularios 990 y 990-N</a>, '
+                f'<a href="{IPEDS_DATA}" hreflang="en">NCES IPEDS</a>. ¿Conoce un grupo que falta, o ve algo desactualizado? '
+                f'<a href="{root}report.html">Díganos</a>; puede escribir en español.</p></section>')
+    who = 'Latino or Hispanic' if sec == 'latino' else 'Asian American, Native Hawaiian or Pacific Islander'
+    return ('<section class="wrap slim" id="how"><h2>How this list is made</h2><p>The local groups come from the IRS\'s public lists: '
+            f'every tax-exempt group whose name says it is {who}, that is in good standing, has filed with the IRS since 2022, '
+            'and is not a congregation. A group is listed when its website loads or it gave the IRS a phone number. Colleges '
+            'come from the U.S. Department of Education (NCES); the share of students is not the same as a federal designation. '
+            f'National groups are shown only when their own site loads and names them. Checked {esc(when)}.</p>'
+            f'<p>Sources: <a href="{IRS_BMF}">IRS exempt organizations list</a>, <a href="{IRS_BULK}">IRS Form 990 and 990-N data</a>, '
+            f'<a href="{IPEDS_DATA}">NCES IPEDS</a>. Know a group we missed, or see something out of date? '
+            f'<a href="{root}report.html">Tell us</a>.</p></section>')
+
+
+def build_community_state(data, sec, s, lang='en'):
+    st, name = s['abbr'], s['name']
+    es = lang == 'es'
+    cfg = COMMUNITY[sec][lang]
+    names = {x['abbr']: x['name'] for x in data['states']}
+    groups = _community_records(sec, st, lang, names)
+    local = sum(len(groups.get(b, [])) for b in ('help', 'youth', 'culture', 'business'))
+    groups['national'] = _national_records(sec, lang)
+    total = sum(len(v) for v in groups.values())
+    root = '../../' if es else '../'
+    path = (f'es/{sec}/' if es else f'{sec}/') + f'{st.lower()}.html'
+    i = 1 if es else 0
+    n = sum(len(groups[b]) for b in ('help', 'youth', 'culture', 'business'))
+    first = next((b for b in ('help', 'youth', 'culture', 'business') if groups.get(b)), None)
+    tiles = [glance_item('people', n, ('grupo local' if es else 'local group') if n == 1 else ('grupos locales' if es else 'local groups'),
+                         f'#{first}' if first else None, root)]
+    if groups.get('college'):
+        n = len(groups['college'])
+        tiles.append(glance_item('book', n, ('universidad' if es else 'college') + ('es' if es and n != 1 else 's' if n != 1 else ''),
+                                 '#college', root))
+    tiles.append(glance_item('star', len(groups['national']), 'grupos nacionales' if es else 'national groups', '#national', root))
+    glance = (f'<figure class="glance"><figcaption>{"En esta página" if es else "On this page"}</figcaption>'
+              f'<ul>{"".join(tiles)}</ul></figure>')
+    title = cfg['state_title'].format(name=name)
+    lede = esc(cfg['state_lede'].format(name=name))
+    if not local:
+        rest = (('Abajo están sus universidades y grupos nacionales que ayudan en todo el país.' if es else
+                 'Its colleges, and national groups that help everywhere, are below.') if groups.get('college') else
+                ('Estos grupos nacionales ayudan en todo el país.' if es else 'These national groups help everywhere.'))
+        lede = esc((f'Todavía no encontramos un grupo local en {name} que cumpla nuestra regla para listarlo. ' if es else
+                    f'We have not yet found a local group in {name} that meets our rule for listing. ') + rest)
+    sname = esc(name)
+    more = []
+    if es:
+        more = [f'<li><a href="../../states/{st.lower()}.html" hreflang="en">Ayuda para mamás en {sname}{EN}</a></li>',
+                f'<li><a href="../help.html">Guías en español</a></li>',
+                f'<li><a href="index.html">Familias latinas en todos los estados</a></li>']
+    else:
+        more = [f'<li><a href="../states/{st.lower()}.html">Help for moms in {sname}</a></li>',
+                '<li><a href="../help/immigrant-families.html">Immigrant families</a></li>',
+                f'<li><a href="index.html">{esc(cfg["title"])} in every state</a></li>']
+        if sec == 'latino':
+            more.insert(1, f'<li><a href="../es/latino/{st.lower()}.html" lang="es" hreflang="es">En español: {sname}</a></li>')
+    links = (f'<section class="wrap slim"><h2>{"Más ayuda" if es else "More help"}</h2>'
+             f'<ul class="statelinks">{"".join(more)}</ul></section>')
+    switch = ''
+    if sec == 'latino':
+        switch = (lang_switch(f'../../latino/{st.lower()}.html', f'{st.lower()}.html', 'es') if es else
+                  lang_switch(f'{st.lower()}.html', f'../es/latino/{st.lower()}.html', 'en', es_label='En español'))
+    body = (switch + hero(esc(title), lede, glance) + _community_finder(lang, total, name)
+            + _community_rows(sec, lang, groups) + links + _community_how(sec, lang, root)
+            + ('' if es else closing(root)))
+    base = f"https://{data['site']['domain']}/"
+    about = {'@type': 'CollectionPage', '@id': base + path, 'url': base + path, 'name': title,
+             'inLanguage': lang, 'isPartOf': {'@id': base + '#website'}, 'about': {'@type': 'State', 'name': name}}
+    index = (f'es/{sec}/' if es else f'{sec}/') + 'index.html'
+    trail = breadcrumbs(data, [(cfg['title'], index), (name, path)])
+    if local:
+        g = (f'{local:,} grupo local' if local == 1 else f'{local:,} grupos locales') if es else \
+            (f'{local:,} local group' if local == 1 else f'{local:,} local groups')
+    else:
+        g = 'grupos locales' if es else 'local groups'
+    desc = fit_desc([f'{title}: {g}, universidades y grupos nacionales, con teléfono y sitio web. Gratis, sin registrarse.',
+                     f'{title}: {g}, universidades y grupos nacionales, con teléfono y sitio web.',
+                     f'{title}: {g} y grupos nacionales, con teléfono y sitio web.'] if es else
+                    [f'{title}: {g}, colleges and national groups, with phone numbers and websites. Free, no sign-up.',
+                     f'{title}: {g}, colleges and national groups, with phones and websites.',
+                     f'{title}: {g} and national groups, with phones and websites.'])
+    if es:
+        alt = (f'\n<link rel="alternate" hreflang="es" href="{base}{path}">'
+               f'\n<link rel="alternate" hreflang="en" href="{base}{sec}/{st.lower()}.html">')
+        return page_es(data, path, title, desc, body, head_extra=alt + structured_data(about, trail))
+    alt = ''
+    if sec == 'latino':
+        alt = (f'\n<link rel="alternate" hreflang="en" href="{base}{path}">'
+               f'\n<link rel="alternate" hreflang="es" href="{base}es/latino/{st.lower()}.html">')
+    return page(data, path, title, desc, body, head_extra=alt + structured_data(about, trail))
+
+
+def build_community_index(data, sec, lang='en'):
+    es = lang == 'es'
+    cfg = COMMUNITY[sec][lang]
+    d = community(sec)
+    root = '../../' if es else '../'
+    path = (f'es/{sec}/' if es else f'{sec}/') + 'index.html'
+    counts = {s['abbr']: community_count(sec, s['abbr']) for s in data['states']}
+    groups_n = sum(len(v) for v in d['groups'].values())
+    colleges_n = sum(len(v) for v in d['colleges'].values())
+    with_any = sum(1 for v in d['groups'].values() if v)
+    tiles = [glance_item('people', groups_n, 'grupos locales' if es else 'local groups', root=root),
+             glance_item('pin', with_any, 'estados con grupos' if es else 'states with groups', '#states', root=root),
+             glance_item('book', colleges_n, 'universidades' if es else 'colleges', root=root),
+             glance_item('star', len(d['national_rows']), 'grupos nacionales' if es else 'national groups', '#national', root=root)]
+    glance = (f'<figure class="glance"><figcaption>{"En esta sección" if es else "In this section"}</figcaption>'
+              f'<ul>{"".join(tiles)}</ul></figure>')
+    opts = ''.join(f'<option value="{s["abbr"].lower()}.html">{esc(s["name"])} ({counts[s["abbr"]]})</option>'
+                   for s in data['states'])
+    pick = (f'<div class="statepick"><label for="pick">{"Elija su estado" if es else "Pick your state"}</label>'
+            f'<select id="pick" data-state-pick><option value="">{"Elija…" if es else "Choose…"}</option>{opts}</select></div>')
+    grid = state_grid(data, href=lambda a: f'{a.lower()}.html')
+    items = ''.join(f'<li><a href="{s["abbr"].lower()}.html">{esc(s["name"])}<small>{counts[s["abbr"]]}</small></a></li>'
+                    for s in data['states'])
+    states = (f'<section class="wrap mapwrap" id="states" aria-labelledby="states-h"><h2 id="states-h">'
+              f'{"Su estado" if es else "Your state"}</h2>{grid}<details class="maplist"><summary>'
+              f'{"Los" if es else "All"} {len(data["states"])} {"como lista, con el número de grupos" if es else "as a list, with how many are listed"}'
+              f'</summary><ul class="statelist">{items}</ul></details></section>')
+    national = _community_rows(sec, lang, {'national': _national_records(sec, lang)})
+    if es:
+        more = ('<section class="wrap slim"><h2>Más ayuda</h2><ul class="statelinks">'
+                '<li><a href="../help.html">Guías en español</a></li>'
+                f'<li><a href="../../help/immigrant-families.html" hreflang="en">Familias inmigrantes{EN}</a></li>'
+                f'<li><a href="../../states.html" hreflang="en">Ayuda para mamás en su estado{EN}</a></li></ul></section>')
+    else:
+        more = ('<section class="wrap slim"><h2>More help</h2><ul class="statelinks">'
+                '<li><a href="../help/immigrant-families.html">Immigrant families</a></li>'
+                '<li><a href="../states.html">Help for moms in your state</a></li>'
+                + ('<li><a href="../es/help.html" lang="es" hreflang="es">Guías en español</a></li>' if sec == 'latino' else
+                   '<li><a href="../latino/index.html">Latino and Hispanic families</a></li>')
+                + '</ul></section>')
+    switch = ''
+    if sec == 'latino':
+        switch = (lang_switch('../../latino/index.html', 'index.html', 'es') if es else
+                  lang_switch('index.html', '../es/latino/index.html', 'en'))
+    body = (switch + hero(esc(cfg['title']), esc(cfg['lede']), pick + glance) + states + national + more
+            + _community_how(sec, lang, root) + ('' if es else closing(root)))
+    base = f"https://{data['site']['domain']}/"
+    about = {'@type': 'CollectionPage', '@id': base + path, 'url': base + path, 'name': cfg['title'],
+             'inLanguage': lang, 'isPartOf': {'@id': base + '#website'}}
+    trail = breadcrumbs(data, [(cfg['title'], path)])
+    desc = (f'{cfg["title"]}: {groups_n:,} grupos locales en {with_any} estados, más universidades y grupos nacionales. Gratis.' if es else
+            f'{cfg["title"]}: {groups_n:,} local groups in {with_any} states, plus colleges and national groups. Free, no sign-up.')
+    if es:
+        alt = f'\n<link rel="alternate" hreflang="es" href="{base}{path}">\n<link rel="alternate" hreflang="en" href="{base}latino/index.html">'
+        return page_es(data, path, cfg['title'], desc, body, head_extra=alt + structured_data(about, trail))
+    alt = ''
+    if sec == 'latino':
+        alt = f'\n<link rel="alternate" hreflang="en" href="{base}{path}">\n<link rel="alternate" hreflang="es" href="{base}es/latino/index.html">'
+    return page(data, path, cfg['title'], desc, body, head_extra=alt + structured_data(about, trail))
+
+
+def fit_desc(options, limit=160):
+    """The first description that fits in a search result (about 160 characters), else the last."""
+    return next((o for o in options if len(o) <= limit), options[-1])
+
+
+def community_lines(s, root='../'):
+    """The lines on a state page that point at the state's Latino and AAPI pages, for each that has listings (they go in
+    the Native families block, native_line)."""
+    out = ''
+    for sec in COMMUNITY:
+        n = community_count(sec, s['abbr'])
+        if n:
+            cfg = COMMUNITY[sec]['en']
+            link = f'<a href="{root}{sec}/{s["abbr"].lower()}.html">{esc(cfg["state_title"].format(name=s["name"]))}</a>'
+            out += f'<p>{cfg["state_line"].format(link=link, n=n, name=esc(s["name"]))}</p>'
+    return out
+
+
+def build_community_pages(data):
+    files = {}
+    for sec in COMMUNITY:
+        if not community(sec):
+            continue
+        files[f'{sec}/index.html'] = build_community_index(data, sec)
+        for s in data['states']:
+            files[f'{sec}/{s["abbr"].lower()}.html'] = build_community_state(data, sec, s)
+        if 'es' in COMMUNITY[sec]:
+            files[f'es/{sec}/index.html'] = build_community_index(data, sec, 'es')
+            for s in data['states']:
+                files[f'es/{sec}/{s["abbr"].lower()}.html'] = build_community_state(data, sec, s, 'es')
+    return files
+
+
 def build_all(data):
     files = {
         'index.html': build_index(data), 'help.html': build_help(data), 'connect.html': build_connect(data),
@@ -2658,8 +3090,9 @@ def build_all(data):
     for s in data['states']:
         files[f'states/{s["abbr"].lower()}.html'] = build_state(data, s)
     files.update(build_county_pages(data))
+    files.update(build_community_pages(data))
     for p in files:  # "in the District of Columbia", as it reads in a sentence
-        if p == 'states/dc.html' or p.startswith('states/dc/'):
+        if p == 'states/dc.html' or p.startswith('states/dc/') or p in ('latino/dc.html', 'aapi/dc.html'):
             files[p] = the_district(files[p])
     if data.get('world', {}).get('countries'):
         files['world.html'] = build_world(data)

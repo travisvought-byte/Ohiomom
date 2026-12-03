@@ -93,6 +93,7 @@ AAPI = re.compile(
 NOT_LATINO = re.compile(
     r"\bdominican (sisters|friars|fathers|brothers|order|province|priory|nuns|monaster\w*|laity|college|university|"
     r"academy|high school|school|congregation|community of|retreat|sisters)\b|\bsisters? of\b|"
+    r"\bdominicans of\b|\bital(y|ian[oa]?s?)\b|\bdella\b|"
     r"\bbrazilian (jiu|jiu-jitsu|bjj)|\bjiu[- ]?jitsu\b|\bpanama city\b|\bbarrio (logan )?brewing\b", re.I)
 NOT_AAPI = re.compile(
     r"\bvietnam (veterans|vets|era|memorial|war)\b|\bkorean war\b|\bchina paint|\bfine china\b|\bchinese crested\b|"
@@ -101,11 +102,52 @@ NOT_AAPI = re.compile(
     r"\btang soo do\b|\bmartial arts?\b|\bindiana\b|\bindian (river|lake|hills?|creek|trails?|guides?|princess|"
     r"motorcycles?|springs?|head|harbor|valley|rocks?|wells|land|mound|ridge)\b|\bamerican indian\b|"
     r"\bjapanese (beetle|maple)\b|\bthai (restaurant|kitchen)\b|\bsamoa (joe)\b", re.I)
+# Groups whose names say their work is in another country ("Hope for Honduras", "Teach for Bangladesh", "Friends of
+# Fiji"): good work, but not help for a family here. A local "India Association" or "Friends of Tibetan Culture" stays.
+_LAND = (r"mexico|el salvador|guatemala|honduras|nicaragua|colombia|venezuela|cuba|peru|ecuador|argentina|chile|bolivia|"
+         r"paraguay|uruguay|costa rica|panama|brazil|latin america|central america|south america|dominican republic|"
+         r"china|taiwan|korea|japan|vietnam|philippines|cambodia|laos|thailand|burma|myanmar|nepal|bhutan|bangladesh|"
+         r"pakistan|sri lanka|india|indonesia|malaysia|singapore|mongolia|tibet|samoa|tonga|fiji|micronesia|"
+         r"marshall islands|palau|asia|hong kong")
+_PEOPLE = (r"mexican|salvadoran|guatemalan|honduran|nicaraguan|colombian|venezuelan|cuban|peruvian|ecuadorian|argentine|"
+           r"argentinian|chilean|bolivian|paraguayan|uruguayan|costa rican|panamanian|brazilian|dominican|chinese|"
+           r"taiwanese|korean|japanese|vietnamese|filipino|cambodian|laotian|thai|burmese|nepali|nepalese|bhutanese|"
+           r"bangladeshi|pakistani|sri lankan|indian|indonesian|malaysian|mongolian|tibetan|samoan|tongan|fijian")
+ABROAD = re.compile(
+    rf"\b(in|for|to|into)\s+(the\s+)?(rural\s+|northern\s+|southern\s+)?({_LAND})\b"
+    rf"|\b({_LAND})\s+(relief|missions?|orphan\w*|aid|outreach|projects?|children|kids|villages?|water|medical mission|clinics?)\b"
+    rf"|\b(hope for|help(ing)? (the )?|aid (to|for)|relief for|support for|schools for|water for|bridges? to)\s*(the\s+)?({_LAND}|{_PEOPLE})\b"
+    rf"|\b(of|for)\s+({_PEOPLE})\s+(children|orphans|kids|villages?|girls|daughters)\b"
+    rf"|\b(us|u\.s\.|usa|america|american|united states)[- ]+({_LAND})\s+(friendship|partnership|business council|relations|"
+    rf"alliance|exchange|society|foundation|council)\b|\bpartners of the americas\b", re.I)
+FRIENDS_ABROAD = re.compile(rf"\bfriends of (the )?({_LAND})\b", re.I)
+LOCAL_WORDS = re.compile(r"\b(association|club|community|center|centre)\b", re.I)
+# A country's name with nothing that says the group meets here ("Light of Honduras", "Smile Bangladesh", "Cambodian
+# Kids Foundation") is work abroad too; a "Casa Argentina de Houston", "Bangladesh Mela" or "Dances of India" stays.
+_STATES = (r"alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|"
+           r"illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|"
+           r"missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|"
+           r"ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|"
+           r"virginia|washington|west virginia|wisconsin|wyoming|nueva york|nuevo mexico")
+LAND_ONLY = re.compile(rf"(?<!new )(?<!nuevo )\b({_LAND})\b|\b({_PEOPLE})\s+(kids|children|orphans)\b", re.I)
+HERE_WORDS = re.compile(
+    rf"\b(associations?|asociacion|club|clubs|community|communities|comunidad|center|centre|centro|casa|society|council|"
+    rf"chamber|schools?|escuela|academy|festival|mela|parade|fair|americans?|usa|u\.s\.a?|united states|eeuu|language|"
+    rf"league|federation|alliance|coalition|sangam|samaj|mandal|alumni|nurses|physicians|professionals?|arts?|cultural|"
+    rf"culture|dances?|danza|ballet|folklorico|teatro|theater|theatre|music|forum|gagana|of greater|of metropolitan|"
+    rf"of (north|south|east|west|central)\w*|{_STATES})\b", re.I)
+
+
+def abroad(name):
+    return bool(ABROAD.search(name) or (FRIENDS_ABROAD.search(name) and not LOCAL_WORDS.search(name))
+                or (LAND_ONLY.search(name) and not HERE_WORDS.search(name)))
+
+
 # Congregations and religious orders: a family guide lists help and community, not places of worship.
 RELIGIOUS = re.compile(
-    r"\b(church|churches|iglesias?|ministr(y|ies)|ministerios?|parish|parroquia|temple|templo|gurdwara|mosque|masjid|"
-    r"islamic|buddhis[tm]|buddha|hindu|mandir|sangha|dharma|catholic|baptist|bautista|methodist|presbyterian|"
-    r"lutheran|evangel\w*|pentecost\w*|apostol\w*|christian|cristian[oa]s?|congregation|congregacion|missions?|"
+    r"\b(church|churches|iglesias?|ministr(y|ies)|ministerios?|parish(es)?|parroquia|temples?|templo|gurdwara|mosques?|masjid|"
+    r"islamic|buddhis[tm]s?|buddha|hindus?|mandir|sangha|dharma|catholics?|baptists?|bautista|methodists?|presbyterians?|"
+    r"lutherans?|evangel\w*|pentecost\w*|apostol\w*|christians?|cristian[oa]s?|congregations?|congregacion|missions?|"
     r"mision(es)?|bible|biblia|gospel|worship|seminary|diocese|cathedral|chapel|capilla|asamblea|adventist|"
     r"jehovah|calvary|nazarene|assembly of god|asambleas de dios|monaster\w*|jesus|cristo|christ|god)\b", re.I)
 
@@ -238,7 +280,7 @@ def load_bmf(src):
             if ntee[:1] in SKIP_NTEE or RELIGIOUS.search(both):
                 seen['congregation, or not family help'] += 1
                 continue
-            if ntee[:1] == 'Q' and not re.search(r'\b(association|community|society|club|center|centre|council|alliance|'
+            if abroad(both) or ntee[:1] == 'Q' and not re.search(r'\b(association|community|society|club|center|centre|council|alliance|'
                                                  r'league|federation|organization|asociacion|comunidad)\b', both, re.I):
                 seen['aid sent abroad'] += 1
                 continue
@@ -359,6 +401,12 @@ def tag(xml, name):
     return m.group(1).strip() if m else ''
 
 
+def looks_cut(name):
+    """The IRS file keeps up to 70 characters of a name: one that nearly fills them, or ends on a joining word, may have
+    been cut short (its 990 has the whole name)."""
+    return len(name) >= 64 or bool(re.search(r'\b(and|of|for|the|in|on|to|at|de|del|la|las|los|y)$', name.strip(), re.I))
+
+
 def load_efile(src, orgs):
     """Website and phone from each group's newest Form 990 or 990-EZ, read straight out of the IRS zips."""
     cache_path = src / 'xml' / 'found.json'
@@ -375,7 +423,9 @@ def load_efile(src, orgs):
     print('e-filed 990 or 990-EZ since', min((v[3] for v in newest.values()), default='-'), 'for', len(newest), 'groups', flush=True)
     for ein, (key, obj, batch, year) in newest.items():
         orgs[ein]['filed'] = key[0]
-    todo = {ein: v for ein, v in newest.items() if v[1] not in cache}
+    # a return read before names were kept is read again only for a name the IRS file cut short
+    todo = {ein: v for ein, v in newest.items()
+            if v[1] not in cache or ('name' not in cache[v[1]] and looks_cut(orgs[ein]['name']))}
     by_batch = defaultdict(list)
     unbatched = []
     for ein, (key, obj, batch, year) in todo.items():
@@ -407,7 +457,10 @@ def load_efile(src, orgs):
         ein, obj, remote, info = job
         xml = member_bytes(remote, info).decode('utf-8', 'replace')
         filer = re.search(r'<(?:\w+:)?Filer>(.*?)</(?:\w+:)?Filer>', xml, re.S)
-        return obj, {'url': tag(xml, 'WebsiteAddressTxt'), 'phone': tag(filer.group(1), 'PhoneNum') if filer else '',
+        f = filer.group(1) if filer else ''
+        name = ' '.join(x for x in (tag(f, 'BusinessNameLine1Txt') or tag(f, 'BusinessNameLine1'),
+                                    tag(f, 'BusinessNameLine2Txt') or tag(f, 'BusinessNameLine2')) if x)
+        return obj, {'url': tag(xml, 'WebsiteAddressTxt'), 'phone': tag(f, 'PhoneNum'), 'name': name,
                      'mission': (tag(xml, 'ActivityOrMissionDesc') or tag(xml, 'MissionDesc')
                                  or tag(xml, 'PrimaryExemptPurposeTxt'))[:240]}
 
@@ -433,6 +486,7 @@ def load_efile(src, orgs):
             o['url'] = clean_url(found['url'])
         o['phone'] = phone10(found['phone']) or o['phone']
         o['mission'] = found.get('mission', '')
+        o['name990'] = found.get('name', '')
 
 
 def alive(o):
@@ -530,7 +584,16 @@ def check_national(entries):
 
 # ------------------------------------------------------------------ the build
 def display_name(o):
-    name = smart_title(o['name'])
+    name = o['name']
+    if looks_cut(name):
+        full = o.get('name990', '')
+        if len(full) > len(name) and full.lower().startswith(name.lower()[:20]):
+            name = full
+        else:   # drop the cut-off word and any joining word left at the end
+            if len(name) >= 70:
+                name = name.rsplit(' ', 1)[0]
+            name = re.sub(r'(\s+(and|of|for|the|in|on|to|at|de|del|la|las|los|y|&|-|,))+$', '', name.strip(), flags=re.I)
+    name = smart_title(name)
     if o['alt'] and len(o['alt']) < 60 and not re.fullmatch(r'[%#\d\s-]*', o['alt']):
         name += ', ' + smart_title(o['alt'])
     return name

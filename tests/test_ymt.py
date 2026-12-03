@@ -547,10 +547,13 @@ class SiteTests(unittest.TestCase):
         # their seven Spanish twins under es/help/ with the Spanish landing page es/help.html among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
         # and the old address of the jokes that passes visitors on to it, once an affirmation is approved; 46 Ohio pages (26 in English, and the
         # Ohio help hub and four help pages in Spanish, Somali, Haitian Creole and Nepali, scripts/ohio_i18n.py);
-        # the family guide; and one page for every U.S. county
+        # the family guide; one page for every U.S. county; and the Latino and AAPI sections, each a front page and one page
+        # per state and DC, the Latino one in Spanish too (scripts/communities.py, built once its data exists)
         world = 1 + len(lib.load()['world']['countries'])
         counties = len(lib.load()['counties'])
-        self.assertEqual(len(expected), 80 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties)
+        states = len(lib.load()['states'])
+        communities = sum((1 + states) * (1 + ('es' in ymt_build.COMMUNITY[sec])) for sec in ymt_build.COMMUNITY if ymt_build.community(sec))
+        self.assertEqual(len(expected), 80 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties + communities)
         for path, picture in expected.items():
             p = parse(path)
             meta = {a.get('property') or a.get('name'): a.get('content') for t, a in p.tags if t == 'meta'}
