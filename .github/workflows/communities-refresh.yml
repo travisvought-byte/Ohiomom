@@ -1,0 +1,78 @@
+name: Latino and AAPI sections refresh
+# Builds the Latino and Hispanic (/latino/) and Asian American and Pacific Islander (/aapi/) sections from the IRS
+# exempt organizations files, the IRS 990-N and 990 e-file data, and the NCES college files (scripts/communities.py),
+# checks every website again, rebuilds the pages and runs every check. Monthly on main it commits to main; on a
+# claude/ branch, a push that changes the script or its list runs it and commits the data back to that branch.
+on:
+  schedule:
+    - cron: '17 11 8 * *'
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - scripts/communities.py
+      - data/ymt/communities.json
+      - .github/workflows/communities-refresh.yml
+permissions:
+  contents: write
+concurrency:
+  group: communities-refresh-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy openpyxl
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Returns already read on an earlier run
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/src/xml/found.json
+          key: communities-returns-${{ github.run_id }}
+          restore-keys: communities-returns-
+      - name: Download the IRS and NCES files, read the returns, check websites, build the data
+        id: data
+        run: python3 scripts/communities.py "$RUNNER_TEMP/src" ${{ github.event_name == 'schedule' && '--recheck' || '' }} | tee "$RUNNER_TEMP/communities.txt"
+      - name: Rebuild the pages
+        run: python3 scripts/ymt_build.py
+      - name: Every check the pull request would get
+        id: checks
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/build.py --check
+          python3 scripts/ymt_validate.py
+          python3 scripts/ymt_build.py --check
+          python3 scripts/prerender_ohio.py --check
+          python3 scripts/home_extras.py --check
+          python3 scripts/ohio_map.py --check
+          python3 scripts/christmas_data.py --check
+          python3 -m unittest discover tests
+          npm test
+      - name: Summary
+        if: always()
+        run: grep -E '^(latino|aapi|  by state|  rows|IRS|990|e-filed|filed since|read|checking)' "$RUNNER_TEMP/communities.txt" >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Commit when anything changed
+        # On main only when every check passed; on a working branch the data comes back either way, for review.
+        if: always() && steps.data.outcome == 'success' && (steps.checks.outcome == 'success' || github.ref != 'refs/heads/main')
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="${GITHUB_REF_NAME}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
+          git commit -m "Refresh the Latino and AAPI sections from the IRS and NCES files ($(date +%B\ %Y))"
+          git pull --rebase origin "$branch"
+          git push origin "HEAD:$branch"
