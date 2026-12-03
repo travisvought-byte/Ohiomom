@@ -59,6 +59,8 @@ GUIDES = {
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
 NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
+# Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
+TARDY = 'https://earthrules.org/tardy-school/index.html'
 
 
 def guide_link(key, text=None):
@@ -91,6 +93,7 @@ IAM = [
     ('having a really hard time', 'help.html#take-care'),
     ('new here and want to meet moms', 'connect.html'),
     ('new to adult life, with bills, renting and taxes (Earth Rules)', GUIDES['earth'][1]),
+    ('neurodivergent, or learning what school skipped (Tardy School)', TARDY),
     ('a grandparent looking for bingo or a senior center (Find Bingo)', GUIDES['bingo'][1]),
     ('raising kids outside the U.S.', 'world.html'),
 ]
@@ -104,13 +107,15 @@ MADE_FOR_YOU = [
     ('court', 'Family court or children services in Ohio', f'<a href="{AOO_FAMILY}">Ohio Family Court Watch (Abuse of Office)</a>'),
     ('scales', 'Arrested or jailed in Ohio, or someone you love is', f'<a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>'),
     ('doc', 'New to adult life, with bills, renting and taxes', guide_link('earth')),
+    ('book', 'Neurodivergent teens and adults, and anyone learning what school skipped', f'<a href="{TARDY}">Tardy School (Earth Rules)</a>'),
     ('people', 'Grandparents and older relatives looking for bingo or a senior center', guide_link('bingo')),
 ]
 
 # One line under a need, on the help page and every state page, for the guide built for the people that need serves.
 GUIDE_NOTES = {
     'military': f'More for military and veteran families, from VA benefits to a family guide for every state: the {guide_link("vets")}.',
-    'kids-differently': f'For disability help for the whole family, parents with a disability included, {guide_link("mob")} covers rights, equipment and local programs in every state.',
+    'kids-differently': f'For disability help for the whole family, parents with a disability included, {guide_link("mob")} covers rights, equipment and local programs in every state. '
+                        f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
 }
 
 
@@ -138,7 +143,8 @@ def state_guide_notes(s):
     n = esc(s['name'])
     return {
         'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>.',
-        'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}.',
+        'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}. '
+                            f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
     }
 
 
