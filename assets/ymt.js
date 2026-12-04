@@ -17,6 +17,20 @@
     rows.forEach(function (row) { row.addEventListener('toggle', sync); });
     sync();
   });
+  // "I'm…" dropdown: it opens and works with no script; this only closes it on Escape, on a click outside it, or when
+  // the keyboard moves on past it.
+  document.querySelectorAll('[data-dropdown]').forEach(function (box) {
+    var head = box.querySelector('summary');
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && box.open) { box.open = false; head.focus(); }
+    });
+    box.addEventListener('focusout', function (e) {
+      if (box.open && e.relatedTarget && !box.contains(e.relatedTarget)) { box.open = false; }
+    });
+    document.addEventListener('click', function (e) {
+      if (box.open && !box.contains(e.target)) { box.open = false; }
+    });
+  });
   // State picker: jump straight to the chosen state's page.
   document.querySelectorAll('[data-state-pick]').forEach(function (sel) {
     sel.addEventListener('change', function () {

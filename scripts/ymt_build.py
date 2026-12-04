@@ -186,9 +186,13 @@ def iam_items():
 
 
 def iam_block(items, root=''):
-    """The "I'm…" chooser: short links that each say who she is and go straight to the help for that."""
+    """The "I'm…" chooser: short links that each say who she is and go straight to the help for that.
+    Folded into one dropdown (owner direction, December 4, 2026: listing every choice out was too much). It is a
+    details/summary disclosure, so it opens and works by keyboard and screen reader with no script, and every choice
+    stays a real link; assets/ymt.js only adds closing on Escape or a click elsewhere."""
     links = ''.join(f'<li><a href="{h if h.startswith("https://") else root + h}">{esc(t)}</a></li>' for t, h in items)
-    return f'<nav class="iam" aria-labelledby="iam-h"><h2 id="iam-h">I’m…</h2><ul>{links}</ul></nav>'
+    return (f'<nav class="iam iampick" aria-labelledby="iam-h"><h2 id="iam-h">I’m…</h2>'
+            f'<details data-dropdown><summary>Choose what fits you</summary><ul>{links}</ul></details></nav>')
 
 
 # ohiomom.org is one way into this site: its home page goes straight to the Ohio landing page.
