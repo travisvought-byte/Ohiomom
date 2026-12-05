@@ -63,6 +63,7 @@ AOO_GUIDE = 'https://abuseofoffice.org/family-court-guide/'
 NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
+MEN = 'https://earthrules.org/men/index.html'
 
 
 def guide_link(key, text=None):
@@ -112,6 +113,7 @@ MADE_FOR_YOU = [
     ('scales', 'Arrested or jailed in Ohio, or someone you love is', f'<a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>'),
     ('doc', 'New to adult life, with bills, renting and taxes', guide_link('earth')),
     ('book', 'Neurodivergent teens and adults, and anyone learning what school skipped', f'<a href="{TARDY}">Tardy School (Earth Rules)</a>'),
+    ('people', 'Dads and partners who want to do their share', f'<a href="{MEN}">For men (Earth Rules)</a>'),
     ('people', 'Grandparents and older relatives looking for bingo or a senior center', guide_link('bingo')),
 ]
 
