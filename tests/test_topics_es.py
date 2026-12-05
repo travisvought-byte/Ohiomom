@@ -117,7 +117,7 @@ class SpanishGuideTests(unittest.TestCase):
         """Every outside link is a sister guide, a listing already on the site, or an agency page listed under the
         page's sources; every link to a page that is not in Spanish says so, and every source keeps its checked date."""
         spanish = DATA['topics_es']['spanish_pages']
-        guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY}
+        guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY, ymt_build.AOO_GUIDE}
         reused = {r['url'] for r in DATA['resources']} | {u for r in DATA['resources'] for u in r['sources']}
         reused |= {link['url'] for r in DATA['resources'] for link in r.get('links', [])}
         reused |= {w['url'] for w in DATA['topics_es']['listings'].values() if w.get('url')}

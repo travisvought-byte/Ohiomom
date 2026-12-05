@@ -456,12 +456,13 @@
    "name": "Child support: open or change a case",
    "org": "Ohio Office of Child Support",
    "what": "Your county Child Support Enforcement Agency can establish paternity, set up a support order, collect payments and review an order when circumstances change.",
-   "how": "Start on the state child support website or call the customer service line to reach your county agency.",
+   "how": "Call the customer service line to reach your county agency. Ohio Legal Help explains how child support is set and how to ask for it.",
    "phone": "800-686-1556",
-   "url": "https://jfs.ohio.gov/child-support",
+   "url": "https://www.ohiolegalhelp.org/detail/child-support",
    "sources": [
     "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/RELEASES/Child%20Support%20Awareness%20Month.pdf",
-    "https://lickingcounty.gov/depts/csea/getting/default.htm"
+    "https://lickingcounty.gov/depts/csea/getting/default.htm",
+    "https://www.ohiolegalhelp.org/detail/child-support"
    ],
    "reviewed_on": "2026-11-13"
   },

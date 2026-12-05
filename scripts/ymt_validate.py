@@ -71,7 +71,7 @@ def check_topics(data, errors):
                     errors.append(f'{who}: no sister guide {target}')
                 elif target.startswith('https://'):
                     links.append(target)
-                elif not target.startswith(('guide:', 'aoo-family', 'tel:', '#')) and not (
+                elif not (target.startswith(('guide:', 'tel:', '#')) or target in ('aoo-family', 'aoo-guide')) and not (
                         target.startswith('help/') and target[5:-5] in slugs) and not (ROOT / target).is_file():
                     errors.append(f'{who}: no page {target}')
         for c in t.get('cards', []):
@@ -183,7 +183,7 @@ def check_topics_es(data, errors):
                     links.append(target)
                 elif target.startswith('help/'):
                     errors.append(f'{who}: {target} is the English guide; link es/{target}')
-                elif not target.startswith(('guide:', 'aoo-family', 'tel:', '#')) and not (
+                elif not (target.startswith(('guide:', 'tel:', '#')) or target in ('aoo-family', 'aoo-guide')) and not (
                         target.startswith('es/help/') and target[8:-5] in es) and not (ROOT / target).is_file():
                     errors.append(f'{who}: no page {target}')
         cards = w.get('cards', {})

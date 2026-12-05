@@ -58,6 +58,8 @@ GUIDES = {
 }
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
+# The family court guide on Abuse of Office: custody, child support and divorce, every step, with a page for every state.
+AOO_GUIDE = 'https://abuseofoffice.org/family-court-guide/'
 NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
@@ -85,6 +87,7 @@ IAM = [
     ("a Native mom or family (Nina's Map)", GUIDES['nina'][1]),
     ('a Black mom or family, or building Black community (Afromaps)', GUIDES['afro'][1]),
     ('raising my grandkids', 'kinship.html'),
+    ('in family court over custody, child support or divorce (Abuse of Office)', AOO_GUIDE),
     ('in family court or dealing with children services in Ohio (Abuse of Office)', AOO_FAMILY),
     ('a teen mom or dad', 'help/teen-parents.html'),
     ('an immigrant family', 'help/immigrant-families.html'),
@@ -104,6 +107,7 @@ MADE_FOR_YOU = [
     ('people', 'Black moms, families and communities', guide_link('afro')),
     ('star', 'Military and veteran families', guide_link('vets')),
     ('blocks', 'Kids or parents with disabilities', guide_link('mob')),
+    ('court', 'Custody, child support or divorce in family court', f'<a href="{AOO_GUIDE}">the family court guide (Abuse of Office)</a>'),
     ('court', 'Family court or children services in Ohio', f'<a href="{AOO_FAMILY}">Ohio Family Court Watch (Abuse of Office)</a>'),
     ('scales', 'Arrested or jailed in Ohio, or someone you love is', f'<a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>'),
     ('doc', 'New to adult life, with bills, renting and taxes', guide_link('earth')),
@@ -113,6 +117,8 @@ MADE_FOR_YOU = [
 
 # One line under a need, on the help page and every state page, for the guide built for the people that need serves.
 GUIDE_NOTES = {
+    'single-parent': f'Going through family court over custody, child support or divorce? The <a href="{AOO_GUIDE}">family court guide</a> '
+                     'on Abuse of Office walks through every step, with each state\'s official forms, child support agency and free legal aid.',
     'military': f'More for military and veteran families, from VA benefits to a family guide for every state: the {guide_link("vets")}.',
     'kids-differently': f'For disability help for the whole family, parents with a disability included, {guide_link("mob")} covers rights, equipment and local programs in every state. '
                         f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
@@ -142,6 +148,8 @@ def state_guide_notes(s):
     """GUIDE_NOTES for one state's page: the same lines, pointed at that state's page on each guide."""
     n = esc(s['name'])
     return {
+        'single-parent': f'In family court in {n}? <a href="{AOO_GUIDE}{state_slug(s["name"])}.html">The family court guide: {n}</a> '
+                         f'on Abuse of Office has {n}\'s official forms, child support agency and free legal aid, and every step from filing to appeal.',
         'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>.',
         'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}. '
                             f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
@@ -900,11 +908,13 @@ def topics(data):
 
 def topic_href(target, root=''):
     """Where a [label](target) link in data/ymt/topics.json goes: a sister guide (guide:<key>), Ohio Family Court Watch
-    (aoo-family), an outside https page, a phone number, a place on the same page (#id) or another page of this site."""
+    (aoo-family), the family court guide (aoo-guide), an outside https page, a phone number, a place on the same page (#id) or another page of this site."""
     if target.startswith('guide:'):
         return GUIDES[target[6:]][1]
     if target == 'aoo-family':
         return AOO_FAMILY
+    if target == 'aoo-guide':
+        return AOO_GUIDE
     if target.startswith(('https://', 'tel:', '#')):
         return target
     return root + target
@@ -1080,7 +1090,7 @@ def es_text(data, text, root=''):
         attrs = ' rel="noopener"' if target.startswith('https://') else ''
         if english:
             attrs += ' hreflang="en"'
-        if target.startswith('guide:') or target == 'aoo-family':
+        if target.startswith('guide:') or target in ('aoo-family', 'aoo-guide'):
             attrs += ' lang="en"'  # a sister guide's own name
         out.append(f'<a href="{esc(href)}"{attrs}>{esc(m.group(1))}</a>' + (EN if english else ''))
         last = m.end()
@@ -2257,7 +2267,9 @@ def county_rows(data, st, fips, shard, x, root):
 
 
 # Under free legal help on an Ohio county page: the Ohio guide to rights and to the family courts (GUIDES).
-OHIO_COURTS = (f'<p class="quiet">In a family court or children services case in Ohio, <a href="{AOO_FAMILY}">Ohio Family Court Watch '
+OHIO_COURTS = (f'<p class="quiet">Going through family court in Ohio? <a href="{AOO_GUIDE}ohio.html">The family court guide: Ohio</a> '
+               '(Abuse of Office) walks through every step, with Ohio\'s official forms and free legal aid. '
+               f'In a family court or children services case in Ohio, <a href="{AOO_FAMILY}">Ohio Family Court Watch '
                '(Abuse of Office)</a> keeps a record of how the state\'s family courts and children services use their power. '
                f'If you or someone you love has been arrested or jailed, read <a href="{AOO_RIGHTS}">your rights in Ohio (Abuse of Office)</a>.</p>')
 
