@@ -192,10 +192,10 @@ def ohio_map(page, named):
     listed = ', '.join(COUNTY_PAGES[:-1]) + ' and ' + COUNTY_PAGES[-1]
     return (f'<figure class="ohmap named"><svg viewBox="{view}" width="{m["w"]}" height="{m["h"]}" role="img" '
             f'aria-labelledby="ohmap-t ohmap-d"><title id="ohmap-t">Map of Ohio\'s 88 counties</title>'
-            f'<desc id="ohmap-d">The six counties with their own page are shaded: {listed}.</desc>{body}'
+            f'<desc id="ohmap-d">The six counties with a full local guide are shaded: {listed}.</desc>{body}'
             f'<g class="lbl" font-size="19" font-weight="700" fill="#2b2140" stroke="#fff" stroke-width="5" '
             f'stroke-linejoin="round" paint-order="stroke">{labels}</g></svg>'
-            f'<figcaption>The six shaded counties have their own page: {listed}.</figcaption></figure>')
+            f'<figcaption>The six shaded counties have a full local guide: {listed}. Every county is in the list below.</figcaption></figure>')
 
 
 def hero_end(text):
