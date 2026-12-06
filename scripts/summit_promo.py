@@ -32,7 +32,7 @@ def card(eyebrow, angle, track='summit:card', style=''):
             '<p style="margin:0 0 6px;color:#16221e"><strong>Saturday and Sunday, January 16–17, 2027, 11 AM to 5 PM</strong> · '
             'Crowne Plaza Columbus North-Worthington, Columbus, Ohio. Presented by Veteran Home Guardians with <a href="https://travisvought.com/" style="color:#1d4a37;text-decoration:underline">Travis Vought</a>, registered Libertarian.</p><p style="margin:0 0 8px;padding:6px 10px;border-left:4px solid #b8860b;background:#fff8e1;color:#16221e;font-weight:700;font-size:1.08rem"><span aria-hidden="true" style="color:#8a6400">★ </span>Same weekend, same hotel as the Libertarian Party of Ohio summit. All political affiliations welcome.</p>'
             f'<p style="margin:0 0 6px;color:#16221e">{angle}</p>'
-            '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card, and for kids with an adult. Everyone else: $10 a day, or $5 if that is what you can do. Limited to 500 a day for now, free and paid together, so everyone RSVPs. Family-friendly. '
+            '<p style="margin:0 0 12px;color:#16221e">RSVP to hold your spot. Free with a veteran ID or medical cannabis patient card. Everyone else: $10 a day, or $5 if that is what you can do. Limited to 500 a day for now, free and paid together, so everyone RSVPs. '
             '56 community exhibitor tables and a silent auction.</p>'
             f'<a href="{SUMMIT_URL}" data-track="{track}" style="display:inline-flex;align-items:center;min-height:44px;'
             'padding:0 18px;border-radius:8px;background:#1d4a37;color:#fff;font-weight:700;text-decoration:underline">'
@@ -53,9 +53,8 @@ def place(html, snippet, after=None, before=None):
     return html[:m.start()] + snippet + html[m.start():]
 
 
-# Yoga Mom Talk's front page shows it under the hero, angled to moms bringing their kids (scripts/ymt_build.py).
-MOMS = card('Free family-friendly event · Columbus, Ohio',
-            'Moms, bring the kids: children are welcome with a parent or guardian. Two days of cannabis education for moms and '
-            'families, veterans, people with disabilities, patients and the cannabis community: learning, community education, '
-            'record sealing and expungement, and healing.',
+# Yoga Mom Talk's front page shows it under the hero, angled to moms (no kids call-out, Travis, Dec 5) (scripts/ymt_build.py).
+MOMS = card('Event for moms · Columbus, Ohio',
+            'Two days of cannabis education for moms, veterans, people with disabilities, patients and the cannabis '
+            'community: learning, community education, record sealing and expungement, and healing.',
             track='ymt:summit', style='margin:24px 0 0')
