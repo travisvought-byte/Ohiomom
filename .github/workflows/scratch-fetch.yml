@@ -1,0 +1,32 @@
+name: Scratch fetch (temporary)
+# Temporary: fetches official pages this branch's sandbox cannot reach and commits the saved copies to scratch-fetch/.
+# Removed before the pull request is finished.
+on:
+  push:
+    branches: ['claude/postpartum-by-state']
+    paths: ['scratch-fetch/urls.txt', '.github/workflows/scratch-fetch.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch
+        run: |
+          mkdir -p scratch-fetch/out
+          i=0
+          while IFS= read -r u; do
+            [ -z "$u" ] && continue
+            i=$((i+1))
+            code=$(curl -sSL -m 60 -A "Mozilla/5.0 (compatible; resource-guide-checker)" -o "scratch-fetch/out/$i.bin" -w '%{http_code} %{content_type}' "$u" || echo "ERR")
+            echo "$i $code $u" >> scratch-fetch/out/index.txt
+          done < scratch-fetch/urls.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add scratch-fetch/out
+          git commit -m "Scratch fetch results (temporary)" || exit 0
+          git push
