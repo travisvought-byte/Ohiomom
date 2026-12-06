@@ -64,6 +64,9 @@ NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
 MEN = 'https://earthrules.org/men/index.html'
+# Earth Rules' support group finder (December 6, 2026): parent, grief, recovery and family groups. The hub opens at its
+# parents groups; every state and D.C. has its own page, named by the state's name like Mobility Talk's.
+HELP_GROUPS = 'https://earthrules.org/help-groups.html#parents'
 
 
 def guide_link(key, text=None):
@@ -114,6 +117,7 @@ MADE_FOR_YOU = [
     ('doc', 'New to adult life, with bills, renting and taxes', guide_link('earth')),
     ('book', 'Neurodivergent teens and adults, and anyone learning what school skipped', f'<a href="{TARDY}">Tardy School (Earth Rules)</a>'),
     ('people', 'Dads and partners who want to do their share', f'<a href="{MEN}">For men (Earth Rules)</a>'),
+    ('people', 'Parents looking for a support group: parents, grief, recovery and family groups', f'<a href="{HELP_GROUPS}">Support groups (Earth Rules)</a>'),
     ('people', 'Grandparents and older relatives looking for bingo or a senior center', guide_link('bingo')),
 ]
 
@@ -142,6 +146,10 @@ def nina_state(s):
     return f'https://ninas-map.com/states/{state_slug(s["name"])}.html'
 
 
+def groups_state(s):
+    return f'https://earthrules.org/help-groups/{state_slug(s["name"])}.html'
+
+
 def vets_state(s):
     return 'https://guide.vethomeguard.org/?state=OH' if s['abbr'] == 'OH' else f'https://guide.vethomeguard.org/{s["abbr"].lower()}.html'
 
@@ -155,6 +163,7 @@ def state_guide_notes(s):
         'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>.',
         'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}. '
                             f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
+        'take-care': f'Want to talk with people who have been there? <a href="{groups_state(s)}">Support groups in {n}: parents, grief, recovery and family groups</a>, from Earth Rules.',
     }
 
 
