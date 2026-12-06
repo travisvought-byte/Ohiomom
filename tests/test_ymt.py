@@ -641,6 +641,20 @@ class SiteTests(unittest.TestCase):
         oh = (ROOT / 'states' / 'oh.html').read_text(encoding='utf-8')
         self.assertIn('href="../ohio/index.html"', oh)
 
+    def test_support_group_links(self):
+        """Earth Rules' support group finder (December 6, 2026): every state page links its own state's page once, under
+        Take care of me, and the help page's More help made for you links the finder's parents groups."""
+        for s in lib.load()['states']:
+            html = (ROOT / 'states' / f"{s['abbr'].lower()}.html").read_text(encoding='utf-8')
+            self.assertEqual(html.count('https://earthrules.org/help-groups'), 1, s['abbr'])
+            want = 'https://earthrules.org/help-groups/' + re.sub(r'[^a-z0-9]+', '-', s['name'].lower()).strip('-') + '.html'
+            take = html.split('id="take-care"', 1)[1].split('id="military"', 1)[0]
+            self.assertIn(f'<a href="{want}">Support groups in ', take, s['abbr'])
+        dc = (ROOT / 'states' / 'dc.html').read_text(encoding='utf-8')
+        self.assertIn('https://earthrules.org/help-groups/district-of-columbia.html', dc)
+        made = (ROOT / 'help.html').read_text(encoding='utf-8').split('id="made-for-you"', 1)[1]
+        self.assertIn('<a href="https://earthrules.org/help-groups.html#parents">', made)
+
     def test_old_ohio_urls_still_land_on_ohio_pages(self):
         stubs = ['events', 'near-you', 'counties', 'listen', 'wellbeing']
         moved = [f'{n}.html' for n in stubs]
