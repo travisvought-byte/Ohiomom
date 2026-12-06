@@ -79,7 +79,10 @@ class TopicPageTests(unittest.TestCase):
                 self.assertIn(f'href="{path}"', help_page)
                 self.assertIn(f'href="{path}"', home)
                 self.assertIn(f'href="../../{path}"', county)
-                self.assertIn(f'<loc>https://www.yogamomtalk.com/{path}</loc><lastmod>{DATA["topics"]["checked_on"]}</lastmod>', sitemap)
+                # The newest checked date the page prints: the guide's, or the by-state list's on the pregnancy guide.
+                when = max(DATA['topics']['checked_on'], DATA['postpartum']['checked_on']) if t['slug'] == 'pregnancy-coverage' \
+                    else DATA['topics']['checked_on']
+                self.assertIn(f'<loc>https://www.yogamomtalk.com/{path}</loc><lastmod>{when}</lastmod>', sitemap)
         # Each state page offers the guides under the need they belong to.
         for s in DATA['states']:
             text = read(f'states/{s["abbr"].lower()}.html')
@@ -167,6 +170,50 @@ class TopicPageTests(unittest.TestCase):
         for figure in ('$4,427', '$7,316', '$8,231', '$664', '$2,200', '$1,700', '$12,200'):
             self.assertIn(figure, text)
         self.assertIn('tax year 2026', text)
+
+    def test_medicaid_after_pregnancy_by_state(self):
+        """Every state page says how long Medicaid lasts there after the pregnancy ends, with its official source and
+        date, or says to ask the state's Medicaid agency; the guide (and its Spanish twin) lists every state and links
+        each to its page. Lengths come only from data/ymt/postpartum.json."""
+        pp = DATA['postpartum']
+        checked = lib.pretty_date(pp['checked_on'])
+        for s in DATA['states']:
+            text = read(f'states/{s["abbr"].lower()}.html')
+            row = re.search(r'<details class="need" id="pregnancy-baby">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            e = pp['states'].get(s['abbr'])
+            with self.subTest(state=s['abbr']):
+                self.assertIn('help/pregnancy-coverage.html#by-state', row)
+                if e:
+                    self.assertIn(f'covered for {ymt_build.pp_length(e)} after the pregnancy ends', row)
+                    self.assertIn(f'href="{pp["sources"][e["source"]]["url"]}"', row)
+                    self.assertIn(f'checked {checked}', row)
+                else:
+                    self.assertIn('Medicaid agency how long coverage lasts after pregnancy', row)
+                hero = re.search(r'<section class="hero slim">.*?</section>', text, re.S).group(0)
+                self.assertNotIn('After the baby comes', hero)
+        for rel, lang in (('help/pregnancy-coverage.html', 'en'), ('es/help/pregnancy-coverage.html', 'es')):
+            section = re.search(r'<section class="wrap slim" id="by-state">.*?</section>', read(rel), re.S).group(0)
+            items = re.findall(r'<li><a href="[^"]*states/([a-z]{2})\.html"[^>]*>[^<]+</a>: <(?:span|strong)>([^<]+)<', section)
+            with self.subTest(page=rel):
+                self.assertEqual(len(items), len(DATA['states']))
+                for code, length in items:
+                    e = pp['states'].get(code.upper())
+                    self.assertEqual(length, ymt_build.pp_length(e, lang) or (
+                        'pregunte en la agencia de Medicaid del estado' if lang == 'es' else "ask the state's Medicaid agency"))
+                self.assertIn(ymt_build.pp_summary(DATA, lang), section)
+
+    def test_validator_refuses_an_unlisted_postpartum_source(self):
+        bad = copy.deepcopy(DATA)
+        bad['postpartum']['sources']['x'] = {'url': 'https://example.com/pp', 'name': 'x', 'name_es': 'x'}
+        bad['postpartum']['states']['ZZ'] = {'months': 12, 'source': 'x'}
+        bad['postpartum']['states']['OH'] = {'months': 12, 'days': 60, 'source': 'cms-2024'}
+        errors = []
+        ymt_validate.check_postpartum(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn("https://example.com/pp is not an agency's own website", found)
+        self.assertIn('is not listed under the pregnancy-coverage guide', found)
+        self.assertIn('postpartum ZZ: not a state code', found)
+        self.assertIn('postpartum OH: give months or days', found)
 
     def test_validator_passes(self):
         with redirect_stdout(io.StringIO()):

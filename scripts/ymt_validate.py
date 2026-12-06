@@ -20,7 +20,9 @@ def check_url(rid, u, errors):
 
 # The plain guides (data/ymt/topics.json) take facts and links only from the agencies' own websites.
 TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.healthcare.gov', 'www.irs.gov', 'www.ed.gov',
-               'www2.ed.gov', 'www.uscis.gov', 'www.benefits.gov', 'www.federalregister.gov', 'www.justice.gov'}
+               'www2.ed.gov', 'www.uscis.gov', 'www.benefits.gov', 'www.federalregister.gov', 'www.justice.gov',
+               # Medicaid after pregnancy, by state (data/ymt/postpartum.json): CMS and the state Medicaid agencies it cites.
+               'www.cms.gov', 'www.dhs.wisconsin.gov', 'humanservices.arkansas.gov'}
 TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
               'routes', 'related', 'sources')
 
@@ -107,6 +109,43 @@ def check_topics(data, errors):
 TOPIC_HOSTS_ES = TOPIC_HOSTS | {'www.cuidadodesalud.gov', 'espanol.insurekidsnow.gov', 'headstart.gov'}
 FIGURE = re.compile(r'\$[\d,]+|\b\d[\d,]*(?= por ciento| percent)|\b(?:19|20)\d\d\b')
 TOPIC_ES_KEYS = ('slug', 'nav', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'routes', 'sources')
+
+
+def check_postpartum(data, errors):
+    """Problems with data/ymt/postpartum.json: a state that is not one of the 50 and D.C., a length that is not a whole
+    number of months or days, a source that is not an agency page listed under the guide's own sources."""
+    from urllib.parse import urlparse
+    pp = data.get('postpartum') or {}
+    if not pp.get('states'):
+        return
+    try:
+        if date.fromisoformat(pp.get('checked_on', '')) > date.today():
+            errors.append('postpartum: checked_on is in the future')
+    except ValueError:
+        errors.append('postpartum: checked_on is YYYY-MM-DD')
+    guide = next((t for t in data['topics']['topics'] if t['slug'] == 'pregnancy-coverage'), None)
+    listed = {u for u, _label in guide['sources']} if guide else set()
+    if guide and not any(s.get('table') == 'postpartum' for s in guide['sections']):
+        errors.append('postpartum: help/pregnancy-coverage has no section with "table": "postpartum"')
+    for key, src in pp.get('sources', {}).items():
+        u = src.get('url', '')
+        check_url(f'postpartum source {key}', u, errors)
+        if urlparse(u).hostname not in TOPIC_HOSTS:
+            errors.append(f"postpartum source {key}: {u} is not an agency's own website")
+        if u not in listed:
+            errors.append(f'postpartum source {key}: {u} is not listed under the pregnancy-coverage guide\'s sources')
+        if not src.get('name') or not src.get('name_es'):
+            errors.append(f'postpartum source {key}: missing name or name_es')
+    codes = {s['abbr'] for s in data['states']}
+    for st, e in pp['states'].items():
+        who = f'postpartum {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        if e.get('source') not in pp.get('sources', {}):
+            errors.append(f'{who}: no source {e.get("source")}')
+        lengths = [k for k in ('months', 'days') if k in e]
+        if len(lengths) != 1 or not isinstance(e[lengths[0]], int) or e[lengths[0]] < 1:
+            errors.append(f'{who}: give months or days, one whole number')
 
 
 def topic_words(t):
@@ -376,6 +415,8 @@ def main():
     check_topics(data, errors)
     # The same guides in Spanish (data/ymt/topics-es.json).
     check_topics_es(data, errors)
+    # Medicaid after pregnancy, by state (data/ymt/postpartum.json).
+    check_postpartum(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])
