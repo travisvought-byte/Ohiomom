@@ -90,6 +90,8 @@ def load():
         # The same guides in Spanish (es/help/<slug>.html and es/help.html): words only; figures, icons and phone
         # numbers come from topics.json.
         'topics_es': read_json('topics-es.json') if (DATA / 'topics-es.json').exists() else {'topics': []},
+        # How long Medicaid lasts after a pregnancy ends, by state, each read on an official page (postpartum.json "_how").
+        'postpartum': read_json('postpartum.json') if (DATA / 'postpartum.json').exists() else {'states': {}, 'sources': {}},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.

@@ -966,6 +966,108 @@ def topics_chips(data, root=''):
             if links else '')
 
 
+# ---------------------------------------------------------------- Medicaid after pregnancy, by state
+# Added December 6, 2026: how long Medicaid lasts after a pregnancy ends in each state and D.C. (data/ymt/postpartum.json,
+# each state read on an official page: CMS, Medicaid.gov or the state's Medicaid agency). It shows as one line in the
+# pregnancy and new baby row of each state page, and as a list of every state on help/pregnancy-coverage.html and its
+# Spanish twin (the guide's section with "table": "postpartum"). A state with no official answer says to ask the
+# state's Medicaid agency, as the guide did before.
+def postpartum(data):
+    return data.get('postpartum') or {'states': {}, 'sources': {}}
+
+
+def pp_length(e, lang='en'):
+    """'12 months' or '60 days' (or the Spanish), or None when the state has no checked answer."""
+    if not e:
+        return None
+    n, unit = (e['months'], 'month') if e.get('months') else (e.get('days'), 'day')
+    if not n:
+        return None
+    if lang == 'es':
+        return f'{n} {"meses" if unit == "month" else "días"}' if n != 1 else f'1 {"mes" if unit == "month" else "día"}'
+    return f'{n} {unit}{"s" if n != 1 else ""}'
+
+
+def the_state(s):
+    return 'the District of Columbia' if s['abbr'] == 'DC' else s['name']
+
+
+def pp_state_line(data, s, root='../'):
+    """The line in a state page's pregnancy and new baby row: how long Medicaid lasts there after the pregnancy ends,
+    when and where it was checked, and the guide's list of every state."""
+    pp = postpartum(data)
+    e = pp['states'].get(s['abbr'])
+    length = pp_length(e)
+    every = f'<a href="{root}{topic_path("pregnancy-coverage")}#by-state">See every state</a>.'
+    if not length:
+        whose = "the District's" if s['abbr'] == 'DC' else f"{s['name']}'s"
+        return f'<strong>After the baby comes:</strong> ask {esc(whose)} Medicaid agency how long coverage lasts after pregnancy. {every}'
+    src = pp['sources'][e['source']]
+    return (f'<strong>After the baby comes:</strong> in {esc(the_state(s))}, pregnancy Medicaid keeps you covered for '
+            f'{esc(length)} after the pregnancy ends (source: <a href="{esc(src["url"])}" rel="noopener">{esc(src["name"])}</a>, '
+            f'checked {esc(lib.pretty_date(pp["checked_on"]))}). {every}')
+
+
+def pp_names(names, lang):
+    and_ = ' y ' if lang == 'es' else ' and '
+    return names[0] if len(names) == 1 else ', '.join(names[:-1]) + and_ + names[-1]
+
+
+def pp_summary(data, lang='en'):
+    """One sentence for each length, the most common first: 'In 49 states and the District of Columbia, ...'."""
+    pp = postpartum(data)
+    groups, unknown = {}, []
+    for s in data['states']:
+        length = pp_length(pp['states'].get(s['abbr']), lang)
+        (groups.setdefault(length, []) if length else unknown).append(s)
+    out = []
+    for length, ss in sorted(groups.items(), key=lambda kv: -len(kv[1])):
+        states = [s for s in ss if s['abbr'] != 'DC']
+        dc = len(states) != len(ss)
+        if lang == 'es':
+            who = f'{len(states)} estados' if len(states) > 3 else pp_names([s['name'] for s in states], lang)
+            who += ' y el Distrito de Columbia' if dc else ''
+            out.append(f'En {who}, el Medicaid del embarazo dura {length} después de que termina el embarazo.' if not out
+                       else f'En {who}, dura {length}.')
+        else:
+            who = f'{len(states)} states' if len(states) > 3 else pp_names([s['name'] for s in states], lang)
+            who += ' and the District of Columbia' if dc else ''
+            out.append(f'In {who}, pregnancy Medicaid lasts {length} after the pregnancy ends.' if not out
+                       else f'In {who}, it lasts {length}.')
+    if unknown:
+        names = pp_names([s['name'] for s in unknown], lang)
+        out.append(f'En {names}, pregunte en la agencia de Medicaid del estado.' if lang == 'es'
+                   else f"In {names}, ask the state's Medicaid agency.")
+    return ' '.join(out)
+
+
+def pp_section(data, root, lang='en'):
+    """The guide's list of every state: a sentence that sums it up, then each state, linked to its state page, with how
+    long Medicaid lasts there after the pregnancy ends."""
+    pp = postpartum(data)
+    items = ''
+    for s in data['states']:
+        length = pp_length(pp['states'].get(s['abbr']), lang) or (
+            'pregunte en la agencia de Medicaid del estado' if lang == 'es' else "ask the state's Medicaid agency")
+        attrs = ' hreflang="en"' if lang == 'es' else ''
+        # A state that differs from the full year stands out in bold, so it is not shown by color alone.
+        full = (pp['states'].get(s['abbr']) or {}).get('months') == 12
+        tag = 'span' if full else 'strong'
+        items += (f'<li><a href="{root}states/{s["abbr"].lower()}.html"{attrs}>{esc(s["name"])}</a>: '
+                  f'<{tag}>{esc(length)}</{tag}></li>')
+    when = lib.fecha(pp['checked_on']) if lang == 'es' else lib.pretty_date(pp['checked_on'])
+    if lang == 'es':
+        label = 'Cuánto dura el Medicaid del embarazo en cada estado'
+        note = (f'Revisado el {esc(when)} en las páginas de CMS, Medicaid.gov y la agencia de cada estado; están en Fuentes, '
+                'abajo. Cada estado lleva a su página de ayuda, en inglés.')
+    else:
+        label = 'How long pregnancy Medicaid lasts in each state'
+        note = (f'Checked {esc(when)} on the pages of CMS, Medicaid.gov and each state\'s own agency, listed under Sources '
+                'below. Each state links to its page of help.')
+    return (f'<p>{esc(pp_summary(data, lang))}</p>'
+            f'<ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul><p class="src">{note}</p>')
+
+
 def build_topic(data, t):
     """One plain guide: what the program is and who it is for, the steps, where to go, the guide built for the reader,
     the other guides, and the agency pages every fact came from."""
@@ -985,6 +1087,8 @@ def build_topic(data, t):
                 inner += f'<p>{topic_text(s["list_intro"], root)}</p>'
             inner += '<ul>' + ''.join(f'<li>{topic_text(x, root)}</li>' for x in s['list']) + '</ul>'
         inner += ''.join(f'<p>{topic_text(p, root)}</p>' for p in s.get('paras_after', []))
+        if s.get('table') == 'postpartum':
+            inner += pp_section(data, root)
         secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
     steps = (f'<section class="wrap" id="steps"><h2>{esc(t["steps_h2"])}</h2><figure class="steps-fig">'
              f'<figcaption class="sr">{esc(t["steps_h2"])}, step by step</figcaption>'
@@ -1217,6 +1321,8 @@ def build_topic_es(data, t, w):
                 inner += f'<p>{es_text(data, s["list_intro"], root)}</p>'
             inner += '<ul>' + ''.join(f'<li>{es_text(data, x, root)}</li>' for x in s['list']) + '</ul>'
         inner += ''.join(f'<p>{es_text(data, p, root)}</p>' for p in s.get('paras_after', []))
+        if s.get('table') == 'postpartum':
+            inner += pp_section(data, root, 'es')
         secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
     steps = (f'<section class="wrap" id="steps"><h2>{esc(w["steps_h2"])}</h2><figure class="steps-fig">'
              f'<figcaption class="sr">{esc(w["steps_h2"])}, paso a paso</figcaption>'
@@ -1398,6 +1504,8 @@ def build_state(data, s):
     everything = recs + [r for r in data['resources'] if REPLACED_BY_STATE.get(r['id']) not in have]
     camps = xmas.by_state().get(s['abbr'], [])
     notes = state_guide_notes(s)
+    # The pregnancy and new baby row also says how long Medicaid lasts in this state after the pregnancy ends.
+    notes['pregnancy-baby'] = pp_state_line(data, s)
     rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
                        with_topic_note(notes.get(sid, GUIDE_NOTES.get(sid, '')), data, sid, '../'))
                    for sid in STATE_SECTIONS)

@@ -340,7 +340,7 @@
         "Todos los planes del Mercado y de Medicaid cubren el embarazo y el parto.",
         "Puede solicitar Medicaid o CHIP en cualquier época del año, no solo durante la Inscripción Abierta.",
         "Tener un bebé abre un Período Especial de Inscripción para la cobertura del Mercado. Estar embarazada, por sí solo, no lo abre.",
-        "Los estados pueden dar 12 meses de cobertura completa después del embarazo. Pregunte en la agencia de Medicaid de su estado cuánto dura la suya."
+        "Los estados pueden dar 12 meses de cobertura completa después del embarazo. [Vea cuánto dura en su estado](#by-state)."
       ],
       "sections": [
         {
@@ -355,9 +355,14 @@
           "id": "after",
           "h2": "Después de que nace el bebé",
           "paras": [
-            "Desde el 1 de abril de 2022, los estados tienen la opción de mantener la cobertura de Medicaid y CHIP durante 12 meses después del embarazo, con todos los beneficios, pase lo que pase mientras tanto. Un estado que la elige para Medicaid también debe elegirla para CHIP. Pregunte en la agencia de Medicaid de su estado cuánto dura la cobertura después de su embarazo.",
+            "Desde el 1 de abril de 2022, los estados tienen la opción de mantener la cobertura de Medicaid y CHIP durante 12 meses después del embarazo, con todos los beneficios, pase lo que pase mientras tanto. Un estado que la elige para Medicaid también debe elegirla para CHIP. [Vea cuánto dura en su estado](#by-state).",
             "Tener un bebé le da derecho a un Período Especial de Inscripción, así que puede inscribirse en un plan del Mercado o cambiar de plan, y agregar a su bebé."
           ]
+        },
+        {
+          "id": "by-state",
+          "h2": "Cuánto dura en su estado",
+          "table": "postpartum"
         },
         {
           "id": "marketplace",
@@ -402,7 +407,13 @@
         ["https://www.medicaid.gov/chip/chip-eligibility-enrollment", "Elegibilidad e inscripción en CHIP (Medicaid.gov)"],
         ["https://www.medicaid.gov/federal-policy-guidance/downloads/sho21007.pdf", "Mejorar la salud materna y extender la cobertura de posparto en Medicaid y CHIP, carta SHO 21-007, 7 de diciembre de 2021 (Medicaid.gov)"],
         ["https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip", "¿Dónde pueden las personas obtener ayuda con Medicaid y CHIP? (Medicaid.gov)"],
-        ["https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf", "¿Dónde las personas pueden obtener ayuda con Medicaid y CHIP?, traducción al español (Medicaid.gov, PDF)"]
+        ["https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf", "¿Dónde las personas pueden obtener ayuda con Medicaid y CHIP?, traducción al español (Medicaid.gov, PDF)"],
+        ["https://www.cms.gov/newsroom/press-releases/biden-harris-administration-announces-utahs-medicaid-chip-postpartum-coverage-expansion-45-states", "Utah amplía la cobertura de posparto de Medicaid y CHIP; 45 estados ya dan un año completo de cobertura después del embarazo, 8 de marzo de 2024 (CMS)"],
+        ["https://www.medicaid.gov/medicaid-spa/2024-05-03/163706", "Enmienda al plan estatal de Nevada NV-23-0033: 12 meses de cobertura continua de posparto (Medicaid.gov)"],
+        ["https://www.medicaid.gov/medicaid-spa/2025-01-06/175426", "Enmienda al plan estatal de Iowa IA-25-0001: 12 meses de cobertura continua de posparto (Medicaid.gov)"],
+        ["https://www.medicaid.gov/medicaid-spa/2025-01-17/176306", "Enmienda al plan estatal de Idaho ID-25-0001: 12 meses de cobertura continua de posparto (Medicaid.gov)"],
+        ["https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2026-24.htm", "Cobertura de posparto de 12 meses en BadgerCare Plus, memorando 26-24, 12 de junio de 2026 (Departamento de Servicios de Salud de Wisconsin)"],
+        ["https://humanservices.arkansas.gov/wp-content/uploads/Medical-Quick-Reference-Chart-8.19.25.pdf", "Tabla de elegibilidad para la atención médica, 19 de agosto de 2025 (Departamento de Servicios Humanos de Arkansas, PDF)"]
       ]
     },
     {

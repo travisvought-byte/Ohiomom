@@ -215,7 +215,10 @@ class SpanishGuideTests(unittest.TestCase):
             self.assertNotIn('i18n-national', read(rel), f'{rel}: only the Spanish pages point to the Spanish guides')
         sitemap = read('sitemap.xml')
         for rel in [ymt_build.ES_HOME] + [ymt_build.es_topic_path(t['slug']) for t in TOPICS]:
-            self.assertIn(f'<loc>{BASE}{rel}</loc><lastmod>{DATA["topics_es"]["checked_on"]}</lastmod>', sitemap)
+            # The newest checked date the page prints: the guide's, or the by-state list's on the pregnancy guide.
+            when = max(DATA['topics_es']['checked_on'], DATA['postpartum']['checked_on']) \
+                if rel == ymt_build.es_topic_path('pregnancy-coverage') else DATA['topics_es']['checked_on']
+            self.assertIn(f'<loc>{BASE}{rel}</loc><lastmod>{when}</lastmod>', sitemap)
 
     def test_validator_refuses_a_changed_figure_or_a_link_off_agency_sites(self):
         def problems(data):

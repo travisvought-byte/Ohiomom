@@ -116,6 +116,10 @@ main>section .tile{border-color:var(--line);box-shadow:none}
 .note{color:var(--muted);font-size:.92rem}
 .quiet{color:var(--muted);font-size:.95rem}
 .slim{margin-top:1.8rem!important}.slim p{margin:.3rem 0;color:var(--muted);font-size:.98rem}
+/* Medicaid after pregnancy, every state (help/pregnancy-coverage.html#by-state), December 6, 2026: a short list in columns. */
+.pplist{list-style:none;padding:0;margin:.8rem 0 0;columns:13rem;column-gap:1.6rem}
+.pplist li{break-inside:avoid;padding:.2rem 0;border-bottom:1px dashed var(--line)}
+.pplist strong{color:var(--ink)}
 .localbox{background:linear-gradient(135deg,#e2f6f1,#fff1dc);border-radius:var(--r);padding:1.1rem 1.3rem;margin-top:1.6rem}
 
 /* State picker and list */

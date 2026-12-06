@@ -1,0 +1,242 @@
+{
+ "_how": "How long Medicaid lasts after a pregnancy ends, in each state and D.C., for the state pages (pregnancy and new baby row) and help/pregnancy-coverage.html and its Spanish twin. Each state names one source in \"sources\" (also listed, with a longer label, under the guide's sources in topics.json and topics-es.json), an official page (CMS, Medicaid.gov or the state's Medicaid agency) where the length was read on checked_on. Never fill a state from memory or from news or research sites: a state left out of \"states\" shows \"Ask your state's Medicaid agency\". months or days: the length after the pregnancy ends. The CMS release of March 8, 2024 lists the 45 states and D.C. that had then extended coverage to 12 months; Nevada, Iowa and Idaho were approved later (their Medicaid.gov state plan amendment pages), Wisconsin announced 12 months in its memo of June 12, 2026, and Arkansas's eligibility chart (August 19, 2025) still ends coverage on the 60th day after delivery.",
+ "checked_on": "2026-12-06",
+ "sources": {
+  "cms-2024": {
+   "url": "https://www.cms.gov/newsroom/press-releases/biden-harris-administration-announces-utahs-medicaid-chip-postpartum-coverage-expansion-45-states",
+   "name": "CMS",
+   "name_es": "CMS"
+  },
+  "nv-spa": {
+   "url": "https://www.medicaid.gov/medicaid-spa/2024-05-03/163706",
+   "name": "Medicaid.gov",
+   "name_es": "Medicaid.gov"
+  },
+  "ia-spa": {
+   "url": "https://www.medicaid.gov/medicaid-spa/2025-01-06/175426",
+   "name": "Medicaid.gov",
+   "name_es": "Medicaid.gov"
+  },
+  "id-spa": {
+   "url": "https://www.medicaid.gov/medicaid-spa/2025-01-17/176306",
+   "name": "Medicaid.gov",
+   "name_es": "Medicaid.gov"
+  },
+  "wi-memo": {
+   "url": "https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2026-24.htm",
+   "name": "Wisconsin Department of Health Services",
+   "name_es": "Departamento de Servicios de Salud de Wisconsin"
+  },
+  "ar-chart": {
+   "url": "https://humanservices.arkansas.gov/wp-content/uploads/Medical-Quick-Reference-Chart-8.19.25.pdf",
+   "name": "Arkansas Department of Human Services",
+   "name_es": "Departamento de Servicios Humanos de Arkansas"
+  }
+ },
+ "states": {
+  "AK": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "AL": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "AR": {
+   "days": 60,
+   "source": "ar-chart"
+  },
+  "AZ": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "CA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "CO": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "CT": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "DC": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "DE": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "FL": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "GA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "HI": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "IA": {
+   "months": 12,
+   "source": "ia-spa"
+  },
+  "ID": {
+   "months": 12,
+   "source": "id-spa"
+  },
+  "IL": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "IN": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "KS": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "KY": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "LA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MD": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "ME": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MI": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MN": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MO": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MS": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "MT": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NC": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "ND": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NE": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NH": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NJ": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NM": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "NV": {
+   "months": 12,
+   "source": "nv-spa"
+  },
+  "NY": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "OH": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "OK": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "OR": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "PA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "RI": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "SC": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "SD": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "TN": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "TX": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "UT": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "VA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "VT": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "WA": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "WI": {
+   "months": 12,
+   "source": "wi-memo"
+  },
+  "WV": {
+   "months": 12,
+   "source": "cms-2024"
+  },
+  "WY": {
+   "months": 12,
+   "source": "cms-2024"
+  }
+ }
+}

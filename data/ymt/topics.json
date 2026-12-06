@@ -515,7 +515,7 @@
         ],
         [
           "heart",
-          "States can give 12 months of full coverage after pregnancy. Ask your state's Medicaid agency how long yours lasts."
+          "States can give 12 months of full coverage after pregnancy. [See how long it lasts in your state](#by-state)."
         ]
       ],
       "sections": [
@@ -531,9 +531,14 @@
           "id": "after",
           "h2": "After the baby comes",
           "paras": [
-            "Since April 1, 2022, states have had the option to keep people covered by Medicaid and CHIP for 12 months after pregnancy, with full benefits, whatever changes in the meantime. A state that chooses it for Medicaid must also choose it for CHIP. Ask your state's Medicaid agency how long coverage lasts after your pregnancy.",
+            "Since April 1, 2022, states have had the option to keep people covered by Medicaid and CHIP for 12 months after pregnancy, with full benefits, whatever changes in the meantime. A state that chooses it for Medicaid must also choose it for CHIP. [See how long it lasts in your state](#by-state).",
             "Having a baby qualifies you for a Special Enrollment Period, so you can sign up for or change a Marketplace plan and add your baby."
           ]
+        },
+        {
+          "id": "by-state",
+          "h2": "How long it lasts in your state",
+          "table": "postpartum"
         },
         {
           "id": "marketplace",
@@ -631,6 +636,30 @@
         [
           "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
           "Where Can People Get Help With Medicaid and CHIP? (Medicaid.gov)"
+        ],
+        [
+          "https://www.cms.gov/newsroom/press-releases/biden-harris-administration-announces-utahs-medicaid-chip-postpartum-coverage-expansion-45-states",
+          "Utah's Medicaid and CHIP postpartum coverage expansion; 45 states now offer a full year of coverage after pregnancy, March 8, 2024 (CMS)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid-spa/2024-05-03/163706",
+          "Nevada state plan amendment NV-23-0033: 12 months of continuous postpartum coverage (Medicaid.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid-spa/2025-01-06/175426",
+          "Iowa state plan amendment IA-25-0001: 12 months of continuous postpartum coverage (Medicaid.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid-spa/2025-01-17/176306",
+          "Idaho state plan amendment ID-25-0001: 12 months of continuous postpartum coverage (Medicaid.gov)"
+        ],
+        [
+          "https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2026-24.htm",
+          "12-Month Postpartum Coverage for BadgerCare Plus, memo 26-24, June 12, 2026 (Wisconsin Department of Health Services)"
+        ],
+        [
+          "https://humanservices.arkansas.gov/wp-content/uploads/Medical-Quick-Reference-Chart-8.19.25.pdf",
+          "Health Care Eligibility chart, August 19, 2025 (Arkansas Department of Human Services, PDF)"
         ]
       ]
     },
