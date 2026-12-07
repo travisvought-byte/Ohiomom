@@ -128,6 +128,15 @@ class Parsers(unittest.TestCase):
         self.assertEqual(len(kept), len(rows))
         self.assertIn('46049', {r['county_fips'] for r in kept})   # Faulk County shares Beadle County's phone
 
+    def test_clinics_of_one_wic_agency_each_keep_their_card(self):
+        src = REG['mn-mdh-wic']
+        rows = lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())
+        kept = lh.dedupe([r for r in (lh.normalize(src, d, GEO, '2026-12-07') for d in rows) if r])
+        self.assertEqual(len(kept), len(rows))   # Countryside's five offices share one phone line
+        horizon = next(r for r in kept if r['name'].startswith('Horizon Public Health - Douglas'))
+        self.assertEqual(len(horizon['serves_fips'].split(';')), 4)   # Grant, Pope, Stevens and Traverse
+        self.assertIn('27011', {r['county_fips'] for r in kept})   # Big Stone County
+
     def test_arcgis_layer_with_column_map(self):
         raw = json.dumps([{'FACILITY': 'Andrew County Health Department', 'ADDRESS': '106 North 5th Street', 'CITY': 'Savannah',
                            'ZIP': '64485', 'COUNTY': 'Andrew', 'PHONE': '(816) 324-3139', '_lat': 39.94, '_lon': -94.83}]).encode()
