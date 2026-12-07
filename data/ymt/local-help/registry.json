@@ -896,6 +896,146 @@
       "notes": "South Carolina's clinic locator has no data file. Allendale County's health department was copied by hand into hand/sc-county-health-departments.json: its phone from DPH's county health department directory (CR-013517, as served November 9, 2026), and its address from the same directory, matching DPH's clinic page read on December 7, 2026. Cherokee, Dillon, Florence, Marion and Marlboro were not found in a source that could be read, so they are not covered."
     },
     {
+      "id": "ks-county-hd",
+      "need": "health-dept",
+      "name": "Kansas county health departments",
+      "publisher": "Kansas counties and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ks-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "KDHE's public health directory refused the request on December 7, 2026, so it was not used. For the 18 Kansas counties whose pages had no listing, each county's own health department page, or where that gave no address the CDC's National Prevention Information Network (NPIN) or CDC GetTested entry, was read on December 7, 2026 and copied by hand into hand/ks-county-health-departments.json; each row's source_url is the page it came from. Address and main office phone only, no staff names; mailing boxes are left out of the street, and pages that printed only a heading such as Health Department are named for their county. Norton's county page and NPIN differ on the street (Avenue or St) and give two phones; NPIN's main phone and street are used. Clark (no official page found), Cheyenne (no address; its health department page did not load) and Graham (no ZIP or office phone) are not covered."
+    },
+    {
+      "id": "ny-county-hd",
+      "need": "health-dept",
+      "name": "New York county health departments",
+      "publisher": "New York counties and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ny-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The four New York counties whose pages had no listing (Clinton, Essex, Franklin, Lewis) were copied by hand into hand/ny-county-health-departments.json on December 7, 2026, from each county's own health department page or its NPIN entry; each row's source_url is the page it came from. Clinton's county page (as served December 5, 2026) gives the same street and phone as NPIN. Lewis's county page lists a second county-wide address and phone; NPIN's main phone is used. The courthouse note is left out of Franklin's street."
+    },
+    {
+      "id": "va-vdh-hd",
+      "need": "health-dept",
+      "name": "Virginia local health departments",
+      "publisher": "Virginia Department of Health",
+      "homepage": "https://www.vdh.virginia.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-11-27",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/va-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "VDH lists its local health departments on each health district's pages and has no statewide data file. The offices for the four Virginia pages that had no listing were copied by hand into hand/va-local-health-departments.json from the Western Tidewater, Mount Rogers, Three Rivers and LENOWISCO district pages, as served between November 27 and December 7, 2026, so read_on is the earliest; each row's source_url is its district page. Mailing boxes are left out of the street. The City of Norton is served by the Wise County and City of Norton Health Department in Wise."
+    },
+    {
+      "id": "more-county-ph",
+      "need": "health-dept",
+      "name": "County public health offices in California, Idaho, Massachusetts and Minnesota",
+      "publisher": "County and district health departments, and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/more-county-health-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Single counties whose pages had no listing, copied by hand into hand/more-county-health-offices.json on December 7, 2026 from each office's own page, or for Butte County, Idaho from NPIN (the state's WIC clinic page gives the same address and phone); each row's source_url is the page it came from. Nantucket's extension is dropped by the phone tidying, leaving the town's main number. Aitkin's ZIP comes from the county's own notice about its Health and Human Services building, since the public health page prints none. Lake of the Woods, Minnesota (its public health clinic is run by a private health system) and Coos, New Hampshire (only the City of Berlin has a health department) are not covered."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",

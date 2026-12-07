@@ -586,7 +586,9 @@ def normalize(src, d, geo, checked):
         'city': title_case(d.get('city')), 'state': st, 'zip': z, 'county_fips': fips, 'serves_fips': ';'.join(sorted(serves)),
         'latitude': round(lat, 5) if lat is not None else '', 'longitude': round(lon, 5) if lon is not None else '',
         'phone': phone10(d.get('phone')), 'website': clean_url(d.get('website')),
-        'source_id': src['id'], 'source_url': src.get('cite_url') or src['homepage'],
+        # A hand-copied list gathered from several pages (one county's own site, another's federal directory entry)
+        # cites each row's own page in a source_url column; anything else cites the source.
+        'source_id': src['id'], 'source_url': clean_url(d.get('source_url')) or src.get('cite_url') or src['homepage'],
         'source_record': clean(d.get('record')), 'evidence': src['evidence'], 'status': 'source-listed',
         'checked_on': checked, 'recheck_on': (date.fromisoformat(checked) + timedelta(days=src['recheck_days'])).isoformat(),
         'note': clean(d.get('note')) if src.get('keep_note') else '',

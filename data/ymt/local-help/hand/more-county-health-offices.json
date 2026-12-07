@@ -1,0 +1,77 @@
+[
+ {
+  "name": "Del Norte County Public Health Branch",
+  "street": "400 L Street",
+  "city": "Crescent City",
+  "state": "CA",
+  "zip": "95531",
+  "phone": "(707) 464-0861",
+  "website": "https://www.co.del-norte.ca.us/departments/publichealth",
+  "record": "Del Norte",
+  "county": "Del Norte",
+  "serves_counties": [
+   "Del Norte"
+  ],
+  "source_url": "https://www.co.del-norte.ca.us/departments/publichealth"
+ },
+ {
+  "name": "Humboldt County Public Health",
+  "street": "529 I St.",
+  "city": "Eureka",
+  "state": "CA",
+  "zip": "95501",
+  "phone": "707-445-6200",
+  "website": "https://humboldtgov.org/330/Public-Health",
+  "record": "Humboldt",
+  "county": "Humboldt",
+  "serves_counties": [
+   "Humboldt"
+  ],
+  "source_url": "https://humboldtgov.org/330/Public-Health"
+ },
+ {
+  "name": "Southeastern Idaho Public Health, Butte County Office",
+  "street": "178 Sunset Dr",
+  "city": "Arco",
+  "state": "ID",
+  "zip": "83213",
+  "phone": "208-234-5885",
+  "website": "",
+  "record": "Butte",
+  "county": "Butte",
+  "serves_counties": [
+   "Butte"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/southeastern-idaho-public-health-6"
+ },
+ {
+  "name": "Nantucket Health and Human Services Department",
+  "street": "131 Pleasant Street",
+  "city": "Nantucket",
+  "state": "MA",
+  "zip": "02554",
+  "phone": "508-228-7200 Ext. 7009",
+  "website": "https://www.nantucket-ma.gov/2581/Health-Human-Services",
+  "record": "Nantucket",
+  "county": "Nantucket",
+  "serves_counties": [
+   "Nantucket"
+  ],
+  "source_url": "https://www.nantucket-ma.gov/2581/Health-Human-Services"
+ },
+ {
+  "name": "Aitkin County Health and Human Services",
+  "street": "204 1st St NW",
+  "city": "Aitkin",
+  "state": "MN",
+  "zip": "56431",
+  "phone": "218-927-7200",
+  "website": "https://www.aitkincountymn.gov/departments/hhs/public-health/",
+  "record": "Aitkin",
+  "county": "Aitkin",
+  "serves_counties": [
+   "Aitkin"
+  ],
+  "source_url": "https://www.aitkincountymn.gov/departments/hhs/public-health/"
+ }
+]
