@@ -530,6 +530,39 @@
       "notes": "The Minnesota Department of Health's WIC agency directory loads in the browser and offers no data file; its Help Me Connect site lists the same 101 WIC clinics, 10 to a page. They were copied by hand (main phone and web page only, no emails) into hand/mn-wic-clinics.json on December 7, 2026. Twelve listings that show no phone or web page there (Aitkin, Anoka, Becker, Beltrami, Benton, Bloomington, Blue Earth, Brown, Clearwater, Otter Tail, Baudette and Karlstad) are left out until a source gives a way to reach them. Each clinic is placed by its ZIP code and listed on the counties MDH says it serves. Clinics of one agency often share a phone line, so the source is marked offices_share_phones."
     },
     {
+      "id": "mi-mdhhs-wic",
+      "need": "wic",
+      "name": "Michigan WIC agencies and the counties they serve",
+      "publisher": "Michigan Department of Health and Human Services",
+      "homepage": "https://www.michigan.gov/mdhhs/assistance-programs/wic",
+      "cite_url": "https://www.michigan.gov/documents/mdhhs/WIC_Clinic_Locations_684528_7.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mi-wic-agencies.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "MDHHS's list of WIC agencies (dated February 16, 2024) is a PDF giving each agency's main office, phone and the counties it serves, not every clinic. The 47 agencies were copied by hand (main phone only, no names, emails or fax numbers; agency numbers and mailing boxes left out) into hand/mi-wic-agencies.json on December 7, 2026, and each is listed on every county the list says it serves. The interactive local health department map on michigan.gov offers no list or data file."
+    },
+    {
       "id": "dc-wic",
       "need": "wic",
       "name": "District of Columbia WIC sites",
