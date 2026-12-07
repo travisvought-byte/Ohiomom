@@ -166,6 +166,17 @@
   });
 })();
 
+// Travis's field comments (assets/field-comments.js): an on/off switch and notes on the pages that have them. It stores
+// nothing, reads nothing and sends nothing; on pages with no comments it does nothing.
+(function () {
+  var me = document.currentScript;
+  if (!me || !me.src || !/\/assets\/ymt\.js(\?|$)/.test(me.src)) return;
+  var fc = document.createElement('script');
+  fc.defer = true;
+  fc.src = new URL('field-comments.js', me.src).href;
+  document.head.appendChild(fc);
+})();
+
 // Visit counter (GoatCounter, added November 19, 2026 at the owner's request). It sets no cookie and does not record
 // who the visitor is. It sends only the page's path, never a search, ZIP code or anything typed (those stay in the
 // page or after the #, which is not sent). The path carries the site name so these pages stay apart from the owner's
