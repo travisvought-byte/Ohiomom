@@ -151,6 +151,343 @@
       "notes": "All 113 Ohio health districts, from the state's 2022 layer (Ohio OneSource). Only organization fields are requested; the layer also names staff, which is not copied."
     },
     {
+      "id": "tx-dshs-phr",
+      "need": "health-dept",
+      "name": "Texas: DSHS Public Health Regions for counties with no local health department",
+      "publisher": "Texas Department of State Health Services",
+      "homepage": "https://www.dshs.texas.gov/regions/default.shtm",
+      "cite_url": "https://www.dshs.texas.gov/about-texas-local-public-health-organizations",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-10-24",
+      "parser": "tx-phr",
+      "parser_options": {
+        "offices": {
+          "1": {
+            "name": "DSHS Public Health Region 1 (Northwest Texas)",
+            "street": "6302 Iola Ave",
+            "city": "Lubbock",
+            "zip": "79424",
+            "phone": "806-744-3577",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-1",
+            "org": "Texas Department of State Health Services"
+          },
+          "2/3": {
+            "name": "DSHS Public Health Region 2/3 (North Central Texas)",
+            "street": "1301 S Bowen Rd, Ste 200",
+            "city": "Arlington",
+            "zip": "76013",
+            "phone": "817-264-4500",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-2-3",
+            "org": "Texas Department of State Health Services"
+          },
+          "4/5N": {
+            "name": "DSHS Public Health Region 4/5 North (Piney Woods Texas)",
+            "street": "2521 W. Front St.",
+            "city": "Tyler",
+            "zip": "75702",
+            "phone": "903-533-5264",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-4-5-north",
+            "org": "Texas Department of State Health Services"
+          },
+          "6/5S": {
+            "name": "DSHS Public Health Region 6/5 South (Southeast Texas)",
+            "street": "5425 Polk St, Ste. J",
+            "city": "Houston",
+            "zip": "77023",
+            "phone": "713-767-3000",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-6-5-south",
+            "org": "Texas Department of State Health Services"
+          },
+          "7": {
+            "name": "DSHS Public Health Region 7 (Central Texas)",
+            "street": "1010 Old Waco Rd.",
+            "city": "Temple",
+            "zip": "76502",
+            "phone": "254-778-6744",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-7",
+            "org": "Texas Department of State Health Services"
+          },
+          "8": {
+            "name": "DSHS Public Health Region 8 (South Central Texas)",
+            "street": "7430 Louis Pasteur Dr.",
+            "city": "San Antonio",
+            "zip": "78229",
+            "phone": "210-949-2000",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-8",
+            "org": "Texas Department of State Health Services"
+          },
+          "9/10": {
+            "name": "DSHS Public Health Region 9/10 (West Texas)",
+            "street": "401 E. Franklin Ave. Ste. 210",
+            "city": "El Paso",
+            "zip": "79901",
+            "phone": "915-834-7675",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-9-10",
+            "org": "Texas Department of State Health Services"
+          },
+          "11": {
+            "name": "DSHS Public Health Region 11 (South Texas)",
+            "street": "601 W Sesame Dr",
+            "city": "Harlingen",
+            "zip": "78550",
+            "phone": "956-423-0130",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-11",
+            "org": "Texas Department of State Health Services"
+          }
+        }
+      },
+      "fetch": {
+        "kind": "arcgis",
+        "url": "https://services3.arcgis.com/vljlarU2635mITsl/ArcGIS/rest/services/Counties_General_update/FeatureServer/0",
+        "params": {
+          "outFields": "GISCNTYN,FIPS,LHD,PHRupdate"
+        }
+      },
+      "what": "In Texas counties with no local health department, the state's regional public health office is the health department: shots for children, help finding prenatal care and a doctor, and WIC referrals.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "DSHS's county layer (Counties_General) flags each county with LHD = 1 when a local health department serves it and 0 when the DSHS regional headquarters does, and names the region (PHRupdate). Each region office's address and phone were copied from its own DSHS page (pages read October 24 to December 7, 2026; read_on is the oldest). One listing per region, serving its LHD = 0 counties. Added December 7, 2026."
+    },
+    {
+      "id": "ne-dhhs-lhd",
+      "need": "health-dept",
+      "name": "Nebraska local health departments and the counties they serve",
+      "publisher": "Nebraska Department of Health and Human Services",
+      "homepage": "https://dhhs.ne.gov/",
+      "cite_url": "https://dhhs.ne.gov/Child%20Care%20Documents/Health%20Departments%20-%20Immunizations.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ne-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Nebraska DHHS publishes its 2025 list of the state's local health departments, with the counties each serves, only as a PDF. The 20 departments were copied by hand (main phone only) into hand/ne-local-health-departments.json on December 7, 2026. Each is placed in its office's county and listed on every county it serves."
+    },
+    {
+      "id": "sd-doh-phn",
+      "need": "health-dept",
+      "name": "South Dakota public health nursing offices",
+      "publisher": "South Dakota Department of Health",
+      "homepage": "https://doh.sd.gov/topics/mch/public-health-nursing-offices/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/sd-public-health-nursing-offices.json"
+      },
+      "what": "South Dakota's public health nursing office for the county: the state health department's local office, with shots for children and help for pregnant women, new moms and babies.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card."
+    },
+    {
+      "id": "nd-hhs-lphu",
+      "need": "health-dept",
+      "name": "North Dakota local public health units and their branch offices",
+      "publisher": "North Dakota Health and Human Services",
+      "homepage": "https://www.hhs.nd.gov/service-locations/local-public-health",
+      "cite_url": "https://www.hhs.nd.gov/sites/default/files/documents/DOH%20Legacy/PH%20administration/North%20Dakota%20Local%20Public%20Health%20Unit%20Directory-exclusion.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nd-local-public-health-units.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "North Dakota HHS publishes its directory of local public health units (updated March 2026) only as a PDF. The units and branch offices were copied by hand (office address and main phone only; no names, emails or fax numbers; the environmental health office left out) into hand/nd-local-public-health-units.json on December 7, 2026. A branch named for a county is listed on that county. Central Valley Health District's Napoleon satellite office at the Logan County Courthouse comes from the district's own site, centralvalleyhealth.org, read the same day, because the directory gives it no phone. Traill's ZIP is misprinted in the directory, so that office is placed by its county."
+    },
+    {
+      "id": "ar-adh-lhu",
+      "need": "health-dept",
+      "name": "Arkansas Department of Health local health units",
+      "publisher": "Arkansas Department of Health",
+      "homepage": "https://healthy.arkansas.gov/resources/about-adh/adh-offices/",
+      "cite_url": "https://healthy.arkansas.gov/wp-content/uploads/LOCAL-HEALTH-UNIT-DIRECTORY.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "city": "city",
+          "state": "state",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ar-local-health-units.json"
+      },
+      "what": "The state health department's local health unit for the county: WIC, shots for children, pregnancy tests, family planning and help getting prenatal care.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a pregnancy test or help finding prenatal care.",
+      "notes": "The Department of Health's directory of its local health units is a PDF that gives each unit's county, town and phone but no street address. The 95 units, including the WIC-only units in Little Rock, Fort Smith and Springdale, were copied by hand (main phone only; no names, fax numbers or emails) into hand/ar-local-health-units.json on December 7, 2026. The state's GIS layer of health units (gis.arkansas.gov, Health/FeatureServer/4) was assembled in 2015, so it is not used."
+    },
+    {
+      "id": "tn-tdh-lhd",
+      "need": "health-dept",
+      "name": "Tennessee county health departments",
+      "publisher": "Tennessee Department of Health",
+      "homepage": "https://www.tn.gov/health/local.html",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/tn-county-health-departments.json"
+      },
+      "what": "Your county health department: WIC, shots for children, pregnancy tests, family planning and help getting prenatal care.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a pregnancy test or help finding prenatal care.",
+      "notes": "The Department of Health's page lists the state-run county health departments and their satellite offices with no data file. The 97 open offices were copied by hand (first phone only) into hand/tn-county-health-departments.json on December 7, 2026; the Hendersonville office, marked temporarily closed, was left out. The six metro health departments (Davidson, Hamilton, Knox, Madison, Shelby and Sullivan) are not on that page and come from the other sources."
+    },
+    {
+      "id": "mt-dphhs-lhd",
+      "need": "health-dept",
+      "name": "Montana county and tribal health departments",
+      "publisher": "Montana Department of Public Health and Human Services",
+      "homepage": "https://dphhs.mt.gov/PublicHealth/EHFS/countytribalhealthdepts",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mt-county-tribal-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "DPHHS's page of county and tribal health departments has no data file. The health departments (not the environmental health offices listed beside them) were copied by hand into hand/mt-county-tribal-health-departments.json on December 7, 2026: address, phone and web site, with mailing boxes left out of the street and two web links left out (Big Horn's pointed to Custer County's site, Powell's to a private directory). The Central Montana Health District is one row serving the five counties the page lists it under. The Little Shell Chippewa entry names no health department, so it is left out."
+    },
+    {
+      "id": "nc-dph-lhd",
+      "need": "health-dept",
+      "name": "North Carolina local health departments",
+      "publisher": "North Carolina Department of Health and Human Services, Division of Public Health",
+      "homepage": "https://www.dph.ncdhhs.gov/node/27",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nc-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "NC DPH's Find Your Local Health Department page has no data file. All 100 counties were copied by hand into hand/nc-local-health-departments.json on December 7, 2026: street, city, zip, phone and web site as the page gives them, with the page's notes on which building holds the clinic left out of the street. The page spells Tyrrell as Tyrell; the row uses the county's own spelling. Where a district or regional department serves a county, the row is that county's office."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",
@@ -257,6 +594,108 @@
       "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
       "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
       "notes": "The state's map layer of WIC offices and satellite sites."
+    },
+    {
+      "id": "mn-mdh-wic",
+      "need": "wic",
+      "name": "Minnesota WIC clinics",
+      "publisher": "Minnesota Department of Health",
+      "homepage": "https://www.health.state.mn.us/forms/cfh/wicdirectory/",
+      "cite_url": "https://helpmeconnect.web.health.state.mn.us/HelpMeConnect/Search/BasicNeeds/Food/WICPrenataltoage5/Map",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mn-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The Minnesota Department of Health's WIC agency directory loads in the browser and offers no data file; its Help Me Connect site lists the same 101 WIC clinics, 10 to a page. They were copied by hand (main phone and web page only, no emails) into hand/mn-wic-clinics.json on December 7, 2026. Twelve listings that show no phone or web page there (Aitkin, Anoka, Becker, Beltrami, Benton, Bloomington, Blue Earth, Brown, Clearwater, Otter Tail, Baudette and Karlstad) are left out until a source gives a way to reach them. Each clinic is placed by its ZIP code and listed on the counties MDH says it serves. Clinics of one agency often share a phone line, so the source is marked offices_share_phones."
+    },
+    {
+      "id": "mi-mdhhs-wic",
+      "need": "wic",
+      "name": "Michigan WIC agencies and the counties they serve",
+      "publisher": "Michigan Department of Health and Human Services",
+      "homepage": "https://www.michigan.gov/mdhhs/assistance-programs/wic",
+      "cite_url": "https://www.michigan.gov/documents/mdhhs/WIC_Clinic_Locations_684528_7.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mi-wic-agencies.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "MDHHS's list of WIC agencies (dated February 16, 2024) is a PDF giving each agency's main office, phone and the counties it serves, not every clinic. The 47 agencies were copied by hand (main phone only, no names, emails or fax numbers; agency numbers and mailing boxes left out) into hand/mi-wic-agencies.json on December 7, 2026, and each is listed on every county the list says it serves. The interactive local health department map on michigan.gov offers no list or data file."
+    },
+    {
+      "id": "ia-hhs-wic",
+      "need": "wic",
+      "name": "Iowa WIC agencies and the counties they serve",
+      "publisher": "Iowa Department of Health and Human Services",
+      "homepage": "https://hhs.iowa.gov/hhs-office-locations",
+      "cite_url": "https://hhs.iowa.gov/media/9905/download",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ia-wic-agencies.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "Iowa's WIC policy manual lists its local WIC agencies on two PDF pages: agency names and addresses (October 2026, hhs.iowa.gov/media/9905/download) and the counties each agency serves with appointment phones (October 2022, hhs.iowa.gov/media/9893/download, the newest that gives counties). Both were read December 7, 2026 and copied by hand into hand/ia-wic-agencies.json: address and main phone from the 2026 page, counties from the 2022 page; HACAP's corporate office was left out. Clayton County VNA's 2026 phone is a travel cell, so its office line from the 2022 page is used. Recheck the counties against the agencies' own pages when this is next read."
     },
     {
       "id": "dc-wic",

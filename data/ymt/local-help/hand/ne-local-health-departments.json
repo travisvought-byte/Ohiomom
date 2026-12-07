@@ -1,0 +1,336 @@
+[
+ {
+  "name": "Dakota County Health Department",
+  "street": "1601 Broadway Street",
+  "city": "Dakota City",
+  "state": "NE",
+  "county": "Dakota",
+  "phone": "402-987-2164",
+  "website": "www.dakotacountyne.org",
+  "serves_counties": [
+   "Dakota"
+  ],
+  "record": "Dakota County Health Department"
+ },
+ {
+  "name": "Douglas County Health Department",
+  "street": "1111 South 41st Street",
+  "city": "Omaha",
+  "state": "NE",
+  "county": "Douglas",
+  "phone": "402-444-7214",
+  "website": "www.douglascountyhealth.com",
+  "serves_counties": [
+   "Douglas"
+  ],
+  "record": "Douglas County Health Department"
+ },
+ {
+  "name": "Scotts Bluff County Health Department",
+  "street": "1825 10th Street",
+  "city": "Gering",
+  "state": "NE",
+  "county": "Scotts Bluff",
+  "phone": "308-436-6636",
+  "website": "www.scottsbluffcounty.org/healthdepartment/health-department.html",
+  "serves_counties": [
+   "Scotts Bluff"
+  ],
+  "record": "Scotts Bluff County Health Department"
+ },
+ {
+  "name": "Lincoln-Lancaster County Health Department",
+  "street": "3131 O Street",
+  "city": "Lincoln",
+  "state": "NE",
+  "county": "Lancaster",
+  "phone": "402-441-8000",
+  "website": "www.lincoln.ne.gov/city/health",
+  "serves_counties": [
+   "Lancaster"
+  ],
+  "record": "Lincoln-Lancaster County Health Department"
+ },
+ {
+  "name": "Central District Health Department",
+  "street": "1137 South Locust Street",
+  "city": "Grand Island",
+  "state": "NE",
+  "county": "Hall",
+  "phone": "308-385-5175",
+  "website": "www.cdhd.ne.gov",
+  "serves_counties": [
+   "Hall",
+   "Hamilton",
+   "Merrick"
+  ],
+  "record": "Central District Health Department"
+ },
+ {
+  "name": "East Central District Health Department",
+  "street": "4321 41st Avenue",
+  "city": "Columbus",
+  "state": "NE",
+  "county": "Platte",
+  "phone": "402-562-8950",
+  "website": "ecdhd.ne.gov",
+  "serves_counties": [
+   "Boone",
+   "Colfax",
+   "Nance",
+   "Platte"
+  ],
+  "record": "East Central District Health Department"
+ },
+ {
+  "name": "Elkhorn Logan Valley Public Health Department",
+  "street": "",
+  "city": "Wisner",
+  "state": "NE",
+  "county": "Cuming",
+  "phone": "402-529-2233",
+  "website": "www.elvphd.org",
+  "serves_counties": [
+   "Burt",
+   "Cuming",
+   "Madison",
+   "Stanton"
+  ],
+  "record": "Elkhorn Logan Valley Public Health Department"
+ },
+ {
+  "name": "Four Corners Health Department",
+  "street": "2101 North Lincoln Avenue",
+  "city": "York",
+  "state": "NE",
+  "county": "York",
+  "phone": "402-362-2621",
+  "website": "www.fourcorners.ne.gov",
+  "serves_counties": [
+   "Butler",
+   "Polk",
+   "Seward",
+   "York"
+  ],
+  "record": "Four Corners Health Department"
+ },
+ {
+  "name": "Loup Basin Public Health Department",
+  "street": "934 I Street",
+  "city": "Burwell",
+  "state": "NE",
+  "county": "Garfield",
+  "phone": "308-346-5795",
+  "website": "www.lbphd.ne.gov",
+  "serves_counties": [
+   "Blaine",
+   "Custer",
+   "Garfield",
+   "Greeley",
+   "Howard",
+   "Loup",
+   "Sherman",
+   "Valley",
+   "Wheeler"
+  ],
+  "record": "Loup Basin Public Health Department"
+ },
+ {
+  "name": "North Central District Health Department",
+  "street": "422 East Douglas Street",
+  "city": "O'Neill",
+  "state": "NE",
+  "county": "Holt",
+  "phone": "402-336-2406",
+  "website": "www.ncdhd.ne.gov",
+  "serves_counties": [
+   "Antelope",
+   "Boyd",
+   "Brown",
+   "Cherry",
+   "Holt",
+   "Keya Paha",
+   "Knox",
+   "Pierce",
+   "Rock"
+  ],
+  "record": "North Central District Health Department"
+ },
+ {
+  "name": "Northeast Nebraska Public Health Department",
+  "street": "215 North Pearl Street",
+  "city": "Wayne",
+  "state": "NE",
+  "county": "Wayne",
+  "phone": "402-375-2200",
+  "website": "www.nnphd.org",
+  "serves_counties": [
+   "Cedar",
+   "Dixon",
+   "Thurston",
+   "Wayne"
+  ],
+  "record": "Northeast Nebraska Public Health Department"
+ },
+ {
+  "name": "Panhandle Public Health District",
+  "street": "808 Box Butte Avenue",
+  "city": "Hemingford",
+  "state": "NE",
+  "county": "Box Butte",
+  "phone": "308-262-5764",
+  "website": "www.pphd.org",
+  "serves_counties": [
+   "Banner",
+   "Box Butte",
+   "Cheyenne",
+   "Dawes",
+   "Deuel",
+   "Garden",
+   "Grant",
+   "Kimball",
+   "Morrill",
+   "Scotts Bluff",
+   "Sheridan",
+   "Sioux"
+  ],
+  "record": "Panhandle Public Health District"
+ },
+ {
+  "name": "Public Health Solutions District Health Department",
+  "street": "995 East Highway 33, Suite 1",
+  "city": "Crete",
+  "state": "NE",
+  "county": "Saline",
+  "phone": "402-826-3880",
+  "website": "phsneb.org",
+  "serves_counties": [
+   "Fillmore",
+   "Gage",
+   "Jefferson",
+   "Saline",
+   "Thayer"
+  ],
+  "record": "Public Health Solutions District Health Department"
+ },
+ {
+  "name": "Sarpy/Cass Health Department",
+  "street": "701 Olson Drive, Suite 101",
+  "city": "Papillion",
+  "state": "NE",
+  "county": "Sarpy",
+  "phone": "402-339-4334",
+  "website": "www.schd.ne.gov",
+  "serves_counties": [
+   "Cass",
+   "Sarpy"
+  ],
+  "record": "Sarpy/Cass Health Department"
+ },
+ {
+  "name": "South Heartland District Health Department",
+  "street": "606 North Minnesota, Suite 2",
+  "city": "Hastings",
+  "state": "NE",
+  "county": "Adams",
+  "phone": "402-462-6211",
+  "website": "southheartlandhealth.ne.gov",
+  "serves_counties": [
+   "Adams",
+   "Clay",
+   "Nuckolls",
+   "Webster"
+  ],
+  "record": "South Heartland District Health Department"
+ },
+ {
+  "name": "Southeast District Health Department",
+  "street": "2511 Schneider Avenue",
+  "city": "Auburn",
+  "state": "NE",
+  "county": "Nemaha",
+  "phone": "402-274-3993",
+  "website": "www.sedhd.org",
+  "serves_counties": [
+   "Johnson",
+   "Nemaha",
+   "Otoe",
+   "Pawnee",
+   "Richardson"
+  ],
+  "record": "Southeast District Health Department"
+ },
+ {
+  "name": "Southwest Nebraska Public Health Department",
+  "street": "404 West 10th Street",
+  "city": "McCook",
+  "state": "NE",
+  "county": "Red Willow",
+  "phone": "308-345-4223",
+  "website": "www.swhealth.ne.gov",
+  "serves_counties": [
+   "Chase",
+   "Dundy",
+   "Frontier",
+   "Furnas",
+   "Hayes",
+   "Hitchcock",
+   "Keith",
+   "Perkins",
+   "Red Willow"
+  ],
+  "record": "Southwest Nebraska Public Health Department"
+ },
+ {
+  "name": "Three Rivers Public Health Department",
+  "street": "2400 North Lincoln Street",
+  "city": "Fremont",
+  "state": "NE",
+  "county": "Dodge",
+  "phone": "402-727-5396",
+  "website": "threeriverspublichealth.org",
+  "serves_counties": [
+   "Dodge",
+   "Saunders",
+   "Washington"
+  ],
+  "record": "Three Rivers Public Health Department"
+ },
+ {
+  "name": "Two Rivers Public Health Department",
+  "street": "701 4th Avenue, Suite 1",
+  "city": "Holdrege",
+  "state": "NE",
+  "county": "Phelps",
+  "phone": "308-995-4778",
+  "website": "trphd.org",
+  "serves_counties": [
+   "Buffalo",
+   "Dawson",
+   "Franklin",
+   "Gosper",
+   "Harlan",
+   "Kearney",
+   "Phelps"
+  ],
+  "record": "Two Rivers Public Health Department"
+ },
+ {
+  "name": "West Central District Health Department",
+  "street": "111 N Dewey, Suite A",
+  "city": "North Platte",
+  "state": "NE",
+  "county": "Lincoln",
+  "phone": "308-696-1201",
+  "website": "wcdhd.org",
+  "serves_counties": [
+   "Arthur",
+   "Hooker",
+   "Lincoln",
+   "Logan",
+   "McPherson",
+   "Thomas"
+  ],
+  "record": "West Central District Health Department"
+ }
+]

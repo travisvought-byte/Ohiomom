@@ -100,6 +100,56 @@ class Parsers(unittest.TestCase):
         r = lh.normalize(REG['nppes-public-health'], rows[0], GEO, '2026-11-23')
         self.assertEqual((r['name'], r['city'], r['county_fips']), ('Ashland County General Health District', 'Ashland', '39005'))
 
+    def test_texas_regions_serve_counties_with_no_local_health_department(self):
+        raw = json.dumps([{'GISCNTYN': 'Anderson', 'FIPS': '001', 'LHD': 0, 'PHRupdate': '4/5N'},
+                          {'GISCNTYN': 'Angelina', 'FIPS': '005', 'LHD': 1, 'PHRupdate': '4/5N'},
+                          {'GISCNTYN': 'Bowie', 'FIPS': '037', 'LHD': 0, 'PHRupdate': '4/5N'},
+                          {'GISCNTYN': 'Archer', 'FIPS': 9, 'LHD': 0, 'PHRupdate': '2/3'}]).encode()
+        rows = lh.parse(REG['tx-dshs-phr'], raw)
+        self.assertEqual([r['record'] for r in rows], ['PHR 2/3', 'PHR 4/5N'])
+        r = lh.normalize(REG['tx-dshs-phr'], rows[1], GEO, '2026-12-07')
+        self.assertEqual((r['county_fips'], r['serves_fips'], r['phone']), ('48423', '48001;48037', '903-533-5264'))
+        self.assertEqual(r['checked_on'], REG['tx-dshs-phr']['read_on'])   # copied by hand: dated the day it was read
+
+    def test_a_hand_copied_list_names_the_counties_it_serves(self):
+        src = REG['ne-dhhs-lhd']
+        raw = lh.fetch_source.__globals__['ROOT'].joinpath(src['fetch']['path']).read_bytes()
+        rows = {r['record']: r for r in lh.parse(src, raw)}
+        r = lh.normalize(src, rows['Two Rivers Public Health Department'], GEO, '2026-12-07')
+        self.assertEqual(r['county_fips'], '31137')   # Phelps County, where the office is
+        self.assertEqual(len(r['serves_fips'].split(';')), 6)
+        self.assertIn('31019', r['serves_fips'])   # Buffalo County
+
+    def test_offices_that_share_a_phone_keep_their_own_cards(self):
+        src = REG['sd-doh-phn']
+        rows = lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())
+        made = [lh.normalize(src, d, GEO, '2026-12-07') for d in rows]
+        kept = lh.dedupe([r for r in made if r])
+        self.assertEqual(len(kept), len(rows))
+        self.assertIn('46049', {r['county_fips'] for r in kept})   # Faulk County shares Beadle County's phone
+
+    def test_clinics_of_one_wic_agency_each_keep_their_card(self):
+        src = REG['mn-mdh-wic']
+        rows = lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())
+        kept = lh.dedupe([r for r in (lh.normalize(src, d, GEO, '2026-12-07') for d in rows) if r])
+        self.assertEqual(len(kept), len(rows))   # Countryside's five offices share one phone line
+        horizon = next(r for r in kept if r['name'].startswith('Horizon Public Health - Douglas'))
+        self.assertEqual(len(horizon['serves_fips'].split(';')), 4)   # Grant, Pope, Stevens and Traverse
+        self.assertIn('27011', {r['county_fips'] for r in kept})   # Big Stone County
+
+    def test_a_branch_office_named_for_a_county_is_listed_there(self):
+        src = REG['nd-hhs-lphu']
+        rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['Western Plains Public Health - Sioux County | Mandan'], GEO, '2026-12-07')
+        self.assertEqual(r['county_fips'], '38059')   # the office is in Mandan, Morton County
+        self.assertEqual(r['serves_fips'], '38085')   # and it serves Sioux County
+
+    def test_a_unit_with_no_street_is_placed_by_its_county(self):
+        src = REG['ar-adh-lhu']
+        rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['Pulaski County/West L.R. WIC Unit'], GEO, '2026-12-07')
+        self.assertEqual((r['county_fips'], r['city'], r['phone']), ('05119', 'Little Rock', '501-224-1254'))
+
     def test_arcgis_layer_with_column_map(self):
         raw = json.dumps([{'FACILITY': 'Andrew County Health Department', 'ADDRESS': '106 North 5th Street', 'CITY': 'Savannah',
                            'ZIP': '64485', 'COUNTY': 'Andrew', 'PHONE': '(816) 324-3139', '_lat': 39.94, '_lon': -94.83}]).encode()

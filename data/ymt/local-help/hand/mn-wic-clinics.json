@@ -1,0 +1,1236 @@
+[
+ {
+  "name": "Bois Forte Band of Chippewa, Bois Forte Human Services Division - Nett Lake",
+  "street": "13071 Nett Lake Rd, Ste A & B",
+  "city": "Nett Lake",
+  "state": "MN",
+  "zip": "55772",
+  "phone": "(218) 757-0233",
+  "website": "https://boisforte.com",
+  "record": "Bois Forte Band of Chippewa, Bois Forte Human Services Division - Nett Lake | Nett Lake"
+ },
+ {
+  "name": "Carlton County Public Health and Human Services, Community Services Building",
+  "street": "14 N 11th St",
+  "city": "Cloquet",
+  "state": "MN",
+  "zip": "55720",
+  "phone": "(218) 879-4511",
+  "website": "https://www.carltoncountymn.gov/345/WIC",
+  "county": "Carlton",
+  "serves_counties": [
+   "Carlton"
+  ],
+  "record": "Carlton County Public Health and Human Services, Community Services Building | Cloquet"
+ },
+ {
+  "name": "Carver County Public Health - Chaska (6th)",
+  "street": "303 E 6th St",
+  "city": "Chaska",
+  "state": "MN",
+  "zip": "55318",
+  "phone": "(952) 818-3728",
+  "website": "https://www.carvercountymn.gov/departments/health-human-services/public-health/health-and-wellness/healthy-eating/women-infants-and-children-wic",
+  "county": "Carver",
+  "serves_counties": [
+   "Carver"
+  ],
+  "record": "Carver County Public Health - Chaska (6th) | Chaska"
+ },
+ {
+  "name": "Cass County Health, Human and Veterans Services - Walker",
+  "street": "400 Michigan Ave W",
+  "city": "Walker",
+  "state": "MN",
+  "zip": "56484",
+  "phone": "(218) 547-6872",
+  "website": "https://www.casscountymn.gov/1501/WIC---Women-Infants-and-Children-Special",
+  "county": "Cass",
+  "serves_counties": [
+   "Cass"
+  ],
+  "record": "Cass County Health, Human and Veterans Services - Walker | Walker"
+ },
+ {
+  "name": "Chisago County Health and Human Services - North Branch Office",
+  "street": "6133 402nd St",
+  "city": "North Branch",
+  "state": "MN",
+  "zip": "55056",
+  "phone": "(651) 213-5206",
+  "website": "https://www.chisagocountymn.gov/260/Women-Infant-Children-WIC",
+  "county": "Chisago",
+  "serves_counties": [
+   "Chisago"
+  ],
+  "record": "Chisago County Health and Human Services - North Branch Office | North Branch"
+ },
+ {
+  "name": "Clay County Public Health - Clinic and WIC Office",
+  "street": "715 11th St N, Ste 105",
+  "city": "Moorhead",
+  "state": "MN",
+  "zip": "56560",
+  "phone": "(218) 299-7777",
+  "website": "https://claycountymn.gov/546/WIC",
+  "county": "Clay",
+  "serves_counties": [
+   "Clay"
+  ],
+  "record": "Clay County Public Health - Clinic and WIC Office | Moorhead"
+ },
+ {
+  "name": "Countryside Public Health - Swift County",
+  "street": "201 13th St S",
+  "city": "Benson",
+  "state": "MN",
+  "zip": "56215",
+  "phone": "(320) 843-4546",
+  "website": "https://www.countrysidepublichealth.org/wic-program",
+  "county": "Swift",
+  "serves_counties": [
+   "Swift"
+  ],
+  "record": "Countryside Public Health - Swift County | Benson"
+ },
+ {
+  "name": "Countryside Public Health - Big Stone County",
+  "street": "342 2nd St NW",
+  "city": "Ortonville",
+  "state": "MN",
+  "zip": "56278",
+  "phone": "(320) 843-4546",
+  "website": "https://www.countrysidepublichealth.org/wic-program",
+  "county": "Big Stone",
+  "serves_counties": [
+   "Big Stone"
+  ],
+  "record": "Countryside Public Health - Big Stone County | Ortonville"
+ },
+ {
+  "name": "Countryside Public Health - Chippewa County",
+  "street": "517 N 17th St",
+  "city": "Montevideo",
+  "state": "MN",
+  "zip": "56265",
+  "phone": "(320) 843-4546",
+  "website": "https://www.countrysidepublichealth.org/wic-program",
+  "county": "Chippewa",
+  "serves_counties": [
+   "Chippewa"
+  ],
+  "record": "Countryside Public Health - Chippewa County | Montevideo"
+ },
+ {
+  "name": "Countryside Public Health - Lac qui Parle County",
+  "street": "422 5th Ave, Ste 305",
+  "city": "Madison",
+  "state": "MN",
+  "zip": "56256",
+  "phone": "(320) 843-4546",
+  "website": "https://www.countrysidepublichealth.org/wic-program",
+  "county": "Lac qui Parle",
+  "serves_counties": [
+   "Lac qui Parle"
+  ],
+  "record": "Countryside Public Health - Lac qui Parle County | Madison"
+ },
+ {
+  "name": "Countryside Public Health - Yellow Medicine County",
+  "street": "415 9th Ave, Ste 106",
+  "city": "Granite Falls",
+  "state": "MN",
+  "zip": "56241",
+  "phone": "(320) 843-4546",
+  "website": "https://www.countrysidepublichealth.org/wic-program",
+  "county": "Yellow Medicine",
+  "serves_counties": [
+   "Yellow Medicine"
+  ],
+  "record": "Countryside Public Health - Yellow Medicine County | Granite Falls"
+ },
+ {
+  "name": "Crow Wing County Community Services Public Health",
+  "street": "204 Laurel St, Ste 12",
+  "city": "Brainerd",
+  "state": "MN",
+  "zip": "56401",
+  "phone": "(218) 824-1073",
+  "website": "https://www.crowwing.gov/200/WIC-Nutrition",
+  "county": "Crow Wing",
+  "serves_counties": [
+   "Crow Wing"
+  ],
+  "record": "Crow Wing County Community Services Public Health | Brainerd"
+ },
+ {
+  "name": "Dakota County Community Services Division - Dakota County Western Service Center",
+  "street": "14955 Galaxie Ave",
+  "city": "Apple Valley",
+  "state": "MN",
+  "zip": "55124",
+  "phone": "(952) 891-7525",
+  "website": "https://www.co.dakota.mn.us/healthfamily/healthservices/wic/pages/default.aspx",
+  "county": "Dakota",
+  "serves_counties": [
+   "Dakota"
+  ],
+  "record": "Dakota County Community Services Division - Dakota County Western Service Center | Apple Valley"
+ },
+ {
+  "name": "Des Moines Valley Public Health - Jackson",
+  "street": "407 5th St",
+  "city": "Jackson",
+  "state": "MN",
+  "zip": "56143",
+  "phone": "(507) 847-4000",
+  "website": "https://dvhhs.govoffice3.com/wic?&pri=0",
+  "county": "Cottonwood",
+  "serves_counties": [
+   "Cottonwood",
+   "Jackson"
+  ],
+  "record": "Des Moines Valley Public Health - Jackson | Jackson"
+ },
+ {
+  "name": "Des Moines Valley Public Health - Windom",
+  "street": "235 9th St",
+  "city": "Windom",
+  "state": "MN",
+  "zip": "56101",
+  "phone": "(507) 831-1987",
+  "website": "https://dvhhs.govoffice3.com/wic?&pri=0",
+  "county": "Cottonwood",
+  "serves_counties": [
+   "Cottonwood",
+   "Jackson"
+  ],
+  "record": "Des Moines Valley Public Health - Windom | Windom"
+ },
+ {
+  "name": "Dodge County Public Health",
+  "street": "42 E Main St",
+  "city": "Dodge Center",
+  "state": "MN",
+  "zip": "55927",
+  "phone": "(507) 635-6150",
+  "website": "https://www.co.dodge.mn.us/departments/womeninfantand_children_(wic)_nutrition_clinics.php",
+  "county": "Dodge",
+  "serves_counties": [
+   "Dodge"
+  ],
+  "record": "Dodge County Public Health | Dodge Center"
+ },
+ {
+  "name": "Fillmore County Public Health Department",
+  "street": "902 Houston St NW, Ste 2",
+  "city": "Preston",
+  "state": "MN",
+  "zip": "55965",
+  "phone": "(507) 765-3898",
+  "website": "https://www.co.fillmore.mn.us/departments/community_services/public_health/familyhealth/women,_infants_and_children_(wic).php",
+  "county": "Fillmore",
+  "serves_counties": [
+   "Fillmore"
+  ],
+  "record": "Fillmore County Public Health Department | Preston"
+ },
+ {
+  "name": "Fond du Lac Band of Lake Superior Chippewa - Min No Aya Win Human Services Center",
+  "street": "927 Trettel Ln",
+  "city": "Cloquet",
+  "state": "MN",
+  "zip": "55720",
+  "phone": "(218) 878-3893",
+  "website": "https://www.fdlband.org/services/human_services/community_health_services/wic_program.php",
+  "record": "Fond du Lac Band of Lake Superior Chippewa - Min No Aya Win Human Services Center | Cloquet"
+ },
+ {
+  "name": "Freeborn County Public Health",
+  "street": "411 S Broadway Ave",
+  "city": "Albert Lea",
+  "state": "MN",
+  "zip": "56007",
+  "phone": "(507) 377-5289",
+  "website": "http://www.co.freeborn.mn.us/336/Women-Infants-and-Children-WIC",
+  "county": "Freeborn",
+  "serves_counties": [
+   "Freeborn"
+  ],
+  "record": "Freeborn County Public Health | Albert Lea"
+ },
+ {
+  "name": "Goodhue County Health and Human Services",
+  "street": "426 West Ave",
+  "city": "Red Wing",
+  "state": "MN",
+  "zip": "55066",
+  "phone": "(651) 385-6120",
+  "website": "https://goodhuecountymn.gov/health_human_services/public_health/women_infants_children_wic",
+  "county": "Goodhue",
+  "serves_counties": [
+   "Goodhue"
+  ],
+  "record": "Goodhue County Health and Human Services | Red Wing"
+ },
+ {
+  "name": "Grand Portage Health Service",
+  "street": "62 Upper Rd",
+  "city": "Grand Portage",
+  "state": "MN",
+  "zip": "55605",
+  "phone": "(218) 475-2235",
+  "website": "https://www.grandportageband.com",
+  "county": "Cook",
+  "serves_counties": [
+   "Cook"
+  ],
+  "record": "Grand Portage Health Service | Grand Portage"
+ },
+ {
+  "name": "Hennepin County Health and Human Services - Main Office",
+  "street": "300 S 6th St, Government Center",
+  "city": "Minneapolis",
+  "state": "MN",
+  "zip": "55487",
+  "phone": "(612) 348-6100",
+  "website": "https://www.hennepin.us/residents/health-medical/wic-women-infants-children",
+  "county": "Hennepin",
+  "serves_counties": [
+   "Hennepin"
+  ],
+  "record": "Hennepin County Health and Human Services - Main Office | Minneapolis"
+ },
+ {
+  "name": "Horizon Public Health - Douglas County Main Office",
+  "street": "809 Elm St, Ste 1200",
+  "city": "Alexandria",
+  "state": "MN",
+  "zip": "56308",
+  "phone": "(320) 763-6018",
+  "website": "https://horizonpublichealth.org/program/wic-women-infants-and-children",
+  "county": "Douglas",
+  "serves_counties": [
+   "Douglas",
+   "Grant",
+   "Pope",
+   "Stevens",
+   "Traverse"
+  ],
+  "record": "Horizon Public Health - Douglas County Main Office | Alexandria"
+ },
+ {
+  "name": "Horizon Public Health - Grant County Office",
+  "street": "15 Central Ave N",
+  "city": "Elbow Lake",
+  "state": "MN",
+  "zip": "56531",
+  "phone": "(320) 763-6018",
+  "website": "https://horizonpublichealth.org/program/wic-women-infants-and-children",
+  "county": "Grant",
+  "serves_counties": [
+   "Grant"
+  ],
+  "record": "Horizon Public Health - Grant County Office | Elbow Lake"
+ },
+ {
+  "name": "Horizon Public Health - Pope County Office",
+  "street": "10 1st St NE",
+  "city": "Glenwood",
+  "state": "MN",
+  "zip": "56334",
+  "phone": "(320) 763-6018",
+  "website": "https://horizonpublichealth.org/program/wic-women-infants-and-children",
+  "county": "Pope",
+  "serves_counties": [
+   "Pope"
+  ],
+  "record": "Horizon Public Health - Pope County Office | Glenwood"
+ },
+ {
+  "name": "Horizon Public Health - Stevens County Office",
+  "street": "10 E Highway 28",
+  "city": "Morris",
+  "state": "MN",
+  "zip": "56267",
+  "phone": "(320) 763-6018",
+  "website": "https://horizonpublichealth.org/program/wic-women-infants-and-children",
+  "county": "Stevens",
+  "serves_counties": [
+   "Stevens"
+  ],
+  "record": "Horizon Public Health - Stevens County Office | Morris"
+ },
+ {
+  "name": "Horizon Public Health - Traverse County Office",
+  "street": "202 8th St N",
+  "city": "Wheaton",
+  "state": "MN",
+  "zip": "56296",
+  "phone": "(320) 763-6018",
+  "website": "https://horizonpublichealth.org/program/wic-women-infants-and-children",
+  "county": "Traverse",
+  "serves_counties": [
+   "Traverse"
+  ],
+  "record": "Horizon Public Health - Traverse County Office | Wheaton"
+ },
+ {
+  "name": "Houston County Public Health Department",
+  "street": "611 Vista Dr, Ste 1",
+  "city": "Caledonia",
+  "state": "MN",
+  "zip": "55921",
+  "phone": "(507) 725-5816",
+  "website": "https://www.co.houston.mn.us/departments/public-health",
+  "county": "Houston",
+  "serves_counties": [
+   "Houston"
+  ],
+  "record": "Houston County Public Health Department | Caledonia"
+ },
+ {
+  "name": "Martin County Center",
+  "street": "115 W 1st St",
+  "city": "Fairmont",
+  "state": "MN",
+  "zip": "56031",
+  "phone": "(507) 238-4757",
+  "website": "https://www.fmchs.com",
+  "county": "Martin",
+  "serves_counties": [
+   "Martin"
+  ],
+  "record": "Martin County Center | Fairmont"
+ },
+ {
+  "name": "Faribault County Center",
+  "street": "412 N Nicollet St",
+  "city": "Blue Earth",
+  "state": "MN",
+  "zip": "56013",
+  "phone": "(507) 526-3265",
+  "website": "https://www.fmchs.com",
+  "county": "Faribault",
+  "serves_counties": [
+   "Faribault"
+  ],
+  "record": "Faribault County Center | Blue Earth"
+ },
+ {
+  "name": "Isanti County Public Health WIC",
+  "street": "1700 E Rum River Dr S",
+  "city": "Cambridge",
+  "state": "MN",
+  "zip": "55008",
+  "phone": "(763) 689-4212",
+  "website": "https://www.co.isanti.mn.us/439/Women-Infants-Children-WIC",
+  "county": "Isanti",
+  "serves_counties": [
+   "Isanti"
+  ],
+  "record": "Isanti County Public Health WIC | Cambridge"
+ },
+ {
+  "name": "Itasca County Public Health Division",
+  "street": "1209 SE 2nd Ave",
+  "city": "Grand Rapids",
+  "state": "MN",
+  "zip": "55744",
+  "phone": "(218) 327-6705",
+  "website": "https://www.co.itasca.mn.us/432/WIC",
+  "county": "Itasca",
+  "serves_counties": [
+   "Itasca"
+  ],
+  "record": "Itasca County Public Health Division | Grand Rapids"
+ },
+ {
+  "name": "Kanabec County Community Health",
+  "street": "905 Forest Ave E, Ste 127",
+  "city": "Mora",
+  "state": "MN",
+  "zip": "55051",
+  "phone": "(320) 679-6330",
+  "website": "https://www.kanabeccounty.org/departments/wic.php",
+  "county": "Kanabec",
+  "serves_counties": [
+   "Kanabec"
+  ],
+  "record": "Kanabec County Community Health | Mora"
+ },
+ {
+  "name": "Kandiyohi County WIC Office",
+  "street": "2200 23rd St NE, Ste 1080",
+  "city": "Willmar",
+  "state": "MN",
+  "zip": "56201",
+  "phone": "(320) 231-7066",
+  "website": "https://hs.kcmn.us/public_health/families___children/wic_program.php",
+  "county": "Kandiyohi",
+  "serves_counties": [
+   "Kandiyohi"
+  ],
+  "record": "Kandiyohi County WIC Office | Willmar"
+ },
+ {
+  "name": "Koochiching County Public Health & Human Services",
+  "street": "1000 5th St",
+  "city": "International Falls",
+  "state": "MN",
+  "zip": "56649",
+  "phone": "(218) 283-7070",
+  "website": "https://www.co.koochiching.mn.us/161/Public-Health-Human-Services",
+  "county": "Koochiching",
+  "serves_counties": [
+   "Koochiching"
+  ],
+  "record": "Koochiching County Public Health & Human Services | International Falls"
+ },
+ {
+  "name": "Lake County Health and Human Services - Two Harbors",
+  "street": "616 3rd Ave",
+  "city": "Two Harbors",
+  "state": "MN",
+  "zip": "55616",
+  "phone": "(218) 830-2472",
+  "website": "https://www.co.lake.mn.us/health-and-human-services/wic-women-infants-and-children-nutrition-program",
+  "county": "Lake",
+  "serves_counties": [
+   "Lake"
+  ],
+  "record": "Lake County Health and Human Services - Two Harbors | Two Harbors"
+ },
+ {
+  "name": "Le Sueur County Public Health Office",
+  "street": "130 S Park Ave",
+  "city": "Le Center",
+  "state": "MN",
+  "zip": "56057",
+  "phone": "(507) 357-8246",
+  "website": "https://www.lesueurcounty.gov/774/Welcome-to-WIC",
+  "county": "Le Sueur",
+  "serves_counties": [
+   "Le Sueur"
+  ],
+  "record": "Le Sueur County Public Health Office | Le Center"
+ },
+ {
+  "name": "Leech Lake Band of Ojibwe Health Office",
+  "street": "312 1st St NW",
+  "city": "Cass Lake",
+  "state": "MN",
+  "zip": "56633",
+  "phone": "(218) 335-8291",
+  "website": "https://www.llojibwe.org/health/wic.html",
+  "record": "Leech Lake Band of Ojibwe Health Office | Cass Lake"
+ },
+ {
+  "name": "McLeod County Public Health",
+  "street": "520 Chandler Ave N",
+  "city": "Glencoe",
+  "state": "MN",
+  "zip": "55336",
+  "phone": "(320) 864-3185",
+  "website": "https://www.mcleodcountymn.gov/departments/health___human_services/wic___nutrition.php",
+  "county": "McLeod",
+  "serves_counties": [
+   "McLeod"
+  ],
+  "record": "McLeod County Public Health | Glencoe"
+ },
+ {
+  "name": "Meeker County Public Health",
+  "street": "114 N Holcombe Ave, Ste 180",
+  "city": "Litchfield",
+  "state": "MN",
+  "zip": "55355",
+  "phone": "(320) 693-5379",
+  "website": "https://www.co.meeker.mn.us/467/WIC",
+  "county": "Meeker",
+  "serves_counties": [
+   "Meeker"
+  ],
+  "record": "Meeker County Public Health | Litchfield"
+ },
+ {
+  "name": "Mille Lacs Band of Ojibwe - Onamia",
+  "street": "18562 Minobimaadizi Loop",
+  "city": "Onamia",
+  "state": "MN",
+  "zip": "56359",
+  "phone": "(320) 362-0171",
+  "website": "https://millelacsband.com/government/resources1/public-health-services",
+  "record": "Mille Lacs Band of Ojibwe - Onamia | Onamia"
+ },
+ {
+  "name": "Mille Lacs County Community and Veterans Services",
+  "street": "525 2nd St SE",
+  "city": "Milaca",
+  "state": "MN",
+  "zip": "56353",
+  "phone": "(320) 983-8208",
+  "website": "http://www.millelacs.mn.gov/2414/Women-Infants-and-Children-WIC",
+  "county": "Mille Lacs",
+  "serves_counties": [
+   "Mille Lacs"
+  ],
+  "record": "Mille Lacs County Community and Veterans Services | Milaca"
+ },
+ {
+  "name": "Morrison County Public Health - Little Falls",
+  "street": "213 1st Ave SE",
+  "city": "Little Falls",
+  "state": "MN",
+  "zip": "56345",
+  "phone": "(320) 632-7800",
+  "website": "https://mn-morrisoncounty.civicplus.com/193/Women-Infant-Children-WIC",
+  "county": "Morrison",
+  "serves_counties": [
+   "Morrison"
+  ],
+  "record": "Morrison County Public Health - Little Falls | Little Falls"
+ },
+ {
+  "name": "Mower County Health and Human Services",
+  "street": "201 1st St NE, Ste 18",
+  "city": "Austin",
+  "state": "MN",
+  "zip": "55912",
+  "phone": "(507) 437-9799",
+  "website": "https://www.co.mower.mn.us/221/Women-Infants-Children",
+  "county": "Mower",
+  "serves_counties": [
+   "Mower"
+  ],
+  "record": "Mower County Health and Human Services | Austin"
+ },
+ {
+  "name": "Nicollet County Public Health",
+  "street": "622 S Front St, Health and Human Services",
+  "city": "St. Peter",
+  "state": "MN",
+  "zip": "56082",
+  "phone": "(507) 934-8262",
+  "website": "https://www.nicolletcountymn.gov/279/WIC-Nutrition",
+  "county": "Nicollet",
+  "serves_counties": [
+   "Nicollet"
+  ],
+  "record": "Nicollet County Public Health | St. Peter"
+ },
+ {
+  "name": "Nobles County Community Services",
+  "street": "318 9th St",
+  "city": "Worthington",
+  "state": "MN",
+  "zip": "56187",
+  "phone": "(507) 295-5213",
+  "website": "https://www.co.nobles.mn.us/departments/community-services/wic-program",
+  "county": "Nobles",
+  "serves_counties": [
+   "Nobles"
+  ],
+  "record": "Nobles County Community Services | Worthington"
+ },
+ {
+  "name": "Norman-Mahnomen Public Health - Ada",
+  "street": "12 3rd Ave E",
+  "city": "Ada",
+  "state": "MN",
+  "zip": "56510",
+  "phone": "(218) 280-3474",
+  "website": "https://www.co.norman.mn.us/departments/public_health/family_health/wic.php",
+  "county": "Norman",
+  "serves_counties": [
+   "Norman",
+   "Mahnomen"
+  ],
+  "record": "Norman-Mahnomen Public Health - Ada | Ada"
+ },
+ {
+  "name": "Norman-Mahnomen Public Health - Mahnomen",
+  "street": "115 E Madison Ave",
+  "city": "Mahnomen",
+  "state": "MN",
+  "zip": "56557",
+  "phone": "(218) 935-2527",
+  "website": "https://www.co.norman.mn.us/departments/public_health/family_health/wic.php",
+  "county": "Mahnomen",
+  "serves_counties": [
+   "Mahnomen",
+   "Norman"
+  ],
+  "record": "Norman-Mahnomen Public Health - Mahnomen | Mahnomen"
+ },
+ {
+  "name": "Norman-Mahnomen Public Health - Twin Valley",
+  "street": "208 Oppegard Ave NW, Door 5A",
+  "city": "Twin Valley",
+  "state": "MN",
+  "zip": "56584",
+  "phone": "(218) 784-5425",
+  "website": "https://www.co.norman.mn.us/departments/public_health/family_health/wic.php",
+  "county": "Norman",
+  "serves_counties": [
+   "Norman"
+  ],
+  "record": "Norman-Mahnomen Public Health - Twin Valley | Twin Valley"
+ },
+ {
+  "name": "Olmsted County Public Health Services",
+  "street": "2100 Campus Dr SE, Ste 100",
+  "city": "Rochester",
+  "state": "MN",
+  "zip": "55904",
+  "phone": "(507) 328-7555",
+  "website": "https://www.olmstedcounty.gov/residents/services-individuals-families/child-youth/WIC",
+  "county": "Olmsted",
+  "serves_counties": [
+   "Olmsted"
+  ],
+  "record": "Olmsted County Public Health Services | Rochester"
+ },
+ {
+  "name": "Pine County Health and Human Services",
+  "street": "635 Northridge Dr NW, Ste 220",
+  "city": "Pine City",
+  "state": "MN",
+  "zip": "55063",
+  "phone": "(320) 591-1596",
+  "website": "https://www.pinecountymn.gov/departments/health_and_human_services/public_health/wic.php",
+  "county": "Pine",
+  "serves_counties": [
+   "Pine"
+  ],
+  "record": "Pine County Health and Human Services | Pine City"
+ },
+ {
+  "name": "Polk County Public Health",
+  "street": "816 Marin Ave, Ste 125",
+  "city": "Crookston",
+  "state": "MN",
+  "zip": "56716",
+  "phone": "(218) 281-1673",
+  "website": "https://www.co.polk.mn.us/319/Women-Infants-Children-WIC",
+  "county": "Polk",
+  "serves_counties": [
+   "Polk"
+  ],
+  "record": "Polk County Public Health | Crookston"
+ },
+ {
+  "name": "Quin Community Health - Red Lake Falls",
+  "street": "108 2nd St SW",
+  "city": "Red Lake Falls",
+  "state": "MN",
+  "zip": "56750",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Red Lake",
+  "serves_counties": [
+   "Red Lake"
+  ],
+  "record": "Quin Community Health - Red Lake Falls | Red Lake Falls"
+ },
+ {
+  "name": "Quin Community Health - Oklee",
+  "street": "207 Main St",
+  "city": "Oklee",
+  "state": "MN",
+  "zip": "56742",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Red Lake",
+  "serves_counties": [
+   "Red Lake"
+  ],
+  "record": "Quin Community Health - Oklee | Oklee"
+ },
+ {
+  "name": "Quin Community Health - Thief River Falls",
+  "street": "1101 Hwy 1 E",
+  "city": "Thief River Falls",
+  "state": "MN",
+  "zip": "56701",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Pennington",
+  "serves_counties": [
+   "Pennington"
+  ],
+  "record": "Quin Community Health - Thief River Falls | Thief River Falls"
+ },
+ {
+  "name": "Quin Community Health - Roseau",
+  "street": "715 Delmore Dr",
+  "city": "Roseau",
+  "state": "MN",
+  "zip": "56751",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Roseau",
+  "serves_counties": [
+   "Roseau"
+  ],
+  "record": "Quin Community Health - Roseau | Roseau"
+ },
+ {
+  "name": "Quin Community Health - Warroad",
+  "street": "222 Virginia Ave NE",
+  "city": "Warroad",
+  "state": "MN",
+  "zip": "56763",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Roseau",
+  "serves_counties": [
+   "Roseau"
+  ],
+  "record": "Quin Community Health - Warroad | Warroad"
+ },
+ {
+  "name": "Quin Community Health - Hallock",
+  "street": "410 5th St SE",
+  "city": "Hallock",
+  "state": "MN",
+  "zip": "56728",
+  "phone": "(218) 874-7845",
+  "website": "https://quinchs.com/wic",
+  "county": "Kittson",
+  "serves_counties": [
+   "Kittson"
+  ],
+  "record": "Quin Community Health - Hallock | Hallock"
+ },
+ {
+  "name": "Quin Community Health WIC clinic at Evangelical Free Church, Newfolden",
+  "street": "128 2nd St SW",
+  "city": "Newfolden",
+  "state": "MN",
+  "zip": "56738",
+  "phone": "(218) 653-1210",
+  "website": "https://quinchs.com/wic",
+  "county": "Marshall",
+  "serves_counties": [
+   "Marshall"
+  ],
+  "record": "Quin Community Health WIC clinic at Evangelical Free Church, Newfolden | Newfolden"
+ },
+ {
+  "name": "Quin Community Health WIC clinic at Evangelical Covenant Church, Warren",
+  "street": "112 N 6th St",
+  "city": "Warren",
+  "state": "MN",
+  "zip": "56762",
+  "phone": "(218) 653-1210",
+  "website": "https://quinchs.com/wic",
+  "county": "Marshall",
+  "serves_counties": [
+   "Marshall"
+  ],
+  "record": "Quin Community Health WIC clinic at Evangelical Covenant Church, Warren | Warren"
+ },
+ {
+  "name": "Quin Community Health WIC clinic at Grace Lutheran Church, Grygla",
+  "street": "114 S Main Ave",
+  "city": "Grygla",
+  "state": "MN",
+  "zip": "56727",
+  "phone": "(218) 653-1210",
+  "website": "https://quinchs.com/wic",
+  "county": "Marshall",
+  "serves_counties": [
+   "Marshall"
+  ],
+  "record": "Quin Community Health WIC clinic at Grace Lutheran Church, Grygla | Grygla"
+ },
+ {
+  "name": "Red Lake Comprehensive Health Services - Minwanjige WIC Program",
+  "street": "24809 Hospital Dr",
+  "city": "Red Lake",
+  "state": "MN",
+  "zip": "56671",
+  "phone": "(218) 679-3134",
+  "website": "https://www.redlakenation.org",
+  "record": "Red Lake Comprehensive Health Services - Minwanjige WIC Program | Red Lake",
+  "county": "Beltrami",
+  "serves_counties": [
+   "Beltrami"
+  ]
+ },
+ {
+  "name": "Renville County Public Health Services",
+  "street": "105 S 5th St, Ste 119H",
+  "city": "Olivia",
+  "state": "MN",
+  "zip": "56277",
+  "phone": "(320) 523-3762",
+  "website": "https://www.renvillecountymn.gov/public-health/women-infant-children-wic",
+  "county": "Renville",
+  "serves_counties": [
+   "Renville"
+  ],
+  "record": "Renville County Public Health Services | Olivia"
+ },
+ {
+  "name": "Rice County Public Health",
+  "street": "320 3rd St NW, Ste 1",
+  "city": "Faribault",
+  "state": "MN",
+  "zip": "55021",
+  "phone": "(507) 332-5906",
+  "website": "https://www.ricecountymn.gov/281/Women-Infants-Children-WIC",
+  "county": "Rice",
+  "serves_counties": [
+   "Rice"
+  ],
+  "record": "Rice County Public Health | Faribault"
+ },
+ {
+  "name": "Saint Paul - Ramsey County Public Health",
+  "street": "90 Plato Blvd W",
+  "city": "St. Paul",
+  "state": "MN",
+  "zip": "55107",
+  "phone": "(651) 266-1300",
+  "website": "https://www.ramseycounty.us/residents/assistance-support/support-families/wic-women-infants-and-children",
+  "county": "Ramsey",
+  "serves_counties": [
+   "Ramsey"
+  ],
+  "record": "Saint Paul - Ramsey County Public Health | St. Paul"
+ },
+ {
+  "name": "Sawtooth Mountain Clinic",
+  "street": "513 5th Ave W",
+  "city": "Grand Marais",
+  "state": "MN",
+  "zip": "55604",
+  "phone": "(218) 387-2330",
+  "website": "https://sawtoothmountainclinic.org/our-services/community-health",
+  "county": "Cook",
+  "serves_counties": [
+   "Cook"
+  ],
+  "record": "Sawtooth Mountain Clinic | Grand Marais"
+ },
+ {
+  "name": "Scott County Health and Human Services",
+  "street": "200 4th Ave W, Rm 300 - Government Center",
+  "city": "Shakopee",
+  "state": "MN",
+  "zip": "55379",
+  "phone": "(952) 818-3728",
+  "website": "https://www.scottcountymn.gov/2044/Woman-Infants-and-Children-WIC",
+  "county": "Scott",
+  "serves_counties": [
+   "Scott"
+  ],
+  "record": "Scott County Health and Human Services | Shakopee"
+ },
+ {
+  "name": "Sherburne County Public Health",
+  "street": "13880 Business Center Dr NW, Ste 100",
+  "city": "Elk River",
+  "state": "MN",
+  "zip": "55330",
+  "phone": "(763) 765-4116",
+  "website": "https://www.co.sherburne.mn.us/538/Women-Infants-Children-WIC-Program",
+  "county": "Sherburne",
+  "serves_counties": [
+   "Sherburne"
+  ],
+  "record": "Sherburne County Public Health | Elk River"
+ },
+ {
+  "name": "Sibley County Public Health & Human Services",
+  "street": "111 8th St",
+  "city": "Gaylord",
+  "state": "MN",
+  "zip": "55334",
+  "phone": "(507) 237-4000",
+  "website": "https://www.sibleycounty.gov/527/WIC",
+  "county": "Sibley",
+  "serves_counties": [
+   "Sibley"
+  ],
+  "record": "Sibley County Public Health & Human Services | Gaylord"
+ },
+ {
+  "name": "Southwest Health and Human Services - Lyon County",
+  "street": "607 W Main St, Ste 200",
+  "city": "Marshall",
+  "state": "MN",
+  "zip": "56258",
+  "phone": "(507) 537-6713",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Lyon",
+  "serves_counties": [
+   "Lyon"
+  ],
+  "record": "Southwest Health and Human Services - Lyon County | Marshall"
+ },
+ {
+  "name": "Southwest Health and Human Services - Lincoln County",
+  "street": "319 N Rebecca St",
+  "city": "Ivanhoe",
+  "state": "MN",
+  "zip": "56142",
+  "phone": "(507) 694-1452",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ],
+  "record": "Southwest Health and Human Services - Lincoln County | Ivanhoe"
+ },
+ {
+  "name": "Southwest Health and Human Services - Murray County",
+  "street": "3001 Maple Rd, Ste 100",
+  "city": "Slayton",
+  "state": "MN",
+  "zip": "56172",
+  "phone": "(507) 836-6144",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Murray",
+  "serves_counties": [
+   "Murray"
+  ],
+  "record": "Southwest Health and Human Services - Murray County | Slayton"
+ },
+ {
+  "name": "Southwest Health and Human Services - Pipestone County",
+  "street": "1091 N Hiawatha Ave",
+  "city": "Pipestone",
+  "state": "MN",
+  "zip": "56164",
+  "phone": "(507) 825-5024",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Pipestone",
+  "serves_counties": [
+   "Pipestone"
+  ],
+  "record": "Southwest Health and Human Services - Pipestone County | Pipestone"
+ },
+ {
+  "name": "Southwest Health and Human Services - Rock County",
+  "street": "2 Roundwind Rd",
+  "city": "Luverne",
+  "state": "MN",
+  "zip": "56156",
+  "phone": "(507) 283-5066",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Rock",
+  "serves_counties": [
+   "Rock"
+  ],
+  "record": "Southwest Health and Human Services - Rock County | Luverne"
+ },
+ {
+  "name": "Southwest Health and Human Services - Redwood County",
+  "street": "266 E Bridge St",
+  "city": "Redwood Falls",
+  "state": "MN",
+  "zip": "56283",
+  "phone": "(507) 637-4041",
+  "website": "https://swmhhs.com/public-health/wic",
+  "county": "Redwood",
+  "serves_counties": [
+   "Redwood"
+  ],
+  "record": "Southwest Health and Human Services - Redwood County | Redwood Falls"
+ },
+ {
+  "name": "Community Health Office - Hubbard County",
+  "street": "1415 1st St E, Ste 2",
+  "city": "Park Rapids",
+  "state": "MN",
+  "zip": "56470",
+  "phone": "(218) 237-5464",
+  "website": "https://chisjh.org/services/community-health/women-infants-children-wic",
+  "county": "Hubbard",
+  "serves_counties": [
+   "Hubbard"
+  ],
+  "record": "Community Health Office - Hubbard County | Park Rapids"
+ },
+ {
+  "name": "St. Louis County Public Health and Human Services - Duluth Government Services Center",
+  "street": "320 W 2nd St, Ste 108",
+  "city": "Duluth",
+  "state": "MN",
+  "zip": "55802",
+  "phone": "(218) 725-5211",
+  "website": "https://www.stlouiscountymn.gov/departments-a-z/public-health-human-services/public-health/wic-breastfeeding",
+  "county": "St. Louis",
+  "serves_counties": [
+   "St. Louis"
+  ],
+  "record": "St. Louis County Public Health and Human Services - Duluth Government Services Center | Duluth"
+ },
+ {
+  "name": "Stearns County Human Services Center - Waite Park",
+  "street": "3301 County Road 138",
+  "city": "Waite Park",
+  "state": "MN",
+  "zip": "56387",
+  "phone": "(320) 203-6942",
+  "website": "https://www.stearnscountymn.gov/244/WIC",
+  "county": "Stearns",
+  "serves_counties": [
+   "Stearns"
+  ],
+  "record": "Stearns County Human Services Center - Waite Park | Waite Park"
+ },
+ {
+  "name": "Steele County Public Health",
+  "street": "635 Florence Ave",
+  "city": "Owatonna",
+  "state": "MN",
+  "zip": "55060",
+  "phone": "(507) 444-7660",
+  "website": "https://www.steelecountymn.gov/public_health/wic.php",
+  "county": "Steele",
+  "serves_counties": [
+   "Steele"
+  ],
+  "record": "Steele County Public Health | Owatonna"
+ },
+ {
+  "name": "Todd County Health and Human Services",
+  "street": "212 2nd Ave S",
+  "city": "Long Prairie",
+  "state": "MN",
+  "zip": "56347",
+  "phone": "(320) 732-4500",
+  "website": "https://www.toddcountymn.gov/government/departments/health_and_human_services/index.php",
+  "county": "Todd",
+  "serves_counties": [
+   "Todd"
+  ],
+  "record": "Todd County Health and Human Services | Long Prairie"
+ },
+ {
+  "name": "Wabasha County Public Health",
+  "street": "411 Hiawatha Dr E",
+  "city": "Wabasha",
+  "state": "MN",
+  "zip": "55981",
+  "phone": "(651) 565-5200",
+  "website": "https://www.co.wabasha.mn.us/departments/public_health/wic.php",
+  "county": "Wabasha",
+  "serves_counties": [
+   "Wabasha"
+  ],
+  "record": "Wabasha County Public Health | Wabasha"
+ },
+ {
+  "name": "Wadena County Public Health",
+  "street": "22 Dayton Ave SE",
+  "city": "Wadena",
+  "state": "MN",
+  "zip": "56482",
+  "phone": "(218) 631-7629",
+  "website": "https://www.co.wadena.mn.us/489/Children-and-Young-Families",
+  "county": "Wadena",
+  "serves_counties": [
+   "Wadena"
+  ],
+  "record": "Wadena County Public Health | Wadena"
+ },
+ {
+  "name": "Waseca County Public Health",
+  "street": "1000 Elm Ave W",
+  "city": "Waseca",
+  "state": "MN",
+  "zip": "56093",
+  "phone": "(507) 835-0685",
+  "website": "http://www.wasecacounty.gov/321/WIC",
+  "county": "Waseca",
+  "serves_counties": [
+   "Waseca"
+  ],
+  "record": "Waseca County Public Health | Waseca"
+ },
+ {
+  "name": "Washington County Public Health and Environment",
+  "street": "14949 62nd St N",
+  "city": "Stillwater",
+  "state": "MN",
+  "zip": "55082",
+  "phone": "(651) 430-6658",
+  "website": "http://www.washingtoncountymn.gov/1075/Women-Infants-and-Children-WIC",
+  "county": "Washington",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington County Public Health and Environment | Stillwater"
+ },
+ {
+  "name": "Watonwan County Human Services",
+  "street": "715 2nd Ave S",
+  "city": "St. James",
+  "state": "MN",
+  "zip": "56081",
+  "phone": "(507) 375-3294",
+  "website": "https://www.watonwancountymn.gov/171/WIC",
+  "county": "Watonwan",
+  "serves_counties": [
+   "Watonwan"
+  ],
+  "record": "Watonwan County Human Services | St. James"
+ },
+ {
+  "name": "White Earth Nation WIC",
+  "street": "26246 Crane Rd",
+  "city": "White Earth",
+  "state": "MN",
+  "zip": "56591",
+  "phone": "(218) 204-0399",
+  "website": "https://whiteearth.com/home",
+  "record": "White Earth Nation WIC | White Earth"
+ },
+ {
+  "name": "Wilkin County Public Health",
+  "street": "227 6th St N",
+  "city": "Breckenridge",
+  "state": "MN",
+  "zip": "56520",
+  "phone": "(218) 643-7161",
+  "website": "https://wilkincounty.gov/wic",
+  "county": "Wilkin",
+  "serves_counties": [
+   "Wilkin"
+  ],
+  "record": "Wilkin County Public Health | Breckenridge"
+ },
+ {
+  "name": "Winona County Public Health and Human Services",
+  "street": "825 Mankato Ave, Ste 202",
+  "city": "Winona",
+  "state": "MN",
+  "zip": "55987",
+  "phone": "(507) 457-6410",
+  "website": "http://www.winonacounty.gov/251/Women-Infants-Children-WIC",
+  "county": "Winona",
+  "serves_counties": [
+   "Winona"
+  ],
+  "record": "Winona County Public Health and Human Services | Winona"
+ },
+ {
+  "name": "Wright County Community Action Agency - Maple Lake",
+  "street": "130 Division St W",
+  "city": "Maple Lake",
+  "state": "MN",
+  "zip": "55358",
+  "phone": "(320) 963-6500 x245",
+  "website": "https://www.wccaweb.com/Program/Women_Infants_Children",
+  "county": "Wright",
+  "serves_counties": [
+   "Wright"
+  ],
+  "record": "Wright County Community Action Agency - Maple Lake | Maple Lake"
+ }
+]

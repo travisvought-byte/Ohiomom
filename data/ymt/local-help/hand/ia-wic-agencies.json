@@ -1,0 +1,300 @@
+[
+ {
+  "name": "Broadlawns Medical Center WIC",
+  "street": "River Plaza, 2300 Euclid, Suite D",
+  "city": "Des Moines",
+  "state": "IA",
+  "zip": "50310",
+  "phone": "(515) 282-5800",
+  "serves_counties": [
+   "Dallas",
+   "Madison",
+   "Polk",
+   "Warren"
+  ],
+  "record": "Broadlawns Medical Center WIC | Des Moines"
+ },
+ {
+  "name": "Operation Threshold WIC",
+  "street": "1535 Lafayette Street",
+  "city": "Waterloo",
+  "state": "IA",
+  "zip": "50703",
+  "phone": "(319) 291-2065",
+  "serves_counties": [
+   "Black Hawk",
+   "Bremer",
+   "Buchanan",
+   "Grundy"
+  ],
+  "record": "Operation Threshold WIC | Waterloo"
+ },
+ {
+  "name": "New Opportunities WIC",
+  "street": "23751 Hwy 30 East",
+  "city": "Carroll",
+  "state": "IA",
+  "zip": "51401",
+  "phone": "(712) 792-9266",
+  "serves_counties": [
+   "Audubon",
+   "Buena Vista",
+   "Carroll",
+   "Crawford",
+   "Greene",
+   "Guthrie",
+   "Sac"
+  ],
+  "record": "New Opportunities WIC | Carroll"
+ },
+ {
+  "name": "Community Action of Southeast Iowa WIC",
+  "street": "2850 Mount Pleasant Street, Suite 108",
+  "city": "Burlington",
+  "state": "IA",
+  "zip": "52601",
+  "phone": "(319) 753-0193",
+  "serves_counties": [
+   "Des Moines",
+   "Henry",
+   "Lee",
+   "Louisa",
+   "Muscatine",
+   "Washington"
+  ],
+  "record": "Community Action of Southeast Iowa WIC | Burlington"
+ },
+ {
+  "name": "Community Action of Southeast Iowa WIC - Muscatine Office",
+  "street": "1507 Plaza Place",
+  "city": "Muscatine",
+  "state": "IA",
+  "zip": "52761",
+  "phone": "(563) 283-6030",
+  "serves_counties": [
+   "Muscatine"
+  ],
+  "record": "Community Action of Southeast Iowa WIC - Muscatine Office | Muscatine"
+ },
+ {
+  "name": "Hawkeye Area Community Action Program (HACAP) WIC",
+  "street": "1328 2nd Avenue SE",
+  "city": "Cedar Rapids",
+  "state": "IA",
+  "zip": "52403",
+  "phone": "(319) 366-7875",
+  "serves_counties": [
+   "Benton",
+   "Jones",
+   "Linn"
+  ],
+  "record": "Hawkeye Area Community Action Program (HACAP) WIC | Cedar Rapids"
+ },
+ {
+  "name": "Johnson County Public Health (HACAP WIC site)",
+  "street": "855 South Dubuque Street",
+  "city": "Iowa City",
+  "state": "IA",
+  "zip": "52240",
+  "phone": "319-356-6042",
+  "serves_counties": [
+   "Iowa",
+   "Johnson"
+  ],
+  "record": "Johnson County Public Health (HACAP WIC site) | Iowa City"
+ },
+ {
+  "name": "American Home Finding WIC",
+  "street": "333 Church Street",
+  "city": "Ottumwa",
+  "state": "IA",
+  "zip": "52501",
+  "phone": "(641) 682-8784",
+  "serves_counties": [
+   "Appanoose",
+   "Davis",
+   "Jefferson",
+   "Keokuk",
+   "Mahaska",
+   "Van Buren",
+   "Wapello",
+   "Marion",
+   "Monroe"
+  ],
+  "record": "American Home Finding WIC | Ottumwa"
+ },
+ {
+  "name": "MATURA Action Corporation WIC",
+  "street": "207 B North Elm",
+  "city": "Creston",
+  "state": "IA",
+  "zip": "50801",
+  "phone": "(641) 202-7114",
+  "serves_counties": [
+   "Adair",
+   "Adams",
+   "Clarke",
+   "Decatur",
+   "Fremont",
+   "Lucas",
+   "Montgomery",
+   "Page",
+   "Ringgold",
+   "Taylor",
+   "Union",
+   "Wayne"
+  ],
+  "record": "MATURA Action Corporation WIC | Creston"
+ },
+ {
+  "name": "Siouxland District Health Department WIC",
+  "street": "1014 Nebraska Street",
+  "city": "Sioux City",
+  "state": "IA",
+  "zip": "51105",
+  "phone": "(712) 279-6636",
+  "serves_counties": [
+   "Ida",
+   "Woodbury"
+  ],
+  "record": "Siouxland District Health Department WIC | Sioux City"
+ },
+ {
+  "name": "Mid-Iowa Community Action WIC",
+  "street": "226 SE 16th Street",
+  "city": "Ames",
+  "state": "IA",
+  "zip": "50010",
+  "phone": "641-752-7162 ext. 343",
+  "serves_counties": [
+   "Boone",
+   "Jasper",
+   "Marshall",
+   "Poweshiek",
+   "Story",
+   "Tama"
+  ],
+  "record": "Mid-Iowa Community Action WIC | Ames"
+ },
+ {
+  "name": "Webster County Health Department WIC",
+  "street": "723 1st Avenue South, Suite 220",
+  "city": "Fort Dodge",
+  "state": "IA",
+  "zip": "50501",
+  "phone": "(515) 573-4107",
+  "serves_counties": [
+   "Calhoun",
+   "Hamilton",
+   "Hardin",
+   "Humboldt",
+   "Pocahontas",
+   "Webster",
+   "Wright"
+  ],
+  "record": "Webster County Health Department WIC | Fort Dodge"
+ },
+ {
+  "name": "Mid-Sioux Opportunity WIC",
+  "street": "418 South Marion Street",
+  "city": "Remsen",
+  "state": "IA",
+  "zip": "51050",
+  "phone": "(712) 786-3417",
+  "serves_counties": [
+   "Cherokee",
+   "Clay",
+   "Dickinson",
+   "Emmet",
+   "Lyon",
+   "O'Brien",
+   "Osceola",
+   "Palo Alto",
+   "Plymouth",
+   "Sioux"
+  ],
+  "record": "Mid-Sioux Opportunity WIC | Remsen"
+ },
+ {
+  "name": "Pottawattamie County WIC",
+  "street": "515 5th Avenue",
+  "city": "Council Bluffs",
+  "state": "IA",
+  "zip": "51503",
+  "phone": "(712) 328-5886",
+  "serves_counties": [
+   "Cass",
+   "Harrison",
+   "Mills",
+   "Monona",
+   "Pottawattamie",
+   "Shelby"
+  ],
+  "record": "Pottawattamie County WIC | Council Bluffs"
+ },
+ {
+  "name": "North Iowa Community Action WIC",
+  "street": "100 1st Street NW, Suite 200",
+  "city": "Mason City",
+  "state": "IA",
+  "zip": "50401",
+  "phone": "(641) 732-8078",
+  "serves_counties": [
+   "Butler",
+   "Cerro Gordo",
+   "Floyd",
+   "Franklin",
+   "Hancock",
+   "Kossuth",
+   "Mitchell",
+   "Winnebago",
+   "Worth"
+  ],
+  "record": "North Iowa Community Action WIC | Mason City"
+ },
+ {
+  "name": "Community Health Care, Inc. WIC",
+  "street": "500 West River Drive",
+  "city": "Davenport",
+  "state": "IA",
+  "zip": "52801",
+  "phone": "(563) 336-3000",
+  "serves_counties": [
+   "Cedar",
+   "Clinton",
+   "Jackson",
+   "Scott"
+  ],
+  "record": "Community Health Care, Inc. WIC | Davenport"
+ },
+ {
+  "name": "Visiting Nurse Association - Dubuque WIC",
+  "street": "660 Iowa Street",
+  "city": "Dubuque",
+  "state": "IA",
+  "zip": "52001",
+  "phone": "(563) 556-6200, ext. 1914",
+  "serves_counties": [
+   "Delaware",
+   "Dubuque"
+  ],
+  "record": "Visiting Nurse Association - Dubuque WIC | Dubuque"
+ },
+ {
+  "name": "Clayton County Visiting Nurse Association WIC",
+  "street": "600 Gunder Road NE, Suite 5",
+  "city": "Elkader",
+  "state": "IA",
+  "zip": "52043",
+  "phone": "(563) 245-1145",
+  "serves_counties": [
+   "Allamakee",
+   "Chickasaw",
+   "Clayton",
+   "Fayette",
+   "Howard",
+   "Winneshiek"
+  ],
+  "record": "Clayton County Visiting Nurse Association WIC | Elkader"
+ }
+]

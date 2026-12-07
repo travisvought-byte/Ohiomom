@@ -1,0 +1,612 @@
+[
+ {
+  "name": "District Health Dept #2",
+  "street": "630 Progress Street",
+  "city": "West Branch",
+  "state": "MI",
+  "zip": "48661",
+  "phone": "(989) 345-5020",
+  "serves_counties": [
+   "Oscoda",
+   "Ogemaw",
+   "Iosco",
+   "Alcona"
+  ],
+  "record": "District Health Dept #2 | West Branch"
+ },
+ {
+  "name": "District Health Dept #4",
+  "street": "100 Woods Circle, Suite 200",
+  "city": "Alpena",
+  "state": "MI",
+  "zip": "49707",
+  "phone": "(989) 356-4507",
+  "serves_counties": [
+   "Presque Isle",
+   "Montmorency",
+   "Cheboygan",
+   "Alpena"
+  ],
+  "record": "District Health Dept #4 | Alpena"
+ },
+ {
+  "name": "Health Dept of Northwest Michigan",
+  "street": "220 W. Garfield Ave.",
+  "city": "Charlevoix",
+  "state": "MI",
+  "zip": "49720",
+  "phone": "(231) 547-0295",
+  "serves_counties": [
+   "Antrim",
+   "Charlevoix",
+   "Emmet",
+   "Otsego"
+  ],
+  "record": "Health Dept of Northwest Michigan | Charlevoix"
+ },
+ {
+  "name": "Central Michigan District Health Dept.",
+  "street": "103 N. Bowery Ave.",
+  "city": "Gladwin",
+  "state": "MI",
+  "zip": "48624",
+  "phone": "(989) 426-9431",
+  "serves_counties": [
+   "Osceola",
+   "Roscommon",
+   "Gladwin",
+   "Arenac",
+   "Clare",
+   "Isabella"
+  ],
+  "record": "Central Michigan District Health Dept. | Gladwin"
+ },
+ {
+  "name": "Barry-Eaton District Health Dept.",
+  "street": "1033 Health Care Dr.",
+  "city": "Charlotte",
+  "state": "MI",
+  "zip": "48813",
+  "phone": "(517) 541-2630",
+  "serves_counties": [
+   "Barry",
+   "Eaton"
+  ],
+  "record": "Barry-Eaton District Health Dept. | Charlotte"
+ },
+ {
+  "name": "Bay County Health Dept.",
+  "street": "1200 Washington Ave.",
+  "city": "Bay City",
+  "state": "MI",
+  "zip": "48708",
+  "phone": "(989) 895-4002",
+  "serves_counties": [
+   "Bay"
+  ],
+  "record": "Bay County Health Dept. | Bay City"
+ },
+ {
+  "name": "Grand Traverse Health Dept.",
+  "street": "2600 LaFranier Rd.",
+  "city": "Traverse City",
+  "state": "MI",
+  "zip": "49686",
+  "phone": "(231) 995-6112",
+  "serves_counties": [
+   "Grand Traverse"
+  ],
+  "record": "Grand Traverse Health Dept. | Traverse City"
+ },
+ {
+  "name": "Berrien County Health Dept.",
+  "street": "2149 E. Napier Ave",
+  "city": "Benton Harbor",
+  "state": "MI",
+  "zip": "49022",
+  "phone": "(269) 927-5646",
+  "serves_counties": [
+   "Berrien"
+  ],
+  "record": "Berrien County Health Dept. | Benton Harbor"
+ },
+ {
+  "name": "Branch-Hillsdale-St. Joseph Community Health Agency",
+  "street": "20 Care Dr.",
+  "city": "Hillsdale",
+  "state": "MI",
+  "zip": "49242",
+  "phone": "(517) 437-7395",
+  "serves_counties": [
+   "Branch",
+   "Hillsdale",
+   "St. Joseph"
+  ],
+  "record": "Branch-Hillsdale-St. Joseph Community Health Agency | Hillsdale"
+ },
+ {
+  "name": "Calhoun County Health Dept.",
+  "street": "190 E. Michigan Ave., Suite A-100",
+  "city": "Battle Creek",
+  "state": "MI",
+  "zip": "49014",
+  "phone": "(269) 969-6860",
+  "serves_counties": [
+   "Calhoun"
+  ],
+  "record": "Calhoun County Health Dept. | Battle Creek"
+ },
+ {
+  "name": "Benzie-Leelanau District Health Dept.",
+  "street": "6051 Frankfort Hwy, Ste. 100",
+  "city": "Benzonia",
+  "state": "MI",
+  "zip": "49616",
+  "phone": "(231) 882-4409",
+  "serves_counties": [
+   "Leelanau",
+   "Benzie"
+  ],
+  "record": "Benzie-Leelanau District Health Dept. | Benzonia"
+ },
+ {
+  "name": "InterCare WIC",
+  "street": "50 Industrial Park Dr.",
+  "city": "Bangor",
+  "state": "MI",
+  "zip": "49013",
+  "phone": "(269) 427-7914",
+  "serves_counties": [
+   "Allegan",
+   "Ottawa",
+   "Van Buren",
+   "Cass",
+   "Kent"
+  ],
+  "record": "InterCare WIC | Bangor"
+ },
+ {
+  "name": "Mid Michigan District Health Dept.",
+  "street": "615 N. State St., Suite 1",
+  "city": "Stanton",
+  "state": "MI",
+  "zip": "48888",
+  "phone": "(989) 831-5237",
+  "serves_counties": [
+   "Gratiot",
+   "Clinton",
+   "Montcalm"
+  ],
+  "record": "Mid Michigan District Health Dept. | Stanton"
+ },
+ {
+  "name": "Genesee County Health Dept.",
+  "street": "G 3373 S. Saginaw",
+  "city": "Burton",
+  "state": "MI",
+  "zip": "48529",
+  "phone": "(810) 237-4537",
+  "serves_counties": [
+   "Genesee"
+  ],
+  "record": "Genesee County Health Dept. | Burton"
+ },
+ {
+  "name": "Great Lakes Bay Health Centers",
+  "street": "1522 Janes Street",
+  "city": "Saginaw",
+  "state": "MI",
+  "zip": "48601",
+  "phone": "(989) 754-6111",
+  "serves_counties": [
+   "Washtenaw",
+   "Ionia",
+   "Lapeer",
+   "Saginaw"
+  ],
+  "record": "Great Lakes Bay Health Centers | Saginaw"
+ },
+ {
+  "name": "Huron County Health Dept.",
+  "street": "1142 South Van Dyke",
+  "city": "Bad Axe",
+  "state": "MI",
+  "zip": "48413",
+  "phone": "(989) 269-9721",
+  "serves_counties": [
+   "Huron"
+  ],
+  "record": "Huron County Health Dept. | Bad Axe"
+ },
+ {
+  "name": "Ingham County Health Dept.",
+  "street": "5303 South Cedar",
+  "city": "Lansing",
+  "state": "MI",
+  "zip": "48909",
+  "phone": "(517) 887-4326",
+  "serves_counties": [
+   "Ingham"
+  ],
+  "record": "Ingham County Health Dept. | Lansing"
+ },
+ {
+  "name": "Ionia County Health Dept.",
+  "street": "175 East Adams St.",
+  "city": "Ionia",
+  "state": "MI",
+  "zip": "48846",
+  "phone": "(616) 527-5337",
+  "serves_counties": [
+   "Ionia"
+  ],
+  "record": "Ionia County Health Dept. | Ionia"
+ },
+ {
+  "name": "Jackson County Health Dept.",
+  "street": "1715 Lansing Ave., Suite 221",
+  "city": "Jackson",
+  "state": "MI",
+  "zip": "49202",
+  "phone": "(517) 788-4484",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson County Health Dept. | Jackson"
+ },
+ {
+  "name": "Kalamazoo Health & Community Services",
+  "street": "311 E. Alcott St.",
+  "city": "Kalamazoo",
+  "state": "MI",
+  "zip": "49001",
+  "phone": "(269) 373-5002",
+  "serves_counties": [
+   "Kalamazoo"
+  ],
+  "record": "Kalamazoo Health & Community Services | Kalamazoo"
+ },
+ {
+  "name": "Kent County Health Dept.",
+  "street": "700 Fuller Ave. NE",
+  "city": "Grand Rapids",
+  "state": "MI",
+  "zip": "49503",
+  "phone": "(616) 632-7200",
+  "serves_counties": [
+   "Kent"
+  ],
+  "record": "Kent County Health Dept. | Grand Rapids"
+ },
+ {
+  "name": "District Health Dept. #10",
+  "street": "521 Cobbs St.",
+  "city": "Cadillac",
+  "state": "MI",
+  "zip": "49601",
+  "phone": "(231) 876-3824",
+  "serves_counties": [
+   "Wexford",
+   "Kalkaska",
+   "Crawford",
+   "Lake",
+   "Missaukee",
+   "Newaygo",
+   "Oceana",
+   "Manistee",
+   "Mason",
+   "Mecosta"
+  ],
+  "record": "District Health Dept. #10 | Cadillac"
+ },
+ {
+  "name": "Lapeer County Health Dept.",
+  "street": "1800 Imlay City Road",
+  "city": "Lapeer",
+  "state": "MI",
+  "zip": "48446",
+  "phone": "(810) 667-0448",
+  "serves_counties": [
+   "Lapeer"
+  ],
+  "record": "Lapeer County Health Dept. | Lapeer"
+ },
+ {
+  "name": "Tuscola County Health Dept.",
+  "street": "1309 Cleaver Rd. B",
+  "city": "Caro",
+  "state": "MI",
+  "zip": "48723",
+  "phone": "(989) 673-3199",
+  "serves_counties": [
+   "Tuscola"
+  ],
+  "record": "Tuscola County Health Dept. | Caro"
+ },
+ {
+  "name": "Community Action Agency WIC",
+  "street": "400 W. South St.",
+  "city": "Adrian",
+  "state": "MI",
+  "zip": "49221",
+  "phone": "(517) 263-7861",
+  "serves_counties": [
+   "Lenawee"
+  ],
+  "record": "Community Action Agency WIC | Adrian"
+ },
+ {
+  "name": "Livingston County WIC",
+  "street": "2300 E. Grand River, Suite 102",
+  "city": "Howell",
+  "state": "MI",
+  "zip": "48843",
+  "phone": "(517) 546-5459",
+  "serves_counties": [
+   "Livingston"
+  ],
+  "record": "Livingston County WIC | Howell"
+ },
+ {
+  "name": "Macomb County Health Dept WIC",
+  "street": "21885 Dunham Rd., Verkuilen Bldg., Suite 13",
+  "city": "Clinton Township",
+  "state": "MI",
+  "zip": "48036",
+  "phone": "(586) 469-5471",
+  "serves_counties": [
+   "Macomb"
+  ],
+  "record": "Macomb County Health Dept WIC | Clinton Township"
+ },
+ {
+  "name": "Community First Health Center",
+  "street": "58144 Gratiot Ave.",
+  "city": "New Haven",
+  "state": "MI",
+  "zip": "48048",
+  "phone": "(586) 749-5173",
+  "serves_counties": [
+   "Macomb"
+  ],
+  "record": "Community First Health Center | New Haven"
+ },
+ {
+  "name": "Mid Michigan Community Action Agency",
+  "street": "337 Lemke St.",
+  "city": "Midland",
+  "state": "MI",
+  "zip": "48642",
+  "phone": "(989) 832-7310",
+  "serves_counties": [
+   "Midland"
+  ],
+  "record": "Mid Michigan Community Action Agency | Midland"
+ },
+ {
+  "name": "Monroe County Health Dept. WIC",
+  "street": "2353 S. Custer Rd.",
+  "city": "Monroe",
+  "state": "MI",
+  "zip": "48161",
+  "phone": "(734) 240-7800",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe County Health Dept. WIC | Monroe"
+ },
+ {
+  "name": "Public Health - Muskegon County",
+  "street": "1903 Marquette, Suite S101",
+  "city": "Muskegon",
+  "state": "MI",
+  "zip": "49442",
+  "phone": "(231) 724-1391",
+  "serves_counties": [
+   "Muskegon"
+  ],
+  "record": "Public Health - Muskegon County | Muskegon"
+ },
+ {
+  "name": "Oakland County Health Division WIC",
+  "street": "1200 N. Telegraph Rd., Bldg. 34 East",
+  "city": "Pontiac",
+  "state": "MI",
+  "zip": "48341",
+  "phone": "(248) 858-1272",
+  "serves_counties": [
+   "Oakland"
+  ],
+  "record": "Oakland County Health Division WIC | Pontiac"
+ },
+ {
+  "name": "Saginaw County Health Dept.",
+  "street": "1600 North Michigan Ave., Room 502",
+  "city": "Saginaw",
+  "state": "MI",
+  "zip": "48602",
+  "phone": "(989) 758-3733",
+  "serves_counties": [
+   "Saginaw"
+  ],
+  "record": "Saginaw County Health Dept. | Saginaw"
+ },
+ {
+  "name": "St. Clair County Health Dept.",
+  "street": "3415 28th St.",
+  "city": "Port Huron",
+  "state": "MI",
+  "zip": "48060",
+  "phone": "(810) 987-8222",
+  "serves_counties": [
+   "St. Clair"
+  ],
+  "record": "St. Clair County Health Dept. | Port Huron"
+ },
+ {
+  "name": "Sanilac County Health Dept.",
+  "street": "171 Dawson St., Suite 123",
+  "city": "Sandusky",
+  "state": "MI",
+  "zip": "48471",
+  "phone": "(810) 648-4098",
+  "serves_counties": [
+   "Sanilac"
+  ],
+  "record": "Sanilac County Health Dept. | Sandusky"
+ },
+ {
+  "name": "Shiawassee County Health Dept.",
+  "street": "149 E. Corunna Ave.",
+  "city": "Corunna",
+  "state": "MI",
+  "zip": "48817",
+  "phone": "(989) 743-2383",
+  "serves_counties": [
+   "Shiawassee"
+  ],
+  "record": "Shiawassee County Health Dept. | Corunna"
+ },
+ {
+  "name": "Washtenaw County Public Health",
+  "street": "555 Towner, Bldg. 1, Room 105",
+  "city": "Ypsilanti",
+  "state": "MI",
+  "zip": "48197",
+  "phone": "(734) 544-6800",
+  "serves_counties": [
+   "Washtenaw"
+  ],
+  "record": "Washtenaw County Public Health | Ypsilanti"
+ },
+ {
+  "name": "Wayne County Health Dept.",
+  "street": "33030 Van Born Ave.",
+  "city": "Wayne",
+  "state": "MI",
+  "zip": "48184",
+  "phone": "(734) 727-7156",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne County Health Dept. | Wayne"
+ },
+ {
+  "name": "Detroit Urban League",
+  "street": "15770 James Couzens",
+  "city": "Detroit",
+  "state": "MI",
+  "zip": "48238",
+  "phone": "(313) 831-5130",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Detroit Urban League | Detroit"
+ },
+ {
+  "name": "Detroit Health Department",
+  "street": "100 Mack",
+  "city": "Detroit",
+  "state": "MI",
+  "zip": "48201",
+  "phone": "(313) 876-4555",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Detroit Health Department | Detroit"
+ },
+ {
+  "name": "LMAS District Health Dept.",
+  "street": "E. 9526 Prospect St.",
+  "city": "Munising",
+  "state": "MI",
+  "zip": "49862",
+  "phone": "(906) 387-2297",
+  "serves_counties": [
+   "Luce",
+   "Mackinac",
+   "Alger",
+   "Schoolcraft"
+  ],
+  "record": "LMAS District Health Dept. | Munising"
+ },
+ {
+  "name": "Western UP District Health Dept.",
+  "street": "540 Depot St.",
+  "city": "Hancock",
+  "state": "MI",
+  "zip": "49930",
+  "phone": "(906) 482-7382",
+  "serves_counties": [
+   "Houghton",
+   "Ontonagon",
+   "Gogebic",
+   "Baraga",
+   "Keweenaw"
+  ],
+  "record": "Western UP District Health Dept. | Hancock"
+ },
+ {
+  "name": "Chippewa County Health Dept.",
+  "street": "508 Ashmun, Suite 120",
+  "city": "Sault Ste Marie",
+  "state": "MI",
+  "zip": "49783",
+  "phone": "(906) 635-3581",
+  "serves_counties": [
+   "Chippewa"
+  ],
+  "record": "Chippewa County Health Dept. | Sault Ste Marie"
+ },
+ {
+  "name": "Public Health Delta-Menominee",
+  "street": "2920 College Ave.",
+  "city": "Escanaba",
+  "state": "MI",
+  "zip": "49829",
+  "phone": "(906) 786-4112",
+  "serves_counties": [
+   "Delta",
+   "Menominee"
+  ],
+  "record": "Public Health Delta-Menominee | Escanaba"
+ },
+ {
+  "name": "Dickinson-Iron District Health Dept.",
+  "street": "818 Pyle Dr.",
+  "city": "Kingsford",
+  "state": "MI",
+  "zip": "49802",
+  "phone": "(906) 265-4173",
+  "serves_counties": [
+   "Iron",
+   "Dickinson"
+  ],
+  "record": "Dickinson-Iron District Health Dept. | Kingsford"
+ },
+ {
+  "name": "Keweenaw Bay Indian Community WIC",
+  "street": "102 Superior Ave.",
+  "city": "Baraga",
+  "state": "MI",
+  "zip": "49908",
+  "phone": "(906) 353-4527",
+  "serves_counties": [
+   "Gogebic",
+   "Baraga"
+  ],
+  "record": "Keweenaw Bay Indian Community WIC | Baraga"
+ },
+ {
+  "name": "Marquette County Health Dept.",
+  "street": "184 US Highway 41 East",
+  "city": "Negaunee",
+  "state": "MI",
+  "zip": "49866",
+  "phone": "(906) 475-7846",
+  "serves_counties": [
+   "Marquette"
+  ],
+  "record": "Marquette County Health Dept. | Negaunee"
+ }
+]
