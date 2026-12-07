@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Andrews County Health Department",
+  "street": "208 NW 2nd St.",
+  "city": "Andrews",
+  "state": "TX",
+  "zip": "79714",
+  "phone": "432-524-1434",
+  "website": "",
+  "record": "Andrews",
+  "county": "Andrews",
+  "serves_counties": [
+   "Andrews"
+  ],
+  "source_url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-9-10/local-health-departments"
+ },
+ {
+  "name": "Angelina County & Cities Health District",
+  "street": "503 Hill Street",
+  "city": "Lufkin",
+  "state": "TX",
+  "zip": "75904",
+  "phone": "(936) 632-1139",
+  "website": "https://www.acchd.us",
+  "record": "Angelina",
+  "county": "Angelina",
+  "serves_counties": [
+   "Angelina"
+  ],
+  "source_url": "https://www.acchd.us"
+ },
+ {
+  "name": "Live Oak County Health Department",
+  "street": "301 Houston St.",
+  "city": "George West",
+  "state": "TX",
+  "zip": "78022",
+  "phone": "361-449-2733",
+  "website": "",
+  "record": "Live Oak",
+  "county": "Live Oak",
+  "serves_counties": [
+   "Live Oak"
+  ],
+  "source_url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-11/public-health-region-11-0"
+ },
+ {
+  "name": "Rusk County Public Health",
+  "street": "115 N. Main Suite 500A",
+  "city": "Henderson",
+  "state": "TX",
+  "zip": "75652",
+  "phone": "903/657-3832",
+  "website": "https://newtools.cira.state.tx.us/page/rusk.County.HealthDepartment",
+  "record": "Rusk",
+  "county": "Rusk",
+  "serves_counties": [
+   "Rusk"
+  ],
+  "source_url": "https://newtools.cira.state.tx.us/page/rusk.County.HealthDepartment"
+ },
+ {
+  "name": "Abilene Taylor-County Public Health District",
+  "street": "850 N 6th St.",
+  "city": "Abilene",
+  "state": "TX",
+  "zip": "",
+  "phone": "325-692-5600",
+  "website": "",
+  "record": "Taylor",
+  "county": "Taylor",
+  "serves_counties": [
+   "Taylor"
+  ],
+  "source_url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-2-3/local-city-county-health"
+ },
+ {
+  "name": "San Angelo-Tom Green County Health Department",
+  "street": "72 W. College",
+  "city": "San Angelo",
+  "state": "TX",
+  "zip": "76903",
+  "phone": "325-657-4493",
+  "website": "https://www.sanangelo.gov/278/Health-Services",
+  "record": "Tom Green",
+  "county": "Tom Green",
+  "serves_counties": [
+   "Tom Green"
+  ],
+  "source_url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-9-10/local-health-departments"
+ },
+ {
+  "name": "South Plains Public Health District, Denver City Clinic",
+  "street": "415 Mustang Dr.",
+  "city": "Denver City",
+  "state": "TX",
+  "zip": "",
+  "phone": "806-592-2706",
+  "website": "https://southplainshealth.org/locations/denver-city-clinic/",
+  "record": "Yoakum",
+  "county": "Yoakum",
+  "serves_counties": [
+   "Yoakum"
+  ],
+  "source_url": "https://dshs.texas.gov/region1/lhd.shtm"
+ }
+]

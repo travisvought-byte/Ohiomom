@@ -251,6 +251,41 @@
       "notes": "DSHS's county layer (Counties_General) flags each county with LHD = 1 when a local health department serves it and 0 when the DSHS regional headquarters does, and names the region (PHRupdate). Each region office's address and phone were copied from its own DSHS page (pages read October 24 to December 7, 2026; read_on is the oldest). One listing per region, serving its LHD = 0 counties. Added December 7, 2026."
     },
     {
+      "id": "tx-dshs-lhd",
+      "need": "health-dept",
+      "name": "Texas local health departments",
+      "publisher": "Texas Department of State Health Services, and local health departments",
+      "homepage": "https://www.dshs.texas.gov/regions/default.shtm",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-11-25",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/tx-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The DSHS county layer marks these counties as served by a local health department, but no listing reached their pages. For seven of them the department was copied by hand into hand/tx-local-health-departments.json from DSHS's regional lists of local health departments (as served between November 25 and December 7, 2026, so read_on is the earliest) or the department's own page; each row's source_url is the page it came from. Mailing drawers and boxes are left out of the street. Abilene's 79601 and Denver City's 79323 are left blank because the ZIP table places them in Jones and Gaines counties, so those rows are placed by their county. Rusk County Public Health's own page lists health education programs and shares its office with permitting. Orange, Sabine and Tyler counties have no local health department on an official page that could be read, so they are not covered."
+    },
+    {
       "id": "ne-dhhs-lhd",
       "need": "health-dept",
       "name": "Nebraska local health departments and the counties they serve",
@@ -307,7 +342,8 @@
           "zip": "zip",
           "county": "county",
           "phone": "phone",
-          "record": "record"
+          "record": "record",
+          "serves_counties": "serves_counties"
         }
       },
       "fetch": {
@@ -316,7 +352,7 @@
       },
       "what": "South Dakota's public health nursing office for the county: the state health department's local office, with shots for children and help for pregnant women, new moms and babies.",
       "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
-      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card."
+      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card. Jones, Mellette, Stanley and Sully counties are sent to the Hughes County office in Pierre, and Hyde County to the Beadle County office in Huron, by the Department's Public Health Nursing Services Directory (revised August 2024, posted on the state Bureau of Human Resources site and read December 7, 2026), so those two rows list the counties they serve. That directory's other county sites (Butte, Douglas, Edmunds, Hanson, McPherson, Sanborn, Tripp, Walworth) are no longer on the Department's current page and are not used, so Butte, Campbell, Corson, Douglas, Edmunds, Hanson, Harding, McPherson, Potter, Sanborn, Todd, Tripp and Walworth counties are not covered."
     },
     {
       "id": "nd-hhs-lphu",
