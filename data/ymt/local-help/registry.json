@@ -86,6 +86,34 @@
       "priority": 2
     },
     {
+      "id": "nppes-public-health-agency",
+      "need": "health-dept",
+      "name": "NPI Registry: local health departments registered as public health agencies",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "homepage": "https://npiregistry.cms.hhs.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 30,
+      "parser": "nppes",
+      "parser_options": {
+        "taxonomy": [
+          "251K00000X"
+        ],
+        "name_pattern": "\\b(public health|health (department|dept|district|unit|agency|authority|commission|services district)|board of health|department of (public )?health|(county|city|municipal) health|health and human services)\\b"
+      },
+      "fetch": {
+        "kind": "nppes",
+        "params": {
+          "taxonomy_description": "Public Health or Welfare",
+          "enumeration_type": "NPI-2"
+        }
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Organizations whose primary type in the federal NPI Registry is 'Public Health or Welfare', the agency type most county and district health departments chose when they registered (Kentucky's departments, for example, are nearly all registered this way, not as public health clinics). The type is also picked by school clinics, social service agencies and home care firms, so only rows whose name says they are a health department, health district, board of health or public health office are kept, with the same name test as the clinic source. Each row is placed in the county of its own street address. Added December 7, 2026.",
+      "priority": 2
+    },
+    {
       "id": "oh-odh-lhd",
       "need": "health-dept",
       "name": "Ohio local health departments",

@@ -231,18 +231,45 @@ def fetch_arcgis(url, params):
 
 
 def fetch_nppes(params):
-    """CMS's NPI Registry, one state at a time, 200 rows a page (the API allows skip up to 1,000)."""
+    """CMS's NPI Registry, one state at a time, 200 rows a page. The API stops at skip 1,000 (1,200 rows a query), so a
+    state that fills every page is asked again one three-digit ZIP prefix at a time (the API takes a trailing wildcard
+    on postal_code), and a prefix that is still full is split into four-digit prefixes."""
     from us_geo import STATE_FIPS  # noqa: E402
-    out = []
-    for st in sorted(STATE_FIPS):
+    zips = defaultdict(set)
+    for z, f in zip_county().items():
+        zips[f[:2]].add(z)
+
+    def ask(q):
+        got = []
         for skip in range(0, 1001, 200):
-            q = dict(params, version='2.1', state=st, limit=200, skip=skip)
-            doc = json.loads(http_get('https://npiregistry.cms.hhs.gov/api/?' + urllib.parse.urlencode(q)))
+            doc = json.loads(http_get('https://npiregistry.cms.hhs.gov/api/?' + urllib.parse.urlencode(dict(q, skip=skip))))
             res = doc.get('results') or []
-            out += res
+            got += res
             if len(res) < 200:
-                break
+                return got, False
             time.sleep(0.3)
+        return got, True
+
+    out, seen = [], set()
+
+    def keep(res):
+        for r in res:
+            if r.get('number') not in seen:
+                seen.add(r.get('number'))
+                out.append(r)
+
+    for st in sorted(STATE_FIPS):
+        base = dict(params, version='2.1', state=st, limit=200)
+        res, full = ask(base)
+        keep(res)
+        if not full:
+            continue
+        for p3 in sorted({z[:3] for z in zips[STATE_FIPS[st]]}):
+            res, full = ask(dict(base, postal_code=p3 + '*'))
+            keep(res)
+            if full:
+                for p4 in sorted({z[:4] for z in zips[STATE_FIPS[st]] if z.startswith(p3)}):
+                    keep(ask(dict(base, postal_code=p4 + '*'))[0])
     return json.dumps(out).encode()
 
 
@@ -420,11 +447,14 @@ def parse_lll(src, raw):
 
 
 def parse_nppes(src, raw):
-    """CMS's NPI Registry: organizations whose primary type is a state or local public health clinic or center."""
+    """CMS's NPI Registry: organizations whose primary type is the registry option's taxonomy (one code or a list), such
+    as a state or local public health clinic, or a public health agency."""
     out = []
     for r in json.loads(raw):
+        want = src.get('parser_options', {}).get('taxonomy', '261QP0905X')
+        want = want if isinstance(want, list) else [want]
         tax = [t for t in r.get('taxonomies', []) if t.get('primary')]
-        if not tax or tax[0].get('code') != src.get('parser_options', {}).get('taxonomy', '261QP0905X'):
+        if not tax or tax[0].get('code') not in want:
             continue
         basic = r.get('basic', {})
         name = basic.get('organization_name') or ''
