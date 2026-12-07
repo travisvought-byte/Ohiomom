@@ -1,0 +1,804 @@
+[
+ {
+  "name": "Beaverhead County Public Health Department",
+  "street": "327 East Helena Street",
+  "city": "Dillon",
+  "state": "MT",
+  "zip": "59725",
+  "phone": "(406) 683-4771",
+  "website": "http://www.beaverheadcounty.org",
+  "record": "Beaverhead | County Public Health Department",
+  "county": "Beaverhead",
+  "serves_counties": [
+   "Beaverhead"
+  ]
+ },
+ {
+  "name": "Big Horn County Health Department",
+  "street": "200 N Mitchell Ave",
+  "city": "Hardin",
+  "state": "MT",
+  "zip": "59034",
+  "phone": "(406) 665-9780",
+  "website": "",
+  "record": "Big Horn | County Health Department",
+  "county": "Big Horn",
+  "serves_counties": [
+   "Big Horn"
+  ]
+ },
+ {
+  "name": "Blaine County Health Department",
+  "street": "",
+  "city": "Chinook",
+  "state": "MT",
+  "zip": "59523",
+  "phone": "(406) 357-2345",
+  "website": "",
+  "record": "Blaine | County Health Department",
+  "county": "Blaine",
+  "serves_counties": [
+   "Blaine"
+  ]
+ },
+ {
+  "name": "Broadwater County Health Department",
+  "street": "124 N Cedar St",
+  "city": "Townsend",
+  "state": "MT",
+  "zip": "59644",
+  "phone": "(406) 266-5209",
+  "website": "",
+  "record": "Broadwater | County Health Department",
+  "county": "Broadwater",
+  "serves_counties": [
+   "Broadwater"
+  ]
+ },
+ {
+  "name": "Carbon County Public Health Nurse",
+  "street": "Carbon County Annex Building",
+  "city": "Red Lodge",
+  "state": "MT",
+  "zip": "59068",
+  "phone": "(406)446-9941",
+  "website": "https://carbonmt.gov/public-health/",
+  "record": "Carbon | County Public Health Nurse",
+  "county": "Carbon",
+  "serves_counties": [
+   "Carbon"
+  ]
+ },
+ {
+  "name": "Carter County Health Department",
+  "street": "",
+  "city": "Ekalaka",
+  "state": "MT",
+  "zip": "59324",
+  "phone": "(406) 775-6332",
+  "website": "https://cartercountymontana.squarespace.com/public-health",
+  "record": "Carter | County Health Department",
+  "county": "Carter",
+  "serves_counties": [
+   "Carter"
+  ]
+ },
+ {
+  "name": "Cascade City-County Health Department",
+  "street": "115 4th Street South",
+  "city": "Great Falls",
+  "state": "MT",
+  "zip": "59401",
+  "phone": "(406) 454-6950",
+  "website": "http://www.cchdmt.org/",
+  "record": "Cascade | City-County Health Department",
+  "county": "Cascade",
+  "serves_counties": [
+   "Cascade"
+  ]
+ },
+ {
+  "name": "Chouteau County Health Department",
+  "street": "",
+  "city": "Fort Benton",
+  "state": "MT",
+  "zip": "59442",
+  "phone": "(406) 622-3771",
+  "website": "http://www.chouteaucountyph.com",
+  "record": "Chouteau | County Health Department",
+  "county": "Chouteau",
+  "serves_counties": [
+   "Chouteau"
+  ]
+ },
+ {
+  "name": "Custer County Health Department",
+  "street": "2811 Comstock",
+  "city": "Miles City",
+  "state": "MT",
+  "zip": "59301",
+  "phone": "(406) 874-8700",
+  "website": "https://custercountymt.gov/services/public-health/",
+  "record": "Custer | County Health Department",
+  "county": "Custer",
+  "serves_counties": [
+   "Custer"
+  ]
+ },
+ {
+  "name": "Daniels County Health Department",
+  "street": "",
+  "city": "Scobey",
+  "state": "MT",
+  "zip": "59263",
+  "phone": "(406) 487-5560",
+  "website": "",
+  "record": "Daniels | County Health Department",
+  "county": "Daniels",
+  "serves_counties": [
+   "Daniels"
+  ]
+ },
+ {
+  "name": "Dawson County Health Department",
+  "street": "207 W Bell St",
+  "city": "Glendive",
+  "state": "MT",
+  "zip": "59330",
+  "phone": "(406) 377-2364",
+  "website": "https://www.dawsonmt.gov/departments/publichealth/index.php",
+  "record": "Dawson | County Health Department",
+  "county": "Dawson",
+  "serves_counties": [
+   "Dawson"
+  ]
+ },
+ {
+  "name": "Deer Lodge County Health Department",
+  "street": "118 East 7th Street",
+  "city": "Anaconda",
+  "state": "MT",
+  "zip": "59711",
+  "phone": "(406) 563-5241",
+  "website": "https://www.adlc.us/188/Public-Health",
+  "record": "Deer Lodge | County Health Department",
+  "county": "Deer Lodge",
+  "serves_counties": [
+   "Deer Lodge"
+  ]
+ },
+ {
+  "name": "Fallon County Health Department",
+  "street": "",
+  "city": "Baker",
+  "state": "MT",
+  "zip": "59313",
+  "phone": "(406) 778-8101",
+  "website": "https://falloncountymt.gov/public-health/",
+  "record": "Fallon | County Health Department",
+  "county": "Fallon",
+  "serves_counties": [
+   "Fallon"
+  ]
+ },
+ {
+  "name": "Fergus County Health Department",
+  "street": "712 W. Main Street, Suite #102",
+  "city": "Lewistown",
+  "state": "MT",
+  "zip": "59457",
+  "phone": "(406) 535-1800",
+  "website": "https://fergusmt.gov/",
+  "record": "Fergus | County Health Department",
+  "county": "Fergus",
+  "serves_counties": [
+   "Fergus"
+  ]
+ },
+ {
+  "name": "Flathead City-County Health Department",
+  "street": "1035 1st Ave W",
+  "city": "Kalispell",
+  "state": "MT",
+  "zip": "59901",
+  "phone": "(406) 756-2900",
+  "website": "https://flatheadcounty.gov/",
+  "record": "Flathead | City-County Health Department",
+  "county": "Flathead",
+  "serves_counties": [
+   "Flathead"
+  ]
+ },
+ {
+  "name": "Gallatin City-County Health Department",
+  "street": "400 E Babcock",
+  "city": "Bozeman",
+  "state": "MT",
+  "zip": "59715",
+  "phone": "(406) 582-3100",
+  "website": "http://healthygallatin.org/",
+  "record": "Gallatin | City-County Health Department",
+  "county": "Gallatin",
+  "serves_counties": [
+   "Gallatin"
+  ]
+ },
+ {
+  "name": "Garfield County Health Department",
+  "street": "322 Leavitt Ave",
+  "city": "Jordan",
+  "state": "MT",
+  "zip": "59337",
+  "phone": "(406) 557-2050",
+  "website": "",
+  "record": "Garfield | County Health Department",
+  "county": "Garfield",
+  "serves_counties": [
+   "Garfield"
+  ]
+ },
+ {
+  "name": "Glacier County Health Department",
+  "street": "1210 E Main St",
+  "city": "Cut Bank",
+  "state": "MT",
+  "zip": "59427",
+  "phone": "(406) 873-2924",
+  "website": "http://www.glaciercountygov.com/",
+  "record": "Glacier | County Health Department",
+  "county": "Glacier",
+  "serves_counties": [
+   "Glacier"
+  ]
+ },
+ {
+  "name": "Granite County Health Department",
+  "street": "",
+  "city": "Drummond",
+  "state": "MT",
+  "zip": "59832",
+  "phone": "(406) 859-3251",
+  "website": "",
+  "record": "Granite | County Health Department",
+  "county": "Granite",
+  "serves_counties": [
+   "Granite"
+  ]
+ },
+ {
+  "name": "Hill County Health Department",
+  "street": "302 4th St",
+  "city": "Havre",
+  "state": "MT",
+  "zip": "59501",
+  "phone": "(406) 400-2415",
+  "website": "http://www.hillcountyhealth.com/",
+  "record": "Hill | County Health Department",
+  "county": "Hill",
+  "serves_counties": [
+   "Hill"
+  ]
+ },
+ {
+  "name": "Jefferson County Health Department",
+  "street": "",
+  "city": "Boulder",
+  "state": "MT",
+  "zip": "59632",
+  "phone": "(406) 225-4007",
+  "website": "https://jeffersoncounty-mt.gov/public_health/",
+  "record": "Jefferson | County Health Department",
+  "county": "Jefferson",
+  "serves_counties": [
+   "Jefferson"
+  ]
+ },
+ {
+  "name": "Lake County Health Department",
+  "street": "802 Main St",
+  "city": "Polson",
+  "state": "MT",
+  "zip": "59860",
+  "phone": "(406) 883-7288",
+  "website": "https://www.lakemt.gov/242/Public-Health",
+  "record": "Lake | County Health Department",
+  "county": "Lake",
+  "serves_counties": [
+   "Lake"
+  ]
+ },
+ {
+  "name": "Lewis and Clark City-County Health Department",
+  "street": "1930 9th Ave",
+  "city": "Helena",
+  "state": "MT",
+  "zip": "59601",
+  "phone": "(406) 457-8900",
+  "website": "http://www.lccountymt.gov/health.html",
+  "record": "Lewis and Clark | City-County Health Department",
+  "county": "Lewis and Clark",
+  "serves_counties": [
+   "Lewis and Clark"
+  ]
+ },
+ {
+  "name": "Liberty County Health Nurse",
+  "street": "",
+  "city": "Chester",
+  "state": "MT",
+  "zip": "59522",
+  "phone": "(406) 759-5517",
+  "website": "",
+  "record": "Liberty | County Health Nurse",
+  "county": "Liberty",
+  "serves_counties": [
+   "Liberty"
+  ]
+ },
+ {
+  "name": "Lincoln County Health Department",
+  "street": "418 Mineral Ave.",
+  "city": "Libby",
+  "state": "MT",
+  "zip": "59923",
+  "phone": "(406) 283-2465",
+  "website": "https://lincolncountymt.us/health-department-home/",
+  "record": "Lincoln | County Health Department",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ]
+ },
+ {
+  "name": "Madison County Public Health Department",
+  "street": "",
+  "city": "Virginia City",
+  "state": "MT",
+  "zip": "59755",
+  "phone": "(406) 579-0862",
+  "website": "",
+  "record": "Madison | County Public Health Department",
+  "county": "Madison",
+  "serves_counties": [
+   "Madison"
+  ]
+ },
+ {
+  "name": "McCone County Health Department",
+  "street": "",
+  "city": "Circle",
+  "state": "MT",
+  "zip": "59215",
+  "phone": "(406) 939-4614",
+  "website": "",
+  "record": "McCone | County Health Department",
+  "county": "McCone",
+  "serves_counties": [
+   "McCone"
+  ]
+ },
+ {
+  "name": "Meagher County Health Department",
+  "street": "16 West Main",
+  "city": "White Sulphur Springs",
+  "state": "MT",
+  "zip": "59645",
+  "phone": "(406) 459-5495",
+  "website": "",
+  "record": "Meagher | County Health Department",
+  "county": "Meagher",
+  "serves_counties": [
+   "Meagher"
+  ]
+ },
+ {
+  "name": "Mineral County Health Department",
+  "street": "",
+  "city": "Superior",
+  "state": "MT",
+  "zip": "59872",
+  "phone": "(406) 822-3555",
+  "website": "http://co.mineral.mt.us/",
+  "record": "Mineral | County Health Department",
+  "county": "Mineral",
+  "serves_counties": [
+   "Mineral"
+  ]
+ },
+ {
+  "name": "Missoula City-County Health Department",
+  "street": "301 W Alder",
+  "city": "Missoula",
+  "state": "MT",
+  "zip": "59802",
+  "phone": "(406) 728-0911",
+  "website": "https://missoulapublichealth.org/",
+  "record": "Missoula | City-County Health Department",
+  "county": "Missoula",
+  "serves_counties": [
+   "Missoula"
+  ]
+ },
+ {
+  "name": "Park County Health Department",
+  "street": "414 E Callender St",
+  "city": "Livingston",
+  "state": "MT",
+  "zip": "59047",
+  "phone": "(406) 222-4145",
+  "website": "",
+  "record": "Park | County Health Department",
+  "county": "Park",
+  "serves_counties": [
+   "Park"
+  ]
+ },
+ {
+  "name": "Phillips County Nurse",
+  "street": "105 S 2nd St E",
+  "city": "Malta",
+  "state": "MT",
+  "zip": "59538",
+  "phone": "(406) 654-2521",
+  "website": "",
+  "record": "Phillips | County Nurse",
+  "county": "Phillips",
+  "serves_counties": [
+   "Phillips"
+  ]
+ },
+ {
+  "name": "Pondera County Health Department",
+  "street": "20 4th Ave SW",
+  "city": "Conrad",
+  "state": "MT",
+  "zip": "59425",
+  "phone": "(406) 271-4060",
+  "website": "",
+  "record": "Pondera | County Health Department",
+  "county": "Pondera",
+  "serves_counties": [
+   "Pondera"
+  ]
+ },
+ {
+  "name": "Powder River County Health Department",
+  "street": "",
+  "city": "Broadus",
+  "state": "MT",
+  "zip": "59317",
+  "phone": "(406) 436-2297",
+  "website": "",
+  "record": "Powder River | County Health Department",
+  "county": "Powder River",
+  "serves_counties": [
+   "Powder River"
+  ]
+ },
+ {
+  "name": "Powell County Health Department",
+  "street": "409 Missouri Ave Suite 106",
+  "city": "Deer Lodge",
+  "state": "MT",
+  "zip": "59722",
+  "phone": "(406) 691-0242",
+  "website": "",
+  "record": "Powell | County Health Department",
+  "county": "Powell",
+  "serves_counties": [
+   "Powell"
+  ]
+ },
+ {
+  "name": "Prairie County Health Department",
+  "street": "",
+  "city": "Terry",
+  "state": "MT",
+  "zip": "59349",
+  "phone": "(406) 852-0622",
+  "website": "http://prairiecounty.org/public_health",
+  "record": "Prairie | County Health Department",
+  "county": "Prairie",
+  "serves_counties": [
+   "Prairie"
+  ]
+ },
+ {
+  "name": "Ravalli County Health Department",
+  "street": "205 Bedford St Ste L",
+  "city": "Hamilton",
+  "state": "MT",
+  "zip": "59840",
+  "phone": "(406) 360-0196",
+  "website": "http://rc.mt.gov/publichealth/default.mcpx",
+  "record": "Ravalli | County Health Department",
+  "county": "Ravalli",
+  "serves_counties": [
+   "Ravalli"
+  ]
+ },
+ {
+  "name": "Richland County Health Department",
+  "street": "1201 W Holly St #1",
+  "city": "Sidney",
+  "state": "MT",
+  "zip": "59270",
+  "phone": "(406) 433-2919",
+  "website": "https://www.richland.org/health-department.html",
+  "record": "Richland | County Health Department",
+  "county": "Richland",
+  "serves_counties": [
+   "Richland"
+  ]
+ },
+ {
+  "name": "Roosevelt County Health Department",
+  "street": "124 Custer St",
+  "city": "Wolf Point",
+  "state": "MT",
+  "zip": "59201",
+  "phone": "(406) 653-6223",
+  "website": "",
+  "record": "Roosevelt | County Health Department",
+  "county": "Roosevelt",
+  "serves_counties": [
+   "Roosevelt"
+  ]
+ },
+ {
+  "name": "Rosebud County Public Health Department",
+  "street": "",
+  "city": "Forsyth",
+  "state": "MT",
+  "zip": "59327-0388",
+  "phone": "(406) 346-2715",
+  "website": "https://rosebudcountymt.gov/departments/public-health/",
+  "record": "Rosebud | County Public Health Department",
+  "county": "Rosebud",
+  "serves_counties": [
+   "Rosebud"
+  ]
+ },
+ {
+  "name": "Sanders County Health Department",
+  "street": "1111 Main St",
+  "city": "Thompson Falls",
+  "state": "MT",
+  "zip": "59873",
+  "phone": "(406) 827-3584",
+  "website": "https://co.sanders.mt.us/208/Public-Health",
+  "record": "Sanders | County Health Department",
+  "county": "Sanders",
+  "serves_counties": [
+   "Sanders"
+  ]
+ },
+ {
+  "name": "Sheridan County Health Department",
+  "street": "100 W Laurel Ave",
+  "city": "Plentywood",
+  "state": "MT",
+  "zip": "59254",
+  "phone": "(406) 765-1200",
+  "website": "",
+  "record": "Sheridan | County Health Department",
+  "county": "Sheridan",
+  "serves_counties": [
+   "Sheridan"
+  ]
+ },
+ {
+  "name": "Butte-Silver Bow Health Department",
+  "street": "25 West Front Street",
+  "city": "Butte",
+  "state": "MT",
+  "zip": "59701",
+  "phone": "(406) 497-5020",
+  "website": "",
+  "record": "Silver Bow | Butte-Silver Bow Health Department",
+  "county": "Silver Bow",
+  "serves_counties": [
+   "Silver Bow"
+  ]
+ },
+ {
+  "name": "Stillwater County Health Department",
+  "street": "",
+  "city": "Columbus",
+  "state": "MT",
+  "zip": "59019",
+  "phone": "(406) 322-5326",
+  "website": "",
+  "record": "Stillwater | Stillwater County Health Department",
+  "county": "Stillwater",
+  "serves_counties": [
+   "Stillwater"
+  ]
+ },
+ {
+  "name": "Sweet Grass County Public Health Department",
+  "street": "",
+  "city": "Big Timber",
+  "state": "MT",
+  "zip": "59011",
+  "phone": "(406) 932-5449",
+  "website": "https://sgcountymt.gov/government-departments/other-departments/public-health/",
+  "record": "Sweet Grass | County Public Health Department",
+  "county": "Sweet Grass",
+  "serves_counties": [
+   "Sweet Grass"
+  ]
+ },
+ {
+  "name": "Teton County Health Department",
+  "street": "905 4th St NW",
+  "city": "Choteau",
+  "state": "MT",
+  "zip": "59422",
+  "phone": "(406) 466-5781",
+  "website": "http://tetoncomt.org/health-department/",
+  "record": "Teton | County Health Department",
+  "county": "Teton",
+  "serves_counties": [
+   "Teton"
+  ]
+ },
+ {
+  "name": "Toole County Health Department",
+  "street": "402 1st St S",
+  "city": "Shelby",
+  "state": "MT",
+  "zip": "59474",
+  "phone": "(406) 434-5585",
+  "website": "https://www.toolecountymt.gov/health-department",
+  "record": "Toole | County Health Department",
+  "county": "Toole",
+  "serves_counties": [
+   "Toole"
+  ]
+ },
+ {
+  "name": "Treasure County Health Department",
+  "street": "",
+  "city": "Hysham",
+  "state": "MT",
+  "zip": "59038",
+  "phone": "(406) 342-5211",
+  "website": "http://treasurecountyhealth.com/",
+  "record": "Treasure | County Health Department",
+  "county": "Treasure",
+  "serves_counties": [
+   "Treasure"
+  ]
+ },
+ {
+  "name": "Valley County Health Department",
+  "street": "501 Court Square Box 11",
+  "city": "Glasgow",
+  "state": "MT",
+  "zip": "59230",
+  "phone": "(406) 228-4333",
+  "website": "",
+  "record": "Valley | County Health Department",
+  "county": "Valley",
+  "serves_counties": [
+   "Valley"
+  ]
+ },
+ {
+  "name": "Wibaux County Health Nurse",
+  "street": "203 Wibaux St S",
+  "city": "Wibaux",
+  "state": "MT",
+  "zip": "59353",
+  "phone": "(406) 796-2485",
+  "website": "",
+  "record": "Wibaux | County Health Nurse",
+  "county": "Wibaux",
+  "serves_counties": [
+   "Wibaux"
+  ]
+ },
+ {
+  "name": "RiverStone Health (Yellowstone City-County Health Department)",
+  "street": "123 South 27th St",
+  "city": "Billings",
+  "state": "MT",
+  "zip": "59101",
+  "phone": "(406) 247-3200",
+  "website": "http://www.riverstonehealth.org/",
+  "record": "Yellowstone | RiverStone Health (Yellowstone City-County Health Department)",
+  "county": "Yellowstone",
+  "serves_counties": [
+   "Yellowstone"
+  ]
+ },
+ {
+  "name": "Central Montana Health District",
+  "street": "311 W. Main St",
+  "city": "Lewistown",
+  "state": "MT",
+  "zip": "59457",
+  "phone": "(406) 535-3983",
+  "website": "http://centralmontanahealthdistrict.org/",
+  "record": "Golden Valley, Judith Basin, Musselshell, Petroleum, Wheatland | Central Montana Health District",
+  "county": "",
+  "serves_counties": [
+   "Golden Valley",
+   "Judith Basin",
+   "Musselshell",
+   "Petroleum",
+   "Wheatland"
+  ]
+ },
+ {
+  "name": "Blackfeet Tribal Health Department",
+  "street": "Bldg #1 Hospital Hill",
+  "city": "Browning",
+  "state": "MT",
+  "zip": "59417",
+  "phone": "(406) 338-6317",
+  "website": "https://blackfeetnation.com/",
+  "record": "Blackfeet Tribal Health Department | Browning"
+ },
+ {
+  "name": "Crow Tribal Health Department",
+  "street": "100 Block Bacheeitchee Ave",
+  "city": "Crow Agency",
+  "state": "MT",
+  "zip": "59022",
+  "phone": "(406) 679-6567",
+  "website": "",
+  "record": "Crow Tribal Health Department | Crow Agency"
+ },
+ {
+  "name": "CSKT Tribal Health Department",
+  "street": "",
+  "city": "St. Ignatius",
+  "state": "MT",
+  "zip": "59865",
+  "phone": "(406) 745-3525",
+  "website": "http://www.cskthealth.org/",
+  "record": "CSKT Tribal Health Department | St. Ignatius"
+ },
+ {
+  "name": "Fort Belknap Tribal Health Department",
+  "street": "656 Agency Main Street",
+  "city": "Harlem",
+  "state": "MT",
+  "zip": "59526",
+  "phone": "(406) 353-2525",
+  "website": "https://ftbelknap.org",
+  "record": "Fort Belknap Tribal Health Department | Harlem"
+ },
+ {
+  "name": "Fort Peck Tribal Health Department",
+  "street": "107 H Street E",
+  "city": "Poplar",
+  "state": "MT",
+  "zip": "59255",
+  "phone": "(406) 768-2200",
+  "website": "https://fortpecktribes.org/",
+  "record": "Fort Peck Tribal Health Department | Poplar"
+ },
+ {
+  "name": "Northern Cheyenne Public Health Nursing",
+  "street": "",
+  "city": "Lame Deer",
+  "state": "MT",
+  "zip": "59043",
+  "phone": "(406) 477-4505",
+  "website": "",
+  "record": "Northern Cheyenne Public Health Nursing | Lame Deer"
+ },
+ {
+  "name": "Rocky Boy Health Center",
+  "street": "6850 Upper Box Elder Road",
+  "city": "Box Elder",
+  "state": "MT",
+  "zip": "59521",
+  "phone": "(406) 395-4486",
+  "website": "https://www.rbclinic.org/",
+  "record": "Rocky Boy Health Center | Box Elder"
+ }
+]

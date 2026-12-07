@@ -419,6 +419,41 @@
       "notes": "The Department of Health's page lists the state-run county health departments and their satellite offices with no data file. The 97 open offices were copied by hand (first phone only) into hand/tn-county-health-departments.json on December 7, 2026; the Hendersonville office, marked temporarily closed, was left out. The six metro health departments (Davidson, Hamilton, Knox, Madison, Shelby and Sullivan) are not on that page and come from the other sources."
     },
     {
+      "id": "mt-dphhs-lhd",
+      "need": "health-dept",
+      "name": "Montana county and tribal health departments",
+      "publisher": "Montana Department of Public Health and Human Services",
+      "homepage": "https://dphhs.mt.gov/PublicHealth/EHFS/countytribalhealthdepts",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mt-county-tribal-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "DPHHS's page of county and tribal health departments has no data file. The health departments (not the environmental health offices listed beside them) were copied by hand into hand/mt-county-tribal-health-departments.json on December 7, 2026: address, phone and web site, with mailing boxes left out of the street and two web links left out (Big Horn's pointed to Custer County's site, Powell's to a private directory). The Central Montana Health District is one row serving the five counties the page lists it under. The Little Shell Chippewa entry names no health department, so it is left out."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",
