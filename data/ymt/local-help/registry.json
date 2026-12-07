@@ -354,6 +354,38 @@
       "notes": "North Dakota HHS publishes its directory of local public health units (updated March 2026) only as a PDF. The units and branch offices were copied by hand (office address and main phone only; no names, emails or fax numbers; the environmental health office left out) into hand/nd-local-public-health-units.json on December 7, 2026. A branch named for a county is listed on that county. Central Valley Health District's Napoleon satellite office at the Logan County Courthouse comes from the district's own site, centralvalleyhealth.org, read the same day, because the directory gives it no phone. Traill's ZIP is misprinted in the directory, so that office is placed by its county."
     },
     {
+      "id": "ar-adh-lhu",
+      "need": "health-dept",
+      "name": "Arkansas Department of Health local health units",
+      "publisher": "Arkansas Department of Health",
+      "homepage": "https://healthy.arkansas.gov/resources/about-adh/adh-offices/",
+      "cite_url": "https://healthy.arkansas.gov/wp-content/uploads/LOCAL-HEALTH-UNIT-DIRECTORY.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "city": "city",
+          "state": "state",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ar-local-health-units.json"
+      },
+      "what": "The state health department's local health unit for the county: WIC, shots for children, pregnancy tests, family planning and help getting prenatal care.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a pregnancy test or help finding prenatal care.",
+      "notes": "The Department of Health's directory of its local health units is a PDF that gives each unit's county, town and phone but no street address. The 95 units, including the WIC-only units in Little Rock, Fort Smith and Springdale, were copied by hand (main phone only; no names, fax numbers or emails) into hand/ar-local-health-units.json on December 7, 2026. The state's GIS layer of health units (gis.arkansas.gov, Health/FeatureServer/4) was assembled in 2015, so it is not used."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",

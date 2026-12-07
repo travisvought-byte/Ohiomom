@@ -144,6 +144,12 @@ class Parsers(unittest.TestCase):
         self.assertEqual(r['county_fips'], '38059')   # the office is in Mandan, Morton County
         self.assertEqual(r['serves_fips'], '38085')   # and it serves Sioux County
 
+    def test_a_unit_with_no_street_is_placed_by_its_county(self):
+        src = REG['ar-adh-lhu']
+        rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['Pulaski County/West L.R. WIC Unit'], GEO, '2026-12-07')
+        self.assertEqual((r['county_fips'], r['city'], r['phone']), ('05119', 'Little Rock', '501-224-1254'))
+
     def test_arcgis_layer_with_column_map(self):
         raw = json.dumps([{'FACILITY': 'Andrew County Health Department', 'ADDRESS': '106 North 5th Street', 'CITY': 'Savannah',
                            'ZIP': '64485', 'COUNTY': 'Andrew', 'PHONE': '(816) 324-3139', '_lat': 39.94, '_lon': -94.83}]).encode()

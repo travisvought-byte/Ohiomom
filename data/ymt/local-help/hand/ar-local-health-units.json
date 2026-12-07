@@ -1,0 +1,857 @@
+[
+ {
+  "name": "Arkansas County Health Unit - DeWitt",
+  "org": "Arkansas Department of Health",
+  "city": "DeWitt",
+  "state": "AR",
+  "county": "Arkansas",
+  "phone": "870-659-2056",
+  "record": "Arkansas County/DeWitt"
+ },
+ {
+  "name": "Arkansas County Health Unit - Stuttgart",
+  "org": "Arkansas Department of Health",
+  "city": "Stuttgart",
+  "state": "AR",
+  "county": "Arkansas",
+  "phone": "870-659-2086",
+  "record": "Arkansas County/Stuttgart"
+ },
+ {
+  "name": "Ashley County Health Unit - Crossett",
+  "org": "Arkansas Department of Health",
+  "city": "Crossett",
+  "state": "AR",
+  "county": "Ashley",
+  "phone": "870-364-2115",
+  "record": "Ashley County/Crossett"
+ },
+ {
+  "name": "Ashley County Health Unit - Hamburg",
+  "org": "Arkansas Department of Health",
+  "city": "Hamburg",
+  "state": "AR",
+  "county": "Ashley",
+  "phone": "870-853-5525",
+  "record": "Ashley County/Hamburg"
+ },
+ {
+  "name": "Baxter County Health Unit - Mountain Home",
+  "org": "Arkansas Department of Health",
+  "city": "Mountain Home",
+  "state": "AR",
+  "county": "Baxter",
+  "phone": "870-425-3072",
+  "record": "Baxter County/Mountain Home"
+ },
+ {
+  "name": "Benton County Health Unit - Rogers",
+  "org": "Arkansas Department of Health",
+  "city": "Rogers",
+  "state": "AR",
+  "county": "Benton",
+  "phone": "479-986-1300",
+  "record": "Benton County/Rogers"
+ },
+ {
+  "name": "Benton County Health Unit - Siloam Springs",
+  "org": "Arkansas Department of Health",
+  "city": "Siloam Springs",
+  "state": "AR",
+  "county": "Benton",
+  "phone": "479-549-3794",
+  "record": "Benton County/Siloam Springs"
+ },
+ {
+  "name": "Boone County Health Unit - Harrison",
+  "org": "Arkansas Department of Health",
+  "city": "Harrison",
+  "state": "AR",
+  "county": "Boone",
+  "phone": "870-743-5244",
+  "record": "Boone County/Harrison"
+ },
+ {
+  "name": "Bradley County Health Unit - Warren",
+  "org": "Arkansas Department of Health",
+  "city": "Warren",
+  "state": "AR",
+  "county": "Bradley",
+  "phone": "870-226-8440",
+  "record": "Bradley County/Warren"
+ },
+ {
+  "name": "Calhoun County Health Unit - Hampton",
+  "org": "Arkansas Department of Health",
+  "city": "Hampton",
+  "state": "AR",
+  "county": "Calhoun",
+  "phone": "870-798-2808",
+  "record": "Calhoun County/Hampton"
+ },
+ {
+  "name": "Carroll County Health Unit - Berryville",
+  "org": "Arkansas Department of Health",
+  "city": "Berryville",
+  "state": "AR",
+  "county": "Carroll",
+  "phone": "870-423-2923",
+  "record": "Carroll County/Berryville"
+ },
+ {
+  "name": "Chicot County Health Unit - Lake Village",
+  "org": "Arkansas Department of Health",
+  "city": "Lake Village",
+  "state": "AR",
+  "county": "Chicot",
+  "phone": "870-265-2236",
+  "record": "Chicot County/Lake Village"
+ },
+ {
+  "name": "Clark County Health Unit - Arkadelphia",
+  "org": "Arkansas Department of Health",
+  "city": "Arkadelphia",
+  "state": "AR",
+  "county": "Clark",
+  "phone": "870-246-4471",
+  "record": "Clark County/Arkadelphia"
+ },
+ {
+  "name": "Clay County Health Unit - Corning",
+  "org": "Arkansas Department of Health",
+  "city": "Corning",
+  "state": "AR",
+  "county": "Clay",
+  "phone": "870-857-6281",
+  "record": "Clay County/Corning"
+ },
+ {
+  "name": "Clay County Health Unit - Piggott",
+  "org": "Arkansas Department of Health",
+  "city": "Piggott",
+  "state": "AR",
+  "county": "Clay",
+  "phone": "870-598-3390",
+  "record": "Clay County/Piggott"
+ },
+ {
+  "name": "Cleburne County Health Unit - Heber Springs",
+  "org": "Arkansas Department of Health",
+  "city": "Heber Springs",
+  "state": "AR",
+  "county": "Cleburne",
+  "phone": "501-362-7581",
+  "record": "Cleburne County/Heber Springs"
+ },
+ {
+  "name": "Cleveland County Health Unit - Rison",
+  "org": "Arkansas Department of Health",
+  "city": "Rison",
+  "state": "AR",
+  "county": "Cleveland",
+  "phone": "870-325-6311",
+  "record": "Cleveland County/Rison"
+ },
+ {
+  "name": "Columbia County Health Unit - Magnolia",
+  "org": "Arkansas Department of Health",
+  "city": "Magnolia",
+  "state": "AR",
+  "county": "Columbia",
+  "phone": "870-235-3798",
+  "record": "Columbia County/Magnolia"
+ },
+ {
+  "name": "Conway County Health Unit - Morrilton",
+  "org": "Arkansas Department of Health",
+  "city": "Morrilton",
+  "state": "AR",
+  "county": "Conway",
+  "phone": "501-354-4652",
+  "record": "Conway County/Morrilton"
+ },
+ {
+  "name": "Craighead County Health Unit - Jonesboro",
+  "org": "Arkansas Department of Health",
+  "city": "Jonesboro",
+  "state": "AR",
+  "county": "Craighead",
+  "phone": "870-933-4585",
+  "record": "Craighead County/Jonesboro"
+ },
+ {
+  "name": "Crawford County Health Unit - Van Buren",
+  "org": "Arkansas Department of Health",
+  "city": "Van Buren",
+  "state": "AR",
+  "county": "Crawford",
+  "phone": "479-474-6391",
+  "record": "Crawford County/Van Buren"
+ },
+ {
+  "name": "Crittenden County Health Unit - Earle",
+  "org": "Arkansas Department of Health",
+  "city": "Earle",
+  "state": "AR",
+  "county": "Crittenden",
+  "phone": "870-792-7393",
+  "record": "Crittenden County/Earle"
+ },
+ {
+  "name": "Crittenden County Health Unit - West Memphis",
+  "org": "Arkansas Department of Health",
+  "city": "West Memphis",
+  "state": "AR",
+  "county": "Crittenden",
+  "phone": "870-735-4334",
+  "record": "Crittenden County/West Memphis"
+ },
+ {
+  "name": "Cross County Health Unit - Wynne",
+  "org": "Arkansas Department of Health",
+  "city": "Wynne",
+  "state": "AR",
+  "county": "Cross",
+  "phone": "870-238-2101",
+  "record": "Cross County/Wynne"
+ },
+ {
+  "name": "Dallas County Health Unit - Fordyce",
+  "org": "Arkansas Department of Health",
+  "city": "Fordyce",
+  "state": "AR",
+  "county": "Dallas",
+  "phone": "870-352-7197",
+  "record": "Dallas County/Fordyce"
+ },
+ {
+  "name": "Desha County Health Unit - Dumas",
+  "org": "Arkansas Department of Health",
+  "city": "Dumas",
+  "state": "AR",
+  "county": "Desha",
+  "phone": "870-382-2377",
+  "record": "Desha County/Dumas"
+ },
+ {
+  "name": "Desha County Health Unit - McGehee",
+  "org": "Arkansas Department of Health",
+  "city": "McGehee",
+  "state": "AR",
+  "county": "Desha",
+  "phone": "870-222-3910",
+  "record": "Desha County/McGehee"
+ },
+ {
+  "name": "Drew County Health Unit - Monticello",
+  "org": "Arkansas Department of Health",
+  "city": "Monticello",
+  "state": "AR",
+  "county": "Drew",
+  "phone": "870-367-6234",
+  "record": "Drew County/Monticello"
+ },
+ {
+  "name": "Faulkner County Health Unit - Conway",
+  "org": "Arkansas Department of Health",
+  "city": "Conway",
+  "state": "AR",
+  "county": "Faulkner",
+  "phone": "501-450-4941",
+  "record": "Faulkner County/Conway"
+ },
+ {
+  "name": "Franklin County Health Unit - Ozark",
+  "org": "Arkansas Department of Health",
+  "city": "Ozark",
+  "state": "AR",
+  "county": "Franklin",
+  "phone": "479-667-2555",
+  "record": "Franklin County/Ozark"
+ },
+ {
+  "name": "Fulton County Health Unit - Salem",
+  "org": "Arkansas Department of Health",
+  "city": "Salem",
+  "state": "AR",
+  "county": "Fulton",
+  "phone": "870-895-3300",
+  "record": "Fulton County/Salem"
+ },
+ {
+  "name": "Garland County Health Unit - Hot Springs",
+  "org": "Arkansas Department of Health",
+  "city": "Hot Springs",
+  "state": "AR",
+  "county": "Garland",
+  "phone": "501-624-3394",
+  "record": "Garland County/Hot Springs"
+ },
+ {
+  "name": "Grant County Health Unit - Sheridan",
+  "org": "Arkansas Department of Health",
+  "city": "Sheridan",
+  "state": "AR",
+  "county": "Grant",
+  "phone": "870-942-3157",
+  "record": "Grant County/Sheridan"
+ },
+ {
+  "name": "Greene County Health Unit - Paragould",
+  "org": "Arkansas Department of Health",
+  "city": "Paragould",
+  "state": "AR",
+  "county": "Greene",
+  "phone": "870-236-7782",
+  "record": "Greene County/Paragould"
+ },
+ {
+  "name": "Hempstead County Health Unit - Hope",
+  "org": "Arkansas Department of Health",
+  "city": "Hope",
+  "state": "AR",
+  "county": "Hempstead",
+  "phone": "870-777-2191",
+  "record": "Hempstead County/Hope"
+ },
+ {
+  "name": "Hot Spring County Health Unit - Malvern",
+  "org": "Arkansas Department of Health",
+  "city": "Malvern",
+  "state": "AR",
+  "county": "Hot Spring",
+  "phone": "501-332-6972",
+  "record": "Hot Spring County/Malvern"
+ },
+ {
+  "name": "Howard County Health Unit - Nashville",
+  "org": "Arkansas Department of Health",
+  "city": "Nashville",
+  "state": "AR",
+  "county": "Howard",
+  "phone": "870-845-2208",
+  "record": "Howard County/Nashville"
+ },
+ {
+  "name": "Independence County Health Unit - Batesville",
+  "org": "Arkansas Department of Health",
+  "city": "Batesville",
+  "state": "AR",
+  "county": "Independence",
+  "phone": "870-793-8848",
+  "record": "Independence County/Batesville"
+ },
+ {
+  "name": "Izard County Health Unit - Melbourne",
+  "org": "Arkansas Department of Health",
+  "city": "Melbourne",
+  "state": "AR",
+  "county": "Izard",
+  "phone": "870-368-7790",
+  "record": "Izard County/Melbourne"
+ },
+ {
+  "name": "Jackson County Health Unit - Newport",
+  "org": "Arkansas Department of Health",
+  "city": "Newport",
+  "state": "AR",
+  "county": "Jackson",
+  "phone": "870-523-8968",
+  "record": "Jackson County/Newport"
+ },
+ {
+  "name": "Jefferson County Health Unit - Pine Bluff",
+  "org": "Arkansas Department of Health",
+  "city": "Pine Bluff",
+  "state": "AR",
+  "county": "Jefferson",
+  "phone": "870-535-2142",
+  "record": "Jefferson County/Pine Bluff"
+ },
+ {
+  "name": "Johnson County Health Unit - Clarksville",
+  "org": "Arkansas Department of Health",
+  "city": "Clarksville",
+  "state": "AR",
+  "county": "Johnson",
+  "phone": "479-754-2949",
+  "record": "Johnson County/Clarksville"
+ },
+ {
+  "name": "Lafayette County Health Unit - Lewisville",
+  "org": "Arkansas Department of Health",
+  "city": "Lewisville",
+  "state": "AR",
+  "county": "Lafayette",
+  "phone": "870-921-5744",
+  "record": "Lafayette County/Lewisville"
+ },
+ {
+  "name": "Lawrence County Health Unit - Walnut Ridge",
+  "org": "Arkansas Department of Health",
+  "city": "Walnut Ridge",
+  "state": "AR",
+  "county": "Lawrence",
+  "phone": "870-886-3201",
+  "record": "Lawrence County/Walnut Ridge"
+ },
+ {
+  "name": "Lee County Health Unit - Marianna",
+  "org": "Arkansas Department of Health",
+  "city": "Marianna",
+  "state": "AR",
+  "county": "Lee",
+  "phone": "870-295-2400",
+  "record": "Lee County/Marianna"
+ },
+ {
+  "name": "Lincoln County Health Unit - Star City",
+  "org": "Arkansas Department of Health",
+  "city": "Star City",
+  "state": "AR",
+  "county": "Lincoln",
+  "phone": "870-628-5121",
+  "record": "Lincoln County/Star City"
+ },
+ {
+  "name": "Little River County Health Unit - Ashdown",
+  "org": "Arkansas Department of Health",
+  "city": "Ashdown",
+  "state": "AR",
+  "county": "Little River",
+  "phone": "870-898-3831",
+  "record": "Little River County/Ashdown"
+ },
+ {
+  "name": "Logan County Health Unit - Booneville",
+  "org": "Arkansas Department of Health",
+  "city": "Booneville",
+  "state": "AR",
+  "county": "Logan",
+  "phone": "479-675-2593",
+  "record": "Logan County/Booneville"
+ },
+ {
+  "name": "Logan County Health Unit - Paris",
+  "org": "Arkansas Department of Health",
+  "city": "Paris",
+  "state": "AR",
+  "county": "Logan",
+  "phone": "479-963-6126",
+  "record": "Logan County/Paris"
+ },
+ {
+  "name": "Lonoke County Health Unit - Cabot",
+  "org": "Arkansas Department of Health",
+  "city": "Cabot",
+  "state": "AR",
+  "county": "Lonoke",
+  "phone": "501-843-7561",
+  "record": "Lonoke County/Cabot"
+ },
+ {
+  "name": "Lonoke County Health Unit - Lonoke",
+  "org": "Arkansas Department of Health",
+  "city": "Lonoke",
+  "state": "AR",
+  "county": "Lonoke",
+  "phone": "501-676-2268",
+  "record": "Lonoke County/Lonoke"
+ },
+ {
+  "name": "Madison County Health Unit - Huntsville",
+  "org": "Arkansas Department of Health",
+  "city": "Huntsville",
+  "state": "AR",
+  "county": "Madison",
+  "phone": "479-738-2612",
+  "record": "Madison County/Huntsville"
+ },
+ {
+  "name": "Marion County Health Unit - Yellville",
+  "org": "Arkansas Department of Health",
+  "city": "Yellville",
+  "state": "AR",
+  "county": "Marion",
+  "phone": "870-449-4259",
+  "record": "Marion County/Yellville"
+ },
+ {
+  "name": "Miller County Health Unit - Texarkana",
+  "org": "Arkansas Department of Health",
+  "city": "Texarkana",
+  "state": "AR",
+  "county": "Miller",
+  "phone": "870-773-2108",
+  "record": "Miller County/Texarkana"
+ },
+ {
+  "name": "Mississippi County Health Unit - Blytheville",
+  "org": "Arkansas Department of Health",
+  "city": "Blytheville",
+  "state": "AR",
+  "county": "Mississippi",
+  "phone": "870-763-7064",
+  "record": "Mississippi County/Blytheville"
+ },
+ {
+  "name": "Mississippi County Health Unit - Osceola",
+  "org": "Arkansas Department of Health",
+  "city": "Osceola",
+  "state": "AR",
+  "county": "Mississippi",
+  "phone": "870-563-2521",
+  "record": "Mississippi County/Osceola"
+ },
+ {
+  "name": "Monroe County Health Unit - Brinkley",
+  "org": "Arkansas Department of Health",
+  "city": "Brinkley",
+  "state": "AR",
+  "county": "Monroe",
+  "phone": "870-734-1461",
+  "record": "Monroe County/Brinkley"
+ },
+ {
+  "name": "Montgomery County Health Unit - Mount Ida",
+  "org": "Arkansas Department of Health",
+  "city": "Mount Ida",
+  "state": "AR",
+  "county": "Montgomery",
+  "phone": "870-867-2331",
+  "record": "Montgomery County/Mount Ida"
+ },
+ {
+  "name": "Nevada County Health Unit - Prescott",
+  "org": "Arkansas Department of Health",
+  "city": "Prescott",
+  "state": "AR",
+  "county": "Nevada",
+  "phone": "870-887-2004",
+  "record": "Nevada County/Prescott"
+ },
+ {
+  "name": "Newton County Health Unit - Jasper",
+  "org": "Arkansas Department of Health",
+  "city": "Jasper",
+  "state": "AR",
+  "county": "Newton",
+  "phone": "870-446-2216",
+  "record": "Newton County/Jasper"
+ },
+ {
+  "name": "Ouachita County Health Unit - Camden",
+  "org": "Arkansas Department of Health",
+  "city": "Camden",
+  "state": "AR",
+  "county": "Ouachita",
+  "phone": "870-836-5033",
+  "record": "Ouachita County/Camden"
+ },
+ {
+  "name": "Perry County Health Unit - Perryville",
+  "org": "Arkansas Department of Health",
+  "city": "Perryville",
+  "state": "AR",
+  "county": "Perry",
+  "phone": "501-889-5156",
+  "record": "Perry County/Perryville"
+ },
+ {
+  "name": "Phillips County Health Unit - West Helena",
+  "org": "Arkansas Department of Health",
+  "city": "West Helena",
+  "state": "AR",
+  "county": "Phillips",
+  "phone": "870-572-9028",
+  "record": "Phillips County/West Helena"
+ },
+ {
+  "name": "Pike County Health Unit - Murfreesboro",
+  "org": "Arkansas Department of Health",
+  "city": "Murfreesboro",
+  "state": "AR",
+  "county": "Pike",
+  "phone": "870-285-3154",
+  "record": "Pike County/Murfreesboro"
+ },
+ {
+  "name": "Poinsett County Health Unit - Harrisburg",
+  "org": "Arkansas Department of Health",
+  "city": "Harrisburg",
+  "state": "AR",
+  "county": "Poinsett",
+  "phone": "870-578-4480",
+  "record": "Poinsett County/Harrisburg"
+ },
+ {
+  "name": "Poinsett County Health Unit - Marked Tree",
+  "org": "Arkansas Department of Health",
+  "city": "Marked Tree",
+  "state": "AR",
+  "county": "Poinsett",
+  "phone": "870-358-3615",
+  "record": "Poinsett County/Marked Tree"
+ },
+ {
+  "name": "Poinsett County Health Unit - Trumann",
+  "org": "Arkansas Department of Health",
+  "city": "Trumann",
+  "state": "AR",
+  "county": "Poinsett",
+  "phone": "870-483-5761",
+  "record": "Poinsett County/Trumann"
+ },
+ {
+  "name": "Polk County Health Unit - Mena",
+  "org": "Arkansas Department of Health",
+  "city": "Mena",
+  "state": "AR",
+  "county": "Polk",
+  "phone": "479-394-1597",
+  "record": "Polk County/Mena"
+ },
+ {
+  "name": "Pope County Health Unit - Russellville",
+  "org": "Arkansas Department of Health",
+  "city": "Russellville",
+  "state": "AR",
+  "county": "Pope",
+  "phone": "479-968-6004",
+  "record": "Pope County/Russellville"
+ },
+ {
+  "name": "Prairie County Health Unit - Des Arc",
+  "org": "Arkansas Department of Health",
+  "city": "Des Arc",
+  "state": "AR",
+  "county": "Prairie",
+  "phone": "870-256-4430",
+  "record": "Prairie County/Des Arc"
+ },
+ {
+  "name": "Pulaski County Health Unit - North Little Rock",
+  "org": "Arkansas Department of Health",
+  "city": "North Little Rock",
+  "state": "AR",
+  "county": "Pulaski",
+  "phone": "501-791-8551",
+  "record": "Pulaski County/North Little Rock"
+ },
+ {
+  "name": "Pulaski County Health Unit - Southwest Little Rock",
+  "org": "Arkansas Department of Health",
+  "city": "Little Rock",
+  "state": "AR",
+  "county": "Pulaski",
+  "phone": "501-565-9311",
+  "record": "Pulaski County/Southwest Little Rock"
+ },
+ {
+  "name": "Pulaski County Health Unit - Central Little Rock",
+  "org": "Arkansas Department of Health",
+  "city": "Little Rock",
+  "state": "AR",
+  "county": "Pulaski",
+  "phone": "501-280-3100",
+  "record": "Pulaski County/Central Little Rock"
+ },
+ {
+  "name": "Pulaski County Health Unit - Jacksonville",
+  "org": "Arkansas Department of Health",
+  "city": "Jacksonville",
+  "state": "AR",
+  "county": "Pulaski",
+  "phone": "501-982-7477",
+  "record": "Pulaski County/Jacksonville"
+ },
+ {
+  "name": "Pulaski County WIC Unit - West Little Rock",
+  "org": "Arkansas Department of Health",
+  "city": "Little Rock",
+  "state": "AR",
+  "county": "Pulaski",
+  "phone": "501-224-1254",
+  "record": "Pulaski County/West L.R. WIC Unit"
+ },
+ {
+  "name": "Randolph County Health Unit - Pocahontas",
+  "org": "Arkansas Department of Health",
+  "city": "Pocahontas",
+  "state": "AR",
+  "county": "Randolph",
+  "phone": "870-892-5239",
+  "record": "Randolph County/Pocahontas"
+ },
+ {
+  "name": "Saline County Health Unit - Benton",
+  "org": "Arkansas Department of Health",
+  "city": "Benton",
+  "state": "AR",
+  "county": "Saline",
+  "phone": "501-303-5650",
+  "record": "Saline County/Benton"
+ },
+ {
+  "name": "Scott County Health Unit - Waldron",
+  "org": "Arkansas Department of Health",
+  "city": "Waldron",
+  "state": "AR",
+  "county": "Scott",
+  "phone": "479-637-2165",
+  "record": "Scott County/Waldron"
+ },
+ {
+  "name": "Searcy County Health Unit - Marshall",
+  "org": "Arkansas Department of Health",
+  "city": "Marshall",
+  "state": "AR",
+  "county": "Searcy",
+  "phone": "870-448-3374",
+  "record": "Searcy County/Marshall"
+ },
+ {
+  "name": "Sebastian County Health Unit - Fort Smith",
+  "org": "Arkansas Department of Health",
+  "city": "Fort Smith",
+  "state": "AR",
+  "county": "Sebastian",
+  "phone": "479-452-8600",
+  "record": "Sebastian County/Fort Smith"
+ },
+ {
+  "name": "Sebastian County WIC Unit - Fort Smith",
+  "org": "Arkansas Department of Health",
+  "city": "Fort Smith",
+  "state": "AR",
+  "county": "Sebastian",
+  "phone": "479-478-3062",
+  "record": "Sebastian County/Fort Smith WIC Unit"
+ },
+ {
+  "name": "Sevier County Health Unit - De Queen",
+  "org": "Arkansas Department of Health",
+  "city": "De Queen",
+  "state": "AR",
+  "county": "Sevier",
+  "phone": "870-642-2535",
+  "record": "Sevier County/De Queen"
+ },
+ {
+  "name": "Sharp County Health Unit - Ash Flat",
+  "org": "Arkansas Department of Health",
+  "city": "Ash Flat",
+  "state": "AR",
+  "county": "Sharp",
+  "phone": "870-994-7364",
+  "record": "Sharp County/Ash Flat"
+ },
+ {
+  "name": "St. Francis County Health Unit - Forrest City",
+  "org": "Arkansas Department of Health",
+  "city": "Forrest City",
+  "state": "AR",
+  "county": "St. Francis",
+  "phone": "870-633-1340",
+  "record": "St. Francis County/Forrest City"
+ },
+ {
+  "name": "Stone County Health Unit - Mountain View",
+  "org": "Arkansas Department of Health",
+  "city": "Mountain View",
+  "state": "AR",
+  "county": "Stone",
+  "phone": "870-269-3308",
+  "record": "Stone County/Mountain View"
+ },
+ {
+  "name": "Union County Health Unit - El Dorado",
+  "org": "Arkansas Department of Health",
+  "city": "El Dorado",
+  "state": "AR",
+  "county": "Union",
+  "phone": "870-863-5101",
+  "record": "Union County/El Dorado"
+ },
+ {
+  "name": "Van Buren County Health Unit - Clinton",
+  "org": "Arkansas Department of Health",
+  "city": "Clinton",
+  "state": "AR",
+  "county": "Van Buren",
+  "phone": "501-745-2485",
+  "record": "Van Buren County/Clinton"
+ },
+ {
+  "name": "Washington County Health Unit - Springdale",
+  "org": "Arkansas Department of Health",
+  "city": "Springdale",
+  "state": "AR",
+  "county": "Washington",
+  "phone": "479-751-3630",
+  "record": "Washington County/Springdale"
+ },
+ {
+  "name": "Washington County Health Unit - Fayetteville",
+  "org": "Arkansas Department of Health",
+  "city": "Fayetteville",
+  "state": "AR",
+  "county": "Washington",
+  "phone": "479-521-8181",
+  "record": "Washington County/Fayetteville"
+ },
+ {
+  "name": "Washington County WIC Unit - Springdale",
+  "org": "Arkansas Department of Health",
+  "city": "Springdale",
+  "state": "AR",
+  "county": "Washington",
+  "phone": "479-927-3667",
+  "record": "Washington County/Springdale WIC Unit"
+ },
+ {
+  "name": "White County Health Unit - Beebe",
+  "org": "Arkansas Department of Health",
+  "city": "Beebe",
+  "state": "AR",
+  "county": "White",
+  "phone": "501-882-5128",
+  "record": "White County/Beebe"
+ },
+ {
+  "name": "White County Health Unit - Searcy",
+  "org": "Arkansas Department of Health",
+  "city": "Searcy",
+  "state": "AR",
+  "county": "White",
+  "phone": "501-268-6102",
+  "record": "White County/Searcy"
+ },
+ {
+  "name": "Woodruff County Health Unit - Augusta",
+  "org": "Arkansas Department of Health",
+  "city": "Augusta",
+  "state": "AR",
+  "county": "Woodruff",
+  "phone": "870-347-5061",
+  "record": "Woodruff County/Augusta"
+ },
+ {
+  "name": "Yell County Health Unit - Danville",
+  "org": "Arkansas Department of Health",
+  "city": "Danville",
+  "state": "AR",
+  "county": "Yell",
+  "phone": "479-495-2741",
+  "record": "Yell County/Danville"
+ },
+ {
+  "name": "Yell County Health Unit - Dardanelle",
+  "org": "Arkansas Department of Health",
+  "city": "Dardanelle",
+  "state": "AR",
+  "county": "Yell",
+  "phone": "479-229-3509",
+  "record": "Yell County/Dardanelle"
+ }
+]
