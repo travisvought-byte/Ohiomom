@@ -596,6 +596,39 @@
       "notes": "MDHHS's list of WIC agencies (dated February 16, 2024) is a PDF giving each agency's main office, phone and the counties it serves, not every clinic. The 47 agencies were copied by hand (main phone only, no names, emails or fax numbers; agency numbers and mailing boxes left out) into hand/mi-wic-agencies.json on December 7, 2026, and each is listed on every county the list says it serves. The interactive local health department map on michigan.gov offers no list or data file."
     },
     {
+      "id": "ia-hhs-wic",
+      "need": "wic",
+      "name": "Iowa WIC agencies and the counties they serve",
+      "publisher": "Iowa Department of Health and Human Services",
+      "homepage": "https://hhs.iowa.gov/hhs-office-locations",
+      "cite_url": "https://hhs.iowa.gov/media/9905/download",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ia-wic-agencies.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "Iowa's WIC policy manual lists its local WIC agencies on two PDF pages: agency names and addresses (October 2026, hhs.iowa.gov/media/9905/download) and the counties each agency serves with appointment phones (October 2022, hhs.iowa.gov/media/9893/download, the newest that gives counties). Both were read December 7, 2026 and copied by hand into hand/ia-wic-agencies.json: address and main phone from the 2026 page, counties from the 2022 page; HACAP's corporate office was left out. Clayton County VNA's 2026 phone is a travel cell, so its office line from the 2022 page is used. Recheck the counties against the agencies' own pages when this is next read."
+    },
+    {
       "id": "dc-wic",
       "need": "wic",
       "name": "District of Columbia WIC sites",
