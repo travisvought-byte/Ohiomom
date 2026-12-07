@@ -454,6 +454,40 @@
       "notes": "DPHHS's page of county and tribal health departments has no data file. The health departments (not the environmental health offices listed beside them) were copied by hand into hand/mt-county-tribal-health-departments.json on December 7, 2026: address, phone and web site, with mailing boxes left out of the street and two web links left out (Big Horn's pointed to Custer County's site, Powell's to a private directory). The Central Montana Health District is one row serving the five counties the page lists it under. The Little Shell Chippewa entry names no health department, so it is left out."
     },
     {
+      "id": "nc-dph-lhd",
+      "need": "health-dept",
+      "name": "North Carolina local health departments",
+      "publisher": "North Carolina Department of Health and Human Services, Division of Public Health",
+      "homepage": "https://www.dph.ncdhhs.gov/node/27",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nc-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "NC DPH's Find Your Local Health Department page has no data file. All 100 counties were copied by hand into hand/nc-local-health-departments.json on December 7, 2026: street, city, zip, phone and web site as the page gives them, with the page's notes on which building holds the clinic left out of the street. The page spells Tyrrell as Tyrell; the row uses the county's own spelling. Where a district or regional department serves a county, the row is that county's office."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",
