@@ -137,6 +137,13 @@ class Parsers(unittest.TestCase):
         self.assertEqual(len(horizon['serves_fips'].split(';')), 4)   # Grant, Pope, Stevens and Traverse
         self.assertIn('27011', {r['county_fips'] for r in kept})   # Big Stone County
 
+    def test_a_branch_office_named_for_a_county_is_listed_there(self):
+        src = REG['nd-hhs-lphu']
+        rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['Western Plains Public Health - Sioux County | Mandan'], GEO, '2026-12-07')
+        self.assertEqual(r['county_fips'], '38059')   # the office is in Mandan, Morton County
+        self.assertEqual(r['serves_fips'], '38085')   # and it serves Sioux County
+
     def test_arcgis_layer_with_column_map(self):
         raw = json.dumps([{'FACILITY': 'Andrew County Health Department', 'ADDRESS': '106 North 5th Street', 'CITY': 'Savannah',
                            'ZIP': '64485', 'COUNTY': 'Andrew', 'PHONE': '(816) 324-3139', '_lat': 39.94, '_lon': -94.83}]).encode()
