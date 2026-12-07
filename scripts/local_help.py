@@ -280,6 +280,10 @@ def fetch_source(src, out):
         body = fetch_arcgis(f['url'], f.get('params', {}))
     elif kind == 'nppes':
         body = fetch_nppes(f.get('params', {}))
+    elif kind == 'file':
+        # A list copied by hand from an official page or document that publishes no data file (the registry's
+        # cite_url and read_on say which, and when it was read). It lives in the repo, so every run reads it again.
+        body = (ROOT / f['path']).read_bytes()
     else:
         body = http_get(f['url'])
     if f.get('member'):
@@ -315,7 +319,8 @@ def fetch_all(src_dir, only=None):
 
 # ---------------------------------------------------------------- parsers: raw source -> plain dicts
 # A parser returns dicts with any of: name, org, street, city, state, zip, county, county_fips, serves_zips (list),
-# serves_fips (list), lat, lon, phone, website, record (the source's own id for the row), note.
+# serves_fips (list), serves_counties (list of county names in the row's state), lat, lon, phone, website, record (the
+# source's own id for the row), note.
 
 def parse(src, raw):
     return PARSERS[src['parser']](src, raw)
@@ -470,7 +475,30 @@ def parse_nppes(src, raw):
     return out
 
 
-PARSERS = {'generic': parse_generic, 'pat': parse_pat, 'ndbn': parse_ndbn, 'lll': parse_lll, 'nppes': parse_nppes}
+def parse_tx_phr(src, raw):
+    """Texas: the counties with no local health department, where a DSHS Public Health Region office is the health
+    department (the state's county layer flags them LHD = 0 and names the region). One listing per region office, the
+    office's address and phone from its own DSHS page (parser_options.offices, keyed by the layer's region code),
+    serving every such county in its region."""
+    offices = src.get('parser_options', {}).get('offices', {})
+    by_region = defaultdict(list)
+    for r in _rows_json(raw.decode('utf-8-sig', 'replace')):
+        if str(_pick(r, 'LHD')).strip() not in ('0', '0.0'):
+            continue
+        code = clean(_pick(r, 'FIPS', 'GISCNTYF'))
+        digits = re.sub(r'\D', '', code)[-3:].zfill(3)
+        region = clean(_pick(r, 'PHRupdate'))
+        if digits.strip('0') and region in offices:
+            by_region[region].append('48' + digits)
+    out = []
+    for region, fips in sorted(by_region.items()):
+        o = offices[region]
+        out.append({**o, 'state': 'TX', 'serves_fips': sorted(set(fips)), 'record': f'PHR {region}'})
+    return out
+
+
+PARSERS = {'generic': parse_generic, 'pat': parse_pat, 'ndbn': parse_ndbn, 'lll': parse_lll, 'nppes': parse_nppes,
+           'tx-phr': parse_tx_phr}
 
 
 # ---------------------------------------------------------------- placing listings in counties
@@ -518,6 +546,7 @@ class Geo:
 
 def normalize(src, d, geo, checked):
     need = src['need']
+    checked = src.get('read_on') or checked   # a list copied by hand is as old as the day it was read
     st = clean(d.get('state')).upper()[:2]
     if len(clean(d.get('state'))) > 2:
         st = _state_abbr(d.get('state')) or st
@@ -550,6 +579,7 @@ def normalize(src, d, geo, checked):
         return None
     serves = {clean(x).zfill(5) for x in (d.get('serves_fips') or []) if clean(x)}
     serves |= {geo.zips[x] for x in (d.get('serves_zips') or []) if x in geo.zips and _same_state(geo.zips[x], st)}
+    serves |= {geo.names[(st, norm_county(n))] for n in (d.get('serves_counties') or []) if (st, norm_county(n)) in geo.names}
     serves.discard(fips)
     row = {
         'need': need, 'name': name, 'org': clean(d.get('org')), 'street': title_case(d.get('street')),
@@ -580,8 +610,12 @@ def dedupe(rows, priority=None):
     organization, then the lower registry "priority": a state's own list before a national catch-all), and the other
     source is noted on it."""
     rank = {'government': 0, 'organization': 1}
+    reg = load_registry()['sources']
     if priority is None:
-        priority = {s['id']: s.get('priority', 1) for s in load_registry()['sources']}
+        priority = {s['id']: s.get('priority', 1) for s in reg}
+    # A state whose small offices share one phone line (a nurse covering three counties, say) lists each office on
+    # its own; for those sources a shared phone means the same place only in the same town.
+    shared = {s['id'] for s in reg if s.get('offices_share_phones')}
 
     def key_name(n):
         return re.sub(r'[^a-z0-9]', '', re.sub(r'\b(inc|the|of|program|office|clinic|county|department|dept)\b', '', n.lower()))
@@ -590,7 +624,7 @@ def dedupe(rows, priority=None):
     for r in rows:
         keys = {(r['need'], key_name(r['name']), r['zip'] or r['city'].lower())}
         if r['phone']:
-            keys.add((r['need'], 'tel', r['phone']))
+            keys.add((r['need'], 'tel', r['phone']) + ((r['city'].lower(),) if r['source_id'] in shared else ()))
         hit = next((seen[k] for k in keys if k in seen), None)
         if hit is not None:
             if r['source_id'] != hit['source_id'] and f"Also listed by {r['source_id']}" not in hit['note']:

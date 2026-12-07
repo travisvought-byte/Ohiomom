@@ -151,6 +151,174 @@
       "notes": "All 113 Ohio health districts, from the state's 2022 layer (Ohio OneSource). Only organization fields are requested; the layer also names staff, which is not copied."
     },
     {
+      "id": "tx-dshs-phr",
+      "need": "health-dept",
+      "name": "Texas: DSHS Public Health Regions for counties with no local health department",
+      "publisher": "Texas Department of State Health Services",
+      "homepage": "https://www.dshs.texas.gov/regions/default.shtm",
+      "cite_url": "https://www.dshs.texas.gov/about-texas-local-public-health-organizations",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-10-24",
+      "parser": "tx-phr",
+      "parser_options": {
+        "offices": {
+          "1": {
+            "name": "DSHS Public Health Region 1 (Northwest Texas)",
+            "street": "6302 Iola Ave",
+            "city": "Lubbock",
+            "zip": "79424",
+            "phone": "806-744-3577",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-1",
+            "org": "Texas Department of State Health Services"
+          },
+          "2/3": {
+            "name": "DSHS Public Health Region 2/3 (North Central Texas)",
+            "street": "1301 S Bowen Rd, Ste 200",
+            "city": "Arlington",
+            "zip": "76013",
+            "phone": "817-264-4500",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-2-3",
+            "org": "Texas Department of State Health Services"
+          },
+          "4/5N": {
+            "name": "DSHS Public Health Region 4/5 North (Piney Woods Texas)",
+            "street": "2521 W. Front St.",
+            "city": "Tyler",
+            "zip": "75702",
+            "phone": "903-533-5264",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-4-5-north",
+            "org": "Texas Department of State Health Services"
+          },
+          "6/5S": {
+            "name": "DSHS Public Health Region 6/5 South (Southeast Texas)",
+            "street": "5425 Polk St, Ste. J",
+            "city": "Houston",
+            "zip": "77023",
+            "phone": "713-767-3000",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-6-5-south",
+            "org": "Texas Department of State Health Services"
+          },
+          "7": {
+            "name": "DSHS Public Health Region 7 (Central Texas)",
+            "street": "1010 Old Waco Rd.",
+            "city": "Temple",
+            "zip": "76502",
+            "phone": "254-778-6744",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-7",
+            "org": "Texas Department of State Health Services"
+          },
+          "8": {
+            "name": "DSHS Public Health Region 8 (South Central Texas)",
+            "street": "7430 Louis Pasteur Dr.",
+            "city": "San Antonio",
+            "zip": "78229",
+            "phone": "210-949-2000",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-8",
+            "org": "Texas Department of State Health Services"
+          },
+          "9/10": {
+            "name": "DSHS Public Health Region 9/10 (West Texas)",
+            "street": "401 E. Franklin Ave. Ste. 210",
+            "city": "El Paso",
+            "zip": "79901",
+            "phone": "915-834-7675",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-9-10",
+            "org": "Texas Department of State Health Services"
+          },
+          "11": {
+            "name": "DSHS Public Health Region 11 (South Texas)",
+            "street": "601 W Sesame Dr",
+            "city": "Harlingen",
+            "zip": "78550",
+            "phone": "956-423-0130",
+            "website": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-11",
+            "org": "Texas Department of State Health Services"
+          }
+        }
+      },
+      "fetch": {
+        "kind": "arcgis",
+        "url": "https://services3.arcgis.com/vljlarU2635mITsl/ArcGIS/rest/services/Counties_General_update/FeatureServer/0",
+        "params": {
+          "outFields": "GISCNTYN,FIPS,LHD,PHRupdate"
+        }
+      },
+      "what": "In Texas counties with no local health department, the state's regional public health office is the health department: shots for children, help finding prenatal care and a doctor, and WIC referrals.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "DSHS's county layer (Counties_General) flags each county with LHD = 1 when a local health department serves it and 0 when the DSHS regional headquarters does, and names the region (PHRupdate). Each region office's address and phone were copied from its own DSHS page (pages read October 24 to December 7, 2026; read_on is the oldest). One listing per region, serving its LHD = 0 counties. Added December 7, 2026."
+    },
+    {
+      "id": "ne-dhhs-lhd",
+      "need": "health-dept",
+      "name": "Nebraska local health departments and the counties they serve",
+      "publisher": "Nebraska Department of Health and Human Services",
+      "homepage": "https://dhhs.ne.gov/",
+      "cite_url": "https://dhhs.ne.gov/Child%20Care%20Documents/Health%20Departments%20-%20Immunizations.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ne-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Nebraska DHHS publishes its 2025 list of the state's local health departments, with the counties each serves, only as a PDF. The 20 departments were copied by hand (main phone only) into hand/ne-local-health-departments.json on December 7, 2026. Each is placed in its office's county and listed on every county it serves."
+    },
+    {
+      "id": "sd-doh-phn",
+      "need": "health-dept",
+      "name": "South Dakota public health nursing offices",
+      "publisher": "South Dakota Department of Health",
+      "homepage": "https://doh.sd.gov/topics/mch/public-health-nursing-offices/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/sd-public-health-nursing-offices.json"
+      },
+      "what": "South Dakota's public health nursing office for the county: the state health department's local office, with shots for children and help for pregnant women, new moms and babies.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",
