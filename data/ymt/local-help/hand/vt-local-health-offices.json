@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Middlebury Local Health Office",
+  "street": "156 So. Village Green, Suite 102",
+  "city": "Middlebury",
+  "state": "VT",
+  "zip": "05753",
+  "phone": "802-388-4644",
+  "website": "healthvermont.gov/local/middlebury/connect-us",
+  "record": "Addison",
+  "county": "Addison",
+  "serves_counties": [
+   "Addison"
+  ]
+ }
+]

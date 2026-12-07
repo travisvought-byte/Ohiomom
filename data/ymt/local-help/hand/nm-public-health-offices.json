@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Colfax Public Health Office",
+  "street": "226 E. 4th Ave",
+  "city": "Raton",
+  "state": "NM",
+  "zip": "87740",
+  "phone": "575-445-3601",
+  "website": "",
+  "record": "Colfax",
+  "county": "Colfax",
+  "serves_counties": [
+   "Colfax"
+  ]
+ },
+ {
+  "name": "Mora Public Health Office",
+  "street": "Highway 518 N. Ranger Drive",
+  "city": "Mora",
+  "state": "NM",
+  "zip": "87732",
+  "phone": "505-425-9368",
+  "website": "",
+  "record": "Mora",
+  "county": "Mora",
+  "serves_counties": [
+   "Mora"
+  ]
+ },
+ {
+  "name": "Ruidoso Public Health Office",
+  "street": "111 Kansas City Road",
+  "city": "Ruidoso",
+  "state": "NM",
+  "zip": "88345",
+  "phone": "575-258-3252",
+  "website": "",
+  "record": "Lincoln",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ]
+ },
+ {
+  "name": "Union Public Health Office",
+  "street": "100 Court Street",
+  "city": "Clayton",
+  "state": "NM",
+  "zip": "88415",
+  "phone": "575-374-8394",
+  "website": "",
+  "record": "Union",
+  "county": "Union",
+  "serves_counties": [
+   "Union"
+  ]
+ },
+ {
+  "name": "Socorro Public Health Office",
+  "street": "214 Neel Avenue NW",
+  "city": "Socorro",
+  "state": "NM",
+  "zip": "87801",
+  "phone": "575-835-0971",
+  "website": "",
+  "record": "Socorro",
+  "county": "Socorro",
+  "serves_counties": [
+   "Socorro"
+  ]
+ }
+]

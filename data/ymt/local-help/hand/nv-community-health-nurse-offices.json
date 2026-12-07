@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Humboldt County Community Health Nurse",
+  "street": "50 E. Haskell St., Ste. B",
+  "city": "Winnemucca",
+  "state": "NV",
+  "zip": "89445",
+  "phone": "(775) 623-6575",
+  "website": "",
+  "record": "Humboldt",
+  "county": "Humboldt",
+  "serves_counties": [
+   "Humboldt"
+  ]
+ },
+ {
+  "name": "Lincoln County Community Health Nurse",
+  "street": "1005 Main St.",
+  "city": "Panaca",
+  "state": "NV",
+  "zip": "",
+  "phone": "(775) 962-8086",
+  "website": "",
+  "record": "Lincoln",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ]
+ },
+ {
+  "name": "White Pine County Community Health Nurse",
+  "street": "297 Nevada Northern Railway, Ste. 5",
+  "city": "Ely",
+  "state": "NV",
+  "zip": "89301",
+  "phone": "(775) 293-6558",
+  "website": "",
+  "record": "White Pine",
+  "county": "White Pine",
+  "serves_counties": [
+   "White Pine"
+  ]
+ }
+]

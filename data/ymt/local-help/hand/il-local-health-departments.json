@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Menard County Health Department",
+  "street": "1120 N. 4th Street",
+  "city": "Petersburg",
+  "state": "IL",
+  "zip": "62675",
+  "phone": "(217) 632-2984",
+  "website": "",
+  "record": "Menard",
+  "county": "Menard",
+  "serves_counties": [
+   "Menard"
+  ]
+ },
+ {
+  "name": "Southern Seven Health Department",
+  "street": "37 Rustic Campus Drive",
+  "city": "Ullin",
+  "state": "IL",
+  "zip": "62992",
+  "phone": "(618) 634-2297",
+  "website": "www.southern7.org",
+  "record": "Southern Seven",
+  "county": "Pulaski",
+  "serves_counties": [
+   "Alexander",
+   "Hardin",
+   "Johnson",
+   "Massac",
+   "Pope",
+   "Pulaski",
+   "Union"
+  ]
+ },
+ {
+  "name": "Hamilton County Health Department",
+  "street": "County Courthouse, Room 5",
+  "city": "McLeansboro",
+  "state": "IL",
+  "zip": "62859",
+  "phone": "(618) 643-3522",
+  "website": "",
+  "record": "Hamilton",
+  "county": "Hamilton",
+  "serves_counties": [
+   "Hamilton"
+  ]
+ }
+]
