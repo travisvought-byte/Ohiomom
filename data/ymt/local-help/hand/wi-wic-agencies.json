@@ -1,0 +1,1152 @@
+[
+ {
+  "name": "Juneau County Health Department",
+  "street": "200 Hickory St.",
+  "city": "Mauston",
+  "state": "WI",
+  "zip": "53948",
+  "phone": "608-847-9375",
+  "website": "https://www.co.juneau.wi.gov/departments/health/healthy_families/women_infant_children_wic.php",
+  "county": "",
+  "serves_counties": [
+   "Adams",
+   "Juneau"
+  ],
+  "record": "Juneau County Health Department | Mauston"
+ },
+ {
+  "name": "Bay Area WIC",
+  "street": "216 3rd St. West, Suite 100",
+  "city": "Ashland",
+  "state": "WI",
+  "zip": "54806",
+  "phone": "715-682-6661",
+  "website": "https://www.bayfieldcounty.wi.gov/182/Bay-Area-WIC",
+  "county": "",
+  "serves_counties": [
+   "Ashland",
+   "Bayfield",
+   "Iron"
+  ],
+  "record": "Bay Area WIC | Ashland"
+ },
+ {
+  "name": "Barron County Department of Health and Human Services",
+  "street": "335 E. Monroe Ave., Room 338",
+  "city": "Barron",
+  "state": "WI",
+  "zip": "54812",
+  "phone": "715-537-5691 ext. 5001",
+  "website": "https://www.barroncountywi.gov",
+  "county": "Barron",
+  "serves_counties": [
+   "Barron"
+  ],
+  "record": "Barron County Department of Health and Human Services | Barron"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (St. Croix Tribal Health Clinic)",
+  "street": "4404 State Road 70",
+  "city": "Webster",
+  "state": "WI",
+  "zip": "54893",
+  "phone": "715-349-8554 ext. 5157",
+  "website": "",
+  "county": "",
+  "serves_counties": [
+   "Barron",
+   "Burnett",
+   "Polk"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (St. Croix Tribal Health Clinic) | Webster"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Red Cliff Community Health)",
+  "street": "36745 Aiken Road",
+  "city": "Bayfield",
+  "state": "WI",
+  "zip": "54814",
+  "phone": "715-779-3707",
+  "website": "",
+  "county": "Bayfield",
+  "serves_counties": [
+   "Bayfield"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Red Cliff Community Health) | Bayfield"
+ },
+ {
+  "name": "NEW Community Clinic",
+  "street": "424 S. Monroe Ave., Suite 100",
+  "city": "Green Bay",
+  "state": "WI",
+  "zip": "54301",
+  "phone": "920-437-8368",
+  "website": "",
+  "county": "Brown",
+  "serves_counties": [
+   "Brown"
+  ],
+  "record": "NEW Community Clinic | Green Bay"
+ },
+ {
+  "name": "Oneida Nation WIC",
+  "street": "525 Airport Road",
+  "city": "Oneida",
+  "state": "WI",
+  "zip": "54155",
+  "phone": "920-869-4829",
+  "website": "",
+  "county": "Brown",
+  "serves_counties": [
+   "Brown"
+  ],
+  "record": "Oneida Nation WIC | Oneida"
+ },
+ {
+  "name": "Buffalo County Department of Health and Human Services (Acting WIC Agency: Trempealeau)",
+  "street": "407 S. 2nd St.",
+  "city": "Alma",
+  "state": "WI",
+  "zip": "54610",
+  "phone": "715-538-2311 ext. 233",
+  "website": "",
+  "county": "Buffalo",
+  "serves_counties": [
+   "Buffalo"
+  ],
+  "record": "Buffalo County Department of Health and Human Services (Acting WIC Agency: Trempealeau) | Alma"
+ },
+ {
+  "name": "Wild Rivers WIC",
+  "street": "100 Polk County Plaza, Suite 180",
+  "city": "Balsam Lake",
+  "state": "WI",
+  "zip": "54810",
+  "phone": "715-204-4159",
+  "website": "https://www.polkcountywi.gov/polkcountyhealth/services/wic.php",
+  "county": "",
+  "serves_counties": [
+   "Burnett",
+   "Polk",
+   "Sawyer",
+   "Washburn"
+  ],
+  "record": "Wild Rivers WIC | Balsam Lake"
+ },
+ {
+  "name": "Calumet County Health Department",
+  "street": "206 Court St.",
+  "city": "Chilton",
+  "state": "WI",
+  "zip": "53014",
+  "phone": "920-849-1432",
+  "website": "",
+  "county": "Calumet",
+  "serves_counties": [
+   "Calumet"
+  ],
+  "record": "Calumet County Health Department | Chilton"
+ },
+ {
+  "name": "Chippewa County Department of Public Health",
+  "street": "711 N. Bridge St.",
+  "city": "Chippewa Falls",
+  "state": "WI",
+  "zip": "54729",
+  "phone": "715-726-7903",
+  "website": "https://www.co.chippewa.wi.us/wic",
+  "county": "Chippewa",
+  "serves_counties": [
+   "Chippewa"
+  ],
+  "record": "Chippewa County Department of Public Health | Chippewa Falls"
+ },
+ {
+  "name": "Clark County Health Care Center",
+  "street": "W4266 County Road X",
+  "city": "Owen",
+  "state": "WI",
+  "zip": "54460",
+  "phone": "888-298-5299",
+  "website": "",
+  "county": "Clark",
+  "serves_counties": [
+   "Clark"
+  ],
+  "record": "Clark County Health Care Center | Owen"
+ },
+ {
+  "name": "Columbia County Department of Health and Human Services",
+  "street": "111 E. Mullett St.",
+  "city": "Portage",
+  "state": "WI",
+  "zip": "53901",
+  "phone": "608-742-9270",
+  "website": "",
+  "county": "Columbia",
+  "serves_counties": [
+   "Columbia"
+  ],
+  "record": "Columbia County Department of Health and Human Services | Portage"
+ },
+ {
+  "name": "Southwestern Wisconsin Community Action Program",
+  "street": "201 S. Iowa St.",
+  "city": "Dodgeville",
+  "state": "WI",
+  "zip": "53533",
+  "phone": "608-935-2326 ext. 204",
+  "website": "",
+  "county": "",
+  "serves_counties": [
+   "Crawford",
+   "Iowa",
+   "Lafayette",
+   "Richland"
+  ],
+  "record": "Southwestern Wisconsin Community Action Program | Dodgeville"
+ },
+ {
+  "name": "Madison and Dane County WIC",
+  "street": "2705 E. Washington Ave.",
+  "city": "Madison",
+  "state": "WI",
+  "zip": "53704",
+  "phone": "608-267-1111",
+  "website": "https://www.publichealthmdc.com/health-services/women-infants-children-wic-program",
+  "county": "Dane",
+  "serves_counties": [
+   "Dane"
+  ],
+  "record": "Madison and Dane County WIC | Madison"
+ },
+ {
+  "name": "Dodge County Human Services and Health Department",
+  "street": "199 County Road DF",
+  "city": "Juneau",
+  "state": "WI",
+  "zip": "53039",
+  "phone": "920-386-3680",
+  "website": "",
+  "county": "Dodge",
+  "serves_counties": [
+   "Dodge"
+  ],
+  "record": "Dodge County Human Services and Health Department | Juneau"
+ },
+ {
+  "name": "Door County Public Health Department",
+  "street": "421 Nebraska St.",
+  "city": "Sturgeon Bay",
+  "state": "WI",
+  "zip": "54235",
+  "phone": "920-746-2237",
+  "website": "",
+  "county": "Door",
+  "serves_counties": [
+   "Door"
+  ],
+  "record": "Door County Public Health Department | Sturgeon Bay"
+ },
+ {
+  "name": "Northwest WI Community Service Agency",
+  "street": "1805 N. 14th St., Suite 4",
+  "city": "Superior",
+  "state": "WI",
+  "zip": "54880",
+  "phone": "715-394-2750",
+  "website": "",
+  "county": "Douglas",
+  "serves_counties": [
+   "Douglas"
+  ],
+  "record": "Northwest WI Community Service Agency | Superior"
+ },
+ {
+  "name": "Dunn County Health Department",
+  "street": "3001 US Highway 12 East",
+  "city": "Menomonie",
+  "state": "WI",
+  "zip": "54751",
+  "phone": "715-232-2498",
+  "website": "https://dunncountywi.gov/wic",
+  "county": "Dunn",
+  "serves_counties": [
+   "Dunn"
+  ],
+  "record": "Dunn County Health Department | Menomonie"
+ },
+ {
+  "name": "Eau Claire City-County Health Department",
+  "street": "720 2nd Ave.",
+  "city": "Eau Claire",
+  "state": "WI",
+  "zip": "54703",
+  "phone": "715-839-5051",
+  "website": "https://www.eauclairecounty.gov/departments/health/clinics/wic_benefits_programs",
+  "county": "Eau Claire",
+  "serves_counties": [
+   "Eau Claire"
+  ],
+  "record": "Eau Claire City-County Health Department | Eau Claire"
+ },
+ {
+  "name": "Florence County Health Department",
+  "street": "501 Lake Ave.",
+  "city": "Florence",
+  "state": "WI",
+  "zip": "54121",
+  "phone": "715-528-4837",
+  "website": "",
+  "county": "Florence",
+  "serves_counties": [
+   "Florence"
+  ],
+  "record": "Florence County Health Department | Florence"
+ },
+ {
+  "name": "Fond du Lac County Health Department",
+  "street": "160 S. Macy St.",
+  "city": "Fond du Lac",
+  "state": "WI",
+  "zip": "54935",
+  "phone": "920-929-3104",
+  "website": "",
+  "county": "Fond du Lac",
+  "serves_counties": [
+   "Fond du Lac"
+  ],
+  "record": "Fond du Lac County Health Department | Fond du Lac"
+ },
+ {
+  "name": "Forest County Health Department",
+  "street": "200 E. Madison St., Courthouse",
+  "city": "Crandon",
+  "state": "WI",
+  "zip": "54520",
+  "phone": "715-478-3371",
+  "website": "",
+  "county": "Forest",
+  "serves_counties": [
+   "Forest"
+  ],
+  "record": "Forest County Health Department | Crandon"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Mole Lake Health Office)",
+  "street": "3144 Vanzile Road",
+  "city": "Crandon",
+  "state": "WI",
+  "zip": "54520",
+  "phone": "715-478-5180",
+  "website": "",
+  "county": "Forest",
+  "serves_counties": [
+   "Forest"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Mole Lake Health Office) | Crandon"
+ },
+ {
+  "name": "Forest County Potawatomi",
+  "street": "8201 Mish Ko Swen Drive",
+  "city": "Crandon",
+  "state": "WI",
+  "zip": "54520",
+  "phone": "715-478-4320",
+  "website": "",
+  "county": "Forest",
+  "serves_counties": [
+   "Forest"
+  ],
+  "record": "Forest County Potawatomi | Crandon"
+ },
+ {
+  "name": "Grant County Health Department",
+  "street": "111 S. Jefferson St.",
+  "city": "Lancaster",
+  "state": "WI",
+  "zip": "53813",
+  "phone": "608-723-6416",
+  "website": "",
+  "county": "Grant",
+  "serves_counties": [
+   "Grant"
+  ],
+  "record": "Grant County Health Department | Lancaster"
+ },
+ {
+  "name": "Green County Health Department",
+  "street": "N3152 Hwy 81",
+  "city": "Monroe",
+  "state": "WI",
+  "zip": "53566",
+  "phone": "608-328-9390",
+  "website": "",
+  "county": "Green",
+  "serves_counties": [
+   "Green"
+  ],
+  "record": "Green County Health Department | Monroe"
+ },
+ {
+  "name": "Noble Community Clinics WIC",
+  "street": "400 S. Townline Road",
+  "city": "Wautoma",
+  "state": "WI",
+  "zip": "54982",
+  "phone": "920-787-5514",
+  "website": "",
+  "county": "",
+  "serves_counties": [
+   "Green Lake",
+   "Marquette",
+   "Waushara"
+  ],
+  "record": "Noble Community Clinics WIC | Wautoma"
+ },
+ {
+  "name": "Jackson County Health and Human Services",
+  "street": "421 County Road R",
+  "city": "Black River Falls",
+  "state": "WI",
+  "zip": "54615",
+  "phone": "715-284-4301 ext. 385",
+  "website": "",
+  "county": "Jackson",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson County Health and Human Services | Black River Falls"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Black River Falls Health Office)",
+  "street": "6520 Lumberjack Guy Road",
+  "city": "Black River Falls",
+  "state": "WI",
+  "zip": "54615",
+  "phone": "715-284-9851",
+  "website": "",
+  "county": "Jackson",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Black River Falls Health Office) | Black River Falls"
+ },
+ {
+  "name": "Jefferson County Health Department",
+  "street": "1541 Annex Road",
+  "city": "Jefferson",
+  "state": "WI",
+  "zip": "53549",
+  "phone": "920-674-7189",
+  "website": "",
+  "county": "Jefferson",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson County Health Department | Jefferson"
+ },
+ {
+  "name": "Kenosha County WIC",
+  "street": "2000 63rd St.",
+  "city": "Kenosha",
+  "state": "WI",
+  "zip": "53143",
+  "phone": "262-657-0840",
+  "website": "",
+  "county": "Kenosha",
+  "serves_counties": [
+   "Kenosha"
+  ],
+  "record": "Kenosha County WIC | Kenosha"
+ },
+ {
+  "name": "Kewaunee County Public Health Department",
+  "street": "810 Lincoln St.",
+  "city": "Kewaunee",
+  "state": "WI",
+  "zip": "54216",
+  "phone": "920-388-7160",
+  "website": "",
+  "county": "Kewaunee",
+  "serves_counties": [
+   "Kewaunee"
+  ],
+  "record": "Kewaunee County Public Health Department | Kewaunee"
+ },
+ {
+  "name": "La Crosse County Health Department",
+  "street": "300 Fourth St. North",
+  "city": "La Crosse",
+  "state": "WI",
+  "zip": "54601",
+  "phone": "608-205-8755",
+  "website": "",
+  "county": "La Crosse",
+  "serves_counties": [
+   "La Crosse"
+  ],
+  "record": "La Crosse County Health Department | La Crosse"
+ },
+ {
+  "name": "Healthfirst WIC Program",
+  "street": "216 S. 3rd Ave.",
+  "city": "Wausau",
+  "state": "WI",
+  "zip": "54401",
+  "phone": "800-246-5743",
+  "website": "",
+  "county": "",
+  "serves_counties": [
+   "Langlade",
+   "Lincoln",
+   "Marathon",
+   "Taylor"
+  ],
+  "record": "Healthfirst WIC Program | Wausau"
+ },
+ {
+  "name": "Manitowoc County Health Department",
+  "street": "1028 S. 9th St.",
+  "city": "Manitowoc",
+  "state": "WI",
+  "zip": "54220",
+  "phone": "920-683-4526",
+  "website": "",
+  "county": "Manitowoc",
+  "serves_counties": [
+   "Manitowoc"
+  ],
+  "record": "Manitowoc County Health Department | Manitowoc"
+ },
+ {
+  "name": "Marinette County Health and Human Services",
+  "street": "2500 Hall Ave., Suite C",
+  "city": "Marinette",
+  "state": "WI",
+  "zip": "54143",
+  "phone": "715-732-7680",
+  "website": "",
+  "county": "Marinette",
+  "serves_counties": [
+   "Marinette"
+  ],
+  "record": "Marinette County Health and Human Services | Marinette"
+ },
+ {
+  "name": "Menominee Tribal Clinic",
+  "street": "W3275 Wolf River Road",
+  "city": "Keshena",
+  "state": "WI",
+  "zip": "54135",
+  "phone": "715-799-5444",
+  "website": "",
+  "county": "Menominee",
+  "serves_counties": [
+   "Menominee"
+  ],
+  "record": "Menominee Tribal Clinic | Keshena"
+ },
+ {
+  "name": "Southwest Suburban Health Department",
+  "street": "7120 W. National Ave.",
+  "city": "West Allis",
+  "state": "WI",
+  "zip": "53214",
+  "phone": "414-302-8642",
+  "website": "https://www.westalliswi.gov/o/health/page/wic",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Southwest Suburban Health Department | West Allis"
+ },
+ {
+  "name": "Southwest Suburban Health Department",
+  "street": "5050 S. Lake Drive",
+  "city": "Cudahy",
+  "state": "WI",
+  "zip": "53110",
+  "phone": "414-769-2229",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Southwest Suburban Health Department | Cudahy"
+ },
+ {
+  "name": "Southwest Suburban Health Department",
+  "street": "7325 W. Forest Home Ave.",
+  "city": "Greenfield",
+  "state": "WI",
+  "zip": "53220",
+  "phone": "414-329-5243",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Southwest Suburban Health Department | Greenfield"
+ },
+ {
+  "name": "Aurora Health Care",
+  "street": "1218 W. Kilbourn Ave., Suite 207",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53233",
+  "phone": "414-219-3210",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Aurora Health Care | Milwaukee"
+ },
+ {
+  "name": "Sixteenth Street Community Health Center",
+  "street": "1032 S. 16th St.",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53204",
+  "phone": "414-643-7554",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Sixteenth Street Community Health Center | Milwaukee"
+ },
+ {
+  "name": "Seeds of Health WIC",
+  "street": "1445 S. 32nd St.",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53215",
+  "phone": "414-385-5611",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Seeds of Health WIC | Milwaukee"
+ },
+ {
+  "name": "City of Milwaukee Health Department WIC (Northwest Health Center)",
+  "street": "7630 W. Mill Road",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53218",
+  "phone": "414-286-8820",
+  "website": "https://city.milwaukee.gov/Health/Services-and-Programs/MCH/Wic",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "City of Milwaukee Health Department WIC (Northwest Health Center) | Milwaukee"
+ },
+ {
+  "name": "City of Milwaukee Health Department WIC (Keenan Health Center)",
+  "street": "3200 N. 36th St.",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53216",
+  "phone": "414-286-8820",
+  "website": "https://city.milwaukee.gov/Health/Services-and-Programs/MCH/Wic",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "City of Milwaukee Health Department WIC (Keenan Health Center) | Milwaukee"
+ },
+ {
+  "name": "City of Milwaukee Health Department WIC (South Side Health Center)",
+  "street": "1639 S. 23rd St.",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53204",
+  "phone": "414-286-8820",
+  "website": "https://city.milwaukee.gov/Health/Services-and-Programs/MCH/Wic",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "City of Milwaukee Health Department WIC (South Side Health Center) | Milwaukee"
+ },
+ {
+  "name": "Milwaukee Health Services, Inc. (MLK-Heritage Health Center)",
+  "street": "2555 N. Dr. Martin L. King Jr. Drive",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53212",
+  "phone": "414-267-6650",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Milwaukee Health Services, Inc. (MLK-Heritage Health Center) | Milwaukee"
+ },
+ {
+  "name": "Milwaukee Health Services, Inc. (Isaac Coggs Heritage Health Center WIC)",
+  "street": "8200 W. Silver Spring Drive",
+  "city": "Milwaukee",
+  "state": "WI",
+  "zip": "53218",
+  "phone": "414-267-6650",
+  "website": "",
+  "county": "Milwaukee",
+  "serves_counties": [
+   "Milwaukee"
+  ],
+  "record": "Milwaukee Health Services, Inc. (Isaac Coggs Heritage Health Center WIC) | Milwaukee"
+ },
+ {
+  "name": "Monroe County Health Department",
+  "street": "315 West Oak St., Suite B",
+  "city": "Sparta",
+  "state": "WI",
+  "zip": "54656",
+  "phone": "608-269-8671",
+  "website": "",
+  "county": "Monroe",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe County Health Department | Sparta"
+ },
+ {
+  "name": "Oconto County Department of Human Services",
+  "street": "501 Park Ave.",
+  "city": "Oconto",
+  "state": "WI",
+  "zip": "54153",
+  "phone": "920-834-7072",
+  "website": "",
+  "county": "Oconto",
+  "serves_counties": [
+   "Oconto"
+  ],
+  "record": "Oconto County Department of Human Services | Oconto"
+ },
+ {
+  "name": "Oneida County Health Department",
+  "street": "100 W. Keenan St.",
+  "city": "Rhinelander",
+  "state": "WI",
+  "zip": "54501",
+  "phone": "715-369-6109",
+  "website": "",
+  "county": "Oneida",
+  "serves_counties": [
+   "Oneida"
+  ],
+  "record": "Oneida County Health Department | Rhinelander"
+ },
+ {
+  "name": "Outagamie County Department of Health and Human Services",
+  "street": "320 S. Walnut St.",
+  "city": "Appleton",
+  "state": "WI",
+  "zip": "54911",
+  "phone": "920-832-5109",
+  "website": "",
+  "county": "Outagamie",
+  "serves_counties": [
+   "Outagamie"
+  ],
+  "record": "Outagamie County Department of Health and Human Services | Appleton"
+ },
+ {
+  "name": "Washington Ozaukee Public Health Department",
+  "street": "121 W. Main St.",
+  "city": "Port Washington",
+  "state": "WI",
+  "zip": "53074",
+  "phone": "262-284-8172",
+  "website": "",
+  "county": "Ozaukee",
+  "serves_counties": [
+   "Ozaukee"
+  ],
+  "record": "Washington Ozaukee Public Health Department | Port Washington"
+ },
+ {
+  "name": "Pierce County Public Health Department (Acting WIC Agency)",
+  "street": "412 W. Kinne St.",
+  "city": "Ellsworth",
+  "state": "WI",
+  "zip": "54011",
+  "phone": "715-273-6755",
+  "website": "",
+  "county": "Pepin",
+  "serves_counties": [
+   "Pepin"
+  ],
+  "record": "Pierce County Public Health Department (Acting WIC Agency) | Ellsworth"
+ },
+ {
+  "name": "Pierce County Public Health Department",
+  "street": "412 W. Kinne St.",
+  "city": "Ellsworth",
+  "state": "WI",
+  "zip": "54011",
+  "phone": "715-273-6758",
+  "website": "",
+  "county": "Pierce",
+  "serves_counties": [
+   "Pierce"
+  ],
+  "record": "Pierce County Public Health Department | Ellsworth"
+ },
+ {
+  "name": "Portage County Health and Human Services Department",
+  "street": "3349 Church St., Suite 1",
+  "city": "Stevens Point",
+  "state": "WI",
+  "zip": "54481",
+  "phone": "715-345-5744",
+  "website": "",
+  "county": "Portage",
+  "serves_counties": [
+   "Portage"
+  ],
+  "record": "Portage County Health and Human Services Department | Stevens Point"
+ },
+ {
+  "name": "Price County Health and Human Services",
+  "street": "104 S. Eyder Ave.",
+  "city": "Phillips",
+  "state": "WI",
+  "zip": "54555",
+  "phone": "715-339-3054",
+  "website": "",
+  "county": "Price",
+  "serves_counties": [
+   "Price"
+  ],
+  "record": "Price County Health and Human Services | Phillips"
+ },
+ {
+  "name": "Health and Nutrition Service of Racine, Inc.",
+  "street": "2316 Rapids Drive",
+  "city": "Racine",
+  "state": "WI",
+  "zip": "53404",
+  "phone": "262-637-7750",
+  "website": "https://hnsracine.com/",
+  "county": "Racine",
+  "serves_counties": [
+   "Racine"
+  ],
+  "record": "Health and Nutrition Service of Racine, Inc. | Racine"
+ },
+ {
+  "name": "Nutrition and Health Associates, Inc. (Janesville location)",
+  "street": "32 E. Racine St.",
+  "city": "Janesville",
+  "state": "WI",
+  "zip": "53545",
+  "phone": "608-754-3722",
+  "website": "https://www.nhawic.org/",
+  "county": "Rock",
+  "serves_counties": [
+   "Rock"
+  ],
+  "record": "Nutrition and Health Associates, Inc. (Janesville location) | Janesville"
+ },
+ {
+  "name": "Nutrition and Health Associates, Inc. (Beloit location)",
+  "street": "46 Eclipse Center",
+  "city": "Beloit",
+  "state": "WI",
+  "zip": "53511",
+  "phone": "608-362-1566",
+  "website": "https://www.nhawic.org/",
+  "county": "Rock",
+  "serves_counties": [
+   "Rock"
+  ],
+  "record": "Nutrition and Health Associates, Inc. (Beloit location) | Beloit"
+ },
+ {
+  "name": "Rusk County Health and Human Services",
+  "street": "311 Miner Ave. East, Suite C220",
+  "city": "Ladysmith",
+  "state": "WI",
+  "zip": "54848",
+  "phone": "715-532-2210",
+  "website": "https://ruskcounty.org/wic",
+  "county": "Rusk",
+  "serves_counties": [
+   "Rusk"
+  ],
+  "record": "Rusk County Health and Human Services | Ladysmith"
+ },
+ {
+  "name": "Healthfirst WIC Program",
+  "street": "509 Hitchcock St.",
+  "city": "Baraboo",
+  "state": "WI",
+  "zip": "53913",
+  "phone": "800-246-5743",
+  "website": "",
+  "county": "Sauk",
+  "serves_counties": [
+   "Sauk"
+  ],
+  "record": "Healthfirst WIC Program | Baraboo"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Ho Chunk House of Wellness Center)",
+  "street": "S2845 White Eagle Road",
+  "city": "Baraboo",
+  "state": "WI",
+  "zip": "53913",
+  "phone": "608-355-1240",
+  "website": "",
+  "county": "Sauk",
+  "serves_counties": [
+   "Sauk"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Ho Chunk House of Wellness Center) | Baraboo"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Lac Courte Oreilles Tribal Health Center)",
+  "street": "13380 W. Trepania Road",
+  "city": "Hayward",
+  "state": "WI",
+  "zip": "54843",
+  "phone": "715-638-5100",
+  "website": "",
+  "county": "Sawyer",
+  "serves_counties": [
+   "Sawyer"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Lac Courte Oreilles Tribal Health Center) | Hayward"
+ },
+ {
+  "name": "Shawano County Health Department",
+  "street": "311 N. Main St., Courthouse",
+  "city": "Shawano",
+  "state": "WI",
+  "zip": "54166",
+  "phone": "715-526-2822",
+  "website": "",
+  "county": "Shawano",
+  "serves_counties": [
+   "Shawano"
+  ],
+  "record": "Shawano County Health Department | Shawano"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Stockbridge-Munsee Wellness Center)",
+  "street": "W12802 County Highway A",
+  "city": "Bowler",
+  "state": "WI",
+  "zip": "54416",
+  "phone": "715-793-5006",
+  "website": "",
+  "county": "Shawano",
+  "serves_counties": [
+   "Shawano"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Stockbridge-Munsee Wellness Center) | Bowler"
+ },
+ {
+  "name": "Sheboygan County Health and Human Services Department",
+  "street": "1011 N. 8th St.",
+  "city": "Sheboygan",
+  "state": "WI",
+  "zip": "53081",
+  "phone": "920-459-3417",
+  "website": "",
+  "county": "Sheboygan",
+  "serves_counties": [
+   "Sheboygan"
+  ],
+  "record": "Sheboygan County Health and Human Services Department | Sheboygan"
+ },
+ {
+  "name": "St. Croix County Public Health",
+  "street": "1752 Dorset Lane",
+  "city": "New Richmond",
+  "state": "WI",
+  "zip": "54017",
+  "phone": "715-246-8359",
+  "website": "",
+  "county": "St. Croix",
+  "serves_counties": [
+   "St. Croix"
+  ],
+  "record": "St. Croix County Public Health | New Richmond"
+ },
+ {
+  "name": "Trempealeau County Health Department",
+  "street": "36245 Main St.",
+  "city": "Whitehall",
+  "state": "WI",
+  "zip": "54773",
+  "phone": "715-538-2311 ext. 220",
+  "website": "",
+  "county": "Trempealeau",
+  "serves_counties": [
+   "Trempealeau"
+  ],
+  "record": "Trempealeau County Health Department | Whitehall"
+ },
+ {
+  "name": "Vernon County Health Department",
+  "street": "318 Fairlane Drive (County Hwy BB), Suite 212",
+  "city": "Viroqua",
+  "state": "WI",
+  "zip": "",
+  "phone": "608-637-5260",
+  "website": "",
+  "county": "Vernon",
+  "serves_counties": [
+   "Vernon"
+  ],
+  "record": "Vernon County Health Department | Viroqua"
+ },
+ {
+  "name": "Vilas County Public Health Department",
+  "street": "330 Court St.",
+  "city": "Eagle River",
+  "state": "WI",
+  "zip": "54521",
+  "phone": "715-369-6109",
+  "website": "",
+  "county": "Vilas",
+  "serves_counties": [
+   "Vilas"
+  ],
+  "record": "Vilas County Public Health Department | Eagle River"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Peter Christensen Health Center)",
+  "street": "129 Old Abe Road",
+  "city": "Lac du Flambeau",
+  "state": "WI",
+  "zip": "54538",
+  "phone": "715-588-3371",
+  "website": "",
+  "county": "Vilas",
+  "serves_counties": [
+   "Vilas"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Peter Christensen Health Center) | Lac du Flambeau"
+ },
+ {
+  "name": "Walworth County Human Services",
+  "street": "1910 County Road NN",
+  "city": "Elkhorn",
+  "state": "WI",
+  "zip": "53121",
+  "phone": "262-741-3200",
+  "website": "",
+  "county": "Walworth",
+  "serves_counties": [
+   "Walworth"
+  ],
+  "record": "Walworth County Human Services | Elkhorn"
+ },
+ {
+  "name": "Washington Ozaukee Public Health Department",
+  "street": "333 E. Washington St., Suite 1100",
+  "city": "West Bend",
+  "state": "WI",
+  "zip": "53095",
+  "phone": "262-335-4466",
+  "website": "",
+  "county": "Washington",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington Ozaukee Public Health Department | West Bend"
+ },
+ {
+  "name": "Waukesha County Public Health",
+  "street": "514 Riverview Ave.",
+  "city": "Waukesha",
+  "state": "WI",
+  "zip": "53188",
+  "phone": "262-896-8440",
+  "website": "",
+  "county": "Waukesha",
+  "serves_counties": [
+   "Waukesha"
+  ],
+  "record": "Waukesha County Public Health | Waukesha"
+ },
+ {
+  "name": "Waupaca County Department of Health and Human Services",
+  "street": "811 Harding St.",
+  "city": "Waupaca",
+  "state": "WI",
+  "zip": "54981",
+  "phone": "715-258-6391",
+  "website": "",
+  "county": "Waupaca",
+  "serves_counties": [
+   "Waupaca"
+  ],
+  "record": "Waupaca County Department of Health and Human Services | Waupaca"
+ },
+ {
+  "name": "Winnebago County Health Department",
+  "street": "112 Otter Ave.",
+  "city": "Oshkosh",
+  "state": "WI",
+  "zip": "54901",
+  "phone": "920-232-3350",
+  "website": "",
+  "county": "Winnebago",
+  "serves_counties": [
+   "Winnebago"
+  ],
+  "record": "Winnebago County Health Department | Oshkosh"
+ },
+ {
+  "name": "Neenah Clinic",
+  "street": "211 N. Commercial St.",
+  "city": "Neenah",
+  "state": "WI",
+  "zip": "54956",
+  "phone": "920-729-2945",
+  "website": "",
+  "county": "Winnebago",
+  "serves_counties": [
+   "Winnebago"
+  ],
+  "record": "Neenah Clinic | Neenah"
+ },
+ {
+  "name": "Wood County Health Department",
+  "street": "111 W. Jackson St.",
+  "city": "Wisconsin Rapids",
+  "state": "WI",
+  "zip": "54495",
+  "phone": "715-421-8950",
+  "website": "https://www.woodcountywi.gov/departments/health/wic.aspx",
+  "county": "Wood",
+  "serves_counties": [
+   "Wood"
+  ],
+  "record": "Wood County Health Department | Wisconsin Rapids"
+ },
+ {
+  "name": "Great Lakes Inter-Tribal Council (Nekoosa Health Office)",
+  "street": "1021 County Hwy G",
+  "city": "Nekoosa",
+  "state": "WI",
+  "zip": "54457",
+  "phone": "608-355-1240 ext. 35554",
+  "website": "",
+  "county": "Wood",
+  "serves_counties": [
+   "Wood"
+  ],
+  "record": "Great Lakes Inter-Tribal Council (Nekoosa Health Office) | Nekoosa"
+ }
+]

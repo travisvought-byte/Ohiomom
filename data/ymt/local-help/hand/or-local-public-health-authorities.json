@@ -1,0 +1,156 @@
+[
+ {
+  "name": "Baker County Health Department",
+  "street": "2200 4th Street",
+  "city": "Baker City",
+  "state": "OR",
+  "zip": "97814",
+  "phone": "541-523-8211",
+  "website": "http://www.bakercounty.org/health/health.html",
+  "record": "Baker",
+  "county": "Baker",
+  "serves_counties": [
+   "Baker"
+  ]
+ },
+ {
+  "name": "Benton County Health Department",
+  "street": "4077 SW Research Way",
+  "city": "Corvallis",
+  "state": "OR",
+  "zip": "97339",
+  "phone": "(541) 766-6835",
+  "website": "health.bentoncountyor.gov",
+  "record": "Benton",
+  "county": "Benton",
+  "serves_counties": [
+   "Benton"
+  ]
+ },
+ {
+  "name": "Coos Health & Wellness",
+  "street": "281 LaClair Street",
+  "city": "Coos Bay",
+  "state": "OR",
+  "zip": "97420",
+  "phone": "541-266-6700",
+  "website": "",
+  "record": "Coos",
+  "county": "Coos",
+  "serves_counties": [
+   "Coos"
+  ]
+ },
+ {
+  "name": "Douglas Public Health Network",
+  "street": "2880 NW Stewart Parkway, Suite 200",
+  "city": "Roseburg",
+  "state": "OR",
+  "zip": "97471",
+  "phone": "541-440-3571",
+  "website": "www.DouglasPublicHealthNetwork.org",
+  "record": "Douglas",
+  "county": "Douglas",
+  "serves_counties": [
+   "Douglas"
+  ]
+ },
+ {
+  "name": "Grant County Health Department",
+  "street": "528 E Main Street, Suite E",
+  "city": "John Day",
+  "state": "OR",
+  "zip": "97845",
+  "phone": "541-575-0429",
+  "website": "",
+  "record": "Grant",
+  "county": "Grant",
+  "serves_counties": [
+   "Grant"
+  ]
+ },
+ {
+  "name": "Harney County Health Department",
+  "street": "420 N Fairview Ave.",
+  "city": "Burns",
+  "state": "OR",
+  "zip": "97720",
+  "phone": "541-573-2271",
+  "website": "",
+  "record": "Harney",
+  "county": "Harney",
+  "serves_counties": [
+   "Harney"
+  ]
+ },
+ {
+  "name": "Josephine County Public Health Department",
+  "street": "715 NW Dimmick St",
+  "city": "Grants Pass",
+  "state": "OR",
+  "zip": "97526",
+  "phone": "(541) 474-5325",
+  "website": "",
+  "record": "Josephine",
+  "county": "Josephine",
+  "serves_counties": [
+   "Josephine"
+  ]
+ },
+ {
+  "name": "Klamath County Public Health",
+  "street": "3314 Vandenberg Road",
+  "city": "Klamath Falls",
+  "state": "OR",
+  "zip": "97603",
+  "phone": "541-882-8846",
+  "website": "",
+  "record": "Klamath",
+  "county": "Klamath",
+  "serves_counties": [
+   "Klamath"
+  ]
+ },
+ {
+  "name": "Linn County Department of Health Services",
+  "street": "315 4th Ave SW",
+  "city": "Albany",
+  "state": "OR",
+  "zip": "97321",
+  "phone": "(800) 304-7468",
+  "website": "www.linncountyhealth.org",
+  "record": "Linn",
+  "county": "Linn",
+  "serves_counties": [
+   "Linn"
+  ]
+ },
+ {
+  "name": "Malheur County Health Department",
+  "street": "1108 SW 4th Street",
+  "city": "Ontario",
+  "state": "OR",
+  "zip": "97914",
+  "phone": "(541) 889-7279",
+  "website": "malheurhealth.org",
+  "record": "Malheur",
+  "county": "Malheur",
+  "serves_counties": [
+   "Malheur"
+  ]
+ },
+ {
+  "name": "Union County Center for Human Development",
+  "street": "2301 Cove Avenue",
+  "city": "La Grande",
+  "state": "OR",
+  "zip": "97850",
+  "phone": "(541) 962-8800",
+  "website": "www.chdinc.org",
+  "record": "Union",
+  "county": "Union",
+  "serves_counties": [
+   "Union"
+  ]
+ }
+]

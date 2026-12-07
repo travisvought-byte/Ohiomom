@@ -150,6 +150,20 @@ class Parsers(unittest.TestCase):
         r = lh.normalize(src, rows['Pulaski County/West L.R. WIC Unit'], GEO, '2026-12-07')
         self.assertEqual((r['county_fips'], r['city'], r['phone']), ('05119', 'Little Rock', '501-224-1254'))
 
+    def test_a_wic_office_listed_under_several_counties_serves_them_all(self):
+        src = REG['wi-dhs-wic']
+        rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['Bay Area WIC | Ashland'], GEO, '2026-12-07')
+        self.assertEqual((r['county_fips'], r['serves_fips']), ('55003', '55007;55051'))
+
+    def test_indiana_contact_file_leaves_out_the_health_officer(self):
+        raw = (b'"county","name","street","city","state","zip","medical_officer","phone","web_address"\n'
+               b'"Posey","Posey County Health Department","100 Vista Dr.","Mount Vernon","IN","47620","Dr. Someone",'
+               b'"(812) 838-1328","/localhealth/poseycounty/"\n')
+        r = lh.normalize(REG['in-idoh-lhd'], lh.parse(REG['in-idoh-lhd'], raw)[0], GEO, '2026-12-07')
+        self.assertEqual((r['county_fips'], r['phone'], r['website']), ('18129', '812-838-1328', ''))
+        self.assertNotIn('Someone', json.dumps(r))
+
     def test_arcgis_layer_with_column_map(self):
         raw = json.dumps([{'FACILITY': 'Andrew County Health Department', 'ADDRESS': '106 North 5th Street', 'CITY': 'Savannah',
                            'ZIP': '64485', 'COUNTY': 'Andrew', 'PHONE': '(816) 324-3139', '_lat': 39.94, '_lon': -94.83}]).encode()
