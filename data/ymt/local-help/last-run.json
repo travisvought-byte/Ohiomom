@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-23",
+ "checked_on": "2026-12-07",
  "fetch": {
   "lllusa-groups": {
    "bytes": 203489,
@@ -14,11 +14,15 @@
    "ok": true
   },
   "ndbn-members": {
-   "bytes": 49652,
+   "bytes": 49611,
    "ok": true
   },
   "nppes-public-health": {
-   "bytes": 2393917,
+   "bytes": 2329107,
+   "ok": true
+  },
+  "nppes-public-health-agency": {
+   "bytes": 15921503,
    "ok": true
   },
   "oh-odh-lhd": {
@@ -26,7 +30,7 @@
    "ok": true
   },
   "pat-affiliates": {
-   "bytes": 868293,
+   "bytes": 863503,
    "ok": true
   },
   "wa-doh-wic": {
@@ -40,11 +44,12 @@
   "mo-dhss-lpha columns": "ADDRESS, CITY, COUNTY, FACILITY, PHONE, ZIP, _lat, _lon",
   "mo-dhss-wic": "215 in source, 215 usable",
   "mo-dhss-wic columns": "ADDRESS, AGENCY_NAME, AgencyID, CITY, COUNTY, FACILITY, HOURS, LATITUDE, LONGITUDE, OBJECTID, PHONE, STATE, ServiceSiteID, ZIP, _lat, _lon",
-  "ndbn-members": "243 in source, 203 usable",
-  "nppes-public-health": "317 in source, 317 usable",
+  "ndbn-members": "242 in source, 202 usable",
+  "nppes-public-health": "316 in source, 316 usable",
+  "nppes-public-health-agency": "3372 in source, 3366 usable",
   "oh-odh-lhd": "113 in source, 113 usable",
   "oh-odh-lhd columns": "Business_Name, LocationLat, LocationLong, Location_Address_Line_1, Location_City, Location_Zip, VoicePhone, Website, _lat, _lon",
-  "pat-affiliates": "1405 in source, 1376 usable",
+  "pat-affiliates": "1395 in source, 1366 usable",
   "wa-doh-wic": "207 in source, 207 usable",
   "wa-doh-wic columns": "Accuracy, Additional_Info, Address1, Address2, AgencyName, AlternateID, Av_score, City, ClinicID, ClinicName, Combined_Address, County, OBJECTID, PhoneNumber, Plus4, Source, State, Updated, X_coord, Y_coord, Zip, _lat, _lon"
  }
