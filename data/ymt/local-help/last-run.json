@@ -1,8 +1,24 @@
 {
  "checked_on": "2026-12-07",
  "fetch": {
+  "ar-adh-lhu": {
+   "bytes": 21792,
+   "ok": true
+  },
+  "ia-hhs-wic": {
+   "bytes": 6216,
+   "ok": true
+  },
   "lllusa-groups": {
    "bytes": 203489,
+   "ok": true
+  },
+  "mi-mdhhs-wic": {
+   "bytes": 13260,
+   "ok": true
+  },
+  "mn-mdh-wic": {
+   "bytes": 34420,
    "ok": true
   },
   "mo-dhss-lpha": {
@@ -13,8 +29,24 @@
    "bytes": 96567,
    "ok": true
   },
+  "mt-dphhs-lhd": {
+   "bytes": 18850,
+   "ok": true
+  },
+  "nc-dph-lhd": {
+   "bytes": 31319,
+   "ok": true
+  },
+  "nd-hhs-lphu": {
+   "bytes": 16140,
+   "ok": true
+  },
   "ndbn-members": {
    "bytes": 49611,
+   "ok": true
+  },
+  "ne-dhhs-lhd": {
+   "bytes": 7236,
    "ok": true
   },
   "nppes-public-health": {
@@ -33,23 +65,56 @@
    "bytes": 863503,
    "ok": true
   },
+  "sd-doh-phn": {
+   "bytes": 12983,
+   "ok": true
+  },
+  "tn-tdh-lhd": {
+   "bytes": 27598,
+   "ok": true
+  },
+  "tx-dshs-phr": {
+   "bytes": 17558,
+   "ok": true
+  },
   "wa-doh-wic": {
    "bytes": 121278,
    "ok": true
   }
  },
  "sources": {
+  "ar-adh-lhu": "95 in source, 95 usable",
+  "ar-adh-lhu columns": "city, county, name, org, phone, record, state",
+  "ia-hhs-wic": "18 in source, 18 usable",
+  "ia-hhs-wic columns": "city, name, phone, record, serves_counties, state, street, zip",
   "lllusa-groups": "390 in source, 187 usable",
+  "mi-mdhhs-wic": "47 in source, 47 usable",
+  "mi-mdhhs-wic columns": "city, name, phone, record, serves_counties, state, street, zip",
+  "mn-mdh-wic": "89 in source, 89 usable",
+  "mn-mdh-wic columns": "city, name, phone, record, state, street, website, zip",
   "mo-dhss-lpha": "125 in source, 125 usable",
   "mo-dhss-lpha columns": "ADDRESS, CITY, COUNTY, FACILITY, PHONE, ZIP, _lat, _lon",
   "mo-dhss-wic": "215 in source, 215 usable",
   "mo-dhss-wic columns": "ADDRESS, AGENCY_NAME, AgencyID, CITY, COUNTY, FACILITY, HOURS, LATITUDE, LONGITUDE, OBJECTID, PHONE, STATE, ServiceSiteID, ZIP, _lat, _lon",
+  "mt-dphhs-lhd": "59 in source, 59 usable",
+  "mt-dphhs-lhd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
+  "nc-dph-lhd": "100 in source, 100 usable",
+  "nc-dph-lhd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
+  "nd-hhs-lphu": "54 in source, 54 usable",
+  "nd-hhs-lphu columns": "city, name, phone, record, state, street, zip",
   "ndbn-members": "242 in source, 202 usable",
+  "ne-dhhs-lhd": "20 in source, 20 usable",
+  "ne-dhhs-lhd columns": "city, county, name, phone, record, serves_counties, state, street, website",
   "nppes-public-health": "316 in source, 316 usable",
   "nppes-public-health-agency": "3372 in source, 3366 usable",
   "oh-odh-lhd": "113 in source, 113 usable",
   "oh-odh-lhd columns": "Business_Name, LocationLat, LocationLong, Location_Address_Line_1, Location_City, Location_Zip, VoicePhone, Website, _lat, _lon",
   "pat-affiliates": "1395 in source, 1366 usable",
+  "sd-doh-phn": "47 in source, 47 usable",
+  "sd-doh-phn columns": "city, county, name, org, phone, record, state, street, zip",
+  "tn-tdh-lhd": "97 in source, 97 usable",
+  "tn-tdh-lhd columns": "city, county, name, org, phone, record, state, street, zip",
+  "tx-dshs-phr": "8 in source, 8 usable",
   "wa-doh-wic": "207 in source, 207 usable",
   "wa-doh-wic columns": "Accuracy, Additional_Info, Address1, Address2, AgencyName, AlternateID, Av_score, City, ClinicID, ClinicName, Combined_Address, County, OBJECTID, PhoneNumber, Plus4, Source, State, Updated, X_coord, Y_coord, Zip, _lat, _lon"
  }
