@@ -386,6 +386,39 @@
       "notes": "The Department of Health's directory of its local health units is a PDF that gives each unit's county, town and phone but no street address. The 95 units, including the WIC-only units in Little Rock, Fort Smith and Springdale, were copied by hand (main phone only; no names, fax numbers or emails) into hand/ar-local-health-units.json on December 7, 2026. The state's GIS layer of health units (gis.arkansas.gov, Health/FeatureServer/4) was assembled in 2015, so it is not used."
     },
     {
+      "id": "tn-tdh-lhd",
+      "need": "health-dept",
+      "name": "Tennessee county health departments",
+      "publisher": "Tennessee Department of Health",
+      "homepage": "https://www.tn.gov/health/local.html",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/tn-county-health-departments.json"
+      },
+      "what": "Your county health department: WIC, shots for children, pregnancy tests, family planning and help getting prenatal care.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a pregnancy test or help finding prenatal care.",
+      "notes": "The Department of Health's page lists the state-run county health departments and their satellite offices with no data file. The 97 open offices were copied by hand (first phone only) into hand/tn-county-health-departments.json on December 7, 2026; the Hendersonville office, marked temporarily closed, was left out. The six metro health departments (Davidson, Hamilton, Knox, Madison, Shelby and Sullivan) are not on that page and come from the other sources."
+    },
+    {
       "id": "mo-dhss-lpha",
       "need": "health-dept",
       "name": "Missouri local public health agencies",
