@@ -1,0 +1,464 @@
+[
+ {
+  "name": "Albany County Public Health",
+  "street": "609 South 2nd Street",
+  "city": "Laramie",
+  "state": "WY",
+  "zip": "82070",
+  "phone": "307-721-2561",
+  "website": "https://www.publichealthlaramie.org/",
+  "record": "Albany | Laramie",
+  "county": "Albany",
+  "serves_counties": [
+   "Albany"
+  ]
+ },
+ {
+  "name": "Big Horn County Public Health, Greybull Office",
+  "street": "417 S. 2nd Street",
+  "city": "Greybull",
+  "state": "WY",
+  "zip": "82426",
+  "phone": "307-765-2371",
+  "website": "https://www.bighorncountywy.gov/departments/public-health",
+  "record": "Big Horn | Greybull",
+  "county": "Big Horn",
+  "serves_counties": [
+   "Big Horn"
+  ]
+ },
+ {
+  "name": "Big Horn Co PHN, Lovell Office",
+  "street": "213 E 3rd St",
+  "city": "Lovell",
+  "state": "WY",
+  "zip": "82431",
+  "phone": "307-548-6591",
+  "website": "https://www.bighorncountywy.gov/departments/public-health",
+  "record": "Big Horn | Lovell",
+  "county": "Big Horn",
+  "serves_counties": [
+   "Big Horn"
+  ]
+ },
+ {
+  "name": "Campbell County Health Department",
+  "street": "2301 South 4-J Rd.",
+  "city": "Gillette",
+  "state": "WY",
+  "zip": "82717",
+  "phone": "307-682-7275",
+  "website": "https://www.campbellcountywy.gov/296/Public-Health",
+  "record": "Campbell | Gillette",
+  "county": "Campbell",
+  "serves_counties": [
+   "Campbell"
+  ]
+ },
+ {
+  "name": "Carbon County Public Health, Rawlins Office",
+  "street": "215 W. Buffalo St., #136",
+  "city": "Rawlins",
+  "state": "WY",
+  "zip": "82301",
+  "phone": "307-328-2607",
+  "website": "https://www.carbonwy.com/957/Public-Health",
+  "record": "Carbon | Rawlins",
+  "county": "Carbon",
+  "serves_counties": [
+   "Carbon"
+  ]
+ },
+ {
+  "name": "Carbon County Public Health, Saratoga Office",
+  "street": "201 South River St.",
+  "city": "Saratoga",
+  "state": "WY",
+  "zip": "82331",
+  "phone": "307-326-5371",
+  "website": "https://www.carbonwy.com/957/Public-Health",
+  "record": "Carbon | Saratoga",
+  "county": "Carbon",
+  "serves_counties": [
+   "Carbon"
+  ]
+ },
+ {
+  "name": "Converse County Public Health, Douglas Office",
+  "street": "255 North Russell Ave.",
+  "city": "Douglas",
+  "state": "WY",
+  "zip": "82633",
+  "phone": "307-358-2536",
+  "website": "https://conversecounty.org/219/Public-Health",
+  "record": "Converse | Douglas",
+  "county": "Converse",
+  "serves_counties": [
+   "Converse"
+  ]
+ },
+ {
+  "name": "Converse County Public Health, Glenrock Office",
+  "street": "525 East Birch",
+  "city": "Glenrock",
+  "state": "WY",
+  "zip": "",
+  "phone": "307-436-3474",
+  "website": "https://conversecounty.org/219/Public-Health",
+  "record": "Converse | Glenrock",
+  "county": "Converse",
+  "serves_counties": [
+   "Converse"
+  ]
+ },
+ {
+  "name": "Crook County Public Health",
+  "street": "420 1/2 East Main Street",
+  "city": "Sundance",
+  "state": "WY",
+  "zip": "82729",
+  "phone": "307-283-1142",
+  "website": "https://www.crookcounty.wy.gov/departments/public_health/index.php",
+  "record": "Crook | Sundance",
+  "county": "Crook",
+  "serves_counties": [
+   "Crook"
+  ]
+ },
+ {
+  "name": "Fremont County Public Health, Lander Office",
+  "street": "450 N. 2nd St, Room 350",
+  "city": "Lander",
+  "state": "WY",
+  "zip": "82520",
+  "phone": "307-332-1073",
+  "website": "https://www.fremontcountywy.org/government/departments/public_health/index.php",
+  "record": "Fremont | Lander",
+  "county": "Fremont",
+  "serves_counties": [
+   "Fremont"
+  ]
+ },
+ {
+  "name": "Fremont County Public Health, Riverton Office",
+  "street": "818 South Federal Blvd., Suite 700",
+  "city": "Riverton",
+  "state": "WY",
+  "zip": "82501",
+  "phone": "307-856-6979",
+  "website": "https://www.fremontcountywy.org/government/departments/public_health/index.php",
+  "record": "Fremont | Riverton",
+  "county": "Fremont",
+  "serves_counties": [
+   "Fremont"
+  ]
+ },
+ {
+  "name": "Goshen County Public Health",
+  "street": "2025 Campbell Drive, Suite 1",
+  "city": "Torrington",
+  "state": "WY",
+  "zip": "82240",
+  "phone": "307-532-4069",
+  "website": "https://goshencounty.org/welcome-to-goshen-county-public-health/",
+  "record": "Goshen | Torrington",
+  "county": "Goshen",
+  "serves_counties": [
+   "Goshen"
+  ]
+ },
+ {
+  "name": "Hot Springs County Public Health",
+  "street": "117 North 4th St",
+  "city": "Thermopolis",
+  "state": "WY",
+  "zip": "82443",
+  "phone": "307-864-3311",
+  "website": "https://hscounty.com/departments/public-health",
+  "record": "Hot Springs | Thermopolis",
+  "county": "Hot Springs",
+  "serves_counties": [
+   "Hot Springs"
+  ]
+ },
+ {
+  "name": "Johnson County Public Health, Buffalo Office",
+  "street": "85 Klondike Dr.",
+  "city": "Buffalo",
+  "state": "WY",
+  "zip": "82834",
+  "phone": "307-684-2564",
+  "website": "https://www.johnsoncountywyoming.org/departments/public-health/",
+  "record": "Johnson | Buffalo",
+  "county": "Johnson",
+  "serves_counties": [
+   "Johnson"
+  ]
+ },
+ {
+  "name": "Johnson County Public Health, Kaycee Office",
+  "street": "268 Nolan Avenue",
+  "city": "Kaycee",
+  "state": "WY",
+  "zip": "82639",
+  "phone": "307-684-2564",
+  "website": "https://www.johnsoncountywyoming.org/departments/public-health/",
+  "record": "Johnson | Kaycee",
+  "county": "Johnson",
+  "serves_counties": [
+   "Johnson"
+  ]
+ },
+ {
+  "name": "Cheyenne-Laramie County Health Department",
+  "street": "100 Central Ave",
+  "city": "Cheyenne",
+  "state": "WY",
+  "zip": "82007",
+  "phone": "307-633-4000",
+  "website": "https://clcpublichealth.org/",
+  "record": "Laramie | Cheyenne",
+  "county": "Laramie",
+  "serves_counties": [
+   "Laramie"
+  ]
+ },
+ {
+  "name": "Lincoln County Public Health, Afton Office",
+  "street": "421 Jefferson Street, Suite 401",
+  "city": "Afton",
+  "state": "WY",
+  "zip": "83110",
+  "phone": "307-885-9598",
+  "website": "https://www.lincolncountywy.gov/government/public_health/index.php",
+  "record": "Lincoln | Afton",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ]
+ },
+ {
+  "name": "Lincoln County Public Health, Kemmerer Office",
+  "street": "520 Topaz, Suite 109",
+  "city": "Kemmerer",
+  "state": "WY",
+  "zip": "83101",
+  "phone": "307-877-3780",
+  "website": "https://www.lincolncountywy.gov/government/public_health/index.php",
+  "record": "Lincoln | Kemmerer",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ]
+ },
+ {
+  "name": "Casper-Natrona County Health Department",
+  "street": "1017 S Conwell St.",
+  "city": "Casper",
+  "state": "WY",
+  "zip": "82601",
+  "phone": "307-235-9340",
+  "website": "https://www.casperpublichealth.org",
+  "record": "Natrona | Casper",
+  "county": "Natrona",
+  "serves_counties": [
+   "Natrona"
+  ]
+ },
+ {
+  "name": "Niobrara County Public Health",
+  "street": "701 S. Main St",
+  "city": "Lusk",
+  "state": "WY",
+  "zip": "82225",
+  "phone": "307-334-4032",
+  "website": "https://www.niobraracounty.org/_departments/_public_health/index.asp",
+  "record": "Niobrara | Lusk",
+  "county": "Niobrara",
+  "serves_counties": [
+   "Niobrara"
+  ]
+ },
+ {
+  "name": "Park County Public Health, Cody Office",
+  "street": "1002 Sheridan Avenue",
+  "city": "Cody",
+  "state": "WY",
+  "zip": "82414",
+  "phone": "307-527-8570",
+  "website": "https://parkcounty-wy.gov/public-health/",
+  "record": "Park | Cody",
+  "county": "Park",
+  "serves_counties": [
+   "Park"
+  ]
+ },
+ {
+  "name": "Park County Public Health, Powell Office",
+  "street": "109 West 14th St",
+  "city": "Powell",
+  "state": "WY",
+  "zip": "82435",
+  "phone": "307-754-8870",
+  "website": "https://parkcounty-wy.gov/public-health/",
+  "record": "Park | Powell",
+  "county": "Park",
+  "serves_counties": [
+   "Park"
+  ]
+ },
+ {
+  "name": "Platte County Public Health",
+  "street": "718 9th Street",
+  "city": "Wheatland",
+  "state": "WY",
+  "zip": "82201",
+  "phone": "307-322-2540",
+  "website": "https://www.plattecountywyoming.com/departments/PublicHealth",
+  "record": "Platte | Wheatland",
+  "county": "Platte",
+  "serves_counties": [
+   "Platte"
+  ]
+ },
+ {
+  "name": "Sheridan County Public Health",
+  "street": "297 S. Main Street",
+  "city": "Sheridan",
+  "state": "WY",
+  "zip": "82801",
+  "phone": "307-672-5169",
+  "website": "https://www.sheridancountywy.gov/departments/public_health/index.php",
+  "record": "Sheridan | Sheridan",
+  "county": "Sheridan",
+  "serves_counties": [
+   "Sheridan"
+  ]
+ },
+ {
+  "name": "Sublette County Public Health, Pinedale Office",
+  "street": "318 Faler Avenue",
+  "city": "Pinedale",
+  "state": "WY",
+  "zip": "82941",
+  "phone": "307-367-2157",
+  "website": "https://www.sublettecountywy.gov/179/Public-Health",
+  "record": "Sublette | Pinedale",
+  "county": "Sublette",
+  "serves_counties": [
+   "Sublette"
+  ]
+ },
+ {
+  "name": "Sublette County Public Health, Big Piney Office",
+  "street": "",
+  "city": "Big Piney",
+  "state": "WY",
+  "zip": "",
+  "phone": "307-276-3575",
+  "website": "https://www.sublettecountywy.gov/179/Public-Health",
+  "record": "Sublette | Big Piney",
+  "county": "Sublette",
+  "serves_counties": [
+   "Sublette"
+  ]
+ },
+ {
+  "name": "Sweetwater County Community Nursing Services, Rock Springs Office",
+  "street": "333 Broadway, Suite 110",
+  "city": "Rock Springs",
+  "state": "WY",
+  "zip": "82901",
+  "phone": "307-922-5390",
+  "website": "https://www.sweetwatercountywy.gov/boards/district_board_of_health/community_nursing.php",
+  "record": "Sweetwater | Rock Springs",
+  "county": "Sweetwater",
+  "serves_counties": [
+   "Sweetwater"
+  ]
+ },
+ {
+  "name": "Sweetwater County Community Nursing Services, Green River Office",
+  "street": "550 Uinta, Suite E",
+  "city": "Green River",
+  "state": "WY",
+  "zip": "82935",
+  "phone": "307-872-3944",
+  "website": "",
+  "record": "Sweetwater | Green River",
+  "county": "Sweetwater",
+  "serves_counties": [
+   "Sweetwater"
+  ]
+ },
+ {
+  "name": "Teton County Health Department",
+  "street": "460 E Pearl Ave",
+  "city": "Jackson",
+  "state": "WY",
+  "zip": "83001",
+  "phone": "307-733-6401",
+  "website": "https://tetoncountywy.gov/2371/Health-Department",
+  "record": "Teton | Jackson",
+  "county": "Teton",
+  "serves_counties": [
+   "Teton"
+  ]
+ },
+ {
+  "name": "Uinta County Public Health, Evanston Office",
+  "street": "350 City View Drive, Suite 101",
+  "city": "Evanston",
+  "state": "WY",
+  "zip": "82930",
+  "phone": "307-789-9203",
+  "website": "https://www.uintacountywy.gov/42/Public-Health",
+  "record": "Uinta | Evanston",
+  "county": "Uinta",
+  "serves_counties": [
+   "Uinta"
+  ]
+ },
+ {
+  "name": "Uinta County Public Health, Lyman Office",
+  "street": "128 E. Owen",
+  "city": "Lyman",
+  "state": "WY",
+  "zip": "82937",
+  "phone": "307-787-3800",
+  "website": "https://www.uintacountywy.gov/42/Public-Health",
+  "record": "Uinta | Lyman",
+  "county": "Uinta",
+  "serves_counties": [
+   "Uinta"
+  ]
+ },
+ {
+  "name": "Washakie County Public Health",
+  "street": "1007 Robertson Avenue",
+  "city": "Worland",
+  "state": "WY",
+  "zip": "82401",
+  "phone": "307-347-3278",
+  "website": "https://www.washakiecountywy.gov/213/Public-Health",
+  "record": "Washakie | Worland",
+  "county": "Washakie",
+  "serves_counties": [
+   "Washakie"
+  ]
+ },
+ {
+  "name": "Weston County Community Health",
+  "street": "400 Stampede",
+  "city": "Newcastle",
+  "state": "WY",
+  "zip": "82701",
+  "phone": "307-746-4775",
+  "website": "https://www.westongov.com/public-health/",
+  "record": "Weston | Newcastle",
+  "county": "Weston",
+  "serves_counties": [
+   "Weston"
+  ]
+ }
+]

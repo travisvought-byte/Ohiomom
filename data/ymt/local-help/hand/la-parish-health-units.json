@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Vernon Parish Health Unit",
+  "street": "406 W. Fertitta Blvd.",
+  "city": "Leesville",
+  "state": "LA",
+  "zip": "71446",
+  "phone": "337.238.6410",
+  "website": "https://ldh.la.gov/directory/vernon-parish-health-unit",
+  "record": "Vernon",
+  "county": "Vernon",
+  "serves_counties": [
+   "Vernon"
+  ]
+ },
+ {
+  "name": "LaSalle Parish Health Unit",
+  "street": "1673 N. Second St.",
+  "city": "Jena",
+  "state": "LA",
+  "zip": "71342",
+  "phone": "318.992.4842",
+  "website": "https://ldh.la.gov/directory/lasalle-parish-health-unit",
+  "record": "LaSalle",
+  "county": "LaSalle",
+  "serves_counties": [
+   "LaSalle"
+  ]
+ },
+ {
+  "name": "Catahoula Parish Health Unit",
+  "street": "200 Third St.",
+  "city": "Jonesville",
+  "state": "LA",
+  "zip": "71343",
+  "phone": "318.339.7906",
+  "website": "https://ldh.la.gov/directory/catahoula-parish-health-unit",
+  "record": "Catahoula",
+  "county": "Catahoula",
+  "serves_counties": [
+   "Catahoula"
+  ]
+ },
+ {
+  "name": "Concordia Parish Health Unit",
+  "street": "905 Mickey Gilley Ave.",
+  "city": "Ferriday",
+  "state": "LA",
+  "zip": "",
+  "phone": "318.757.8632",
+  "website": "https://ldh.la.gov/directory/concordia-parish-health-unit",
+  "record": "Concordia",
+  "county": "Concordia",
+  "serves_counties": [
+   "Concordia"
+  ]
+ },
+ {
+  "name": "Terrebonne Parish Health Unit",
+  "street": "600 Polk Street",
+  "city": "Houma",
+  "state": "LA",
+  "zip": "70360",
+  "phone": "985.857.3601",
+  "website": "https://www.ldh.la.gov/directory/terrebonne-parish-health-unit",
+  "record": "Terrebonne",
+  "county": "Terrebonne",
+  "serves_counties": [
+   "Terrebonne"
+  ]
+ },
+ {
+  "name": "Jackson Parish Health Unit",
+  "street": "228 Bond Street",
+  "city": "Jonesboro",
+  "state": "LA",
+  "zip": "71251",
+  "phone": "318.259.6601",
+  "website": "https://ldh.la.gov/directory/jackson-parish-health-unit",
+  "record": "Jackson",
+  "county": "Jackson",
+  "serves_counties": [
+   "Jackson"
+  ]
+ },
+ {
+  "name": "Sabine Parish Health Unit",
+  "street": "1230 W. Louisiana",
+  "city": "Many",
+  "state": "LA",
+  "zip": "71449",
+  "phone": "318.256.4105",
+  "website": "https://ldh.la.gov/directory/sabine-parish-health-unit",
+  "record": "Sabine",
+  "county": "Sabine",
+  "serves_counties": [
+   "Sabine"
+  ]
+ },
+ {
+  "name": "Beauregard Parish Health Unit",
+  "street": "216 Evangeline Street",
+  "city": "DeRidder",
+  "state": "LA",
+  "zip": "70634",
+  "phone": "337.463.4486",
+  "website": "https://ldh.la.gov/directory/beauregard-parish-health-unit",
+  "record": "Beauregard",
+  "county": "Beauregard",
+  "serves_counties": [
+   "Beauregard"
+  ]
+ },
+ {
+  "name": "Cameron Health Unit",
+  "street": "148 Smith Circle",
+  "city": "Cameron",
+  "state": "LA",
+  "zip": "70631",
+  "phone": "(337) 775-5368",
+  "website": "https://www.ldh.la.gov/directory/cameron-health-unit",
+  "record": "Cameron",
+  "county": "Cameron",
+  "serves_counties": [
+   "Cameron"
+  ]
+ }
+]

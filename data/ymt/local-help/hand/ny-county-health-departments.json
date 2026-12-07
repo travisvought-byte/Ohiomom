@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Clinton County Health Department",
+  "street": "133 Margaret St",
+  "city": "Plattsburgh",
+  "state": "NY",
+  "zip": "12901",
+  "phone": "518-565-4848",
+  "website": "https://www.clintoncountyny.gov/health/",
+  "record": "Clinton",
+  "county": "Clinton",
+  "serves_counties": [
+   "Clinton"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/clinton-county-health-department-0"
+ },
+ {
+  "name": "Essex County Health Department",
+  "street": "132 Water Street",
+  "city": "Elizabethtown",
+  "state": "NY",
+  "zip": "12932",
+  "phone": "518-873-3500",
+  "website": "https://health.essexcountyny.gov/?p=955",
+  "record": "Essex",
+  "county": "Essex",
+  "serves_counties": [
+   "Essex"
+  ],
+  "source_url": "https://health.essexcountyny.gov/?p=955"
+ },
+ {
+  "name": "Franklin County Public Health",
+  "street": "355 West Main St, 2nd Floor",
+  "city": "Malone",
+  "state": "NY",
+  "zip": "12953",
+  "phone": "518-481-1710",
+  "website": "https://www.franklincountyny.gov/departments/human_services/public_health",
+  "record": "Franklin",
+  "county": "Franklin",
+  "serves_counties": [
+   "Franklin"
+  ],
+  "source_url": "https://www.franklincountyny.gov/departments/human_services/public_health"
+ },
+ {
+  "name": "Lewis County Public Health",
+  "street": "7785 N State St, Ste 2",
+  "city": "Lowville",
+  "state": "NY",
+  "zip": "13367",
+  "phone": "315-376-5453",
+  "website": "https://lewiscountyny.gov/departments/public-health/",
+  "record": "Lewis",
+  "county": "Lewis",
+  "serves_counties": [
+   "Lewis"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/lewis-county-public-health"
+ }
+]

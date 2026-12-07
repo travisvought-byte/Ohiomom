@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Greenlee County Health Department",
+  "street": "253 Fifth St",
+  "city": "Clifton",
+  "state": "AZ",
+  "zip": "85533",
+  "phone": "(928) 865-2601",
+  "website": "greenlee.az.gov/ova_dep/health-and-county-services/",
+  "record": "Greenlee",
+  "county": "Greenlee",
+  "serves_counties": [
+   "Greenlee"
+  ]
+ }
+]

@@ -19,7 +19,11 @@
   "zip": "57350",
   "county": "Beadle",
   "phone": "605-353-7135",
-  "record": "Beadle"
+  "record": "Beadle",
+  "serves_counties": [
+   "Beadle",
+   "Hyde"
+  ]
  },
  {
   "name": "Bennett County Public Health Nursing Office",
@@ -283,7 +287,14 @@
   "zip": "57501",
   "county": "Hughes",
   "phone": "605-773-3638",
-  "record": "Hughes"
+  "record": "Hughes",
+  "serves_counties": [
+   "Hughes",
+   "Jones",
+   "Mellette",
+   "Stanley",
+   "Sully"
+  ]
  },
  {
   "name": "Jackson County Public Health Nursing Office",

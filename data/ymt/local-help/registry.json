@@ -251,6 +251,41 @@
       "notes": "DSHS's county layer (Counties_General) flags each county with LHD = 1 when a local health department serves it and 0 when the DSHS regional headquarters does, and names the region (PHRupdate). Each region office's address and phone were copied from its own DSHS page (pages read October 24 to December 7, 2026; read_on is the oldest). One listing per region, serving its LHD = 0 counties. Added December 7, 2026."
     },
     {
+      "id": "tx-dshs-lhd",
+      "need": "health-dept",
+      "name": "Texas local health departments",
+      "publisher": "Texas Department of State Health Services, and local health departments",
+      "homepage": "https://www.dshs.texas.gov/regions/default.shtm",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-11-25",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/tx-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The DSHS county layer marks these counties as served by a local health department, but no listing reached their pages. For seven of them the department was copied by hand into hand/tx-local-health-departments.json from DSHS's regional lists of local health departments (as served between November 25 and December 7, 2026, so read_on is the earliest) or the department's own page; each row's source_url is the page it came from. Mailing drawers and boxes are left out of the street. Abilene's 79601 and Denver City's 79323 are left blank because the ZIP table places them in Jones and Gaines counties, so those rows are placed by their county. Rusk County Public Health's own page lists health education programs and shares its office with permitting. Orange, Sabine and Tyler counties have no local health department on an official page that could be read, so they are not covered."
+    },
+    {
       "id": "ne-dhhs-lhd",
       "need": "health-dept",
       "name": "Nebraska local health departments and the counties they serve",
@@ -307,7 +342,8 @@
           "zip": "zip",
           "county": "county",
           "phone": "phone",
-          "record": "record"
+          "record": "record",
+          "serves_counties": "serves_counties"
         }
       },
       "fetch": {
@@ -316,7 +352,7 @@
       },
       "what": "South Dakota's public health nursing office for the county: the state health department's local office, with shots for children and help for pregnant women, new moms and babies.",
       "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
-      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card."
+      "notes": "The Department of Health's page lists 47 offices with no data file; they were copied by hand (first phone only, no mailing boxes) into hand/sd-public-health-nursing-offices.json on December 7, 2026. Several small offices share one phone line, so the source is marked offices_share_phones and each office keeps its own card. Jones, Mellette, Stanley and Sully counties are sent to the Hughes County office in Pierre, and Hyde County to the Beadle County office in Huron, by the Department's Public Health Nursing Services Directory (revised August 2024, posted on the state Bureau of Human Resources site and read December 7, 2026), so those two rows list the counties they serve. That directory's other county sites (Butte, Douglas, Edmunds, Hanson, McPherson, Sanborn, Tripp, Walworth) are no longer on the Department's current page and are not used, so Butte, Campbell, Corson, Douglas, Edmunds, Hanson, Harding, McPherson, Potter, Sanborn, Todd, Tripp and Walworth counties are not covered."
     },
     {
       "id": "nd-hhs-lphu",
@@ -486,6 +522,554 @@
       "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
       "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
       "notes": "NC DPH's Find Your Local Health Department page has no data file. All 100 counties were copied by hand into hand/nc-local-health-departments.json on December 7, 2026: street, city, zip, phone and web site as the page gives them, with the page's notes on which building holds the clinic left out of the street. The page spells Tyrrell as Tyrell; the row uses the county's own spelling. Where a district or regional department serves a county, the row is that county's office."
+    },
+    {
+      "id": "or-oha-lpha",
+      "need": "health-dept",
+      "name": "Oregon local public health authorities",
+      "publisher": "Oregon Health Authority",
+      "homepage": "https://www.oregon.gov/oha/ph/providerpartnerresources/localhealthdepartmentresources/pages/lhd.aspx",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-10-10",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/or-local-public-health-authorities.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "OHA's Local Public Health Authority Directory links one directory document per county and has no data file. The 11 counties whose pages had no listing (Baker, Benton, Coos, Douglas, Grant, Harney, Josephine, Klamath, Linn, Malheur, Union) were copied by hand into hand/or-local-public-health-authorities.json from those documents, as served between October 10 and December 7, 2026, so read_on is the earliest of those days. Klamath's document gives only a phone, so its street comes from OHA's Local Health Department Immunization Contact List (rev. October 6, 2026); Douglas's street follows that list too (NW Stewart Parkway), where the county document says NE. Morrow is left out: its document names no address or phone and the immunization list gives only a mailing box. The other counties are not copied yet."
+    },
+    {
+      "id": "ok-osdh-chd",
+      "need": "health-dept",
+      "name": "Oklahoma county health departments",
+      "publisher": "Oklahoma State Department of Health",
+      "homepage": "https://oklahoma.gov/health.html",
+      "cite_url": "https://oklahoma.gov/content/dam/ok/en/omes/documents/purchasing/solicitations/3400001710/3400001710ExhibitCountyHealthDepts.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ok-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Oklahoma publishes each county health department on its own page and has no data file. The state's list of county health departments (an exhibit to OMES solicitation 3400001710, undated) was read on December 7, 2026, and the 11 counties whose pages had no listing were copied by hand into hand/ok-county-health-departments.json: address and phone only, no staff names. OSDH's own Cimarron and Dewey pages (as served October 18 and November 1, 2026) say those counties have no health department of their own and send people to Texas County's and Woodward County's, with the same addresses and phones as the list; Ellis is under Woodward in the list too. Harper's ZIP (Laverne, 73848) is left blank because the ZIP table places it in Beaver County, so the row is placed by its county. The other counties are not copied yet."
+    },
+    {
+      "id": "la-ldh-phu",
+      "need": "health-dept",
+      "name": "Louisiana parish health units",
+      "publisher": "Louisiana Department of Health, Office of Public Health",
+      "homepage": "https://ldh.la.gov/directory/category/parish-health-units?pn=2",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-09-08",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/la-parish-health-units.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "LDH's directory lists parish health units by region and has no data file. The 9 parishes whose pages had no listing (Vernon, LaSalle, Catahoula, Concordia, Terrebonne, Jackson, Sabine, Beauregard, Cameron) were copied by hand into hand/la-parish-health-units.json from the directory's region lists and unit pages, as served between September 8 and December 7, 2026, so read_on is the earliest of those days; each row's website is its unit page. Concordia's ZIP is left blank because the directory gives Jonesville's 71343 for the Ferriday unit, so the row is placed by its parish. Tensas Parish has no unit in the directory, so it is not covered. The other parishes are not copied yet."
+    },
+    {
+      "id": "in-idoh-lhd",
+      "need": "health-dept",
+      "name": "Indiana local health departments",
+      "publisher": "Indiana Department of Health",
+      "homepage": "https://www.in.gov/health/lhd/local-health-department-map",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "web_address",
+          "record": "county"
+        }
+      },
+      "fetch": {
+        "kind": "get",
+        "url": "https://www.in.gov/localhealth/includes/health-contact-info.csv"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The contact file behind the state's local health department pages: one row for each of Indiana's 92 county health departments. Only the department's own fields are read; the file also names each county's health officer, which is not copied. Links that point inside in.gov without a host are left out. A copy served on November 28, 2026 was read on December 7, 2026 to set this up."
+    },
+    {
+      "id": "wy-wdh-phn",
+      "need": "health-dept",
+      "name": "Wyoming public health nursing offices",
+      "publisher": "Wyoming Department of Health",
+      "homepage": "https://health.wyo.gov/publichealth/nursing/phn-co-offices/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/wy-public-health-nursing-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "WDH's Public Health Nursing County Offices page (last changed August 24, 2026) has no data file. Every office in all 23 counties was copied by hand into hand/wy-public-health-nursing-offices.json on December 7, 2026, from the page's newer list (the Green River office appears only in its older list). Mailing boxes and notes such as which building holds the office are left out of the street; Saratoga's first of two phones is used. The page gives no ZIP for Glenrock and no street for Big Piney, so those rows are placed by their county."
+    },
+    {
+      "id": "nv-dpbh-chn",
+      "need": "health-dept",
+      "name": "Nevada community health nurse offices",
+      "publisher": "Nevada Division of Public and Behavioral Health",
+      "homepage": "https://dpbh.nv.gov/Programs/ClinicalCN/Locations/Rural_Community_Health_Services_Locations/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nv-community-health-nurse-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "DPBH's Rural Community Health Services Locations page (dated January 8, 2026) has no data file. The offices in the three counties whose pages had no listing (Humboldt, Lincoln, White Pine) were copied by hand into hand/nv-community-health-nurse-offices.json on December 7, 2026: address and phone only. Panaca's ZIP is left blank because the page gives 89402, which the ZIP table places in Washoe County, so the row is placed by its county. The page lists no office in Esmeralda, Eureka, Lander or Pershing County, so those are not covered. The other counties are not copied yet."
+    },
+    {
+      "id": "nm-doh-pho",
+      "need": "health-dept",
+      "name": "New Mexico public health offices",
+      "publisher": "New Mexico Department of Health",
+      "homepage": "https://www.nmhealth.org/location/public/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nm-public-health-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "NMDOH's public health office locator has no data file. The offices in the five counties whose pages had no listing (Colfax, Mora, Lincoln, Union, Socorro) were copied by hand into hand/nm-public-health-offices.json on December 7, 2026, named by their office as the locator names them; Mora's mailing box is left out of the street. The other counties are not copied yet."
+    },
+    {
+      "id": "vt-vdh-lho",
+      "need": "health-dept",
+      "name": "Vermont local health offices",
+      "publisher": "Vermont Department of Health",
+      "homepage": "https://www.healthvermont.gov/local/middlebury/connect-us",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/vt-local-health-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "VDH's local health office pages have no data file. The Middlebury office, which serves Addison County, was copied by hand into hand/vt-local-health-offices.json on December 7, 2026. No office page found covers Essex County, so it is not covered. The other offices are not copied yet."
+    },
+    {
+      "id": "ga-dph-chd",
+      "need": "health-dept",
+      "name": "Georgia county health departments",
+      "publisher": "Georgia Department of Public Health",
+      "homepage": "https://westcentralhealthdistrict.com/counties/crisp/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ga-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Georgia's county health departments are listed by each public health district, with no statewide data file. The two counties whose pages had no listing were copied by hand into hand/ga-county-health-departments.json on December 7, 2026: Crisp from the West Central Health District's county page, and Mitchell from the CDC's National Prevention Information Network listing for the Georgia Department of Public Health's Mitchell County office. The other counties are not copied yet."
+    },
+    {
+      "id": "il-idph-lhd",
+      "need": "health-dept",
+      "name": "Illinois local health departments",
+      "publisher": "Illinois Department of Public Health",
+      "homepage": "https://dph.illinois.gov/content/dam/soi/en/web/idph/files/local-health-department-directory-.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-10-22",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/il-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "IDPH's Local Health Department Directory (a PDF, undated, as served October 22, 2026) has no data file. The departments for the three counties whose pages had no listing were copied by hand into hand/il-local-health-departments.json: Menard, Hamilton, and Southern Seven, which serves Alexander, Hardin, Johnson, Massac, Pope, Pulaski and Union counties. Address and phone only, no staff names. The other departments are not copied yet."
+    },
+    {
+      "id": "az-greenlee-hd",
+      "need": "health-dept",
+      "name": "Greenlee County Health Department",
+      "publisher": "Greenlee County, Arizona",
+      "homepage": "https://greenlee.az.gov/ova_dep/health-and-county-services/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/az-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Greenlee County's Health and County Services page was read on December 7, 2026 and its address and phone copied by hand into hand/az-county-health-departments.json. Graham County is not covered: its current pages give no address or phone, and the only state list found is from 2015."
+    },
+    {
+      "id": "sc-dph-chd",
+      "need": "health-dept",
+      "name": "South Carolina county health departments",
+      "publisher": "South Carolina Department of Public Health",
+      "homepage": "https://dph.sc.gov/sites/scdph/files/2024-06/CR-013517.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-11-09",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/sc-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "South Carolina's clinic locator has no data file. Allendale County's health department was copied by hand into hand/sc-county-health-departments.json: its phone from DPH's county health department directory (CR-013517, as served November 9, 2026), and its address from the same directory, matching DPH's clinic page read on December 7, 2026. Cherokee, Dillon, Florence, Marion and Marlboro were not found in a source that could be read, so they are not covered."
+    },
+    {
+      "id": "ks-county-hd",
+      "need": "health-dept",
+      "name": "Kansas county health departments",
+      "publisher": "Kansas counties and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ks-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "KDHE's public health directory refused the request on December 7, 2026, so it was not used. For the 18 Kansas counties whose pages had no listing, each county's own health department page, or where that gave no address the CDC's National Prevention Information Network (NPIN) or CDC GetTested entry, was read on December 7, 2026 and copied by hand into hand/ks-county-health-departments.json; each row's source_url is the page it came from. Address and main office phone only, no staff names; mailing boxes are left out of the street, and pages that printed only a heading such as Health Department are named for their county. Norton's county page and NPIN differ on the street (Avenue or St) and give two phones; NPIN's main phone and street are used. Clark (no official page found), Cheyenne (no address; its health department page did not load) and Graham (no ZIP or office phone) are not covered."
+    },
+    {
+      "id": "ny-county-hd",
+      "need": "health-dept",
+      "name": "New York county health departments",
+      "publisher": "New York counties and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ny-county-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "The four New York counties whose pages had no listing (Clinton, Essex, Franklin, Lewis) were copied by hand into hand/ny-county-health-departments.json on December 7, 2026, from each county's own health department page or its NPIN entry; each row's source_url is the page it came from. Clinton's county page (as served December 5, 2026) gives the same street and phone as NPIN. Lewis's county page lists a second county-wide address and phone; NPIN's main phone is used. The courthouse note is left out of Franklin's street."
+    },
+    {
+      "id": "va-vdh-hd",
+      "need": "health-dept",
+      "name": "Virginia local health departments",
+      "publisher": "Virginia Department of Health",
+      "homepage": "https://www.vdh.virginia.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-11-27",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/va-local-health-departments.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "VDH lists its local health departments on each health district's pages and has no statewide data file. The offices for the four Virginia pages that had no listing were copied by hand into hand/va-local-health-departments.json from the Western Tidewater, Mount Rogers, Three Rivers and LENOWISCO district pages, as served between November 27 and December 7, 2026, so read_on is the earliest; each row's source_url is its district page. Mailing boxes are left out of the street. The City of Norton is served by the Wise County and City of Norton Health Department in Wise."
+    },
+    {
+      "id": "more-county-ph",
+      "need": "health-dept",
+      "name": "County public health offices in California, Idaho, Massachusetts and Minnesota",
+      "publisher": "County and district health departments, and CDC's National Prevention Information Network",
+      "homepage": "https://npin.cdc.gov/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/more-county-health-offices.json"
+      },
+      "what": "Your local health department: shots for children, WIC in many places, pregnancy tests and prenatal referrals, and help finding a doctor.",
+      "next": "Call and ask what they offer for moms and babies, such as WIC, shots, a nurse visit after birth or help finding prenatal care.",
+      "notes": "Single counties whose pages had no listing, copied by hand into hand/more-county-health-offices.json on December 7, 2026 from each office's own page, or for Butte County, Idaho from NPIN (the state's WIC clinic page gives the same address and phone); each row's source_url is the page it came from. Nantucket's extension is dropped by the phone tidying, leaving the town's main number. Aitkin's ZIP comes from the county's own notice about its Health and Human Services building, since the public health page prints none. Lake of the Woods, Minnesota (its public health clinic is run by a private health system) and Coos, New Hampshire (only the City of Berlin has a health department) are not covered."
     },
     {
       "id": "mo-dhss-lpha",
@@ -696,6 +1280,41 @@
       "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
       "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
       "notes": "Iowa's WIC policy manual lists its local WIC agencies on two PDF pages: agency names and addresses (October 2026, hhs.iowa.gov/media/9905/download) and the counties each agency serves with appointment phones (October 2022, hhs.iowa.gov/media/9893/download, the newest that gives counties). Both were read December 7, 2026 and copied by hand into hand/ia-wic-agencies.json: address and main phone from the 2026 page, counties from the 2022 page; HACAP's corporate office was left out. Clayton County VNA's 2026 phone is a travel cell, so its office line from the 2022 page is used. Recheck the counties against the agencies' own pages when this is next read."
+    },
+    {
+      "id": "wi-dhs-wic",
+      "need": "wic",
+      "name": "Wisconsin WIC agencies",
+      "publisher": "Wisconsin Department of Health Services",
+      "homepage": "https://www.dhs.wisconsin.gov/wic/agencies.htm",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-07",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/wi-wic-agencies.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "DHS's Find My WIC Agency page lists each county's WIC agencies and has no data file. It was copied by hand into hand/wi-wic-agencies.json on December 7, 2026, one row per office with every county it is listed under. Mailing boxes are left out of the street, the page's misspelling Heath is written Health, and the St. Croix Tribal Health Clinic uses the street it has under Barron and Burnett (Polk's entry gives 4040 for 4404). Vernon County's ZIP is left blank because the page's 54655 belongs to another town, so the row is placed by its county. The Bad River Health and Wellness entry is left out because its phone number on the page has a digit too many."
     },
     {
       "id": "dc-wic",

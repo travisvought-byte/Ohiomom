@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Beaver County Health Department",
+  "street": "Highway 270 South",
+  "city": "Beaver",
+  "state": "OK",
+  "zip": "73932",
+  "phone": "(580) 625-3693",
+  "website": "",
+  "record": "Beaver",
+  "county": "Beaver",
+  "serves_counties": [
+   "Beaver"
+  ]
+ },
+ {
+  "name": "Carter County Health Department",
+  "street": "405 S. Washington",
+  "city": "Ardmore",
+  "state": "OK",
+  "zip": "73401",
+  "phone": "(580) 223-9705",
+  "website": "",
+  "record": "Carter",
+  "county": "Carter",
+  "serves_counties": [
+   "Carter"
+  ]
+ },
+ {
+  "name": "Texas County Health Department",
+  "street": "1410 N. East St.",
+  "city": "Guymon",
+  "state": "OK",
+  "zip": "73942",
+  "phone": "(580) 338-8544",
+  "website": "",
+  "record": "Texas",
+  "county": "Texas",
+  "serves_counties": [
+   "Texas",
+   "Cimarron"
+  ]
+ },
+ {
+  "name": "Woodward County Health Department",
+  "street": "1631 Texas Ave.",
+  "city": "Woodward",
+  "state": "OK",
+  "zip": "73801",
+  "phone": "(580) 256-6416",
+  "website": "",
+  "record": "Woodward",
+  "county": "Woodward",
+  "serves_counties": [
+   "Woodward",
+   "Dewey",
+   "Ellis"
+  ]
+ },
+ {
+  "name": "Harmon County Health Department",
+  "street": "1104 N. 7th",
+  "city": "Hollis",
+  "state": "OK",
+  "zip": "73550",
+  "phone": "(580) 688-3348",
+  "website": "",
+  "record": "Harmon",
+  "county": "Harmon",
+  "serves_counties": [
+   "Harmon"
+  ]
+ },
+ {
+  "name": "Harper County Health Department",
+  "street": "7th & Oklahoma, Suite 9",
+  "city": "Laverne",
+  "state": "OK",
+  "zip": "",
+  "phone": "(580) 921-2029",
+  "website": "",
+  "record": "Harper",
+  "county": "Harper",
+  "serves_counties": [
+   "Harper"
+  ]
+ },
+ {
+  "name": "Johnston County Health Department",
+  "street": "1080 S. Byrd Street",
+  "city": "Tishomingo",
+  "state": "OK",
+  "zip": "73460",
+  "phone": "(580) 371-2470",
+  "website": "",
+  "record": "Johnston",
+  "county": "Johnston",
+  "serves_counties": [
+   "Johnston"
+  ]
+ },
+ {
+  "name": "Murray County Health Department",
+  "street": "730 Cambridge Drive",
+  "city": "Sulphur",
+  "state": "OK",
+  "zip": "73086",
+  "phone": "(580) 622-3716",
+  "website": "",
+  "record": "Murray",
+  "county": "Murray",
+  "serves_counties": [
+   "Murray"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Allendale County Public Health Department",
+  "street": "571 Memorial Ave",
+  "city": "Allendale",
+  "state": "SC",
+  "zip": "29810",
+  "phone": "(803) 584-3818",
+  "website": "",
+  "record": "Allendale",
+  "county": "Allendale",
+  "serves_counties": [
+   "Allendale"
+  ]
+ }
+]

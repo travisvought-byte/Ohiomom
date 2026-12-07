@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Crisp County Health Department",
+  "street": "111 East 24th Avenue",
+  "city": "Cordele",
+  "state": "GA",
+  "zip": "31015",
+  "phone": "229-276-2681",
+  "website": "westcentralhealthdistrict.com/counties/crisp/",
+  "record": "Crisp",
+  "county": "Crisp",
+  "serves_counties": [
+   "Crisp"
+  ]
+ },
+ {
+  "name": "Mitchell County Health Department",
+  "street": "88 W Oakland Ave",
+  "city": "Camilla",
+  "state": "GA",
+  "zip": "31730",
+  "phone": "229-355-3081",
+  "website": "",
+  "record": "Mitchell",
+  "county": "Mitchell",
+  "serves_counties": [
+   "Mitchell"
+  ]
+ }
+]

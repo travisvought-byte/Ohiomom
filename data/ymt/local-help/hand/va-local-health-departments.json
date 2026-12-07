@@ -1,0 +1,63 @@
+[
+ {
+  "name": "Franklin City Health Department",
+  "street": "200 Fairview Drive",
+  "city": "Franklin",
+  "state": "VA",
+  "zip": "23851",
+  "phone": "757-562-6109",
+  "website": "https://vdh.virginia.gov/western-tidewater/locations",
+  "record": "Franklin city",
+  "county": "Franklin city",
+  "serves_counties": [
+   "Franklin city"
+  ],
+  "source_url": "https://vdh.virginia.gov/western-tidewater/locations"
+ },
+ {
+  "name": "Galax City Health Department",
+  "street": "502 South Main Street",
+  "city": "Galax",
+  "state": "VA",
+  "zip": "24333",
+  "phone": "(276) 236-6127",
+  "website": "https://vdh.virginia.gov/mount-rogers/locations",
+  "record": "Galax city",
+  "county": "Galax city",
+  "serves_counties": [
+   "Galax city"
+  ],
+  "source_url": "https://vdh.virginia.gov/mount-rogers/locations"
+ },
+ {
+  "name": "Northumberland County Health Department",
+  "street": "6373 Northumberland Highway, Suite B",
+  "city": "Heathsville",
+  "state": "VA",
+  "zip": "22473",
+  "phone": "804-580-3731",
+  "website": "https://www.vdh.virginia.gov/three-rivers/health-departments/",
+  "record": "Northumberland",
+  "county": "Northumberland",
+  "serves_counties": [
+   "Northumberland"
+  ],
+  "source_url": "https://www.vdh.virginia.gov/three-rivers/health-departments/"
+ },
+ {
+  "name": "Wise County and City of Norton Health Department",
+  "street": "134 Roberts Avenue, SW",
+  "city": "Wise",
+  "state": "VA",
+  "zip": "24293",
+  "phone": "(276) 328-8000",
+  "website": "https://www.vdh.virginia.gov/lenowisco/contact-us/",
+  "record": "Wise",
+  "county": "Wise",
+  "serves_counties": [
+   "Wise",
+   "Norton city"
+  ],
+  "source_url": "https://www.vdh.virginia.gov/lenowisco/contact-us/"
+ }
+]

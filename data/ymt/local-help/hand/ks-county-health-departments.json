@@ -1,0 +1,227 @@
+[
+ {
+  "name": "Comanche County Health Department",
+  "street": "207 S Washington Ave",
+  "city": "Coldwater",
+  "state": "KS",
+  "zip": "67029",
+  "phone": "620-582-2431",
+  "website": "",
+  "record": "Comanche",
+  "county": "Comanche",
+  "serves_counties": [
+   "Comanche"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/comanche-county-health-department-0"
+ },
+ {
+  "name": "Edwards County Health Department",
+  "street": "807 E. 4th Street",
+  "city": "Kinsley",
+  "state": "KS",
+  "zip": "67547",
+  "phone": "(620) 659-3102",
+  "website": "https://edwardscountyks.org/county-health-department",
+  "record": "Edwards",
+  "county": "Edwards",
+  "serves_counties": [
+   "Edwards"
+  ],
+  "source_url": "https://edwardscountyks.org/county-health-department"
+ },
+ {
+  "name": "Hodgeman County Health Department",
+  "street": "309 Main St.",
+  "city": "Jetmore",
+  "state": "KS",
+  "zip": "67854",
+  "phone": "(620)357-8736",
+  "website": "https://hgcohealthdept.com/",
+  "record": "Hodgeman",
+  "county": "Hodgeman",
+  "serves_counties": [
+   "Hodgeman"
+  ],
+  "source_url": "https://hgcohealthdept.com/"
+ },
+ {
+  "name": "Logan County Health Department",
+  "street": "216 Maple Ave",
+  "city": "Oakley",
+  "state": "KS",
+  "zip": "67748",
+  "phone": "785-671-4502",
+  "website": "https://www.logancountyhealth.com",
+  "record": "Logan",
+  "county": "Logan",
+  "serves_counties": [
+   "Logan"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/logan-county-health-department-0"
+ },
+ {
+  "name": "Meade County Health Department",
+  "street": "309 S Webb",
+  "city": "Meade",
+  "state": "KS",
+  "zip": "67864",
+  "phone": "(620) 873-8745",
+  "website": "",
+  "record": "Meade",
+  "county": "Meade",
+  "serves_counties": [
+   "Meade"
+  ],
+  "source_url": "https://gettested.cdc.gov/organizations/meade-county-health-department"
+ },
+ {
+  "name": "Ness County Health Department",
+  "street": "105 S. Pennsylvania Ave",
+  "city": "Ness City",
+  "state": "KS",
+  "zip": "67560",
+  "phone": "785-798-3388",
+  "website": "https://www.nesscountyks.gov/departments/health-department",
+  "record": "Ness",
+  "county": "Ness",
+  "serves_counties": [
+   "Ness"
+  ],
+  "source_url": "https://www.nesscountyks.gov/departments/health-department"
+ },
+ {
+  "name": "Norton County Health Department",
+  "street": "801 N Norton St",
+  "city": "Norton",
+  "state": "KS",
+  "zip": "67654",
+  "phone": "785-877-5745",
+  "website": "https://www.nortoncountyks.gov/departments/health",
+  "record": "Norton",
+  "county": "Norton",
+  "serves_counties": [
+   "Norton"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/norton-county-health-department"
+ },
+ {
+  "name": "Rawlins County Health Department",
+  "street": "216 South 4th",
+  "city": "Atwood",
+  "state": "KS",
+  "zip": "67730",
+  "phone": "785-626-3968",
+  "website": "https://www.rawlinscounty.org/public_health/index.php",
+  "record": "Rawlins",
+  "county": "Rawlins",
+  "serves_counties": [
+   "Rawlins"
+  ],
+  "source_url": "https://www.rawlinscounty.org/public_health/index.php"
+ },
+ {
+  "name": "Rooks County Health Department",
+  "street": "426 Main St",
+  "city": "Stockton",
+  "state": "KS",
+  "zip": "67669",
+  "phone": "785-425-7352",
+  "website": "https://rookscounty.net/?p=838",
+  "record": "Rooks",
+  "county": "Rooks",
+  "serves_counties": [
+   "Rooks"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/rooks-county-health-department"
+ },
+ {
+  "name": "Rush County Health Department",
+  "street": "801 Locust Street",
+  "city": "La Crosse",
+  "state": "KS",
+  "zip": "67548",
+  "phone": "785-222-3427",
+  "website": "https://rckshd.com",
+  "record": "Rush",
+  "county": "Rush",
+  "serves_counties": [
+   "Rush"
+  ],
+  "source_url": "https://rckshd.com"
+ },
+ {
+  "name": "Sheridan County Health Department",
+  "street": "940 8th St",
+  "city": "Hoxie",
+  "state": "KS",
+  "zip": "67740",
+  "phone": "785-675-2101",
+  "website": "https://www.sheridancountyks.gov/public-health",
+  "record": "Sheridan",
+  "county": "Sheridan",
+  "serves_counties": [
+   "Sheridan"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/sheridan-county-health-department"
+ },
+ {
+  "name": "Sherman County Health Department",
+  "street": "1622 Broadway Ave",
+  "city": "Goodland",
+  "state": "KS",
+  "zip": "67735",
+  "phone": "785-890-4888",
+  "website": "https://www.shermancountyks.gov/health-department",
+  "record": "Sherman",
+  "county": "Sherman",
+  "serves_counties": [
+   "Sherman"
+  ],
+  "source_url": "https://www.shermancountyks.gov/health-department"
+ },
+ {
+  "name": "Smith County Health Department",
+  "street": "119 S Main St",
+  "city": "Smith Center",
+  "state": "KS",
+  "zip": "66967",
+  "phone": "785-282-6656",
+  "website": "",
+  "record": "Smith",
+  "county": "Smith",
+  "serves_counties": [
+   "Smith"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/smith-county-health-department"
+ },
+ {
+  "name": "Thomas County Health Department",
+  "street": "350 S Range, Ste 2",
+  "city": "Colby",
+  "state": "KS",
+  "zip": "67701",
+  "phone": "785-460-4596",
+  "website": "",
+  "record": "Thomas",
+  "county": "Thomas",
+  "serves_counties": [
+   "Thomas"
+  ],
+  "source_url": "https://npin.cdc.gov/organization/thomas-county-health-department"
+ },
+ {
+  "name": "Wallace County Health Department",
+  "street": "104 E 4th Street",
+  "city": "Sharon Springs",
+  "state": "KS",
+  "zip": "67758",
+  "phone": "785-995-4272",
+  "website": "https://wallacecountyks.gov/Directory.aspx?did=10",
+  "record": "Wallace",
+  "county": "Wallace",
+  "serves_counties": [
+   "Wallace"
+  ],
+  "source_url": "https://wallacecountyks.gov/Directory.aspx?did=10"
+ }
+]
