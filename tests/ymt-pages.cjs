@@ -385,6 +385,7 @@ console.log('PASS maps: every country and state is a named link, with the list u
     d.querySelector('[data-region-chips] button[data-r="central"]').dispatchEvent(new w.MouseEvent('click', { bubbles: true }));
     const central = ohioData.events.filter((e) => ohioData.counties[e.county][0] === 'central').length;
     assert.equal(shown(), central > 8 ? 6 : central, 'a new choice starts short again');
+    assert.equal(d.querySelector('p.sr[role="status"]').textContent, `${central} ${central === 1 ? 'event' : 'events'} in Central Ohio.`, 'a screen reader hears what the choice shows');
     const cal = d.getElementById('calendars');
     assert(cal && !cal.open && cal.querySelectorAll('article.card').length >= 1, 'local calendars open on request');
     checkOhioCards(d, 'ohio/events.html');
@@ -407,6 +408,7 @@ console.log('PASS maps: every country and state is a named link, with the list u
     d.querySelector('[data-region-buttons] button[data-r="central"]').dispatchEvent(new w.MouseEvent('click', { bubbles: true }));
     assert(!panel.hidden);
     assert.equal(d.querySelector('[data-area-name]').textContent, 'Central Ohio');
+    assert.equal(d.querySelector('p.sr[role="status"]').textContent, 'Showing Central Ohio.', 'a screen reader hears the area change');
     assert.equal(d.querySelector('#coming-up h2').textContent, 'Coming up in Central Ohio');
     assert.equal(all(panel, 'details.need').length, 1 + Object.keys(ohioData.groupKinds).length);
     assert.equal(all(panel, 'details[open]').length, 0, 'nothing is open until she asks');

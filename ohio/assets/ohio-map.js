@@ -172,6 +172,9 @@
       poly.on('click', function () { pick(c, 'map'); });
       poly.on('mouseover', function () { if (c !== picked) { poly.setStyle({ fillOpacity: 0.85 }); } });
       poly.on('mouseout', function () { styleCounty(c); });
+      // Leaflet's tooltip listens for focus on the shape, which makes Chrome put all 88 unnamed shapes in the tab
+      // order. The count circles and the county box already do what a shape does, so the shapes stay out of it.
+      poly.on('add', function () { var el = poly.getElement(); if (el) { el.setAttribute('tabindex', '-1'); } });
       poly.addTo(map);
       shapesOf[c] = poly;
     });
@@ -193,7 +196,10 @@
     });
     cluster.on('clusterkeypress', function (e) {
       if (!pressed(e)) { return; }
-      if (map.getZoom() >= map.getMaxZoom()) { pick(e.layer.getAllChildMarkers()[0].options.county, 'map'); } else { e.layer.zoomToBounds({ padding: [20, 20] }); }
+      if (map.getZoom() >= map.getMaxZoom()) { pick(e.layer.getAllChildMarkers()[0].options.county, 'map'); head.focus(); return; }
+      // The group is redrawn as smaller ones after the zoom, so keep the keyboard on the map, not lost at the top.
+      map.once('zoomend', function () { setTimeout(function () { if (!document.activeElement || document.activeElement === document.body) { box.focus(); } }, 0); });
+      e.layer.zoomToBounds({ padding: [20, 20] });
     });
     map.addLayer(cluster);
     fit();
@@ -239,7 +245,8 @@
       var m = L.marker(ll(pt.x, pt.y), { icon: bubble(n, 'ocount' + (c === picked ? ' sel' : ''), c + ' County: ' + plural(n, 'place', 'places') + '. Show the list.'),
         keyboard: true, n: n, county: c, riseOnHover: true });
       m.on('click', function () { pick(c, 'map'); });
-      m.on('keypress', function (e) { if (pressed(e)) { pick(c, 'map'); } });
+      // The circle is redrawn when the county opens, so focus moves to the list heading, as Show all of Ohio does.
+      m.on('keypress', function (e) { if (pressed(e)) { pick(c, 'map'); head.focus(); } });
       markers[c] = m;
       layers.push(m);
     });

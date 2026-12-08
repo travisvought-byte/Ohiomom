@@ -57,6 +57,7 @@ const tick = () => new Promise((r) => setTimeout(r, 0));
   const upcoming = JSON.parse(files['assets/data.json']).events.filter((e) => (e.end || e.start) >= new Date().toISOString().slice(0, 10)).length;
   const total = places.places.length;
   assert.equal(doc.querySelectorAll('path.ocounty').length, 88, 'every county is drawn');
+  assert.equal(doc.querySelectorAll('path.ocounty:not([tabindex="-1"])').length, 0, 'the shapes are not 88 unnamed tab stops');
   assert.equal(doc.querySelectorAll('[data-map-kinds] button[aria-pressed="true"]').length, 5, 'five kinds, all on');
   assert.equal($('#mcounty').options.length, 89, 'a county box with every county');
   assert.equal($('#mhead').textContent, 'All of Ohio');
@@ -118,9 +119,17 @@ const tick = () => new Promise((r) => setTimeout(r, 0));
 
   // A county chosen on the map with the keyboard.
   const circle = [...doc.querySelectorAll('.ocount, .ocluster')][0];
+  const wasGroup = circle.classList.contains('ocluster') && !circle.classList.contains('ocount');
   circle.dispatchEvent(new w.KeyboardEvent('keypress', { key: 'Enter', keyCode: 13, bubbles: true }));
   await tick();
   assert($('#mhead').textContent !== 'All of Ohio' || doc.querySelectorAll('.ocluster').length, 'Enter on a circle opens its county or zooms in');
+  assert.equal(doc.activeElement, wasGroup ? $('#omap') : $('#mhead'), 'the keyboard stays on the map, or lands on the county it opened, not at the top of the page');
+  const one = doc.querySelector('.ocount');
+  if (one) {
+    one.dispatchEvent(new w.KeyboardEvent('keypress', { key: 'Enter', keyCode: 13, bubbles: true }));
+    await tick();
+    assert.equal(doc.activeElement, $('#mhead'), 'Enter on a county circle opens it and moves the keyboard to its list');
+  }
 
   // Nothing from the data is written as markup.
   const evil = JSON.parse(files['assets/map-places.json']);

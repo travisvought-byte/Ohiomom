@@ -9,7 +9,7 @@
 .sayinghead a{flex:none;font-size:.82rem;padding:.3rem 0 .3rem .15rem}
 .flipbar button{flex:none;display:grid;place-items:center;width:1.75rem;height:1.75rem;padding:0;border:0;border-radius:50%;background:var(--soft);color:var(--ink);font:inherit;cursor:pointer}
 @media (hover:hover){.flipbar button:hover{background:#ffe1ea}}
-.flipbar button:focus-visible{outline:3px solid #7fb8f0;outline-offset:2px}
+.flipbar button:focus-visible{outline:3px solid #1a5fb4;outline-offset:2px}
 .affirmtext{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:clamp(1.1rem,2.7vw,1.25rem);line-height:1.3;margin:.1rem 0 0;color:var(--ink);min-height:calc(5.2*clamp(1.1rem,2.7vw,1.25rem));display:flex;align-items:center}
 .sayhelp{margin:.35rem 0 0;font-size:.8rem;line-height:1.35;color:var(--muted)}
 .sayhelp a{font-weight:600}
