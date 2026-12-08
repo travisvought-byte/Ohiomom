@@ -515,7 +515,7 @@ class SiteTests(unittest.TestCase):
         national = {r['id'] for r in data['resources'] if r['section'] not in own_page}
         for s in data['states']:
             text = (ROOT / 'states' / f"{s['abbr'].lower()}.html").read_text(encoding='utf-8')
-            ids = re.findall(r'<article class="card[^"]*" id="([^"]+)">', text)
+            ids = re.findall(r'<article class="card[^"]*" id="([^"]+)"[^>]*>', text)
             self.assertEqual(len(ids), len(set(ids)), s['name'])
             shown = {i.split('--')[-1] for i in ids}
             have = {i.split('-', 1)[1] for i in shown if not i.startswith('us-')}

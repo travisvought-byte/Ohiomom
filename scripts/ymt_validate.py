@@ -347,6 +347,15 @@ def main():
                 errors.append(f'{rid}: reviewed_on is in the future')
         except ValueError:
             errors.append(f'{rid}: bad reviewed_on')
+        # closes: the last day to sign up, as the listing itself says it. The page shows "Sign-up closed" after it.
+        if 'closes' in r:
+            try:
+                last = date.fromisoformat(r['closes'])
+                written = lib.pretty_date(r['closes'])
+                if written not in r.get('how', '') + r.get('what', ''):
+                    errors.append(f'{rid}: closes is {r["closes"]} but the listing does not say {written}')
+            except (ValueError, TypeError):
+                errors.append(f'{rid}: bad closes date')
 
     # Outside the U.S. (data/ymt/world.json): each listing needs a source, a date, and digits that a phone can dial.
     world = data.get('world', {})

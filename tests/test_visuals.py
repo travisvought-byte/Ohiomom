@@ -106,7 +106,7 @@ class DiagramTests(unittest.TestCase):
                 self.assertNotIn(f'<ul class="{cls}"', text)
         when = re.search(r'<figure class="when">.*?</figure>', read(ROOT / 'christmas.html'), re.S).group(0)
         self.assertIn('<ol role="list">', when)
-        self.assertEqual(when.count('<li>'), 4)
+        self.assertEqual(len(re.findall(r'<li[ >]', when)), 4)
 
     def test_christmas_dates_come_from_the_listing(self):
         data = lib.load()

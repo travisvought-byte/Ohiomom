@@ -4,6 +4,37 @@
 !function(){Array.prototype.forEach.call(document.querySelectorAll("[data-dropdown]"),function(b){var h=b.querySelector("summary");b.addEventListener("keydown",function(e){"Escape"===e.key&&b.open&&(b.open=!1,h.focus())});b.addEventListener("focusout",function(e){b.open&&e.relatedTarget&&!b.contains(e.relatedTarget)&&(b.open=!1)});document.addEventListener("click",function(e){b.open&&!b.contains(e.target)&&(b.open=!1)})})}();
 !function(){"use strict";var d=new Date,m=d.getMonth(),on=10===m||11===m||0===m&&d.getDate()<=6;on||Array.prototype.forEach.call(document.querySelectorAll("[data-season=holiday]"),function(e){e.hidden=!0})}();
 
+// Christmas help that has closed (added December 8, 2026). Works from the date in the visitor's browser, so no rebuild
+// is needed when a deadline passes. An item with data-closes="YYYY-MM-DD" (the last day to sign up) gets a "Sign-up
+// closed" line after that day and moves below the items still open. After the date in data-xmas-end (December 25),
+// [data-xmas="live"] parts hide and [data-xmas="over"] parts show: the page then reads as next year's help.
+// Dates are Ohio time. The same lines are in assets/ymt.js and ohio/assets/site.js.
+(function(){
+  var today=window.ymtToday;
+  if(!today){try{today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});}catch(e){var d=new Date();today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}}
+  var all=function(s){return Array.prototype.slice.call(document.querySelectorAll(s));};
+  var over=false;
+  all('[data-xmas]').forEach(function(el){
+    var past=today>(el.getAttribute('data-xmas-end')||'9999-12-31');
+    if(past)over=true;
+    el.hidden=(el.getAttribute('data-xmas')==='over')?!past:past;
+  });
+  var moved=[];
+  all('[data-closes]').forEach(function(el){
+    if(today<=el.getAttribute('data-closes')||el.querySelector('.closedtag'))return;
+    var text=el.getAttribute('data-closed-text')||(over?'2026 sign-up closed. Check the program’s site for next year’s dates.':'Sign-up closed for 2026');
+    var tag=document.createElement(el.tagName==='LI'?'span':'p');
+    tag.className='closedtag';
+    tag.innerHTML='<span aria-hidden="true">🔒 </span>';
+    tag.appendChild(document.createTextNode(text));
+    if(el.tagName==='LI'){el.appendChild(document.createTextNode(' '));el.appendChild(tag);}
+    else{var h=el.querySelector('h3');if(h&&h.nextSibling)el.insertBefore(tag,h.nextSibling);else el.appendChild(tag);}
+    el.classList.add('closed');
+    if(el.classList.contains('card')&&el.parentNode&&el.parentNode.classList.contains('cards'))moved.push(el);
+  });
+  moved.forEach(function(el){el.parentNode.appendChild(el);});
+})();
+
 // Visit counter (GoatCounter, added November 19, 2026 at the owner's request). It sets no cookie and does not record
 // who the visitor is. It sends only the page's path, never a search, ZIP code or anything typed (those stay in the
 // page or after the #, which is not sent). The path carries the site name so these pages stay apart from the owner's

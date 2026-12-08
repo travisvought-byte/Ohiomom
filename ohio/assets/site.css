@@ -269,6 +269,9 @@ body.county .brandline{font-weight:700;margin:0 0 .4rem}
 .hero .art{float:right;width:clamp(6.5rem,26vw,10rem);height:auto;margin:-.3rem 0 .4rem 1rem}
 @media print{.art,.ohmap{display:none}.glance a,.glance .gtile{break-inside:avoid}}
 @media (forced-colors:active){.glance a,.glance .gtile{border-color:CanvasText}.ohmap path{stroke:CanvasText}.ohmap .own{fill:Highlight}.ohmap .lbl{fill:CanvasText;stroke:Canvas}}
+/* Christmas help that has closed: the line the page adds after the deadline (ohio/assets/site.js) */
+.closedtag{display:inline-block;margin:.2rem 0 .4rem;padding:.15rem .7rem;border:1px solid #8a5a00;border-radius:2rem;background:#fff4d6;color:#4d3200;font-size:.88rem;font-weight:700}
+li .closedtag{margin:0 0 0 .3rem}
 /* home-extras:start. Front-page picture and affirmations. Copied from templates/home-extras.css by scripts/home_extras.py; edit the template. */
 .herotop{display:flex;align-items:center;gap:1rem 2.2rem}
 .herotext{flex:1 1 0;min-width:0}

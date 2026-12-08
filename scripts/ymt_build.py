@@ -373,7 +373,8 @@ def card(r, root='', cid=None):
     rid = esc(cid or r['id'])
     short, rest = split_first(r['what'])
     cls = 'card urgent' if r.get('urgent') else 'card'
-    out = [f'<article class="{cls}" id="{rid}"><h3>{esc(r["name"])}</h3><p class="short">{esc(short)}</p>']
+    closes = f' data-closes="{esc(r["closes"])}"' if r.get('closes') else ''
+    out = [f'<article class="{cls}" id="{rid}"{closes}><h3>{esc(r["name"])}</h3><p class="short">{esc(short)}</p>']
     if r.get('text'):
         out.append(f'<p class="textline">{esc(r["text"])}</p>')
     acts = []
@@ -730,14 +731,18 @@ def campaigns_map(data, by):
 def christmas_when(nat):
     """When Christmas help closes, from the listings on the page: Angel Tree sign-ups in the fall, Toys for Tots
     campaigns from the end of November into December, Operation Santa's postmark date, and 211 any day."""
-    santa = re.search(r'postmarked by ([A-Z][a-z]+ \d{1,2}), \d{4}', nat['us-operation-santa']['how'])
+    santa = re.search(r'postmarked by ([A-Z][a-z]+ \d{1,2}), (\d{4})', nat['us-operation-santa']['how'])
     if not santa:
         sys.exit('scripts/ymt_build.py: the Operation Santa listing no longer gives a postmark date; update christmas_when')
-    steps = [('gift', 'In the fall', 'Many Salvation Army <a href="#xmas-gifts--us-angel-tree">Angel Tree</a> sign-ups close.'),
-             ('gift', 'Late November and December', '<a href="#toys-for-tots">Toys for Tots campaigns</a> close, each on its own date.'),
-             ('letter', santa.group(1), 'Last postmark for a letter to <a href="#xmas-gifts--us-operation-santa">Operation Santa</a>.'),
-             ('phone', 'Any day', 'If something has closed, dial <a href="tel:211">211</a> and ask what is still open.')]
-    items = ''.join(f'<li>{icon(ico)}<span><strong>{esc(when)}</strong> {text}</span></li>' for ico, when, text in steps)
+    closes = nat['us-operation-santa'].get('closes', '')
+    if not closes or lib.pretty_date(closes) != f'{santa.group(1)}, {santa.group(2)}':
+        sys.exit('scripts/ymt_build.py: the Operation Santa "closes" date no longer matches its postmark date')
+    steps = [('gift', 'In the fall', 'Many Salvation Army <a href="#xmas-gifts--us-angel-tree">Angel Tree</a> sign-ups close.', ''),
+             ('gift', 'Late November and December', '<a href="#toys-for-tots">Toys for Tots campaigns</a> close, each on its own date.', ''),
+             ('letter', santa.group(1), 'Last postmark for a letter to <a href="#xmas-gifts--us-operation-santa">Operation Santa</a>.', closes),
+             ('phone', 'Any day', 'If something has closed, dial <a href="tel:211">211</a> and ask what is still open.', '')]
+    items = ''.join(f'<li{f" data-closes={chr(34)}{closes_on}{chr(34)} data-closed-text={chr(34)}Closed for 2026{chr(34)}" if closes_on else ""}>'
+                    f'{icon(ico)}<span><strong>{esc(when)}</strong> {text}</span></li>' for ico, when, text, closes_on in steps)
     return (f'<section class="wrap"><figure class="when"><figcaption>When Christmas help closes</figcaption>'
             f'<ol role="list">{items}</ol></figure></section>')
 
@@ -761,12 +766,18 @@ def build_christmas(data):
     pick = (f'<div class="statepick"><label for="statepick">Christmas help in your state</label>'
             f'<select id="statepick" data-state-pick>{options}</select>'
             f'<a href="county.html">Find your county</a><a href="#toys-for-tots">Toys for Tots campaigns</a></div>')
-    late = ('<div class="localbox xmasnote"><strong>Late in the season?</strong> Many Angel Tree sign-ups closed in the fall, '
+    late = ('<div class="localbox xmasnote" data-xmas="live" data-xmas-end="2026-12-25"><strong>Late in the season?</strong> Many Angel Tree sign-ups closed in the fall, '
             'and each Toys for Tots campaign closes on its own date, some at the end of November and some in December. '
             'Start with your area\'s Toys for Tots campaign today. If something has closed, dial <a href="tel:211">211</a> and ask: '
             '\u201cWhat Christmas help is still open for my kids?\u201d Never pay to sign up for free Christmas help.</div>')
-    lede = ('Worried about Christmas for your kids this year? Here is where to ask for toys, a holiday meal and help with the '
-            'heat bill. Free, and no sign-up here. Pick what you need, or search for your town.')
+    late += ('<div class="localbox xmasnote" data-xmas="over" data-xmas-end="2026-12-25" hidden><strong>Planning for next Christmas?</strong> '
+             'Christmas 2026 has passed, so the programs below are this year\'s and 2027 sign-up dates are not posted yet. '
+             'Check each program\'s site in the fall. '
+             'Help with food, heat and bills is open all year: dial <a href="tel:211">211</a>.</div>')
+    lede = ('<span data-xmas="live" data-xmas-end="2026-12-25">Worried about Christmas for your kids this year? Here is where to ask for toys, a holiday meal and help with the '
+            'heat bill. Free, and no sign-up here. Pick what you need, or search for your town.</span>'
+            '<span data-xmas="over" data-xmas-end="2026-12-25" hidden>Planning ahead for next Christmas? Here is where families usually ask for toys, a holiday meal and help with the '
+            'heat bill, and when sign-ups tend to open. Free, and no sign-up here.</span>')
     site = data['site']
     ohio = (f'<section class="wrap"><div class="localbox"><strong>Ohio mom?</strong> '
             f'<a href="ohio/holidays.html">Christmas and holiday help in Ohio</a> lists Ohio\'s own programs, holiday meals, '

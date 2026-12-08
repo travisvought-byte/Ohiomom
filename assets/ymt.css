@@ -328,6 +328,10 @@ figure.glance{margin:1rem 0 0}
 .rcpick select{font:inherit;padding:.3rem .5rem}
 .rcabout{margin-top:2rem}
 @media (forced-colors:active){.rcchoices .right,.rcchoices .wrong{border-width:4px;border-style:double}}
+/* Christmas help that has closed: the line the page adds after the deadline (assets/ymt.js) */
+.closedtag{display:inline-block;margin:.2rem 0 .4rem;padding:.15rem .7rem;border:1px solid #8a5a00;border-radius:2rem;background:#fff4d6;color:#4d3200;font-size:.88rem;font-weight:700}
+li .closedtag{margin:0 0 0 .3rem}
+.card.closed h3{color:var(--muted)}
 /* home-extras:start. Front-page picture and affirmations. Copied from templates/home-extras.css by scripts/home_extras.py; edit the template. */
 .herotop{display:flex;align-items:center;gap:1rem 2.2rem}
 .herotext{flex:1 1 0;min-width:0}

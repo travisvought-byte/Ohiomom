@@ -30,6 +30,8 @@ function checkCards(d, file) {
   for (const c of all(d, 'article.card')) {
     const kids = [...c.children].map((e) => e.tagName + (e.className ? '.' + e.className.split(' ')[0] : ''));
     const allowed = ['H3', 'P.short', 'P.textline', 'P.actions', 'DETAILS.more'];
+    // The one line the page itself adds after a sign-up deadline (assets/ymt.js), only on a card that has one.
+    if (c.hasAttribute('data-closes')) allowed.push('P.closedtag');
     for (const k of kids) assert(allowed.includes(k), `${file} #${c.id}: unexpected ${k} outside "More about this"`);
     assert(c.querySelector(':scope > h3').textContent.trim(), `${file} #${c.id}: name`);
     assert(c.querySelector(':scope > p.short').textContent.trim().length > 20, `${file} #${c.id}: one line`);
