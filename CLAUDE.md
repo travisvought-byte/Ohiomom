@@ -1,10 +1,10 @@
 # Yoga Mom Talk / OhioMom: notes for Claude
 
-yogamomtalk.com (national, Deborah Vought's project) with OhioMom under `/ohio/`. Hosted as a Wix headless site; this repo is the master copy.
+yogamomtalk.com (national, Deborah Vought's project) with OhioMom under `/ohio/`. Served by GitHub Pages from `main` (CNAME www.yogamomtalk.com); this repo is the master copy. The OhioMom Wix site only holds the page that sends ohiomom.org visitors to yogamomtalk.com/ohio/.
 
 - Build: `python3 scripts/build.py && python3 scripts/ymt_build.py`
 - Check before pushing: `python3 scripts/validate.py`, `python3 scripts/ymt_validate.py`, the `--check` runs in `validate.yml`, and `npm test`
-- Publish with the `publish.yml` workflow after checks pass. Help and crisis resources stay inside the resource sections where people look for them, not at the top of pages.
+- A push to `main` publishes. `publish.yml` (Wix) is retired: running it would replace the ohiomom.org forwarding page. Help and crisis resources stay inside the resource sections where people look for them, not at the top of pages.
 
 ## Owner standards (same in all of Travis's repos)
 

@@ -1,5 +1,6 @@
-name: Publish to Wix
+name: Publish to Wix (retired)
 
+# RETIRED Dec 8, 2026: yogamomtalk.com is served by GitHub Pages; the OhioMom Wix site only forwards ohiomom.org.
 # Run by hand from the Actions tab. "check" only compares the live site with the repository and changes
 # nothing. "publish" sends the files, then reads the site back and compares again.
 # It does not run on its own yet: see README, "Publishing to Wix", for the two steps that turn that on.
@@ -23,6 +24,17 @@ jobs:
   wix:
     runs-on: ubuntu-24.04
     steps:
+      - name: Retired
+        run: |
+          {
+            echo "## Publish to Wix is retired"
+            echo "yogamomtalk.com is served by GitHub Pages from main (CNAME), so a push to main is the publish."
+            echo "The OhioMom Wix site now holds only the page that sends ohiomom.org visitors to yogamomtalk.com/ohio/."
+            echo "Sending this repository there would replace that page, which is why Wix refused with HTTP 500 since Nov 26."
+            echo "Nothing was read or changed."
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat "$GITHUB_STEP_SUMMARY"
+          exit 1
       - uses: actions/checkout@v6
       - name: Publish only from main
         if: inputs.mode == 'publish' && github.ref != 'refs/heads/main'

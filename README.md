@@ -300,6 +300,8 @@ The owner chose on November 20, 2026 to serve the site from GitHub Pages, like t
 
 ## Publishing to Wix
 
+**Retired December 8, 2026.** yogamomtalk.com is served by GitHub Pages from `main`, so a push to `main` publishes. The OhioMom Wix site now holds only the page that sends ohiomom.org visitors to yogamomtalk.com/ohio/; sending this repository there would replace it, and Wix's check refuses (HTTP 500 since November 26). The workflow now stops at its first step. The notes below are kept for history.
+
 Merging a pull request does not change the live site by itself. There are two ways to publish.
 
 **By hand, through the Wix connector.** The changed files are sent through the connector, each one checked by fingerprint against the live copy before and after. This only works for changes small enough to pass through a conversation, so it cannot carry the county data in `assets/us/` (about 5 MB).
