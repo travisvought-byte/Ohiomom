@@ -643,10 +643,15 @@ class SiteTests(unittest.TestCase):
 
     def test_support_group_links(self):
         """Earth Rules' support group finder (December 6, 2026): every state page links its own state's page once, under
-        Take care of me, and the help page's More help made for you links the finder's parents groups."""
+        Take care of me, and the help page's More help made for you links the finder's parents groups. The page's closing
+        list of the same state on the other guides (scripts/family_states.py, December 10, 2026) links it once more."""
         for s in lib.load()['states']:
             html = (ROOT / 'states' / f"{s['abbr'].lower()}.html").read_text(encoding='utf-8')
-            self.assertEqual(html.count('https://earthrules.org/help-groups'), 1, s['abbr'])
+            fam = re.search(r'<!--family-states-->.*?<!--/family-states-->', html, re.S)
+            self.assertIsNotNone(fam, s['abbr'])
+            self.assertEqual(fam.group(0).count('https://earthrules.org/help-groups'), 1, s['abbr'])
+            body = html.replace(fam.group(0), '')
+            self.assertEqual(body.count('https://earthrules.org/help-groups'), 1, s['abbr'])
             want = 'https://earthrules.org/help-groups/' + re.sub(r'[^a-z0-9]+', '-', s['name'].lower()).strip('-') + '.html'
             take = html.split('id="take-care"', 1)[1].split('id="military"', 1)[0]
             self.assertIn(f'<a href="{want}">Support groups in ', take, s['abbr'])
