@@ -1,0 +1,24 @@
+name: HRSA file probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-sw1dpn]
+    paths: ['.github/workflows/hrsa-probe-temp.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          curl -sSL --retry 3 -o h.csv https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv
+          ls -la h.csv; head -c 300 h.csv; echo
+          python3 - <<'PY'
+          import csv, collections
+          r = csv.DictReader(open('h.csv', encoding='utf-8-sig', newline=''))
+          print('COLUMNS', r.fieldnames)
+          cols = ['Site Status Description','Health Center Type Description','Health Center Service Delivery Site Location Setting Description','Health Center Location Type Description']
+          c = {k: collections.Counter() for k in cols}
+          for row in r:
+              for k in cols: c[k][row.get(k, '<MISSING>')] += 1
+          for k in cols: print('VALUES', k, c[k].most_common(15))
+          PY
