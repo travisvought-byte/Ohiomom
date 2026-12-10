@@ -90,8 +90,12 @@ HUD_URL = 'https://data.hud.gov/Housing_Counselor/search?AgencyName=&City=&State
 NEAR_MILES = {'health': 60, 'head_start': 60, 'hud': 75}
 NEAR_MAX = {'health': 3, 'head_start': 3, 'hud': 4}
 HUD_FAR_MILES = 150          # a lone fallback when nothing is within NEAR_MILES['hud']
-HRSA_OK_SETTINGS = {'All Other Clinic Types', 'Hospital', 'Unknown'}
-HRSA_OK_KINDS = {'Service Delivery Site', 'Administrative/Service Delivery Site'}
+# HRSA renamed these values in its December 2026 file: 'Service Site' for the site kind, and settings such as
+# 'Freestanding' and 'Co-located with Hospital'. Both spellings are kept. School-based sites and sites inside a
+# domestic violence shelter stay out, as before (students only; confidential locations).
+HRSA_OK_SETTINGS = {'All Other Clinic Types', 'Hospital', 'Unknown',
+                    'Freestanding', 'Co-located with Hospital', 'Co-located with another organization'}
+HRSA_OK_KINDS = {'Service Delivery Site', 'Administrative/Service Delivery Site', 'Service Site'}
 HUD_OK_STATUS = {'A', 'P'}   # HUD does not publish what the codes mean; 'C' rows are left out
 # Public housing agencies: every one whose office is in the county or whose name names it, topped up to three
 # with the nearest others, then the state's own voucher program where the state runs one.
