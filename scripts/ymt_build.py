@@ -21,6 +21,7 @@ import christmas_data as xmas  # noqa: E402
 import home_extras as extras  # noqa: E402
 import trivia  # noqa: E402
 import ymt_lib as lib  # noqa: E402
+from family_states import state_section  # noqa: E402
 from us_geo import STATE_FIPS  # noqa: E402
 
 ROOT = lib.ROOT
@@ -1544,7 +1545,10 @@ def build_state(data, s):
             + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…') + needs(rows)
             + county_list(data, s) + native_line(s, extra=community_lines(s))
             + '<section class="wrap slim"><p><strong>Meet other moms.</strong> Find a group near you or online. <a href="../connect.html">Meet moms</a></p></section>'
-            + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../') + closing('../'))
+            + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../')
+            # The same state on the family's other free guides, in the same words on every guide (scripts/family_states.py).
+            + state_section(s['abbr'], s['name'], state_slug(s['name']), leave_out=('ymt',), cls='wrap slim', icon=icon('pin', '../') + ' ')
+            + closing('../'))
     path = f'states/{s["abbr"].lower()}.html'
     desc = state_desc(s)
     base = f"https://{data['site']['domain']}/"
