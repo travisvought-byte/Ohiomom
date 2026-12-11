@@ -602,6 +602,26 @@
    "urgent": true
   },
   {
+   "id": "us-dental-medicare-medicaid",
+   "section": "take-care",
+   "also": [
+    "pregnancy-baby",
+    "kinship"
+   ],
+   "scope": "US",
+   "name": "Dental care with Medicare or Medicaid",
+   "org": "Mobility Talk, from CMS and HHS rules",
+   "what": "Medicare does pay the dentist in some cases, including pulling infected teeth, when your mouth must be cleared before or during an organ transplant, heart valve surgery, cancer treatment or dialysis. Medicaid dental care for adults depends on your state, and for children on Medicaid it can't be limited to emergencies.",
+   "how": "Read when Medicare and Medicaid pay, and the steps to get Medicare to pay. Useful for you, or for a parent or grandparent on Medicare.",
+   "url": "https://mobilitytalk.org/dental-coverage.html",
+   "sources": [
+    "https://www.cms.gov/MedicareDentalCoverage/",
+    "https://www.hhs.gov/answers/medicare-and-medicaid/does-medicaid-cover-dental-care/index.html"
+   ],
+   "reviewed_on": "2026-12-11",
+   "chip": "Dental care: Medicare and Medicaid"
+  },
+  {
    "id": "us-psi",
    "section": "take-care",
    "also": [
