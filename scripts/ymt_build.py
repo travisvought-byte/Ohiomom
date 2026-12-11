@@ -56,6 +56,8 @@ GUIDES = {
     'bingo': ('Find Bingo', 'https://www.findbingo.org/', 'bingo games and senior centers near you'),
     'afro': ('Afromaps', 'https://afromaps.org/', 'organizing, land, funding and help for Black communities'),
 }
+# Emily's Guide on the Veteran Resource Guide (December 11, 2026): women veterans, with a page for every state.
+EMILY = 'https://guide.vethomeguard.org/emily/'
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
 # The family court guide on Abuse of Office: custody, child support and divorce, every step, with a page for every state.
@@ -129,7 +131,8 @@ MADE_FOR_YOU = [
 GUIDE_NOTES = {
     'single-parent': f'Going through family court over custody, child support or divorce? The <a href="{AOO_GUIDE}">family court guide</a> '
                      'on Abuse of Office walks through every step, with each state\'s official forms, child support agency and free legal aid.',
-    'military': f'More for military and veteran families, from VA benefits to a family guide for every state: the {guide_link("vets")}.',
+    'military': f'More for military and veteran families, from VA benefits to a family guide for every state: the {guide_link("vets")}. '
+                f'For women veterans, moms included: <a href="{EMILY}">Emily\'s Guide for women veterans</a> has VA women\'s care, maternity and child care help, and women veteran groups in every state.',
     'kids-differently': f'For disability help for the whole family, parents with a disability included, {guide_link("mob")} covers rights, equipment and local programs in every state. '
                         f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
 }
@@ -164,7 +167,8 @@ def state_guide_notes(s):
     return {
         'single-parent': f'In family court in {n}? <a href="{AOO_GUIDE}{state_slug(s["name"])}.html">The family court guide: {n}</a> '
                          f'on Abuse of Office has {n}\'s official forms, child support agency and free legal aid, and every step from filing to appeal.',
-        'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>.',
+        'military': f'More for military and veteran families in {n}, from VA benefits to state veterans offices: <a href="{vets_state(s)}">Veteran Resource Guide: {n}</a>. '
+                    f'For women veterans, moms included: <a href="{EMILY}{s["abbr"].lower()}/">Emily\'s Guide: {n}</a> has the state\'s women veterans program, VA women\'s care and women veteran groups.',
         'kids-differently': f'For disability help for the whole family, parents with a disability included: <a href="{mob_state(s)}">Mobility Talk: {n}</a> lists disability programs, equipment and rights help in {n}. '
                             f'For neurodivergent teens and adults, <a href="{TARDY}">Tardy School</a> on Earth Rules explains social rules and everyday adult skills at their own pace.',
         'take-care': f'Want to talk with people who have been there? <a href="{groups_state(s)}">Support groups in {n}: parents, grief, recovery and family groups</a>, from Earth Rules.',
