@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-07",
+ "checked_on": "2026-12-13",
  "fetch": {
   "ar-adh-lhu": {
    "bytes": 21792,
@@ -50,7 +50,7 @@
    "ok": true
   },
   "mo-dhss-wic": {
-   "bytes": 96567,
+   "bytes": 96959,
    "ok": true
   },
   "more-county-ph": {
@@ -82,11 +82,11 @@
    "ok": true
   },
   "nppes-public-health": {
-   "bytes": 2329107,
+   "bytes": 2330637,
    "ok": true
   },
   "nppes-public-health-agency": {
-   "bytes": 15921503,
+   "bytes": 15927935,
    "ok": true
   },
   "nv-dpbh-chn": {
@@ -110,7 +110,7 @@
    "ok": true
   },
   "pat-affiliates": {
-   "bytes": 863503,
+   "bytes": 863525,
    "ok": true
   },
   "sc-dph-chd": {
@@ -178,7 +178,7 @@
   "mn-mdh-wic columns": "city, name, phone, record, state, street, website, zip",
   "mo-dhss-lpha": "125 in source, 125 usable",
   "mo-dhss-lpha columns": "ADDRESS, CITY, COUNTY, FACILITY, PHONE, ZIP, _lat, _lon",
-  "mo-dhss-wic": "215 in source, 215 usable",
+  "mo-dhss-wic": "216 in source, 216 usable",
   "mo-dhss-wic columns": "ADDRESS, AGENCY_NAME, AgencyID, CITY, COUNTY, FACILITY, HOURS, LATITUDE, LONGITUDE, OBJECTID, PHONE, STATE, ServiceSiteID, ZIP, _lat, _lon",
   "more-county-ph": "5 in source, 5 usable",
   "more-county-ph columns": "city, county, name, phone, record, serves_counties, source_url, state, street, website, zip",
@@ -193,8 +193,8 @@
   "ne-dhhs-lhd columns": "city, county, name, phone, record, serves_counties, state, street, website",
   "nm-doh-pho": "5 in source, 5 usable",
   "nm-doh-pho columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
-  "nppes-public-health": "316 in source, 316 usable",
-  "nppes-public-health-agency": "3372 in source, 3366 usable",
+  "nppes-public-health": "317 in source, 317 usable",
+  "nppes-public-health-agency": "3371 in source, 3365 usable",
   "nv-dpbh-chn": "3 in source, 3 usable",
   "nv-dpbh-chn columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
   "ny-county-hd": "4 in source, 4 usable",
@@ -205,7 +205,7 @@
   "ok-osdh-chd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
   "or-oha-lpha": "11 in source, 11 usable",
   "or-oha-lpha columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
-  "pat-affiliates": "1395 in source, 1366 usable",
+  "pat-affiliates": "1397 in source, 1368 usable",
   "sc-dph-chd": "1 in source, 1 usable",
   "sc-dph-chd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
   "sd-doh-phn": "47 in source, 47 usable",
