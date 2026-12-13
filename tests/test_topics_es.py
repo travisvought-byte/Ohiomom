@@ -127,6 +127,8 @@ class SpanishGuideTests(unittest.TestCase):
         reused |= {x['url'] for w in DATA['topics_es']['listings'].values() for x in w.get('links', [])}
         # The child care list links each state's agency page, which data/ymt/childcare.json and its checks cover.
         reused |= {e['page'] for e in DATA['childcare']['states'].values() if e.get('page')}
+        # The paid leave list links each state program's own page, which data/ymt/paidleave.json and its checks cover.
+        reused |= {e['page'] for e in DATA['paidleave']['states'].values()}
         for t in TOPICS:
             path = ymt_build.es_topic_path(t['slug'])
             main = main_of(path)
@@ -139,7 +141,7 @@ class SpanishGuideTests(unittest.TestCase):
                     self.assertTrue(item.endswith(f'revisado el {lib.fecha(checked_es(t))}'), item)
                     url = re.search(r'href="([^"]+)"', item).group(1)
                     self.assertEqual('(en inglés)' in item, url not in spanish, item)
-                self.assertTrue(any(u in spanish for u in listed) or t['slug'] in ('wic', 'school-meals', 'child-support', 'child-care-help'),
+                self.assertTrue(any(u in spanish for u in listed) or t['slug'] in ('wic', 'school-meals', 'child-support', 'child-care-help', 'leave-at-work'),
                                 f'{path}: links an agency page in Spanish where the agency has one')
             body = re.sub(r'<section class="wrap slim" id="sources">.*?</section>', '', main, flags=re.S)
             for m in re.finditer(r'<a href="(https://[^"]+)"([^>]*)>(.*?)</a>(.{0,12})', body):

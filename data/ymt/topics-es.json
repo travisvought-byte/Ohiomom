@@ -753,6 +753,127 @@
           "Administradores estatales del Fondo para el Cuidado y Desarrollo Infantil (Administración para Niños y Familias)"
         ]
       ]
+    },
+    {
+      "slug": "leave-at-work",
+      "nav": "Licencias y derechos en el trabajo",
+      "h1": "Tiempo libre y sus derechos en el trabajo cuando tiene un bebé",
+      "title": "Licencia familiar pagada por estado, FMLA, derechos en el embarazo y extraer leche en el trabajo",
+      "desc": "Ninguna ley federal paga la licencia familiar, pero 13 estados y D.C. sí. Vea el programa de su estado, la FMLA, cambios en el embarazo y extraer leche.",
+      "lede": "Ninguna ley federal paga la licencia familiar, pero la ley federal sí protege su empleo después de un nacimiento, los cambios que necesita durante el embarazo y su derecho a extraerse leche en el trabajo. Trece estados y el Distrito de Columbia también pagan una licencia para crear lazos con un bebé nuevo.",
+      "glance": [
+        "Trece estados y D.C. tienen programas de licencia familiar pagada. [Vea cada estado](#by-state).",
+        "La ley federal FMLA da hasta 12 semanas de trabajo de licencia con el empleo protegido por un nacimiento, si usted y su empleador califican. Puede ser sin pago.",
+        "Los empleadores con 15 o más empleados deben hacer cambios razonables por el embarazo, el parto y condiciones relacionadas.",
+        "Usted tiene derecho a pausas y a un lugar para extraerse leche, que no sea un baño, durante hasta un año después del nacimiento."
+      ],
+      "sections": [
+        {
+          "id": "paid-leave",
+          "h2": "Licencia familiar pagada",
+          "paras": [
+            "No hay una ley federal que dé o garantice licencia familiar y médica pagada a los trabajadores del sector privado. Trece estados y el Distrito de Columbia tienen leyes que crean programas de licencia familiar y médica pagada para los trabajadores que califican. Cada estado administra su propio programa, fija sus semanas y su pago, y recibe solicitudes a su manera.",
+            "Hawái tiene una ley que da licencia pagada por discapacidad temporal. New Hampshire, Vermont y Virginia tienen programas voluntarios que permiten a algunos trabajadores y empleadores comprar un seguro privado de licencia."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "El programa de su estado",
+          "table": "paidleave",
+          "paras": [
+            "Cada programa de la lista lleva a su propia página, en inglés. Las semanas que aparecen son de licencia pagada para crear lazos con un nuevo hijo; la página del programa dice quién califica y cuándo solicitar."
+          ]
+        },
+        {
+          "id": "fmla",
+          "h2": "Licencia sin pago con el empleo protegido (FMLA)",
+          "paras": [
+            "La Ley de Licencia Familiar y Médica (FMLA) da a los trabajadores que califican hasta 12 semanas de trabajo de licencia con el empleo protegido por el nacimiento de un hijo y para crear lazos con el bebé, durante los 12 meses después del nacimiento. La licencia FMLA puede ser sin pago, y puede tomarse al mismo tiempo que la licencia pagada de su empleador."
+          ],
+          "list_intro": "Usted califica cuando se cumple todo esto:",
+          "list": [
+            "Su empleador es una empresa privada con 50 o más empleados, una agencia pública de cualquier tamaño, o una escuela primaria o secundaria pública o privada.",
+            "Ha trabajado allí al menos 12 meses, y al menos 1,250 horas en los 12 meses antes de la licencia.",
+            "Su empleador tiene al menos 50 empleados a 75 millas o menos de donde usted trabaja."
+          ],
+          "paras_after": [
+            "También puede usar la licencia FMLA para el cuidado prenatal y para cualquier tiempo en que no pueda trabajar por el embarazo."
+          ]
+        },
+        {
+          "id": "pregnancy",
+          "h2": "Cambios en el trabajo durante el embarazo (PWFA)",
+          "paras": [
+            "La Ley de Equidad para Trabajadoras Embarazadas (PWFA) entró en vigor el 27 de junio de 2023. Los empleadores con 15 o más empleados deben dar un ajuste razonable para las limitaciones conocidas por el embarazo, el parto o condiciones médicas relacionadas, a menos que les cause una dificultad excesiva.",
+            "Un ajuste puede ser un cambio en su horario, como menos horas, trabajo de medio tiempo o una hora de entrada más tarde. Su empleador no puede exigirle que tome una licencia si puede darle otro ajuste razonable."
+          ]
+        },
+        {
+          "id": "pumping",
+          "h2": "Extraerse leche en el trabajo (PUMP Act)",
+          "paras": [
+            "La ley federal exige que los empleadores den pausas razonables para extraerse leche materna, y un lugar para hacerlo, que no sea un baño, protegido de la vista y libre de interrupciones. Estos derechos duran hasta un año después del nacimiento de su hijo.",
+            "La ley PUMP for Nursing Mothers Act extendió estos derechos a más trabajadores, como trabajadores agrícolas, enfermeras, maestras, choferes de camiones y taxis, trabajadoras de cuidado en el hogar y gerentes."
+          ]
+        }
+      ],
+      "steps_h2": "Qué hacer",
+      "steps": [
+        "Busque su estado en [la lista](#by-state) y lea su página para saber quién califica y cómo solicitar.",
+        "Dígale a su empleador lo que necesita: licencia, un cambio de horario o de tareas, o un lugar para extraerse leche.",
+        "Si su empleador dice que no, llame a la EEOC al [1-800-669-4000](tel:+18006694000) sobre cambios por el embarazo, o a la División de Horas y Salarios al [1-866-487-9243](tel:+18664879243) sobre la licencia FMLA y extraerse leche."
+      ],
+      "cards": {
+        "leave-eeoc": {
+          "name": "EEOC: derechos en el trabajo durante el embarazo",
+          "org": "Comisión para la Igualdad de Oportunidades en el Empleo (EEOC) de EE. UU.",
+          "what": "Responde preguntas sobre la Ley de Equidad para Trabajadoras Embarazadas y la discriminación por embarazo en el trabajo, y recibe denuncias contra empleadores.",
+          "how": "Llame o lea lo que cubre la ley. Una denuncia debe presentarse dentro de 180 días, o 300 días donde una ley estatal o local también cubre a su empleador."
+        },
+        "leave-whd": {
+          "name": "División de Horas y Salarios: licencia FMLA y extraer leche",
+          "org": "Departamento de Trabajo de EE. UU., División de Horas y Salarios",
+          "what": "Responde preguntas sobre la licencia FMLA y sobre las pausas y el lugar para extraerse leche en el trabajo.",
+          "how": "Llame o lea las reglas para extraerse leche, y pregunte cómo presentar una queja si su empleador se niega.",
+          "phone_label": "1-866-4US-WAGE"
+        }
+      },
+      "routes": [
+        [
+          "Niños con discapacidad",
+          "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."
+        ],
+        [
+          "Familias militares y de veteranos",
+          "La [Veteran Resource Guide](guide:vets), en inglés, cubre los beneficios para familias militares y de veteranos."
+        ],
+        [
+          "Familias nativas",
+          "[Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."
+        ]
+      ],
+      "sources": [
+        [
+          "https://www.dol.gov/agencies/wb/featured-paid-leave",
+          "Licencia pagada (Departamento de Trabajo de EE. UU., Oficina de la Mujer)"
+        ],
+        [
+          "https://www.dol.gov/agencies/whd/fact-sheets/28q-taking-leave-for-birth-placement-child",
+          "Hoja informativa n.º 28Q: licencia por nacimiento, colocación y lazos con un hijo bajo la FMLA (División de Horas y Salarios)"
+        ],
+        [
+          "https://www.dol.gov/agencies/whd/pump-at-work",
+          "Extraerse leche en el trabajo (División de Horas y Salarios)"
+        ],
+        [
+          "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+          "Lo que debe saber sobre la Ley de Equidad para Trabajadoras Embarazadas (EEOC)"
+        ],
+        [
+          "https://www.eeoc.gov/publications/legal-rights-pregnant-workers-under-federal-law",
+          "Derechos legales de las trabajadoras embarazadas bajo la ley federal (EEOC)"
+        ]
+      ]
     }
   ]
 }

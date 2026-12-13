@@ -1276,6 +1276,172 @@
           "State and Territory Child Care and Development Fund Administrators (Administration for Children and Families)"
         ]
       ]
+    },
+    {
+      "slug": "leave-at-work",
+      "checked_on": "2026-12-13",
+      "nav": "Leave and rights at work",
+      "icon": "calendar",
+      "h1": "Time off and your rights at work when you have a baby",
+      "title": "Paid family leave by state, FMLA, pregnancy rights and pumping at work",
+      "desc": "No federal law pays for family leave, but 13 states and D.C. do. Find your state program, unpaid FMLA leave, pregnancy changes at work and pumping rights.",
+      "lede": "No federal law pays for family leave, but federal law does protect your job after a birth, changes you need while pregnant, and your right to pump at work. Thirteen states and the District of Columbia also pay for leave to bond with a new baby.",
+      "glance": [
+        [
+          "calendar",
+          "Thirteen states and D.C. have paid family leave programs. [See every state](#by-state)."
+        ],
+        [
+          "doc",
+          "The federal FMLA gives up to 12 workweeks of job-protected leave for a birth, if you and your employer qualify. It may be unpaid."
+        ],
+        [
+          "scales",
+          "Employers with 15 or more employees must make reasonable changes for pregnancy, childbirth and related conditions."
+        ],
+        [
+          "bottle",
+          "You have a right to break time and a place to pump, other than a bathroom, for up to one year after the birth."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "paid-leave",
+          "h2": "Paid family leave",
+          "paras": [
+            "There is no federal law that provides or guarantees paid family and medical leave for workers in the private sector. Thirteen states and the District of Columbia have laws that create paid family and medical leave programs for eligible workers. Each state runs its own program, sets its own weeks and pay, and takes claims its own way.",
+            "Hawaii has a law that provides paid temporary disability leave. New Hampshire, Vermont and Virginia have voluntary programs that let some workers and employers buy private leave insurance."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "Your state's program",
+          "table": "paidleave",
+          "paras": [
+            "Each program below links to its own page. The weeks shown are paid leave to bond with a new child; the program's page says who qualifies and when to apply."
+          ]
+        },
+        {
+          "id": "fmla",
+          "h2": "Unpaid, job-protected leave (FMLA)",
+          "paras": [
+            "The Family and Medical Leave Act gives eligible workers up to 12 workweeks of job-protected leave for the birth of a child and to bond with the baby, during the 12 months after the birth. FMLA leave may be unpaid, and it can run at the same time as paid leave from your employer."
+          ],
+          "list_intro": "You are eligible when all of these are true:",
+          "list": [
+            "Your employer is a private employer with 50 or more employees, a public agency of any size, or a public or private elementary or secondary school.",
+            "You have worked there for at least 12 months, and at least 1,250 hours in the 12 months before the leave.",
+            "Your employer has at least 50 employees within 75 miles of where you work."
+          ],
+          "paras_after": [
+            "You can also use FMLA leave for prenatal care and for any time you cannot work because of pregnancy."
+          ]
+        },
+        {
+          "id": "pregnancy",
+          "h2": "Changes at work while you are pregnant (PWFA)",
+          "paras": [
+            "The Pregnant Workers Fairness Act took effect June 27, 2023. Employers with 15 or more employees must provide a reasonable accommodation for known limitations from pregnancy, childbirth or related medical conditions, unless it would cause an undue hardship.",
+            "An accommodation can be a change to your work schedule, such as shorter hours, part-time work or a later start time. Your employer may not require you to take leave if another reasonable accommodation can be provided."
+          ]
+        },
+        {
+          "id": "pumping",
+          "h2": "Pumping at work (PUMP Act)",
+          "paras": [
+            "Federal law requires employers to give reasonable break time to pump breast milk, and a place to pump, other than a bathroom, that is shielded from view and free from intrusion. These rights last for up to one year after your child's birth.",
+            "The PUMP for Nursing Mothers Act extended these rights to more workers, including agricultural workers, nurses, teachers, truck and taxi drivers, home care workers and managers."
+          ]
+        }
+      ],
+      "steps_h2": "What to do",
+      "steps": [
+        [
+          "pin",
+          "Find your state in [the list](#by-state) and read its page for who qualifies and how to apply."
+        ],
+        [
+          "people",
+          "Tell your employer what you need: leave, a change to your schedule or duties, or a place to pump."
+        ],
+        [
+          "phone",
+          "If your employer says no, call the EEOC at [1-800-669-4000](tel:+18006694000) about pregnancy changes, or the Wage and Hour Division at [1-866-487-9243](tel:+18664879243) about FMLA leave and pumping."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "leave-eeoc",
+          "name": "EEOC: pregnancy rights at work",
+          "org": "U.S. Equal Employment Opportunity Commission",
+          "what": "Answers questions about the Pregnant Workers Fairness Act and pregnancy discrimination at work, and takes charges against employers.",
+          "how": "Call or read what the law covers. A charge must be filed within 180 days, or 300 days where a state or local law also covers your employer.",
+          "phone": "800-669-4000",
+          "url": "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+          "sources": [
+            "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+            "https://www.eeoc.gov/publications/legal-rights-pregnant-workers-under-federal-law"
+          ]
+        },
+        {
+          "id": "leave-whd",
+          "name": "Wage and Hour Division: FMLA leave and pumping",
+          "org": "U.S. Department of Labor, Wage and Hour Division",
+          "what": "Answers questions about FMLA leave and about break time and space to pump at work.",
+          "how": "Call or read the pumping rules, and ask how to file a complaint if your employer refuses.",
+          "phone": "866-487-9243",
+          "phone_label": "1-866-4US-WAGE",
+          "url": "https://www.dol.gov/agencies/whd/pump-at-work",
+          "sources": [
+            "https://www.dol.gov/agencies/whd/pump-at-work",
+            "https://www.dol.gov/agencies/whd/fact-sheets/28q-taking-leave-for-birth-placement-child"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "blocks",
+          "Children with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers benefits for military and veteran families."
+        ],
+        [
+          "pin",
+          "Native families",
+          "[Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ]
+      ],
+      "related": [
+        "pregnancy-coverage",
+        "child-care-help",
+        "tax-credits"
+      ],
+      "sources": [
+        [
+          "https://www.dol.gov/agencies/wb/featured-paid-leave",
+          "Paid leave (U.S. Department of Labor, Women's Bureau)"
+        ],
+        [
+          "https://www.dol.gov/agencies/whd/fact-sheets/28q-taking-leave-for-birth-placement-child",
+          "Fact Sheet #28Q: leave for birth, placement and bonding under the FMLA (Wage and Hour Division)"
+        ],
+        [
+          "https://www.dol.gov/agencies/whd/pump-at-work",
+          "Pump at work (Wage and Hour Division)"
+        ],
+        [
+          "https://www.eeoc.gov/wysk/what-you-should-know-about-pregnant-workers-fairness-act",
+          "What you should know about the Pregnant Workers Fairness Act (EEOC)"
+        ],
+        [
+          "https://www.eeoc.gov/publications/legal-rights-pregnant-workers-under-federal-law",
+          "Legal rights for pregnant workers under federal law (EEOC)"
+        ]
+      ]
     }
   ]
 }

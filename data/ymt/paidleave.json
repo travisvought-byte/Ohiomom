@@ -1,0 +1,162 @@
+{
+ "_how": "State paid family leave programs: the 13 states and D.C. that the U.S. Department of Labor's Women's Bureau counts as having a paid family and medical leave program (dol_source). Each entry was read on checked_on from the program's own page ('page', plus any 'sources'): the program, the agency, 'weeks' of paid leave to bond with a new child, and in 'note' only what that page states (extra weeks, pay, the 2026 weekly maximum). 'starts' is the start of benefits where the page states it. Built into each state page (pregnancy and new baby row) and the list on help/leave-at-work.html by scripts/ymt_build.py.",
+ "checked_on": "2026-12-13",
+ "dol_source": "https://www.dol.gov/agencies/wb/featured-paid-leave",
+ "states": {
+  "CA": {
+   "program": "Paid Family Leave",
+   "agency": "Employment Development Department (EDD)",
+   "page": "https://edd.ca.gov/en/disability/paid-family-leave/",
+   "weeks": 8,
+   "note": "Up to 8 weeks in a 12-month period. Weekly benefits run from $50 to $1,765.",
+   "note_es": "Hasta 8 semanas en un período de 12 meses. El beneficio semanal va de $50 a $1,765.",
+   "phone": "877-238-4373",
+   "phone_label": "Help applying online",
+   "sources": [
+    "https://edd.ca.gov/en/disability/paid-family-leave/step-2-apply/"
+   ]
+  },
+  "CO": {
+   "program": "FAMLI (Paid Family and Medical Leave Insurance)",
+   "agency": "Colorado FAMLI Division",
+   "page": "https://famli.colorado.gov/individuals-and-families",
+   "weeks": 12,
+   "note": "Up to 4 more weeks for pregnancy or childbirth complications. Pays up to 90 percent of your average weekly wage, capped at $1,381 a week as of January 1, 2026.",
+   "note_es": "Hasta 4 semanas más por complicaciones del embarazo o del parto. Paga hasta el 90 por ciento de su salario semanal promedio, con un máximo de $1,381 por semana desde el 1 de enero de 2026.",
+   "sources": [
+    "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
+   ]
+  },
+  "CT": {
+   "program": "CT Paid Leave",
+   "agency": "Connecticut Paid Leave Authority",
+   "page": "https://www.ctpaidleave.org/how-ct-paid-leave-works",
+   "weeks": 12,
+   "note": "Up to 12 weeks in a 12-month period, with the possibility of 2 more weeks for incapacity during pregnancy. The Authority has no phone line; use its Contact Us page.",
+   "note_es": "Hasta 12 semanas en un período de 12 meses, con la posibilidad de 2 semanas más por incapacidad durante el embarazo. La agencia no tiene línea telefónica; use su página de contacto."
+  },
+  "DC": {
+   "program": "DC Paid Family Leave",
+   "agency": "DC Department of Employment Services (DOES), Office of Paid Family Leave",
+   "page": "https://dcpaidfamilyleave.dc.gov/parental-leave/",
+   "weeks": 12,
+   "note": "Also 2 weeks of prenatal leave. Pays 90 percent of wages up to 1.5 times DC's minimum wage, and 50 percent of wages above that.",
+   "note_es": "También 2 semanas de licencia prenatal. Paga el 90 por ciento del salario hasta 1.5 veces el salario mínimo de DC, y el 50 por ciento del salario por encima de eso.",
+   "phone": "202-899-3700",
+   "phone_label": "Office of Paid Family Leave",
+   "sources": [
+    "https://dcpaidfamilyleave.dc.gov/program-updates/"
+   ]
+  },
+  "DE": {
+   "program": "Delaware Paid Leave",
+   "agency": "Delaware Department of Labor",
+   "page": "https://labor.delaware.gov/delaware-paid-leave/employees/",
+   "weeks": 12,
+   "note": "Up to 12 weeks a year of parental leave, and 12 weeks of all leave combined.",
+   "note_es": "Hasta 12 semanas al año de licencia parental, y 12 semanas en total sumando todas las licencias.",
+   "phone": "302-761-8375",
+   "phone_label": "Delaware Paid Leave",
+   "starts": "Claims started in January 2026.",
+   "starts_es": "Las solicitudes comenzaron en enero de 2026."
+  },
+  "MA": {
+   "program": "Paid Family and Medical Leave (PFML)",
+   "agency": "Department of Family and Medical Leave",
+   "page": "https://www.mass.gov/info-details/paid-family-and-medical-leave-pfml-overview-and-benefits",
+   "weeks": 12,
+   "note": "Up to 26 weeks of family and medical leave combined in a benefit year. In 2026, the maximum weekly benefit is $1,230.39.",
+   "note_es": "Hasta 26 semanas de licencia familiar y médica sumadas en un año de beneficios. En 2026, el beneficio semanal máximo es $1,230.39.",
+   "phone": "833-344-7365",
+   "phone_label": "Department of Family and Medical Leave"
+  },
+  "MD": {
+   "program": "Maryland FAMLI (Family and Medical Leave Insurance)",
+   "agency": "Maryland Department of Labor",
+   "page": "https://paidleave.maryland.gov/",
+   "weeks": 12,
+   "note": "Up to 12 weeks of paid, job-protected leave, including to welcome a new child.",
+   "note_es": "Hasta 12 semanas de licencia pagada y con el empleo protegido, también para recibir a un nuevo hijo.",
+   "starts": "Benefits start January 1, 2028; nothing is paid before then.",
+   "starts_es": "Los beneficios empiezan el 1 de enero de 2028; antes de esa fecha no se paga nada."
+  },
+  "ME": {
+   "program": "Maine Paid Family and Medical Leave",
+   "agency": "Maine Department of Labor",
+   "page": "https://www.maine.gov/paidleave/",
+   "weeks": 12,
+   "note": "Up to 12 weeks of paid time off, including to bond with a child after birth, fostering or adoption.",
+   "note_es": "Hasta 12 semanas de tiempo libre pagado, también para crear lazos con un niño después del nacimiento, la crianza temporal o la adopción.",
+   "phone": "207-621-5024",
+   "phone_label": "Paid Family and Medical Leave",
+   "starts": "Benefits began in 2026.",
+   "starts_es": "Los beneficios comenzaron en 2026."
+  },
+  "MN": {
+   "program": "Minnesota Paid Leave",
+   "agency": "Minnesota Department of Employment and Economic Development (DEED)",
+   "page": "https://mn.gov/deed/assets/paid-leave-at-a-glance-eng-acc_tcm1045-708826.pdf",
+   "weeks": 12,
+   "note": "Up to 12 weeks of family leave, and up to 20 weeks combined. The average worker gets 77 percent of normal pay.",
+   "note_es": "Hasta 12 semanas de licencia familiar, y hasta 20 semanas en total. El trabajador promedio recibe el 77 por ciento de su sueldo normal.",
+   "phone": "844-556-0444",
+   "phone_label": "Minnesota Paid Leave (toll-free)",
+   "starts": "Benefits began January 1, 2026.",
+   "starts_es": "Los beneficios comenzaron el 1 de enero de 2026."
+  },
+  "NJ": {
+   "program": "Family Leave Insurance",
+   "agency": "New Jersey Department of Labor and Workforce Development, Division of Temporary Disability and Family Leave Insurance",
+   "page": "https://www.nj.gov/labor/myleavebenefits/worker/maternity/",
+   "weeks": 12,
+   "note": "Up to 12 weeks in one stretch, or up to 8 weeks (56 days) taken apart before the child's first birthday. Pays 85 percent of your average weekly wage, up to $1,119 a week in 2026.",
+   "note_es": "Hasta 12 semanas seguidas, o hasta 8 semanas (56 días) separadas antes del primer cumpleaños del niño. Paga el 85 por ciento de su salario semanal promedio, hasta $1,119 por semana en 2026."
+  },
+  "NY": {
+   "program": "Paid Family Leave",
+   "agency": "New York State Workers' Compensation Board",
+   "page": "https://paidfamilyleave.ny.gov/benefits",
+   "weeks": 12,
+   "note": "Up to 12 weeks of job-protected, paid time off at 67 percent of your average weekly wage. In 2026, the maximum weekly benefit is $1,228.53.",
+   "note_es": "Hasta 12 semanas de tiempo libre pagado y con el empleo protegido, al 67 por ciento de su salario semanal promedio. En 2026, el beneficio semanal máximo es $1,228.53.",
+   "phone": "844-337-6303",
+   "phone_label": "Paid Family Leave Helpline",
+   "sources": [
+    "https://paidfamilyleave.ny.gov/2026"
+   ]
+  },
+  "OR": {
+   "program": "Paid Leave Oregon",
+   "agency": "Oregon Employment Department",
+   "page": "https://paidleave.oregon.gov/employees/overview.html",
+   "weeks": 12,
+   "note": "Up to 2 more weeks (14 in all) if you are pregnant, have given birth or have childbirth-related health needs. Bonding leave is for the first year after the birth.",
+   "note_es": "Hasta 2 semanas más (14 en total) si está embarazada, dio a luz o tiene necesidades de salud por el parto. La licencia para crear lazos es durante el primer año después del nacimiento.",
+   "phone": "833-854-0166",
+   "phone_label": "Paid Leave Oregon (toll-free)"
+  },
+  "RI": {
+   "program": "Temporary Caregiver Insurance (TCI)",
+   "agency": "Rhode Island Department of Labor and Training",
+   "page": "https://dlt.ri.gov/individuals/temporary-disability-caregiver-insurance",
+   "weeks": 8,
+   "note": "Up to 8 weeks of paid leave to bond with a new child or care for a seriously ill loved one.",
+   "note_es": "Hasta 8 semanas de licencia pagada para crear lazos con un nuevo hijo o cuidar a un ser querido gravemente enfermo.",
+   "phone": "401-462-8420",
+   "phone_label": "TDI and TCI Claimant Call Center"
+  },
+  "WA": {
+   "program": "Paid Family and Medical Leave",
+   "agency": "Washington Paid Family and Medical Leave (state program)",
+   "page": "https://paidleave.wa.gov/find-out-how-paid-leave-works/",
+   "weeks": 12,
+   "note": "Up to 16 weeks of medical and family leave combined, or 18 with a pregnancy condition that leaves you unable to work. Pays up to 90 percent of your weekly pay, up to $1,647 a week in 2026.",
+   "note_es": "Hasta 16 semanas de licencia médica y familiar sumadas, o 18 si una condición del embarazo le impide trabajar. Paga hasta el 90 por ciento de su sueldo semanal, hasta $1,647 por semana en 2026.",
+   "phone": "833-717-2273",
+   "phone_label": "Paid Leave Customer Care",
+   "sources": [
+    "https://paidleave.wa.gov/get-help/"
+   ]
+  }
+ }
+}
