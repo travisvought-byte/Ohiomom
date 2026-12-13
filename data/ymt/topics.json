@@ -1442,6 +1442,112 @@
           "Legal rights for pregnant workers under federal law (EEOC)"
         ]
       ]
+    },
+    {
+      "slug": "kids-health-coverage",
+      "checked_on": "2026-12-13",
+      "nav": "Health coverage for kids",
+      "icon": "clinic",
+      "h1": "Health coverage for kids, state by state",
+      "title": "Medicaid and CHIP for kids in every state: program name, income limit and how to apply",
+      "desc": "Free or low-cost health coverage for kids and teens: find your state's Medicaid and CHIP program, its income limit and where to apply, any time of year.",
+      "lede": "Every state gives free or low-cost health coverage to children and teens through Medicaid and the Children's Health Insurance Program (CHIP). Each state names its own program and sets its own income limit, so start with your state below.",
+      "glance": [
+        [
+          "clinic",
+          "Every state's CHIP covers check-ups, shots, doctor and hospital visits, prescriptions, and dental and vision care."
+        ],
+        [
+          "calendar",
+          "You can apply for Medicaid or CHIP any time of year, and coverage can start right away if your child qualifies."
+        ],
+        [
+          "refresh",
+          "Once a child under 19 is enrolled, the state must keep them covered for 12 months, even if your income changes."
+        ],
+        [
+          "pin",
+          "Your state's program, its income limit and where to apply are in the list below."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "How Medicaid and CHIP cover children",
+          "paras": [
+            "Medicaid covers children in families with low income. CHIP covers children in families that earn too much money to qualify for Medicaid. Each state runs its own program, gives it its own name and decides who qualifies, within federal rules.",
+            "Routine well-child doctor and dental visits are free under CHIP. You may pay copayments for other services, and some states charge a monthly premium, but a family never pays more than 5 percent of its income for the year.",
+            "Since January 1, 2024, states must give children under 19 twelve months of continuous coverage in Medicaid and CHIP, so a child stays covered for a full year once enrolled."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "Your state's program",
+          "table": "chip",
+          "paras": [
+            "Each state below links to its agency's own page for families. Where the state's page states an income limit for children, it is shown; where it does not, ask the agency or apply, and the state will check every program your child may qualify for."
+          ]
+        }
+      ],
+      "steps_h2": "How to apply",
+      "steps": [
+        [
+          "pin",
+          "Find [your state in the list](#by-state) and open its agency page."
+        ],
+        [
+          "doc",
+          "Gather proof of your family's income and your child's birth date and Social Security number, if they have one."
+        ],
+        [
+          "phone",
+          "Apply online or by phone with your state, or through [HealthCare.gov](https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/), which sends your application to your state if your child looks eligible."
+        ]
+      ],
+      "cards": [
+        {
+          "use": "us-insure-kids"
+        },
+        {
+          "use": "us-health-centers"
+        }
+      ],
+      "routes": [
+        [
+          "blocks",
+          "Children with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers health care for military and veteran families."
+        ],
+        [
+          "pin",
+          "Native families",
+          "[Nina's Map](guide:nina) lists Indian health clinics and tribal help state by state."
+        ]
+      ],
+      "related": [
+        "pregnancy-coverage",
+        "immigrant-families",
+        "school-meals"
+      ],
+      "sources": [
+        [
+          "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+          "Children's Health Insurance Program (CHIP) (HealthCare.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid/enrollment-strategies/continuous-eligibility-medicaid-and-chip-coverage",
+          "Continuous eligibility for Medicaid and CHIP coverage (Medicaid.gov)"
+        ],
+        [
+          "https://www.insurekidsnow.gov/",
+          "Insure Kids Now (U.S. Department of Health and Human Services)"
+        ]
+      ]
     }
   ]
 }

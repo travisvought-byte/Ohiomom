@@ -21,7 +21,7 @@ import ymt_validate  # noqa: E402
 DATA = lib.load()
 TOPICS = ymt_build.topics(DATA)
 WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families',
-          'child-care-help', 'leave-at-work'}
+          'child-care-help', 'leave-at-work', 'kids-health-coverage'}
 
 
 class Page(HTMLParser):
@@ -108,6 +108,8 @@ class TopicPageTests(unittest.TestCase):
             reused |= {e['page'] for e in DATA['childcare']['states'].values() if e.get('page')}
             # The paid leave list links each state program's own page, which data/ymt/paidleave.json and its checks cover.
             reused |= {e['page'] for e in DATA['paidleave']['states'].values()}
+            # The kids' coverage list links each state program's page and apply page, which data/ymt/chip.json and its checks cover.
+            reused |= {u for e in DATA['chip']['states'].values() for u in (e['page'], e.get('apply_url')) if u}
             for href in re.findall(r'href="(https://[^"]+)"', main):
                 with self.subTest(page=path, href=href):
                     if href in guides or href in reused:
@@ -319,6 +321,78 @@ class TopicPageTests(unittest.TestCase):
         self.assertIn('paidleave CA: weeks is a whole number of weeks', found)
         self.assertIn('paidleave CA: missing note_es', found)
         self.assertIn('paidleave MD: starts and starts_es go together', found)
+
+    def test_kids_health_coverage_by_state(self):
+        """Every state with an entry in data/ymt/chip.json shows its own children's Medicaid and CHIP program as the
+        health coverage card in its pregnancy and new baby row, with the agency, its page, where to apply, the phone and
+        the income limit where the state's page states one; a state with no entry keeps the national Insure Kids Now card.
+        The Spanish state page carries the same program, and the guide and its Spanish twin list every state with an
+        entry and name the ones without."""
+        c = DATA['chip']
+        self.assertEqual(len(c['states']) + len(c['missing']), len(DATA['states']))
+        for s in DATA['states']:
+            st = s['abbr'].lower()
+            e = c['states'].get(s['abbr'])
+            text = read(f'states/{st}.html')
+            row = re.search(r'<details class="need" id="pregnancy-baby">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            card = re.search(rf'<article class="card" id="{st}-coverage">.*?</article>', row, re.S)
+            with self.subTest(state=s['abbr']):
+                self.assertIsNotNone(card)
+                card = card.group(0)
+                if not e:
+                    self.assertNotIn('Health coverage for kids in', card)
+                    self.assertNotIn('id="seguro-ninos"', read(f'es/latino/{st}.html'))
+                    continue
+                where = 'the District of Columbia' if s['abbr'] == 'DC' else s['name']
+                self.assertIn(f'Health coverage for kids in {ymt_build.esc(where)}', card)
+                self.assertIn(ymt_build.esc(e['agency']), card)
+                self.assertIn(f'href="{ymt_build.esc(e["page"])}"', card)
+                self.assertIn(c['federal_source'], card)
+                if e.get('apply_url') and e['apply_url'] != e['page']:
+                    self.assertIn(f'href="{ymt_build.esc(e["apply_url"])}"', card)
+                if e.get('phone'):
+                    self.assertIn(f'Call {e["phone"]}', card)
+                self.assertIn(ymt_build.esc(e['income']) if e.get('income') else 'Ask the agency about the income limit', card)
+                es = re.search(r'<section class="wrap slim" id="seguro-ninos">.*?</section>', read(f'es/latino/{st}.html'), re.S)
+                self.assertIsNotNone(es)
+                es = es.group(0)
+                self.assertIn(f'<h2>Seguro médico para niños en {ymt_build.esc(s["name"])}</h2>', es)
+                self.assertIn(f'href="{ymt_build.esc(e["page"])}"', es)
+                self.assertIn('es/help/kids-health-coverage.html#by-state', es)
+                self.assertIn(ymt_build.esc(e['income_es']) if e.get('income_es') else 'Pregunte en la agencia', es)
+                if e.get('phone'):
+                    self.assertIn(f'Llamar al {e["phone"]}', es)
+        for rel, lang in (('help/kids-health-coverage.html', 'en'), ('es/help/kids-health-coverage.html', 'es')):
+            section = re.search(r'<section class="wrap slim" id="by-state">.*?</section>', read(rel), re.S).group(0)
+            items = re.findall(r'<li><a href="[^"]*states/([a-z]{2})\.html"[^>]*>[^<]+</a>: (.*?)</li>', section)
+            with self.subTest(page=rel):
+                self.assertEqual(sorted(code.upper() for code, _ in items), sorted(c['states']))
+                for code, rest in items:
+                    e = c['states'][code.upper()]
+                    self.assertIn(f'href="{ymt_build.esc(e["page"])}"', rest)
+                    income = e.get('income_es' if lang == 'es' else 'income')
+                    if income:
+                        self.assertIn(ymt_build.esc(income), rest)
+                with_income = sum(1 for e in c['states'].values() if e.get('income'))
+                self.assertIn(f' {with_income} ', section)
+                for st in c['missing']:
+                    self.assertIn(ymt_build.esc(next(s['name'] for s in DATA['states'] if s['abbr'] == st)), section)
+
+    def test_validator_refuses_bad_chip_entries(self):
+        bad = copy.deepcopy(DATA)
+        bad['chip']['states']['ZZ'] = {'program': 'x', 'agency': 'x', 'page': 'https://example.com/kids'}
+        bad['chip']['states']['OH'] = dict(bad['chip']['states']['OH'], phone='1-800-KIDS', income_es='', income='x')
+        bad['chip']['states']['TX'] = dict(bad['chip']['states']['TX'], apply_url='https://apply.example.org/')
+        bad['chip']['missing'] = dict(bad['chip']['missing'], OH='x')
+        errors = []
+        ymt_validate.check_chip(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn('chip ZZ: not a state code', found)
+        self.assertIn('https://example.com/kids is not a government site', found)
+        self.assertIn('chip OH: phone must be NNN-NNN-NNNN', found)
+        self.assertIn('chip OH: income and income_es go together', found)
+        self.assertIn('chip OH: both listed and missing', found)
+        self.assertIn('https://apply.example.org/ is neither a government site nor a known state apply portal', found)
 
     def test_validator_passes(self):
         with redirect_stdout(io.StringIO()):
