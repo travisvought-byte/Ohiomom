@@ -24,7 +24,9 @@ TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.h
                # Medicaid after pregnancy, by state (data/ymt/postpartum.json): CMS and the state Medicaid agencies it cites.
                'www.cms.gov', 'www.dhs.wisconsin.gov', 'humanservices.arkansas.gov',
                # Help paying for child care: the federal Office of Child Care (acf.gov is ACF's own site since 2025).
-               'acf.gov'}
+               'acf.gov',
+               # Leave and rights at work: the Department of Labor (Women's Bureau, Wage and Hour Division) and the EEOC.
+               'www.dol.gov', 'www.eeoc.gov'}
 TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
               'routes', 'related', 'sources')
 
@@ -217,6 +219,49 @@ def check_childcare(data, errors):
         for key in ('income', 'note'):
             if bool(e.get(key)) != bool(e.get(key + '_es')):
                 errors.append(f'{who}: {key} and {key}_es go together')
+
+
+# Paid family leave (data/ymt/paidleave.json): a program page must be a government site, or the Connecticut Paid Leave
+# Authority's own site (a state authority whose site is not on .gov).
+PL_HOSTS = {'www.ctpaidleave.org'}
+
+
+def check_paidleave(data, errors):
+    """Problems with data/ymt/paidleave.json: a state that is not one of the 50 and D.C., a page that is not the
+    program's own government site, weeks that are not a whole number, a note with no Spanish."""
+    from urllib.parse import urlparse
+    pl = data.get('paidleave') or {}
+    if not pl.get('states'):
+        return
+    try:
+        if date.fromisoformat(pl.get('checked_on', '')) > date.today():
+            errors.append('paidleave: checked_on is in the future')
+    except ValueError:
+        errors.append('paidleave: checked_on is YYYY-MM-DD')
+    guide = next((t for t in data['topics']['topics'] if t['slug'] == 'leave-at-work'), None)
+    if guide and not any(s.get('table') == 'paidleave' for s in guide['sections']):
+        errors.append('paidleave: help/leave-at-work has no section with "table": "paidleave"')
+    if guide and pl.get('dol_source') not in [u for u, _l in guide['sources']]:
+        errors.append("paidleave: dol_source is not listed under the leave-at-work guide's sources")
+    codes = {s['abbr'] for s in data['states']}
+    for st, e in pl['states'].items():
+        who = f'paidleave {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        for key in ('program', 'agency', 'page', 'note', 'note_es'):
+            if not e.get(key):
+                errors.append(f'{who}: missing {key}')
+        if not isinstance(e.get('weeks'), int) or not 1 <= e['weeks'] <= 52:
+            errors.append(f'{who}: weeks is a whole number of weeks')
+        for u in [e.get('page', '')] + e.get('sources', []):
+            check_url(who, u, errors)
+            h = urlparse(u).hostname or ''
+            if not (h.endswith('.gov') or h in PL_HOSTS):
+                errors.append(f'{who}: {u} is not the program\'s own government site')
+        if e.get('phone') and not lib.PHONE.match(e['phone']):
+            errors.append(f'{who}: phone must be NNN-NNN-NNNN')
+        if bool(e.get('starts')) != bool(e.get('starts_es')):
+            errors.append(f'{who}: starts and starts_es go together')
 
 
 def topic_words(t):
@@ -498,6 +543,7 @@ def main():
     # Medicaid after pregnancy, by state (data/ymt/postpartum.json).
     check_postpartum(data, errors)
     check_childcare(data, errors)
+    check_paidleave(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])

@@ -921,7 +921,7 @@ TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
 # Which guides are offered under which need, on the help page and every state page.
 TOPIC_NOTES = {
     'food-bills': ['wic', 'school-meals', 'immigrant-families'],
-    'pregnancy-baby': ['pregnancy-coverage', 'wic'],
+    'pregnancy-baby': ['pregnancy-coverage', 'wic', 'leave-at-work'],
     'single-parent': ['child-care-help', 'child-support', 'tax-credits', 'teen-parents'],
 }
 
@@ -1145,7 +1145,76 @@ def cc_section(data, root, lang='en'):
             f'<p class="src">{note}</p>')
 
 
-TABLES = {'postpartum': pp_section, 'childcare': cc_section}
+# ---------------------------------------------------------------- paid family leave, by state
+# Added December 13, 2026: the 13 states and D.C. that the U.S. Department of Labor counts as having a paid family leave
+# program (data/ymt/paidleave.json), each read on the program's own page. It shows as one line in the pregnancy and new
+# baby row of each state page and as a list on help/leave-at-work.html and its Spanish twin ("table": "paidleave").
+# Hawaii's temporary disability law and the voluntary programs in New Hampshire, Vermont and Virginia are named as the
+# Department of Labor names them; every other state is said to have no state program, with the federal FMLA after it.
+PL_OTHER = {'HI': ('Hawaii has a law that provides paid temporary disability leave, but no paid family leave program.',
+                   'Hawái tiene una ley de licencia pagada por discapacidad temporal, pero no un programa de licencia familiar pagada.'),
+            'NH': ('New Hampshire has a voluntary program that lets some workers and employers buy private leave insurance.',
+                   'New Hampshire tiene un programa voluntario que permite a algunos trabajadores y empleadores comprar un seguro privado de licencia.'),
+            'VT': ('Vermont has a voluntary program that lets some workers and employers buy private leave insurance.',
+                   'Vermont tiene un programa voluntario que permite a algunos trabajadores y empleadores comprar un seguro privado de licencia.'),
+            'VA': ('Virginia has a voluntary program that lets some workers and employers buy private leave insurance.',
+                   'Virginia tiene un programa voluntario que permite a algunos trabajadores y empleadores comprar un seguro privado de licencia.')}
+
+
+def paidleave(data):
+    return data.get('paidleave') or {'states': {}}
+
+
+def pl_state_line(data, s, root='../'):
+    """The line in a state page's pregnancy and new baby row: the state's paid family leave program, its weeks to bond
+    with a new child and when benefits start, with its page and the day it was checked; or, for a state with none, what
+    the Department of Labor says it has and the guide to unpaid FMLA leave and rights at work."""
+    pl = paidleave(data)
+    e = pl['states'].get(s['abbr'])
+    path = f'{root}{topic_path("leave-at-work")}'
+    if not e:
+        other = PL_OTHER.get(s['abbr'], (f'{the_state(s)} is not one of the 13 states and D.C. with a paid family leave '
+                                         'program, as the U.S. Department of Labor counts them.', ''))[0]
+        return (f'<strong>Paid leave:</strong> {esc(other)} Federal FMLA leave may still protect your job, unpaid: '
+                f'<a href="{path}#fmla">how FMLA leave works</a>.')
+    starts = f' {e["starts"]}' if e.get('starts') else ''
+    return (f'<strong>Paid leave:</strong> in {esc(the_state(s))}, <a href="{esc(e["page"])}" rel="noopener">{esc(e["program"])}</a> '
+            f'pays up to {e["weeks"]} weeks to bond with a new child.{esc(starts)} (Checked {esc(lib.pretty_date(pl["checked_on"]))}.) '
+            f'<a href="{path}#by-state">See every state</a>.')
+
+
+def pl_section(data, root, lang='en'):
+    """The guide's list of the states with a program: each state linked to its state page, the program linked to its
+    own page, the agency, the weeks to bond with a new child, what the page says about extra weeks and pay, and when
+    benefits start where the page says."""
+    pl = paidleave(data)
+    es = lang == 'es'
+    attrs = ' hreflang="en"' if es else ''
+    items = ''
+    for s in data['states']:
+        e = pl['states'].get(s['abbr'])
+        if not e:
+            continue
+        weeks = (f'hasta {e["weeks"]} semanas para crear lazos con un nuevo hijo' if es
+                 else f'up to {e["weeks"]} weeks to bond with a new child')
+        extra = ' '.join(x for x in (e.get('note_es' if es else 'note'), e.get('starts_es' if es else 'starts')) if x)
+        phone = (f' <a href="{lib.tel_href(e["phone"])}">{esc(e["phone"])}</a>.' if e.get('phone') else '')
+        items += (f'<li><a href="{root}states/{s["abbr"].lower()}.html"{attrs}>{esc(s["name"])}</a>: '
+                  f'<a href="{esc(e["page"])}" rel="noopener"{attrs}>{esc(e["program"])}</a>' + (' (en inglés)' if es else '')
+                  + f' ({esc(e["agency"])}), <strong>{esc(weeks)}</strong>. {esc(extra)}{phone}</li>')
+    when = lib.fecha(pl['checked_on']) if es else lib.pretty_date(pl['checked_on'])
+    if es:
+        label = 'Los programas estatales de licencia familiar pagada'
+        note = (f'Revisado el {esc(when)} en la página de cada programa. Cada estado lleva a su página de ayuda, en inglés. '
+                'Los demás estados no tienen un programa estatal de licencia familiar pagada, según el Departamento de Trabajo.')
+    else:
+        label = 'State paid family leave programs'
+        note = (f'Checked {esc(when)} on each program\'s own page. Each state links to its page of help. The other states '
+                'have no state paid family leave program, as the U.S. Department of Labor counts them.')
+    return f'<ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul><p class="src">{note}</p>'
+
+
+TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section}
 
 
 def topic_checked(data, t):
@@ -1590,7 +1659,7 @@ def build_state(data, s):
     camps = xmas.by_state().get(s['abbr'], [])
     notes = state_guide_notes(s)
     # The pregnancy and new baby row also says how long Medicaid lasts in this state after the pregnancy ends.
-    notes['pregnancy-baby'] = pp_state_line(data, s)
+    notes['pregnancy-baby'] = pp_state_line(data, s) + ' ' + pl_state_line(data, s)
     rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
                        with_topic_note(notes.get(sid, GUIDE_NOTES.get(sid, '')), data, sid, '../'))
                    for sid in STATE_SECTIONS)

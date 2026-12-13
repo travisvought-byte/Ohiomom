@@ -21,7 +21,7 @@ import ymt_validate  # noqa: E402
 DATA = lib.load()
 TOPICS = ymt_build.topics(DATA)
 WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families',
-          'child-care-help'}
+          'child-care-help', 'leave-at-work'}
 
 
 class Page(HTMLParser):
@@ -106,6 +106,8 @@ class TopicPageTests(unittest.TestCase):
             reused |= {link['url'] for r in DATA['resources'] for link in r.get('links', [])}
             # The child care list links each state's agency page, which data/ymt/childcare.json and its checks cover.
             reused |= {e['page'] for e in DATA['childcare']['states'].values() if e.get('page')}
+            # The paid leave list links each state program's own page, which data/ymt/paidleave.json and its checks cover.
+            reused |= {e['page'] for e in DATA['paidleave']['states'].values()}
             for href in re.findall(r'href="(https://[^"]+)"', main):
                 with self.subTest(page=path, href=href):
                     if href in guides or href in reused:
@@ -272,6 +274,51 @@ class TopicPageTests(unittest.TestCase):
         self.assertIn('childcare OH: phone must be NNN-NNN-NNNN', found)
         self.assertIn('childcare OH: income and income_es go together', found)
         self.assertIn('https://apply.example.org/ is neither a government site nor a known state apply portal', found)
+
+    def test_paid_leave_by_state(self):
+        """Every state page says in its pregnancy and new baby row whether the state has a paid family leave program
+        (data/ymt/paidleave.json): the program, its page, its weeks to bond with a new child and the day it was checked,
+        or, for a state with none, what the Department of Labor says and the guide's part on FMLA leave. The guide and
+        its Spanish twin list every state with a program, each linked to its state page and its program's page."""
+        pl = DATA['paidleave']
+        self.assertEqual(len(pl['states']), 14)  # 13 states and D.C., as the Department of Labor counts them
+        for s in DATA['states']:
+            text = read(f'states/{s["abbr"].lower()}.html')
+            row = re.search(r'<details class="need" id="pregnancy-baby">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            e = pl['states'].get(s['abbr'])
+            with self.subTest(state=s['abbr']):
+                self.assertIn('<strong>Paid leave:</strong>', row)
+                if e:
+                    self.assertIn(f'href="{e["page"]}"', row)
+                    self.assertIn(f'pays up to {e["weeks"]} weeks to bond with a new child', row)
+                    self.assertIn(f'Checked {lib.pretty_date(pl["checked_on"])}', row)
+                    self.assertIn('help/leave-at-work.html#by-state', row)
+                else:
+                    self.assertIn('help/leave-at-work.html#fmla', row)
+                    self.assertNotIn('pays up to', row)
+        for rel, lang in (('help/leave-at-work.html', 'en'), ('es/help/leave-at-work.html', 'es')):
+            section = re.search(r'<section class="wrap slim" id="by-state">.*?</section>', read(rel), re.S).group(0)
+            codes = re.findall(r'<li><a href="[^"]*states/([a-z]{2})\.html"', section)
+            with self.subTest(page=rel):
+                self.assertEqual(sorted(c.upper() for c in codes), sorted(pl['states']))
+                for e in pl['states'].values():
+                    self.assertIn(f'href="{e["page"]}"', section)
+                    self.assertIn(ymt_build.esc(e['note_es' if lang == 'es' else 'note']), section)
+
+    def test_validator_refuses_bad_paid_leave_entries(self):
+        bad = copy.deepcopy(DATA)
+        bad['paidleave']['states']['ZZ'] = {'program': 'x', 'agency': 'x', 'page': 'https://example.com/pl', 'weeks': 12,
+                                            'note': 'x', 'note_es': 'x'}
+        bad['paidleave']['states']['CA'] = dict(bad['paidleave']['states']['CA'], weeks='eight', note_es='')
+        bad['paidleave']['states']['MD'] = dict(bad['paidleave']['states']['MD'], starts_es='')
+        errors = []
+        ymt_validate.check_paidleave(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn('paidleave ZZ: not a state code', found)
+        self.assertIn("https://example.com/pl is not the program's own government site", found)
+        self.assertIn('paidleave CA: weeks is a whole number of weeks', found)
+        self.assertIn('paidleave CA: missing note_es', found)
+        self.assertIn('paidleave MD: starts and starts_es go together', found)
 
     def test_validator_passes(self):
         with redirect_stdout(io.StringIO()):

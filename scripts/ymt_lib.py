@@ -95,6 +95,8 @@ def load():
         # Help paying for child care, by state: the agency that runs the state's Child Care and Development Fund program,
         # its page for families, where to apply and the income limit where the agency states one (childcare.json "_how").
         'childcare': read_json('childcare.json') if (DATA / 'childcare.json').exists() else {'states': {}},
+        # The 13 states and D.C. with a paid family leave program, each read on the program's own page (paidleave.json "_how").
+        'paidleave': read_json('paidleave.json') if (DATA / 'paidleave.json').exists() else {'states': {}},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.
