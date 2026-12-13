@@ -922,7 +922,7 @@ TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
 TOPIC_NOTES = {
     'food-bills': ['wic', 'school-meals', 'immigrant-families'],
     'pregnancy-baby': ['pregnancy-coverage', 'wic'],
-    'single-parent': ['child-support', 'tax-credits', 'teen-parents'],
+    'single-parent': ['child-care-help', 'child-support', 'tax-credits', 'teen-parents'],
 }
 
 
@@ -1094,12 +1094,71 @@ def pp_section(data, root, lang='en'):
             f'<ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul><p class="src">{note}</p>')
 
 
+# ---------------------------------------------------------------- help paying for child care, by state
+# Added December 13, 2026: each state's child care assistance program (data/ymt/childcare.json), read on the agency's own
+# page: the agency, the page for families, where to apply, and the income limit only where the agency states it. It shows
+# as a listing in the single parent row of each state page (ymt_lib.childcare_record) and as a list of every state on
+# help/child-care-help.html and its Spanish twin (the guide's section with "table": "childcare").
+def childcare(data):
+    return data.get('childcare') or {'states': {}}
+
+
+def cc_section(data, root, lang='en'):
+    """The guide's list of every state: a sentence that sums it up, then each state, linked to its state page, with its
+    program linked to the agency's page, the agency, and the income limit where the agency states one."""
+    cc = childcare(data)
+    es = lang == 'es'
+    attrs = ' hreflang="en"' if es else ''
+    items, with_income = '', 0
+    for s in data['states']:
+        e = cc['states'].get(s['abbr'])
+        if not e:
+            continue
+        prog = (f'<a href="{esc(e["page"])}" rel="noopener"{attrs}>{esc(e["program"])}</a>' + (' (en inglés)' if es else '')
+                if e.get('page') else esc(e['program']))
+        income = e.get('income_es' if es else 'income')
+        if income:
+            with_income += 1
+            line = esc(income)
+        elif e.get('page'):
+            line = ('La página de la agencia no indica un límite de ingresos; pregunte en la agencia.' if es
+                    else 'The agency\'s page gives no income limit; ask the agency.')
+        else:
+            line = (f'Llame a la agencia: {esc(e["phone"])}.' if es else f'Call the agency: {esc(e["phone"])}.')
+        items += (f'<li><a href="{root}states/{s["abbr"].lower()}.html"{attrs}>{esc(s["name"])}</a>: {prog} '
+                  f'({esc(e["agency"])}). {line}</li>')
+    n = len(cc['states'])
+    when = lib.fecha(cc['checked_on']) if es else lib.pretty_date(cc['checked_on'])
+    if es:
+        summary = (f'La agencia indica un límite de ingresos en su propia página en {with_income} de los {n} lugares de la '
+                   'lista; en los demás, la agencia o su herramienta de elegibilidad tiene las cifras.')
+        label = 'El programa de ayuda para pagar el cuidado infantil de cada estado'
+        note = (f'Revisado el {esc(when)} en la página de cada agencia y en la lista federal de las agencias que administran '
+                'el Fondo para el Cuidado y Desarrollo Infantil. Cada estado lleva a su página de ayuda, en inglés.')
+    else:
+        summary = (f'The agency states an income limit on its own page in {with_income} of the {n} places listed; in the '
+                   'rest, the agency or its eligibility tool has the figures.')
+        label = "Each state's program to help pay for child care"
+        note = (f'Checked {esc(when)} on each agency\'s own page and the federal list of the agencies that run the Child Care '
+                'and Development Fund. Each state links to its page of help.')
+    return (f'<p>{esc(summary)}</p><ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul>'
+            f'<p class="src">{note}</p>')
+
+
+TABLES = {'postpartum': pp_section, 'childcare': cc_section}
+
+
+def topic_checked(data, t):
+    """When a guide's facts were checked: its own checked_on (a guide added after the rest), else the guides' date."""
+    return t.get('checked_on') or data['topics']['checked_on']
+
+
 def build_topic(data, t):
     """One plain guide: what the program is and who it is for, the steps, where to go, the guide built for the reader,
     the other guides, and the agency pages every fact came from."""
     slug, root = t['slug'], '../'
     path = topic_path(slug)
-    checked = data['topics']['checked_on']
+    checked = topic_checked(data, t)
     nat = {r['id']: r for r in data['resources']}
     glance = icon_summary('At a glance', [(i, topic_text(x, root)) for i, x in t['glance']], root)
     top = (f'<section class="hero slim"><div class="wrap"><p class="crumbs"><a href="{root}help.html">Find help</a> '
@@ -1113,8 +1172,8 @@ def build_topic(data, t):
                 inner += f'<p>{topic_text(s["list_intro"], root)}</p>'
             inner += '<ul>' + ''.join(f'<li>{topic_text(x, root)}</li>' for x in s['list']) + '</ul>'
         inner += ''.join(f'<p>{topic_text(p, root)}</p>' for p in s.get('paras_after', []))
-        if s.get('table') == 'postpartum':
-            inner += pp_section(data, root)
+        if s.get('table') in TABLES:
+            inner += TABLES[s['table']](data, root)
         secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
     steps = (f'<section class="wrap" id="steps"><h2>{esc(t["steps_h2"])}</h2><figure class="steps-fig">'
              f'<figcaption class="sr">{esc(t["steps_h2"])}, step by step</figcaption>'
@@ -1332,7 +1391,7 @@ def build_topic_es(data, t, w):
     """The Spanish twin of build_topic: the same parts in the same order, t for the shape and w for the words."""
     slug, root = t['slug'], '../../'
     path = es_topic_path(slug)
-    checked = data['topics_es']['checked_on']
+    checked = t.get('checked_on') or data['topics_es']['checked_on']
     words = data['topics_es'].get('listings', {})
     nat = {r['id']: r for r in data['resources']}
     glance = icon_summary('De un vistazo', [(i, es_text(data, x, root)) for (i, _), x in zip(t['glance'], w['glance'])], root)
@@ -1347,8 +1406,8 @@ def build_topic_es(data, t, w):
                 inner += f'<p>{es_text(data, s["list_intro"], root)}</p>'
             inner += '<ul>' + ''.join(f'<li>{es_text(data, x, root)}</li>' for x in s['list']) + '</ul>'
         inner += ''.join(f'<p>{es_text(data, p, root)}</p>' for p in s.get('paras_after', []))
-        if s.get('table') == 'postpartum':
-            inner += pp_section(data, root, 'es')
+        if s.get('table') in TABLES:
+            inner += TABLES[s['table']](data, root, 'es')
         secs += f'<section class="wrap slim" id="{esc(s["id"])}"><h2>{esc(s["h2"])}</h2>{inner}</section>'
     steps = (f'<section class="wrap" id="steps"><h2>{esc(w["steps_h2"])}</h2><figure class="steps-fig">'
              f'<figcaption class="sr">{esc(w["steps_h2"])}, paso a paso</figcaption>'

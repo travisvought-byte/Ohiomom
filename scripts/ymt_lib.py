@@ -92,6 +92,9 @@ def load():
         'topics_es': read_json('topics-es.json') if (DATA / 'topics-es.json').exists() else {'topics': []},
         # How long Medicaid lasts after a pregnancy ends, by state, each read on an official page (postpartum.json "_how").
         'postpartum': read_json('postpartum.json') if (DATA / 'postpartum.json').exists() else {'states': {}, 'sources': {}},
+        # Help paying for child care, by state: the agency that runs the state's Child Care and Development Fund program,
+        # its page for families, where to apply and the income limit where the agency states one (childcare.json "_how").
+        'childcare': read_json('childcare.json') if (DATA / 'childcare.json').exists() else {'states': {}},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.
@@ -131,12 +134,45 @@ def _fill(value, state):
                  .replace('{st}', state['abbr'].lower()))
 
 
+def childcare_record(state, data):
+    """The state's own child care assistance program (data/ymt/childcare.json) as a listing in the single parent row, or
+    None when the state has no entry. Every fact comes from the agency's page ("page"), the extra "sources", or the
+    federal list of the agencies that run the Child Care and Development Fund."""
+    block = data.get('childcare') or {}
+    e = block.get('states', {}).get(state['abbr'])
+    if not e:
+        return None
+    where = 'the District of Columbia' if state['abbr'] == 'DC' else state['name']
+    what = (f"{e['program']} helps families with low income in {where} pay for child care while they work or "
+            "go to school or job training. You choose the provider.")
+    what += ' ' + e['income'] if e.get('income') else ' Ask the agency about the income limit for your family size.'
+    if e.get('note'):
+        what += ' ' + e['note']
+    how = ('Read who qualifies on the agency\'s page, then apply online or call.' if e.get('apply_url') and e.get('page')
+           else 'Call the agency and ask how to apply.')
+    r = {'id': f"{state['abbr'].lower()}-ccdf", 'section': 'single-parent', 'scope': state['abbr'],
+         'name': f"Help paying for child care in {state['name']}", 'org': e['agency'], 'what': what, 'how': how,
+         'sources': [u for u in [e.get('page')] + e.get('sources', []) + [block.get('acf_source')] if u],
+         'reviewed_on': block['checked_on']}
+    if e.get('page'):
+        r['url'] = e['page']
+    if e.get('apply_url') and e.get('apply_url') != e.get('page'):
+        r['links'] = [{'label': e.get('apply_label') or 'Apply', 'url': e['apply_url']}]
+    for k in ('phone', 'phone_label'):
+        if e.get(k):
+            r[k] = e[k]
+    return r
+
+
 def state_records(state, data):
     """Every card shown on one state's page, in display order within a section."""
     meta = data['states_meta']
     rev = data['site']['reviewed_on']
     out = []
+    cc = childcare_record(state, data)
     for t in data['templates']:
+        if t['id'] == 'childcare' and cc:
+            out.append(cc)
         r = {k: _fill(v, state) for k, v in t.items()}
         r['id'] = f"{state['abbr'].lower()}-{t['id']}"
         r['scope'] = state['abbr']

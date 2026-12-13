@@ -20,7 +20,8 @@ import ymt_validate  # noqa: E402
 
 DATA = lib.load()
 TOPICS = ymt_build.topics(DATA)
-WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families'}
+WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families',
+          'child-care-help'}
 
 
 class Page(HTMLParser):
@@ -79,9 +80,9 @@ class TopicPageTests(unittest.TestCase):
                 self.assertIn(f'href="{path}"', help_page)
                 self.assertIn(f'href="{path}"', home)
                 self.assertIn(f'href="../../{path}"', county)
-                # The newest checked date the page prints: the guide's, or the by-state list's on the pregnancy guide.
-                when = max(DATA['topics']['checked_on'], DATA['postpartum']['checked_on']) if t['slug'] == 'pregnancy-coverage' \
-                    else DATA['topics']['checked_on']
+                # The newest checked date the page prints: the guide's own, or the by-state list's on the pregnancy guide.
+                when = max(ymt_build.topic_checked(DATA, t), DATA['postpartum']['checked_on']) if t['slug'] == 'pregnancy-coverage' \
+                    else ymt_build.topic_checked(DATA, t)
                 self.assertIn(f'<loc>https://www.yogamomtalk.com/{path}</loc><lastmod>{when}</lastmod>', sitemap)
         # Each state page offers the guides under the need they belong to.
         for s in DATA['states']:
@@ -98,11 +99,13 @@ class TopicPageTests(unittest.TestCase):
             main = re.search(r'<main id="main">(.*)</main>', read(path), re.S).group(1)
             sources = re.search(r'<section class="wrap slim" id="sources">(.*?)</section>', main, re.S)
             self.assertIsNotNone(sources, path)
-            self.assertIn(f'Checked {lib.pretty_date(DATA["topics"]["checked_on"])}', sources.group(1))
+            self.assertIn(f'Checked {lib.pretty_date(ymt_build.topic_checked(DATA, t))}', sources.group(1))
             listed = set(re.findall(r'href="(https://[^"]+)"', sources.group(1)))
             guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY, ymt_build.AOO_GUIDE}
             reused = {r['url'] for r in DATA['resources']} | {u for r in DATA['resources'] for u in r['sources']}
             reused |= {link['url'] for r in DATA['resources'] for link in r.get('links', [])}
+            # The child care list links each state's agency page, which data/ymt/childcare.json and its checks cover.
+            reused |= {e['page'] for e in DATA['childcare']['states'].values() if e.get('page')}
             for href in re.findall(r'href="(https://[^"]+)"', main):
                 with self.subTest(page=path, href=href):
                     if href in guides or href in reused:
@@ -214,6 +217,61 @@ class TopicPageTests(unittest.TestCase):
         self.assertIn('is not listed under the pregnancy-coverage guide', found)
         self.assertIn('postpartum ZZ: not a state code', found)
         self.assertIn('postpartum OH: give months or days', found)
+
+    def test_child_care_help_by_state(self):
+        """Every state page lists its own child care assistance program (data/ymt/childcare.json) in the single parent
+        row, with the agency, its page, where to apply and the income limit where the agency states one; the guide and
+        its Spanish twin list every state and link each to its page and its agency's page."""
+        cc = DATA['childcare']
+        self.assertEqual(len(cc['states']), len(DATA['states']))
+        for s in DATA['states']:
+            e = cc['states'][s['abbr']]
+            text = read(f'states/{s["abbr"].lower()}.html')
+            row = re.search(r'<details class="need" id="single-parent">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            card = re.search(rf'<article class="card" id="{s["abbr"].lower()}-ccdf">.*?</article>', row, re.S)
+            with self.subTest(state=s['abbr']):
+                self.assertIsNotNone(card)
+                card = card.group(0)
+                self.assertIn(ymt_build.esc(e['agency']), card)
+                self.assertIn(cc['acf_source'], card)
+                self.assertIn(f'Checked {lib.pretty_date(cc["checked_on"])}', card)
+                if e.get('page'):
+                    self.assertIn(f'href="{e["page"]}"', card)
+                if e.get('apply_url') and e['apply_url'] != e.get('page'):
+                    self.assertIn(f'href="{ymt_build.esc(e["apply_url"])}"', card)
+                if e.get('phone'):
+                    self.assertIn(f'Call {e["phone"]}', card)
+                self.assertIn(ymt_build.esc(e['income']) if e.get('income') else 'Ask the agency about the income limit', card)
+                # The state's own program comes before the national ChildCare.gov page for the state.
+                self.assertLess(row.index(f'id="{s["abbr"].lower()}-ccdf"'), row.index(f'id="{s["abbr"].lower()}-childcare"'))
+        for rel, lang in (('help/child-care-help.html', 'en'), ('es/help/child-care-help.html', 'es')):
+            section = re.search(r'<section class="wrap slim" id="by-state">.*?</section>', read(rel), re.S).group(0)
+            items = re.findall(r'<li><a href="[^"]*states/([a-z]{2})\.html"[^>]*>[^<]+</a>: (.*?)</li>', section)
+            with self.subTest(page=rel):
+                self.assertEqual(len(items), len(DATA['states']))
+                for code, rest in items:
+                    e = cc['states'][code.upper()]
+                    if e.get('page'):
+                        self.assertIn(f'href="{e["page"]}"', rest)
+                    income = e.get('income_es' if lang == 'es' else 'income')
+                    if income:
+                        self.assertIn(ymt_build.esc(income), rest)
+                with_income = sum(1 for e in cc['states'].values() if e.get('income'))
+                self.assertIn(f' {with_income} ', section)
+
+    def test_validator_refuses_bad_child_care_entries(self):
+        bad = copy.deepcopy(DATA)
+        bad['childcare']['states']['ZZ'] = {'program': 'x', 'agency': 'x', 'acf': {'office': 'x'}, 'page': 'https://example.com/cc'}
+        bad['childcare']['states']['OH'] = dict(bad['childcare']['states']['OH'], phone='1-800-CHILD', income_es='')
+        bad['childcare']['states']['TX'] = dict(bad['childcare']['states']['TX'], apply_url='https://apply.example.org/')
+        errors = []
+        ymt_validate.check_childcare(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn('childcare ZZ: not a state code', found)
+        self.assertIn('https://example.com/cc is not a government site', found)
+        self.assertIn('childcare OH: phone must be NNN-NNN-NNNN', found)
+        self.assertIn('childcare OH: income and income_es go together', found)
+        self.assertIn('https://apply.example.org/ is neither a government site nor a known state apply portal', found)
 
     def test_validator_passes(self):
         with redirect_stdout(io.StringIO()):
