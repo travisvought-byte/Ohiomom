@@ -22,7 +22,9 @@ def check_url(rid, u, errors):
 TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.healthcare.gov', 'www.irs.gov', 'www.ed.gov',
                'www2.ed.gov', 'www.uscis.gov', 'www.benefits.gov', 'www.federalregister.gov', 'www.justice.gov',
                # Medicaid after pregnancy, by state (data/ymt/postpartum.json): CMS and the state Medicaid agencies it cites.
-               'www.cms.gov', 'www.dhs.wisconsin.gov', 'humanservices.arkansas.gov'}
+               'www.cms.gov', 'www.dhs.wisconsin.gov', 'humanservices.arkansas.gov',
+               # Help paying for child care: the federal Office of Child Care (acf.gov is ACF's own site since 2025).
+               'acf.gov'}
 TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
               'routes', 'related', 'sources')
 
@@ -55,6 +57,12 @@ def check_topics(data, errors):
             errors.append(f'{who}: slug is lower-case words and hyphens')
         if not ymt_build.fits(t.get('desc', '')):
             errors.append(f'{who}: desc is too long for a search result (158 characters at most)')
+        if 'checked_on' in t:  # a guide added after the rest carries the day its own facts were checked
+            try:
+                if date.fromisoformat(t['checked_on']) > date.today():
+                    errors.append(f'{who}: checked_on is in the future')
+            except (TypeError, ValueError):
+                errors.append(f'{who}: checked_on is YYYY-MM-DD')
         sources = [u for u, _label in t.get('sources', [])]
         texts = [t.get('lede', '')] + [x for _i, x in t.get('glance', [])] + [x for _i, x in t.get('steps', [])]
         texts += [x for _i, _w, x in t.get('routes', [])]
@@ -146,6 +154,69 @@ def check_postpartum(data, errors):
         lengths = [k for k in ('months', 'days') if k in e]
         if len(lengths) != 1 or not isinstance(e[lengths[0]], int) or e[lengths[0]] < 1:
             errors.append(f'{who}: give months or days, one whole number')
+
+
+# Help paying for child care (data/ymt/childcare.json): an agency page must be a government site. These are the state
+# agencies' own sites that are not on .gov, and the apply portals the agencies' pages send families to.
+CC_AGENCY_HOSTS = {'www.fldoe.org',  # Florida Department of Education, Division of Early Learning
+                   'nmececd.org'}  # New Mexico Early Childhood Education and Care Department
+CC_APPLY_HOSTS = {'akccis.com',  # Alaska's child care assistance application, linked from health.alaska.gov
+                  'family.childcareportals.org',  # Georgia CAPS family portal, linked from georgia.gov
+                  'familyservices.floridaearlylearning.com',  # Florida's family portal, linked from fldoe.org
+                  'www.getchildcareil.org',  # Illinois CCAP application, linked from idec.illinois.gov
+                  'www.okdhslive.org',  # Oklahoma Human Services' application site, linked from oklahoma.gov
+                  'www.washingtonconnection.org'}  # Washington's benefits application, linked from dcyf.wa.gov
+
+
+def gov_host(h):
+    return bool(h) and (h.endswith('.gov') or h.endswith('.us') or h in CC_AGENCY_HOSTS)
+
+
+def check_childcare(data, errors):
+    """Problems with data/ymt/childcare.json: a state that is not one of the 50 and D.C., a page that is not a government
+    site, a phone that is not NNN-NNN-NNNN, an income line with no Spanish, a guide with no list of every state."""
+    from urllib.parse import urlparse
+    cc = data.get('childcare') or {}
+    if not cc.get('states'):
+        return
+    try:
+        if date.fromisoformat(cc.get('checked_on', '')) > date.today():
+            errors.append('childcare: checked_on is in the future')
+    except ValueError:
+        errors.append('childcare: checked_on is YYYY-MM-DD')
+    if urlparse(cc.get('acf_source', '')).hostname not in TOPIC_HOSTS:
+        errors.append('childcare: acf_source is not the federal list of CCDF administrators on acf.gov')
+    guide = next((t for t in data['topics']['topics'] if t['slug'] == 'child-care-help'), None)
+    if guide and not any(s.get('table') == 'childcare' for s in guide['sections']):
+        errors.append('childcare: help/child-care-help has no section with "table": "childcare"')
+    codes = {s['abbr'] for s in data['states']}
+    for st, e in cc['states'].items():
+        who = f'childcare {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        for key in ('program', 'agency', 'acf'):
+            if not e.get(key):
+                errors.append(f'{who}: missing {key}')
+        if not e.get('page') and not e.get('phone'):
+            errors.append(f'{who}: needs the agency page or a phone number')
+        for u in [e.get('page')] + e.get('sources', []):
+            if u is None:
+                continue
+            check_url(who, u, errors)
+            if not gov_host(urlparse(u).hostname):
+                errors.append(f'{who}: {u} is not a government site')
+        if e.get('apply_url'):
+            check_url(who, e['apply_url'], errors)
+            h = urlparse(e['apply_url']).hostname
+            if not (gov_host(h) or h in CC_APPLY_HOSTS):
+                errors.append(f"{who}: {e['apply_url']} is neither a government site nor a known state apply portal")
+            if not e.get('apply_label'):
+                errors.append(f'{who}: apply_url needs an apply_label')
+        if e.get('phone') and not lib.PHONE.match(e['phone']):
+            errors.append(f'{who}: phone must be NNN-NNN-NNNN')
+        for key in ('income', 'note'):
+            if bool(e.get(key)) != bool(e.get(key + '_es')):
+                errors.append(f'{who}: {key} and {key}_es go together')
 
 
 def topic_words(t):
@@ -426,6 +497,7 @@ def main():
     check_topics_es(data, errors)
     # Medicaid after pregnancy, by state (data/ymt/postpartum.json).
     check_postpartum(data, errors)
+    check_childcare(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])

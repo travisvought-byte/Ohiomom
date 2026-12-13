@@ -22,7 +22,9 @@ DATA = lib.load()
 TOPICS = ymt_build.topics(DATA)
 ES = ymt_build.topics_es(DATA)
 BASE = 'https://www.yogamomtalk.com/'
-CHECKED = f'revisado el {lib.fecha(DATA["topics_es"]["checked_on"])}'
+def checked_es(t):
+    """When a Spanish guide's facts were checked: its English guide's own checked_on, else the guides' date."""
+    return t.get('checked_on') or DATA['topics_es']['checked_on']
 
 
 class Page(HTMLParser):
@@ -123,6 +125,8 @@ class SpanishGuideTests(unittest.TestCase):
         reused |= {w['url'] for w in DATA['topics_es']['listings'].values() if w.get('url')}
         reused |= {u for w in DATA['topics_es']['listings'].values() for u in w.get('sources', [])}
         reused |= {x['url'] for w in DATA['topics_es']['listings'].values() for x in w.get('links', [])}
+        # The child care list links each state's agency page, which data/ymt/childcare.json and its checks cover.
+        reused |= {e['page'] for e in DATA['childcare']['states'].values() if e.get('page')}
         for t in TOPICS:
             path = ymt_build.es_topic_path(t['slug'])
             main = main_of(path)
@@ -132,10 +136,10 @@ class SpanishGuideTests(unittest.TestCase):
             with self.subTest(page=path):
                 self.assertEqual(len(items), len(ES[t['slug']]['sources']))
                 for item in items:
-                    self.assertTrue(item.endswith(CHECKED), item)
+                    self.assertTrue(item.endswith(f'revisado el {lib.fecha(checked_es(t))}'), item)
                     url = re.search(r'href="([^"]+)"', item).group(1)
                     self.assertEqual('(en inglés)' in item, url not in spanish, item)
-                self.assertTrue(any(u in spanish for u in listed) or t['slug'] in ('wic', 'school-meals', 'child-support'),
+                self.assertTrue(any(u in spanish for u in listed) or t['slug'] in ('wic', 'school-meals', 'child-support', 'child-care-help'),
                                 f'{path}: links an agency page in Spanish where the agency has one')
             body = re.sub(r'<section class="wrap slim" id="sources">.*?</section>', '', main, flags=re.S)
             for m in re.finditer(r'<a href="(https://[^"]+)"([^>]*)>(.*?)</a>(.{0,12})', body):
@@ -214,10 +218,12 @@ class SpanishGuideTests(unittest.TestCase):
         for rel in ('ohio/help.html', 'ohio/so/help.html'):
             self.assertNotIn('i18n-national', read(rel), f'{rel}: only the Spanish pages point to the Spanish guides')
         sitemap = read('sitemap.xml')
-        for rel in [ymt_build.ES_HOME] + [ymt_build.es_topic_path(t['slug']) for t in TOPICS]:
-            # The newest checked date the page prints: the guide's, or the by-state list's on the pregnancy guide.
-            when = max(DATA['topics_es']['checked_on'], DATA['postpartum']['checked_on']) \
-                if rel == ymt_build.es_topic_path('pregnancy-coverage') else DATA['topics_es']['checked_on']
+        by = {ymt_build.es_topic_path(t['slug']): t for t in TOPICS}
+        for rel in [ymt_build.ES_HOME] + list(by):
+            # The newest checked date the page prints: the guide's own, or the by-state list's on the pregnancy guide.
+            when = checked_es(by[rel]) if rel in by else DATA['topics_es']['checked_on']
+            if rel == ymt_build.es_topic_path('pregnancy-coverage'):
+                when = max(when, DATA['postpartum']['checked_on'])
             self.assertIn(f'<loc>{BASE}{rel}</loc><lastmod>{when}</lastmod>', sitemap)
 
     def test_validator_refuses_a_changed_figure_or_a_link_off_agency_sites(self):

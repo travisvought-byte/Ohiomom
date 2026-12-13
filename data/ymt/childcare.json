@@ -1,0 +1,792 @@
+{
+ "_how": "Help paying for child care in each state and D.C.: the agency that runs the state's Child Care and Development Fund (CCDF) subsidy program, its program name, the official page for families, where to apply, and the income limit only where the agency's own page states it. \"page\" is the agency page read on checked_on (every fact in the entry comes from it, or from \"sources\"); \"acf\" keeps every field of the state's row in the federal list of CCDF administrators. A state with no page left out \"page\": its agency page refused to load when checked, so the entry gives only the federal list. Built into each state page (help paying for child care) and the list on help/child-care-help.html by scripts/ymt_build.py.",
+ "checked_on": "2026-12-13",
+ "acf_source": "https://acf.gov/occ/contact-information/state-and-territory-child-care-and-development-fund-administrators",
+ "states": {
+  "AK": {
+   "program": "Child Care Assistance Program (Parents Achieving Self Sufficiency)",
+   "agency": "Alaska Department of Health, Child Care Program Office",
+   "page": "https://health.alaska.gov/en/topics/child-care/child-care-for-alaska-families/get-help-paying-for-child-care/",
+   "apply_url": "https://akccis.com/client/home",
+   "apply_label": "Apply online (AKCCIS)",
+   "phone": "888-268-4632",
+   "phone_label": "Child Care Program Office, toll free",
+   "acf": {
+    "office": "Child Care Program Office, Division of Public Assistance, Alaska Department of Health",
+    "address": "Suite 902, 3601 C Street, Anchorage, AK 99503",
+    "phone": "907-269-4500",
+    "website": "https://health.alaska.gov/dpa/Pages/ccare/default.aspx"
+   }
+  },
+  "AL": {
+   "program": "Subsidized child care program",
+   "agency": "Alabama Department of Human Resources, Office of Child Care Subsidy",
+   "page": "https://dhr.alabama.gov/child-care/subsidy-overview/",
+   "apply_url": "https://dhr.alabama.gov/child-care/child-care-management-agencies/",
+   "apply_label": "Find your child care management agency",
+   "phone": "334-242-1425",
+   "phone_label": "Child Care Services Division",
+   "acf": {
+    "office": "Child Care Services Division, Alabama Department of Human Resources",
+    "address": "P. O. Box 304000, 50 North Ripley Street, Montgomery, AL 36130",
+    "phone": "334-242-1425",
+    "website": "www.dhr.alabama.gov"
+   }
+  },
+  "AR": {
+   "program": "School Readiness Assistance",
+   "agency": "Arkansas Department of Education, Office of Early Childhood",
+   "page": "https://dese.ade.arkansas.gov/Offices/office-of-early-childhood/help-paying-for-child-care",
+   "apply_url": "https://sra.ade.arkansas.gov/",
+   "apply_label": "Apply online",
+   "phone": "800-322-8176",
+   "phone_label": "Office of Early Childhood, toll free",
+   "note": "Parents must work, go to school or train at least 30 hours a week in all.",
+   "note_es": "Los padres deben trabajar, estudiar o capacitarse al menos 30 horas por semana en total.",
+   "acf": {
+    "office": "Office of Early Childhood, Division of Elementary and Secondary Education, Arkansas Department of Education",
+    "address": "Slot 140, 700 Main Street, Little Rock, AR 72203",
+    "phone": "501-682-8590",
+    "website": "https://dese.ade.arkansas.gov/Offices/office-of-early-childhood"
+   }
+  },
+  "AZ": {
+   "program": "Child Care Assistance",
+   "agency": "Arizona Department of Economic Security, Division of Child Care",
+   "page": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance",
+   "apply_url": "https://desportal.az.gov",
+   "apply_label": "Apply online (A-to-Z Arizona)",
+   "phone": "833-947-6396",
+   "phone_label": "Child care eligibility",
+   "income": "Income at or below 165 percent of the federal poverty level, for children from birth through age 12.",
+   "income_es": "Ingresos iguales o menores al 165 por ciento del nivel federal de pobreza, para niños desde el nacimiento hasta los 12 años.",
+   "note": "Most families are placed on a waiting list.",
+   "note_es": "La mayoría de las familias entran en una lista de espera.",
+   "acf": {
+    "office": "Division of Child Care, Arizona Department of Economic Security",
+    "address": "Mail Drop 8111, 1789 West Jefferson Street, Phoenix, AZ 85007",
+    "phone": "602-542-4248",
+    "website": "https://des.az.gov/services/child-and-family/child-care"
+   }
+  },
+  "CA": {
+   "program": "Subsidized child care (CalWORKs child care and the California Alternative Payment Program)",
+   "agency": "California Department of Social Services, Child Care and Development Division",
+   "page": "https://www.cdss.ca.gov/inforesources/child-care-and-development/parent-resources",
+   "apply_url": "https://www.cdss.ca.gov/county-offices",
+   "apply_label": "County welfare offices",
+   "income": "For CalWORKs Stage Two and Stage Three child care, income up to 85 percent of the state median income.",
+   "income_es": "Para el cuidado infantil de CalWORKs Etapa Dos y Etapa Tres, ingresos de hasta el 85 por ciento del ingreso medio del estado.",
+   "acf": {
+    "office": "Child Care and Development Division, California Department of Social Services",
+    "address": "744 P Street, Sacramento, CA 95814",
+    "phone": "916-651-8848",
+    "website": "https://www.cdss.ca.gov/inforesources/child-care-and-development"
+   }
+  },
+  "CO": {
+   "program": "Colorado Child Care Assistance Program (CCCAP)",
+   "agency": "Colorado Department of Early Childhood",
+   "phone": "800-799-5876",
+   "phone_label": "Colorado Department of Early Childhood",
+   "acf": {
+    "office": "Colorado Department of Early Childhood",
+    "address": "710 South Ash Street, Denver, CO 80246",
+    "phone": "800-799-5876",
+    "website": "www.colorado.gov/cdhs"
+   }
+  },
+  "CT": {
+   "program": "Care 4 Kids",
+   "agency": "Connecticut Office of Early Childhood",
+   "page": "https://portal.ct.gov/oec/care4kids",
+   "apply_url": "https://oec.service.ct.gov/C4KPortal/s/eligibility",
+   "apply_label": "Check if you qualify",
+   "acf": {
+    "office": "Connecticut Office of Early Childhood",
+    "address": "Suite 204, 450 Columbus Boulevard, Hartford, CT 06103",
+    "website": "www.ct.gov/oec"
+   }
+  },
+  "DC": {
+   "program": "DC Child Care Subsidy Program",
+   "agency": "Office of the State Superintendent of Education (OSSE)",
+   "page": "https://osse.dc.gov/subsidy",
+   "apply_url": "https://data.osse.dc.gov/childcare-subsidy/",
+   "apply_label": "Apply online",
+   "phone": "202-829-2500",
+   "phone_label": "DC Child Care Connections, help with the application",
+   "note": "Families are placed in priority groups; groups 5 and 6 go on a waitlist.",
+   "note_es": "Las familias se ordenan por grupos de prioridad; los grupos 5 y 6 entran en una lista de espera.",
+   "acf": {
+    "office": "Division of Early Learning, D.C. Office of the State Superintendent of Education",
+    "address": "Sixth Floor, 1050 First Street, N.E., Washington, DC 20002",
+    "phone": "202-727-6436",
+    "website": "www.osse.dc.gov"
+   }
+  },
+  "DE": {
+   "program": "Purchase of Care",
+   "agency": "Delaware Department of Health and Social Services, Division of Social Services",
+   "page": "https://dhss.delaware.gov/dss/division-of-social-services/child-care-assistance/",
+   "apply_url": "https://assist.dhss.delaware.gov/",
+   "apply_label": "Apply online (ASSIST)",
+   "phone": "302-255-9561",
+   "phone_label": "Purchase of Care call center",
+   "income": "Income at or below 225 percent of the federal poverty level when you apply, for children under 13.",
+   "income_es": "Ingresos iguales o menores al 225 por ciento del nivel federal de pobreza al presentar la solicitud, para niños menores de 13 años.",
+   "acf": {
+    "office": "Division of Social Services, Delaware Department of Health and Social Services",
+    "address": "P.O. Box 906, 1901 North DuPont Highway, New Castle, DE 19720",
+    "phone": "302-255-9670",
+    "website": "https://dhss.delaware.gov/dss/childcr/ ; https://education.delaware.gov/families/birth-age-5/"
+   }
+  },
+  "FL": {
+   "program": "School Readiness Program",
+   "agency": "Florida Department of Education, Division of Early Learning, with local early learning coalitions",
+   "page": "https://www.fldoe.org/schools/early-learning/parents/school-readiness.stml",
+   "apply_url": "https://familyservices.floridaearlylearning.com/",
+   "apply_label": "Apply online (Family Portal)",
+   "phone": "866-357-3239",
+   "phone_label": "Child Care Resource and Referral Network",
+   "income": "Income at or below 55 percent of the state median income for your family size.",
+   "income_es": "Ingresos iguales o menores al 55 por ciento del ingreso medio del estado para el tamaño de su familia.",
+   "acf": {
+    "office": "Division of Early Learning, Florida Department of Education",
+    "address": "Suite 522, 325 West Gaines Street, Tallahassee, FL 32399",
+    "phone": "850-717-8550",
+    "website": "http://www.floridaearlylearning.com"
+   }
+  },
+  "GA": {
+   "program": "Childcare and Parent Services (CAPS)",
+   "agency": "Georgia Department of Early Care and Learning (DECAL)",
+   "page": "https://georgia.gov/apply-childcare-and-parent-services-caps-program",
+   "apply_url": "https://www.gateway.ga.gov/",
+   "apply_label": "Apply online (Georgia Gateway)",
+   "phone": "404-656-5957",
+   "phone_label": "DECAL",
+   "income": "Family income no more than 50 percent of the state median income.",
+   "income_es": "Ingresos familiares de no más del 50 por ciento del ingreso medio del estado.",
+   "acf": {
+    "office": "Georgia Department of Early Care and Learning",
+    "address": "East Tower, Suite 754, 2 Martin Luther King, Jr. Drive, S.E., Atlanta, GA 30334",
+    "phone": "404-651-7432",
+    "website": "http://www.decal.ga.gov/"
+   }
+  },
+  "HI": {
+   "program": "Child Care Subsidy",
+   "agency": "Hawaii Department of Human Services, Benefit, Employment and Support Services Division",
+   "page": "https://humanservices.hawaii.gov/bessd/ccch-subsidies",
+   "apply_url": "https://childcaresubsidyapplication.dhs.hawaii.gov/",
+   "apply_label": "Apply online",
+   "phone": "855-643-1643",
+   "phone_label": "Public Assistance Information Line",
+   "income": "Gross monthly income no more than 85 percent of the state median income for your family size.",
+   "income_es": "Ingresos mensuales brutos de no más del 85 por ciento del ingreso medio del estado para el tamaño de su familia.",
+   "acf": {
+    "office": "Benefit, Employment, and Support Services Division, Hawaii Department of Human Services",
+    "address": "Suite 512, 1010 Richards Street, Honolulu, HI 96813",
+    "phone": "808-586-5735",
+    "website": "www.hawaii.gov/dhs/self-sufficiency/childcare/services"
+   }
+  },
+  "IA": {
+   "program": "Child Care Assistance (CCA)",
+   "agency": "Iowa Department of Health and Human Services",
+   "page": "https://hhs.iowa.gov/assistance-programs/child-care-assistance",
+   "apply_url": "https://ccmis.dhs.state.ia.us/clientportal/default.aspx",
+   "apply_label": "Apply online (Family Portal)",
+   "phone": "866-448-4605",
+   "phone_label": "Child care assistance eligibility unit",
+   "acf": {
+    "office": "Child Care Bureau, Division of Family Well-Being and Protection, Iowa Department of Human Services",
+    "address": "Hoover State Office Building, Fifth Floor, 1305 East Walnut Street, Des Moines, IA 50319",
+    "phone": "515-281-0429",
+    "website": "https://dhs.iowa.gov/"
+   }
+  },
+  "ID": {
+   "program": "Idaho Child Care Program (ICCP)",
+   "agency": "Idaho Department of Health and Welfare",
+   "page": "https://healthandwelfare.idaho.gov/services-programs/children-families/apply-child-care-assistance",
+   "phone": "877-456-1233",
+   "phone_label": "Apply by phone interview, toll free",
+   "income": "Up to $2,888 a month before taxes for a household of 3 (table effective October 2025).",
+   "income_es": "Hasta $2,888 al mes antes de impuestos para un hogar de 3 personas (tabla vigente desde octubre de 2025).",
+   "acf": {
+    "office": "Idaho Department of Health and Welfare",
+    "address": "P.O. Box 83720, Boise, ID 83720",
+    "phone": "208-334-5656",
+    "website": "www.healthandwelfare.idaho.gov"
+   }
+  },
+  "IL": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "Illinois Department of Early Childhood",
+   "page": "https://idec.illinois.gov/forparents/child-care-assistance-program.html",
+   "apply_url": "https://www.getchildcareil.org/",
+   "apply_label": "Apply online",
+   "acf": {
+    "office": "Division of Early Childhood, Illinois Department of Human Services",
+    "address": "Third Floor, 401 South Clinton Street, Chicago, IL 60607",
+    "phone": "217-785-2559",
+    "website": "https://www.dhs.state.il.us/"
+   }
+  },
+  "IN": {
+   "program": "CCDF child care vouchers",
+   "agency": "Indiana Family and Social Services Administration, Office of Early Childhood and Out-of-School Learning",
+   "page": "https://www.in.gov/fssa/carefinder/child-care-assistance/index",
+   "apply_url": "https://earlyedconnect.fssa.in.gov/",
+   "apply_label": "Apply online (Early Ed Connect)",
+   "phone": "800-299-1627",
+   "phone_label": "Child care support line",
+   "income": "Gross monthly income at or below 135 percent of the federal poverty level.",
+   "income_es": "Ingresos mensuales brutos iguales o menores al 135 por ciento del nivel federal de pobreza.",
+   "acf": {
+    "office": "Office of Early Childhood and Out-of-School Learning, Division of Family Resources, Indiana Family and Social Services Administration",
+    "address": "Room W-362, 402 West Washington Street, Indianapolis, IN 46204",
+    "website": "http://www.in.gov/fssa/carefinder"
+   }
+  },
+  "KS": {
+   "program": "Child Care Assistance Program",
+   "agency": "Kansas Department for Children and Families",
+   "page": "https://www.dcf.ks.gov/services/ees/Pages/Child_Care/ChildCareSubsidy.aspx",
+   "apply_url": "https://cssp.kees.ks.gov/apspssp/sspNonMed.portal",
+   "apply_label": "Apply online (DCF Self-Service Portal)",
+   "phone": "888-369-4777",
+   "phone_label": "Benefits assistance",
+   "income": "Up to $6,719 a month for a family of 3.",
+   "income_es": "Hasta $6,719 al mes para una familia de 3 personas.",
+   "acf": {
+    "office": "Economic and Employment Services Division, Kansas Department for Children and Families",
+    "address": "DCF Administration Building, Fourth Floor, 555 South Kansas Avenue, Topeka, KS 66603",
+    "phone": "785-296-3349",
+    "website": "http://www.dcf.ks.gov/pages/default.aspx"
+   }
+  },
+  "KY": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "Kentucky Cabinet for Health and Family Services",
+   "page": "https://chfs.ky.gov/agencies/dcbs/dcc/Pages/ccap.aspx",
+   "apply_url": "https://kynect.ky.gov/benefits/s/program-page?language=en_US&program=CC",
+   "apply_label": "Apply online (kynect)",
+   "phone": "855-306-8959",
+   "acf": {
+    "office": "Division of Child Care, Department for Community-Based Services, Kentucky Cabinet for Health and Family Services",
+    "address": "Mail Stop 3W-A, 275 East Main Street, Frankfort, KY 40621",
+    "phone": "502-564-3703",
+    "website": "https://www.chfs.ky.gov/agencies/dcbs/dcc/Pages/default.aspx"
+   }
+  },
+  "LA": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "Louisiana Department of Education",
+   "page": "https://doe.louisiana.gov/early-childhood/child-care-assistance-program",
+   "apply_url": "https://cafe-cp.doe.louisiana.gov/edselfservice/",
+   "apply_label": "Apply online (CAFE)",
+   "phone": "877-453-2721",
+   "phone_label": "CCAP household eligibility",
+   "acf": {
+    "office": "Office of Early Childhood, Louisiana Department of Education",
+    "address": "P.O. Box 94064, 1201 North Third Street, Baton Rouge, LA 70802",
+    "phone": "225-342-4147",
+    "website": "www.louisianabelieves.com"
+   }
+  },
+  "MA": {
+   "program": "Child Care Financial Assistance",
+   "agency": "Massachusetts Department of Early Education and Care",
+   "page": "https://www.mass.gov/how-to/apply-for-funds-to-help-pay-for-child-care",
+   "apply_url": "https://childcare.mass.gov/families/login",
+   "apply_label": "Apply online (MyChildCareMA)",
+   "phone": "877-211-6277",
+   "phone_label": "Mass 211, extension 23",
+   "income": "Up to 85 percent of the state median income ($9,874 a month for 3 people); families at 50 percent get priority.",
+   "income_es": "Hasta el 85 por ciento del ingreso medio del estado ($9,874 al mes para 3 personas); las familias al 50 por ciento tienen prioridad.",
+   "acf": {
+    "office": "Massachusetts Department of Early Education and Care",
+    "address": "14th Floor, 50 Milk Street, Boston, MA 02109",
+    "phone": "617-988-6600",
+    "website": "https://www.mass.gov/orgs/department-of-early-education-and-care"
+   }
+  },
+  "MD": {
+   "program": "Child Care Scholarship Program",
+   "agency": "Maryland State Department of Education",
+   "page": "https://msde.maryland.gov/early-childhood/families-communities/child-care-scholarship/child-care-scholarship-program",
+   "apply_url": "https://family.childcareportals.org/s/?language=en_US",
+   "apply_label": "Apply online (Family Portal)",
+   "phone": "410-767-0100",
+   "phone_label": "Maryland State Department of Education",
+   "note": "The program has had a waitlist since May 1, 2025; families on TCA or SSI and families experiencing homelessness skip it.",
+   "note_es": "El programa tiene lista de espera desde el 1 de mayo de 2025; las familias con TCA o SSI y las familias sin hogar no esperan.",
+   "acf": {
+    "office": "Office of Child Care, Division of Early Childhood, Maryland State Department of Education",
+    "address": "200 West Baltimore Street, Baltimore, MD 21201",
+    "phone": "410-767-7128",
+    "website": "https://earlychildhood.marylandpublicschools.org/families/child-care-basics"
+   }
+  },
+  "ME": {
+   "program": "Child Care Affordability Program",
+   "agency": "Maine Department of Health and Human Services, Office of Child and Family Services",
+   "page": "https://www.maine.gov/dhhs/ocfs/support-for-families/child-care/paying-for-child-care",
+   "phone": "877-680-5866",
+   "income": "Family income at or below 125 percent of the Maine median income.",
+   "income_es": "Ingresos familiares iguales o menores al 125 por ciento del ingreso medio de Maine.",
+   "acf": {
+    "office": "Office of Child and Family Services, Maine Department of Health and Human Services",
+    "address": "11 State House Station, 2 Anthony Avenue, Augusta, ME 04333",
+    "phone": "207-624-7900",
+    "website": "http://www.maine.gov/dhhs/"
+   }
+  },
+  "MI": {
+   "program": "Child Development and Care (CDC)",
+   "agency": "Michigan Department of Lifelong Education, Advancement, and Potential (MiLEAP); MDHHS takes applications",
+   "page": "https://www.michigan.gov/mileap/Early-Childhood-Education/early-learners-and-care/cdc/parents",
+   "apply_url": "https://newmibridges.michigan.gov/s/isd-landing-page?language=en_US",
+   "apply_label": "Apply online (MI Bridges)",
+   "acf": {
+    "office": "Child Development and Care Program, Office of Great Start, Michigan Department of Education",
+    "address": "608 West Allegan Street, Lansing, MI 48909",
+    "phone": "517-241-9492",
+    "website": "http://www.michigan.gov/mde"
+   }
+  },
+  "MN": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "Minnesota Department of Children, Youth, and Families",
+   "page": "https://dcyf.mn.gov/node/716",
+   "apply_url": "https://mnbenefits.mn.gov/",
+   "apply_label": "Apply online (MNbenefits)",
+   "phone": "651-431-3809",
+   "phone_label": "Program questions",
+   "income": "Up to $58,406 a year before taxes for a household of 3.",
+   "income_es": "Hasta $58,406 al año antes de impuestos para un hogar de 3 personas.",
+   "acf": {
+    "office": "Minnesota Department of Human Services",
+    "address": "P.O. Box 64962, St. Paul, MN 55164",
+    "phone": "651-431-2000",
+    "website": "https://mn.gov/dhs/people-we-serve/children-and-families/services/child-care/"
+   }
+  },
+  "MO": {
+   "program": "Missouri Child Care Subsidy Program",
+   "agency": "Missouri Department of Elementary and Secondary Education, Office of Childhood",
+   "page": "https://dese.mo.gov/childhood/child-care-subsidy/families",
+   "apply_url": "https://childcare.mo.gov/parent/s/programs",
+   "apply_label": "Apply online",
+   "phone": "573-415-8605",
+   "phone_label": "Help with the application",
+   "income": "Income at or below 150 percent of the federal poverty level.",
+   "income_es": "Ingresos iguales o menores al 150 por ciento del nivel federal de pobreza.",
+   "acf": {
+    "office": "Office of Childhood, Missouri Department of Elementary and Secondary Education",
+    "address": "205 Jefferson Street, Jefferson City, MO 65101",
+    "phone": "573-751-6793",
+    "website": "https://dese.mo.gov/childhood"
+   }
+  },
+  "MS": {
+   "program": "Child Care Payment Program (CCPP)",
+   "agency": "Mississippi Department of Human Services, Division of Early Childhood Care and Development",
+   "page": "https://www.mdhs.ms.gov/eccd/parents/eligibility/",
+   "apply_url": "https://www.apps.mdhs.ms.gov/ccis/NewApplication/AppStartPage.aspx",
+   "apply_label": "Apply online",
+   "phone": "800-877-7882",
+   "income": "Up to 85 percent of the state median income; families at or below 50 percent are in a higher priority group.",
+   "income_es": "Hasta el 85 por ciento del ingreso medio del estado; las familias en el 50 por ciento o menos tienen más prioridad.",
+   "sources": [
+    "https://www.mdhs.ms.gov/eccd/parents/apply/"
+   ],
+   "acf": {
+    "office": "Division of Early Childhood Care and Development, Mississippi Department of Human Services",
+    "address": "200 South Lamar Street, Jackson, MS 39201",
+    "phone": "601-359-4555",
+    "website": "https://www.mdhs.ms.gov/eccd/"
+   }
+  },
+  "MT": {
+   "program": "Best Beginnings Child Care Scholarship",
+   "agency": "Montana Department of Public Health and Human Services, Early Childhood and Family Support Division",
+   "page": "https://dphhs.mt.gov/ecfsd/childcare/bestbeginningsscholarships",
+   "phone": "406-444-1788",
+   "phone_label": "Child Care Bureau",
+   "income": "Income less than 185 percent of the federal poverty level.",
+   "income_es": "Ingresos menores al 185 por ciento del nivel federal de pobreza.",
+   "acf": {
+    "office": "Child Care Bureau, Early Childhood and Family Support Division, Montana Department of Public Health and Human Services",
+    "address": "P.O. Box 202925, Helena, MT 59620",
+    "phone": "406-444-1788",
+    "website": "https://dphhs.mt.gov/ecfsd/childcare/Index"
+   }
+  },
+  "NC": {
+   "program": "Child care subsidy",
+   "agency": "North Carolina Department of Health and Human Services, Division of Child Development and Early Education, through your county",
+   "page": "https://ncchildcare.ncdhhs.gov/Services/Financial-Assistance/How-to-Apply",
+   "apply_url": "https://ncchildcare.ncdhhs.gov/Parents/Resources-for-Parents/County-Resource-Lookup",
+   "apply_label": "Find your county office",
+   "phone": "800-859-0829",
+   "phone_label": "In North Carolina only",
+   "acf": {
+    "office": "Division of Child Development and Early Education, North Carolina Department of Health and Human Services",
+    "address": "2201 Mail Service Center, 333 Six Forks Road, Raleigh, NC 27699",
+    "phone": "919-527-6530",
+    "website": "https://ncchildcare.ncdhhs.gov/"
+   }
+  },
+  "ND": {
+   "program": "Child Care Assistance Program",
+   "agency": "North Dakota Department of Health and Human Services",
+   "page": "https://hhs.nd.gov/applyforhelp/ccap",
+   "phone": "701-328-2310",
+   "phone_label": "Department of Health and Human Services",
+   "acf": {
+    "office": "North Dakota Department of Health and Human Services",
+    "address": "600 East Boulevard Avenue, Bismarck, ND 58505",
+    "phone": "701-328-2310",
+    "website": "https://www.hhs.nd.gov/cfs/early-childhood-services"
+   }
+  },
+  "NE": {
+   "program": "Child Care Subsidy Program",
+   "agency": "Nebraska Department of Health and Human Services",
+   "page": "https://dhhs.ne.gov/Pages/Child-Care-Subsidy-Information-for-Parents.aspx",
+   "apply_url": "https://iserve.nebraska.gov/",
+   "apply_label": "Apply online (iServe)",
+   "phone": "800-383-4278",
+   "acf": {
+    "office": "Nebraska Department of Health and Human Services",
+    "address": "P.O. Box 95026, Lincoln, NE 68509",
+    "phone": "800-430-3244",
+    "website": "http://dhhs.ne.gov"
+   }
+  },
+  "NH": {
+   "program": "NH Child Care Scholarship",
+   "agency": "New Hampshire Department of Health and Human Services",
+   "page": "https://dhhs.nh.gov/fam_htm/html/901_application_process_fam.htm",
+   "apply_url": "https://nheasy.nh.gov",
+   "apply_label": "Apply online (NH EASY)",
+   "phone": "603-271-8153",
+   "phone_label": "Bureau of Child Development and Head Start Collaboration",
+   "acf": {
+    "office": "Bureau of Child Development and Head Start Collaboration, Division of Economic and Housing Stability, New Hampshire Department of Health and Human Services",
+    "address": "Main Building, 129 Pleasant Street, Concord, NH 03301",
+    "phone": "603-271-8153",
+    "website": "https://www.dhhs.nh.gov/dcyf/cdb/"
+   }
+  },
+  "NJ": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "New Jersey Department of Human Services, Division of Family Development",
+   "page": "https://www.childcarenj.gov/Parents/CCAP/ImportantInfo",
+   "apply_url": "https://www.childcarenj.gov/CCRR",
+   "apply_label": "Find your local child care agency",
+   "phone": "800-332-9227",
+   "phone_label": "Child Care Helpline",
+   "note": "You must work or go to school or job training at least 30 hours a week.",
+   "note_es": "Debe trabajar, estudiar o capacitarse al menos 30 horas por semana.",
+   "acf": {
+    "office": "Division of Family Development, New Jersey Department of Human Services",
+    "address": "P.O. Box 716, 6 Quakerbridge Plaza, Trenton, NJ 08625",
+    "phone": "609-588-2163",
+    "website": "www.state.nj.us/humanservices"
+   }
+  },
+  "NM": {
+   "program": "Child Care Assistance",
+   "agency": "New Mexico Early Childhood Education and Care Department",
+   "page": "https://nmececd.org/child-care-assistance",
+   "apply_url": "https://eligibility.ececd.nm.gov",
+   "apply_label": "Apply online",
+   "phone": "800-832-1321",
+   "income": "Income up to 400 percent of the federal poverty level.",
+   "income_es": "Ingresos de hasta el 400 por ciento del nivel federal de pobreza.",
+   "acf": {
+    "office": "New Mexico Early Childhood Education and Care Department",
+    "phone": "800-832-1321",
+    "website": "https://www.nmececd.org/"
+   }
+  },
+  "NV": {
+   "program": "Child Care and Development Program",
+   "agency": "Nevada Division of Social Services",
+   "page": "https://dss.nv.gov/programs/child-care/childcare-parents/",
+   "apply_url": "https://accessnevada.nv.gov/public/landing-page",
+   "apply_label": "Apply online (Access Nevada)",
+   "phone": "775-684-0625",
+   "phone_label": "Case questions",
+   "acf": {
+    "office": "Child Care and Development Program, Division of Welfare and Supportive Services, Nevada Department of Health and Human Services",
+    "address": "1470 East College Parkway, Carson City, NV 89706",
+    "phone": "775-684-0630",
+    "website": "https://dwss.nv.gov/"
+   }
+  },
+  "NY": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "New York State Office of Children and Family Services, through your local department of social services",
+   "page": "https://ny.gov/topic/child-care-and-early-learning-programs-family",
+   "apply_url": "https://hs.ocfs.ny.gov/CCAPeligibility",
+   "apply_label": "Check if you qualify",
+   "acf": {
+    "office": "Division of Child Care Services, New York State Office of Children and Family Services",
+    "address": "South Building, Room 309, 52 Washington Street, Rensselaer, NY 12144",
+    "phone": "518-474-9454",
+    "website": "https://ocfs.ny.gov/programs/childcare/"
+   }
+  },
+  "OH": {
+   "program": "Publicly Funded Child Care",
+   "agency": "Ohio Department of Children and Youth, through your county department of job and family services",
+   "page": "https://www.franklincountyohio.gov/Resident-Services/Children-Youths/Child-Care",
+   "apply_url": "https://benefits.ohio.gov/",
+   "apply_label": "Apply online (Ohio Benefits)",
+   "phone": "844-640-6446",
+   "phone_label": "1-844-640-OHIO",
+   "income": "Gross household income below 145 percent of the federal poverty level.",
+   "income_es": "Ingresos brutos del hogar menores al 145 por ciento del nivel federal de pobreza.",
+   "sources": [
+    "https://codes.ohio.gov/ohio-administrative-code/rule-5180:6-1-08"
+   ],
+   "acf": {
+    "office": "Bureau of Child Care Policy and Technical Assistance, Ohio Department of Job and Family Services",
+    "address": "4020 East Fifth Avenue, Columbus, OH 43219",
+    "phone": "614-466-1213",
+    "website": "www.jfs.ohio.gov/CDC/childcare.stm"
+   }
+  },
+  "OK": {
+   "program": "Child Care Subsidy",
+   "agency": "Oklahoma Human Services",
+   "page": "https://oklahoma.gov/okdhs/services/adult/ccsubsidy/child-care-subsidy.html",
+   "apply_url": "https://www.okdhslive.org",
+   "apply_label": "Apply online (OKDHSLive)",
+   "phone": "405-522-5050",
+   "acf": {
+    "office": "Oklahoma Department of Human Services",
+    "address": "P.O. Box 25352, Oklahoma City, OK 73125",
+    "phone": "405-521-3561",
+    "website": "https://oklahoma.gov/okdhs.html"
+   }
+  },
+  "OR": {
+   "program": "Employment Related Day Care (ERDC)",
+   "agency": "Oregon Department of Early Learning and Care",
+   "page": "https://www.oregon.gov/delc/programs/Pages/erdc.aspx",
+   "apply_url": "https://one.oregon.gov/UserRegistration/SettingUpAccount",
+   "apply_label": "Apply online (ONE)",
+   "phone": "800-699-9075",
+   "income": "Income at or below 200 percent of the federal poverty level when you first apply.",
+   "income_es": "Ingresos iguales o menores al 200 por ciento del nivel federal de pobreza cuando presenta la primera solicitud.",
+   "note": "There is a waitlist for new applicants.",
+   "note_es": "Hay una lista de espera para los nuevos solicitantes.",
+   "acf": {
+    "office": "Office of Child Care, Early Learning Division, Oregon Department of Early Learning and Care",
+    "address": "Suite 350, 700 Summer Street, N.E., Salem, OR 97301",
+    "phone": "503-947-1400",
+    "website": "https://www.oregon.gov/delc/pages/default.aspx"
+   }
+  },
+  "PA": {
+   "program": "Child Care Works",
+   "agency": "Pennsylvania Department of Human Services, through local Early Learning Resource Centers",
+   "page": "https://www.pa.gov/services/dhs/apply-for-child-care-works-subsidized-child-care",
+   "apply_url": "https://www.compass.dhs.pa.gov/home/#/",
+   "apply_label": "Apply online (COMPASS)",
+   "phone": "877-472-5437",
+   "phone_label": "Child Care Works helpline",
+   "income": "Annual family income at or below 200 percent of the federal poverty income guidelines.",
+   "income_es": "Ingresos familiares anuales iguales o menores al 200 por ciento de las pautas federales de pobreza.",
+   "acf": {
+    "office": "Office of Child Development and Early Learning, Pennsylvania Department of Human Services",
+    "address": "Sixth Floor, 333 Market Street, Harrisburg, PA 17126",
+    "phone": "717-346-9320",
+    "website": "http://www.dhs.pa.gov/"
+   }
+  },
+  "RI": {
+   "program": "Child Care Assistance Program (CCAP)",
+   "agency": "Rhode Island Department of Human Services",
+   "page": "https://dhs.ri.gov/programs-and-services/child-care/child-care-assistance-program-ccap/ccap-family-eligibility-how",
+   "apply_url": "https://dhs.ri.gov/apply-now",
+   "apply_label": "Apply online",
+   "phone": "855-697-4347",
+   "phone_label": "1-855-MY-RIDHS",
+   "income": "Income at or below 261 percent of the federal poverty level.",
+   "income_es": "Ingresos iguales o menores al 261 por ciento del nivel federal de pobreza.",
+   "acf": {
+    "office": "Licensing and Regulations, Office of Child Care, Rhode Island Department of Human Services",
+    "address": "Louis Pasteur Building, Third Floor, 57 Howard Avenue, Cranston, RI 02920",
+    "website": "http://www.dhs.ri.gov"
+   }
+  },
+  "SC": {
+   "program": "Child Care Scholarship Program",
+   "agency": "South Carolina Department of Social Services",
+   "page": "https://dss.sc.gov/assistance-programs/child-care-scholarship-program",
+   "apply_url": "https://benefitsportal.dss.sc.gov/#/login",
+   "apply_label": "Apply online",
+   "acf": {
+    "office": "Division of Early Care and Education, South Carolina Department of Social Services",
+    "address": "1535 Confederate Avenue, Columbia, SC 29201",
+    "phone": "803-898-9020",
+    "website": "https://www.scchildcare.org/"
+   }
+  },
+  "SD": {
+   "program": "Child Care Assistance",
+   "agency": "South Dakota Department of Social Services",
+   "page": "https://dss.sd.gov/childcare/childcareassistance/eligible.aspx",
+   "apply_url": "https://eaportal.sd.gov/",
+   "apply_label": "Apply online",
+   "phone": "800-227-3020",
+   "income": "Income below 209 percent of the federal poverty level, or $4,758 a month for a family of 3 (from March 1, 2026).",
+   "income_es": "Ingresos menores al 209 por ciento del nivel federal de pobreza, o $4,758 al mes para una familia de 3 personas (desde el 1 de marzo de 2026).",
+   "acf": {
+    "office": "South Dakota Department of Social Services",
+    "address": "700 Governors Drive, Pierre, SD 57501",
+    "phone": "800-227-3020",
+    "website": "http://www.dss.sd.gov/childcare"
+   }
+  },
+  "TN": {
+   "program": "Smart Steps Child Care Payment Assistance",
+   "agency": "Tennessee Department of Human Services",
+   "page": "https://tn.gov/humanservices/for-families/child-care-services/child-care-payment-assistance.html",
+   "phone": "833-772-8347",
+   "phone_label": "One DHS Contact Center",
+   "income": "Household income at or below 85 percent of the state median income.",
+   "income_es": "Ingresos del hogar iguales o menores al 85 por ciento del ingreso medio del estado.",
+   "acf": {
+    "office": "Child Care and Community Services, Tennessee Department of Human Services",
+    "address": "James K. Polk Building, 15th Floor, 505 Deaderick Street, Nashville, TN 37243",
+    "phone": "615-313-4700",
+    "website": "https://www.tn.gov/humanservices.html"
+   }
+  },
+  "TX": {
+   "program": "Child Care Services (child care scholarships)",
+   "agency": "Texas Workforce Commission",
+   "page": "https://www.childcare.texas.gov/for-families/get-help-paying-for-child-care/can-i-get-a-child-care-scholarship",
+   "apply_url": "https://childcare.twc.texas.gov/find/welcome",
+   "apply_label": "Apply online (TX3C)",
+   "income": "Income at or below 85 percent of the state median income.",
+   "income_es": "Ingresos iguales o menores al 85 por ciento del ingreso medio del estado.",
+   "acf": {
+    "office": "Child Care and Early Learning Division, Texas Workforce Commission",
+    "address": "Room 424T, 101 East 15th Street, Austin, TX 78778",
+    "phone": "512-463-2222",
+    "website": "https://twc.texas.gov/programs/child-care-services-program-overview"
+   }
+  },
+  "UT": {
+   "program": "Employment Support Child Care",
+   "agency": "Utah Department of Workforce Services",
+   "page": "https://jobs.utah.gov/customereducation/services/childcare/employmentsupport.html",
+   "apply_url": "https://jobs.utah.gov/mycase",
+   "apply_label": "Apply online (myCase)",
+   "phone": "866-435-7414",
+   "acf": {
+    "office": "Office of Child Care, Utah Department of Workforce Services",
+    "address": "140 East 300 South, Salt Lake City, UT 84111",
+    "phone": "800-622-7390",
+    "website": "https://www.jobs.utah.gov"
+   }
+  },
+  "VA": {
+   "program": "Child Care Subsidy Program",
+   "agency": "Virginia Department of Education, through your local department of social services",
+   "page": "https://childcare.virginia.gov/families/paying-for-child-care",
+   "note": "Many areas have had waitlists since July 1, 2024.",
+   "note_es": "Muchas zonas tienen listas de espera desde el 1 de julio de 2024.",
+   "acf": {
+    "office": "Virginia Department of Education",
+    "address": "25th Floor, P.O. Box 2120, 101 North 14th Street, Richmond, VA 23219",
+    "website": "https://www.childcare.virginia.gov/"
+   }
+  },
+  "VT": {
+   "program": "Child Care Financial Assistance Program",
+   "agency": "Vermont Department for Children and Families, Child Development Division",
+   "page": "https://dcf.vermont.gov/benefits/ccfap",
+   "phone": "800-649-2642",
+   "phone_label": "Child Development Division",
+   "acf": {
+    "office": "Child Development Division, Department for Children and Families, Vermont Agency of Human Services",
+    "address": "280 State Drive, Waterbury, VT 05671",
+    "phone": "800-649-2642",
+    "website": "http://dcf.vermont.gov/cdd"
+   }
+  },
+  "WA": {
+   "program": "Working Connections Child Care",
+   "agency": "Washington State Department of Children, Youth, and Families",
+   "page": "https://dcyf.wa.gov/services/earlylearning-childcare/getting-help/wccc",
+   "apply_url": "https://www.washingtonconnection.org/eapplication/home.go?action=Introduction&source=",
+   "apply_label": "Apply online (Washington Connection)",
+   "phone": "844-626-8687",
+   "income": "Household income below 60 percent of the state median income when you apply.",
+   "income_es": "Ingresos del hogar menores al 60 por ciento del ingreso medio del estado al presentar la solicitud.",
+   "acf": {
+    "office": "Washington State Department of Children, Youth, and Families",
+    "address": "P.O. Box 40970, 1110 Jefferson Street, S.E., Olympia, WA 98504",
+    "phone": "360-725-4665",
+    "website": "www.dcyf.wa.gov/"
+   }
+  },
+  "WI": {
+   "program": "Wisconsin Shares Child Care Subsidy Program",
+   "agency": "Wisconsin Department of Children and Families",
+   "page": "https://dcf.wisconsin.gov/wishares",
+   "apply_url": "https://dcf.wisconsin.gov/wishares/apply",
+   "apply_label": "Apply online",
+   "phone": "608-422-6002",
+   "phone_label": "Division of Early Care and Education",
+   "acf": {
+    "office": "Division of Early Care and Education, Wisconsin Department of Children and Families",
+    "address": "P.O. Box 8916, Madison, WI 53708",
+    "phone": "608-422-6002",
+    "website": "https://dcf.wisconsin.gov/childcare"
+   }
+  },
+  "WV": {
+   "program": "Child Care Assistance",
+   "agency": "West Virginia Department of Human Services, Bureau for Family Assistance",
+   "page": "https://bfa.wv.gov/bfa-programs/child-care-assistance",
+   "apply_url": "https://bfa.wv.gov/media/1776/download?inline",
+   "apply_label": "Find your local agency (map)",
+   "phone": "304-558-7980",
+   "phone_label": "Division of Early Care and Education",
+   "acf": {
+    "office": "Division of Early Care and Education, Bureau for Children and Families, West Virginia Department of Health and Human Resources",
+    "address": "Room B-18, 350 Capitol Street, Charleston, WV 25301",
+    "phone": "304-558-7980",
+    "website": "http://www.dhhr.wv.gov/bcf/pages/default.aspx"
+   }
+  },
+  "WY": {
+   "program": "Child Care Subsidy Program",
+   "agency": "Wyoming Department of Family Services",
+   "page": "https://dfs.wyo.gov/services/family-services/child-care/",
+   "apply_url": "https://dfs.wyo.gov/providers/dfs-ecares/",
+   "apply_label": "Apply through ECARES",
+   "phone": "800-457-3659",
+   "phone_label": "Department of Family Services, toll free",
+   "acf": {
+    "office": "Early Childhood Division, Wyoming Department of Family Services",
+    "address": "Hathaway Building, Third Floor, 2300 Capitol Avenue, Cheyenne, WY 82002",
+    "phone": "307-777-7564",
+    "website": "https://dfs.wyo.gov/"
+   }
+  }
+ }
+}

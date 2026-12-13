@@ -1175,6 +1175,107 @@
           "Recognition and Accreditation Program rosters (U.S. Department of Justice)"
         ]
       ]
+    },
+    {
+      "slug": "child-care-help",
+      "checked_on": "2026-12-13",
+      "nav": "Help paying for child care",
+      "icon": "blocks",
+      "h1": "Help paying for child care, state by state",
+      "title": "Help paying for child care in every state: program, agency and how to apply",
+      "desc": "Every state helps families with low income pay for child care. Find your state's program, the agency that runs it, the income limit and where to apply.",
+      "lede": "Every state runs a program that helps working families with low income pay for child care. Each state names it, sets its own income limit and takes applications its own way, so start with your state below.",
+      "glance": [
+        [
+          "coins",
+          "The federal Child Care and Development Fund pays for these programs, and each state runs its own."
+        ],
+        [
+          "calendar",
+          "Once you are approved, the state must keep you eligible for at least 12 months before it checks again."
+        ],
+        [
+          "house-heart",
+          "You choose the care: a center, a family child care home, a relative or a faith-based program that meets state rules."
+        ],
+        [
+          "pin",
+          "Your state's program, income limit and where to apply are in the list below."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "How the help works",
+          "paras": [
+            "The Child Care and Development Fund (CCDF) is the main federal money behind child care subsidies for working families with low income. Each state decides who qualifies, how much families pay toward the cost (a copayment), and how to apply, within federal rules.",
+            "Most states give eligible families a certificate, often called a voucher or scholarship, that pays part of the cost at the provider you pick. You can choose among child care centers, family child care homes, relatives and faith-based providers that meet state and local rules. About 1.3 million children get a child care subsidy from CCDF every month."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "Your state's program",
+          "table": "childcare",
+          "paras": [
+            "Each state below links to its agency's own page for families. Where the agency states an income limit, it is shown; where it does not, the agency's page or its eligibility tool has the figures. Some states have waiting lists, so apply as soon as you can."
+          ]
+        }
+      ],
+      "steps_h2": "How to get help",
+      "steps": [
+        [
+          "pin",
+          "Find [your state in the list](#by-state) and open its agency page."
+        ],
+        [
+          "doc",
+          "Gather proof of income, your work or school schedule, and your child's birth certificate and immunization record."
+        ],
+        [
+          "house-heart",
+          "Apply online or by phone, then pick a provider that takes your state's child care help."
+        ]
+      ],
+      "cards": [
+        {
+          "use": "us-childcare"
+        },
+        {
+          "use": "us-head-start"
+        }
+      ],
+      "routes": [
+        [
+          "blocks",
+          "Children with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers benefits for military and veteran families."
+        ],
+        [
+          "pin",
+          "Native families",
+          "[Nina's Map](guide:nina) gathers tribal and Native help state by state, tribal child care included where a Nation lists it."
+        ]
+      ],
+      "related": [
+        "tax-credits",
+        "teen-parents",
+        "child-support"
+      ],
+      "sources": [
+        [
+          "https://acf.gov/occ/fact-sheet",
+          "Office of Child Care fact sheet (Administration for Children and Families)"
+        ],
+        [
+          "https://acf.gov/occ/contact-information/state-and-territory-child-care-and-development-fund-administrators",
+          "State and Territory Child Care and Development Fund Administrators (Administration for Children and Families)"
+        ]
+      ]
     }
   ]
 }

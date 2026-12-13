@@ -691,6 +691,68 @@
         ["https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility", "Motivo de inadmisibilidad por carga pública, regla final, 20 de julio de 2026 (Federal Register, Servicio de Ciudadanía e Inmigración de EE. UU.)"],
         ["https://www.justice.gov/eoir/recognition-accreditation-roster-reports", "Listas del Programa de Reconocimiento y Acreditación (Departamento de Justicia de EE. UU.)"]
       ]
+    },
+    {
+      "slug": "child-care-help",
+      "nav": "Ayuda para pagar el cuidado de niños",
+      "h1": "Ayuda para pagar el cuidado de niños, estado por estado",
+      "title": "Ayuda para pagar el cuidado de niños en cada estado: programa, agencia y cómo solicitar",
+      "desc": "Cada estado ayuda a familias de bajos ingresos a pagar el cuidado de niños. Vea el programa de su estado, la agencia, el límite de ingresos y dónde solicitar.",
+      "lede": "Cada estado tiene un programa que ayuda a familias trabajadoras de bajos ingresos a pagar el cuidado de niños. Cada estado le pone su nombre, fija su propio límite de ingresos y recibe solicitudes a su manera, así que empiece por su estado, más abajo.",
+      "glance": [
+        "El Fondo Federal para el Cuidado y Desarrollo Infantil (CCDF) paga estos programas, y cada estado administra el suyo.",
+        "Una vez aprobada, el estado debe mantener su elegibilidad por al menos 12 meses antes de volver a revisarla.",
+        "Usted elige el cuidado: un centro, un hogar de cuidado infantil, un familiar o un programa religioso que cumpla las reglas del estado.",
+        "El programa de su estado, el límite de ingresos y dónde solicitar están en la lista de abajo."
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "Cómo funciona la ayuda",
+          "paras": [
+            "El Fondo para el Cuidado y Desarrollo Infantil (CCDF) es el principal dinero federal detrás de los subsidios de cuidado de niños para familias trabajadoras de bajos ingresos. Cada estado decide quién califica, cuánto paga la familia del costo (un copago) y cómo se solicita, dentro de las reglas federales.",
+            "La mayoría de los estados dan a las familias que califican un certificado, que a menudo se llama vale o beca, que paga parte del costo con el proveedor que usted elija. Puede elegir entre centros de cuidado infantil, hogares de cuidado infantil, familiares y proveedores religiosos que cumplan las reglas estatales y locales. Unos 1.3 millones de niños reciben cada mes un subsidio de cuidado infantil del CCDF."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "El programa de su estado",
+          "table": "childcare",
+          "paras": [
+            "Cada estado de la lista lleva a la página de su agencia para familias, en inglés. Donde la agencia indica un límite de ingresos, aparece aquí; donde no lo indica, la página de la agencia o su herramienta de elegibilidad tiene las cifras. Algunos estados tienen listas de espera, así que solicite lo antes posible."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo recibir ayuda",
+      "steps": [
+        "Busque [su estado en la lista](#by-state) y abra la página de su agencia.",
+        "Reúna comprobantes de ingresos, su horario de trabajo o de estudio, y el acta de nacimiento y el registro de vacunas de su hijo.",
+        "Solicite en línea o por teléfono, y luego elija un proveedor que acepte la ayuda de cuidado infantil de su estado."
+      ],
+      "routes": [
+        [
+          "Niños con discapacidad",
+          "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."
+        ],
+        [
+          "Familias militares y de veteranos",
+          "La [Veteran Resource Guide](guide:vets), en inglés, cubre los beneficios para familias militares y de veteranos."
+        ],
+        [
+          "Familias nativas",
+          "[Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado, con cuidado infantil tribal donde una Nación lo indica."
+        ]
+      ],
+      "sources": [
+        [
+          "https://acf.gov/occ/fact-sheet",
+          "Hoja informativa de la Oficina de Cuidado Infantil (Administración para Niños y Familias)"
+        ],
+        [
+          "https://acf.gov/occ/contact-information/state-and-territory-child-care-and-development-fund-administrators",
+          "Administradores estatales del Fondo para el Cuidado y Desarrollo Infantil (Administración para Niños y Familias)"
+        ]
+      ]
     }
   ]
 }
