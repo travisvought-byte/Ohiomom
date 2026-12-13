@@ -1399,7 +1399,6 @@
       "parser": "generic",
       "parser_options": {
         "columns": {
-          "name": "Clinic_Name",
           "org": "Clinic_Building",
           "city": "Town",
           "zip": "Zip_Code",
@@ -1409,6 +1408,7 @@
           ]
         },
         "formats": {
+          "name": "{Clinic_Name} WIC Clinic",
           "street": "{Street_Address}, {Address_2}"
         },
         "constants": {

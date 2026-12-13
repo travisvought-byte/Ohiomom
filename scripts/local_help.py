@@ -378,7 +378,7 @@ def _fill(fmt, row):
     vals = defaultdict(str, {k: clean(v) for k, v in row.items() if v not in (None, '') and clean(v).lower() != 'null'})
     t = re.sub(r'\(\s*\)', '', fmt.format_map(vals))
     t = re.sub(r'(,\s*)+(?=,|$)', '', t)
-    return clean(t).strip(' ,-')
+    return re.sub(r'\bWIC(\s+WIC\b)+', 'WIC', clean(t)).strip(' ,-')   # 'Midtown WIC' + ' WIC Clinic'
 
 
 def parse_generic(src, raw):
