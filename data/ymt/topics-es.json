@@ -874,6 +874,73 @@
           "Derechos legales de las trabajadoras embarazadas bajo la ley federal (EEOC)"
         ]
       ]
+    },
+    {
+      "slug": "kids-health-coverage",
+      "nav": "Seguro médico para niños",
+      "h1": "Seguro médico para niños, estado por estado",
+      "title": "Medicaid y CHIP para niños en cada estado: nombre del programa, límite de ingresos y cómo solicitar",
+      "desc": "Seguro médico gratis o de bajo costo para niños y adolescentes: vea el programa de Medicaid y CHIP de su estado, su límite de ingresos y dónde solicitar.",
+      "lede": "Cada estado da seguro médico gratis o de bajo costo a niños y adolescentes por medio de Medicaid y el Programa de Seguro Médico para Niños (CHIP). Cada estado le pone nombre a su programa y fija su propio límite de ingresos, así que empiece por su estado, más abajo.",
+      "glance": [
+        "El CHIP de cada estado cubre chequeos, vacunas, visitas al médico y al hospital, recetas, y cuidado dental y de la vista.",
+        "Puede solicitar Medicaid o CHIP en cualquier momento del año, y la cobertura puede empezar de inmediato si su hijo califica.",
+        "Una vez inscrito un niño menor de 19 años, el estado debe mantenerlo cubierto por 12 meses, aunque cambien sus ingresos.",
+        "El programa de su estado, su límite de ingresos y dónde solicitar están en la lista de abajo."
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "Cómo Medicaid y CHIP cubren a los niños",
+          "paras": [
+            "Medicaid cubre a niños de familias con ingresos bajos. CHIP cubre a niños de familias que ganan demasiado para calificar para Medicaid. Cada estado administra su propio programa, le pone su propio nombre y decide quién califica, dentro de las reglas federales.",
+            "Las visitas de rutina del niño sano al médico y al dentista son gratis con CHIP. Puede pagar copagos por otros servicios, y algunos estados cobran una prima mensual, pero una familia nunca paga más del 5 por ciento de sus ingresos del año.",
+            "Desde el 1 de enero de 2024, los estados deben dar a los niños menores de 19 años doce meses de cobertura continua en Medicaid y CHIP, así que un niño sigue cubierto un año completo una vez inscrito."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "El programa de su estado",
+          "table": "chip",
+          "paras": [
+            "Cada estado de la lista lleva a la página de su agencia para familias, en inglés. Donde la página del estado indica un límite de ingresos para niños, aparece aquí; donde no lo indica, pregunte en la agencia o solicite, y el estado revisará cada programa para el que su hijo pueda calificar."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo solicitar",
+      "steps": [
+        "Busque [su estado en la lista](#by-state) y abra la página de su agencia.",
+        "Reúna comprobantes de los ingresos de su familia y la fecha de nacimiento y el número de Seguro Social de su hijo, si lo tiene.",
+        "Solicite en línea o por teléfono con su estado, o por medio de [HealthCare.gov](https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/), que envía su solicitud a su estado si su hijo parece calificar."
+      ],
+      "routes": [
+        [
+          "Niños con discapacidad",
+          "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."
+        ],
+        [
+          "Familias militares y de veteranos",
+          "La [Veteran Resource Guide](guide:vets), en inglés, cubre la atención médica para familias militares y de veteranos."
+        ],
+        [
+          "Familias nativas",
+          "[Nina's Map](guide:nina) reúne clínicas de salud indígena y ayuda tribal, estado por estado."
+        ]
+      ],
+      "sources": [
+        [
+          "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+          "Programa de Seguro Médico para Niños (CHIP) (HealthCare.gov)"
+        ],
+        [
+          "https://www.medicaid.gov/medicaid/enrollment-strategies/continuous-eligibility-medicaid-and-chip-coverage",
+          "Elegibilidad continua para la cobertura de Medicaid y CHIP (Medicaid.gov)"
+        ],
+        [
+          "https://www.insurekidsnow.gov/",
+          "Insure Kids Now (Departamento de Salud y Servicios Humanos de EE. UU.)"
+        ]
+      ]
     }
   ]
 }

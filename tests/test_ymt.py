@@ -543,8 +543,8 @@ class SiteTests(unittest.TestCase):
         expected = {path: 'assets/share.jpg' for path in PAGES}
         expected.update({path: 'ohio/assets/share.jpg' for path in ohio})
         expected[ROOT / 'family-guide.html'] = 'assets/share-family-guide.jpg'
-        # 84 national pages (christmas.html, inside.html, kinship.html, terms.html, the nine plain guides under help/, and
-        # their nine Spanish twins under es/help/ with the Spanish landing page es/help.html among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
+        # 86 national pages (christmas.html, inside.html, kinship.html, terms.html, the ten plain guides under help/, and
+        # their ten Spanish twins under es/help/ with the Spanish landing page es/help.html among them), the world page and one page per country (data/ymt/world.json), the list of daily affirmations
         # and the old address of the jokes that passes visitors on to it, once an affirmation is approved; 46 Ohio pages (26 in English, and the
         # Ohio help hub and four help pages in Spanish, Somali, Haitian Creole and Nepali, scripts/ohio_i18n.py);
         # the family guide; one page for every U.S. county; and the Latino and AAPI sections, each a front page and one page
@@ -553,7 +553,7 @@ class SiteTests(unittest.TestCase):
         counties = len(lib.load()['counties'])
         states = len(lib.load()['states'])
         communities = sum((1 + states) * (1 + ('es' in ymt_build.COMMUNITY[sec])) for sec in ymt_build.COMMUNITY if ymt_build.community(sec))
-        self.assertEqual(len(expected), 84 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties + communities)
+        self.assertEqual(len(expected), 86 + world + (2 if home_extras.approved_affirmations() else 0) + 46 + 1 + counties + communities)
         for path, picture in expected.items():
             p = parse(path)
             meta = {a.get('property') or a.get('name'): a.get('content') for t, a in p.tags if t == 'meta'}
