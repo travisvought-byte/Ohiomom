@@ -1,0 +1,506 @@
+{
+ "_how": "Health coverage for children in each state and D.C.: the state's own name for its children's Medicaid and CHIP coverage, the agency, the official page for families, where to apply, the phone, and the income limit for children only where the state's page states it (\"income\", in English and Spanish). Every fact in an entry comes from its \"page\", read on checked_on, or from its \"sources\". A state left out (Minnesota, New York) had no page that could be read when checked, so its state page keeps the national Insure Kids Now listing. Built into each state page (pregnancy and new baby row), the Spanish state pages for Latino families, and the list on help/kids-health-coverage.html by scripts/ymt_build.py.",
+ "checked_on": "2026-12-13",
+ "federal_source": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+ "missing": {
+  "MN": "mn.gov sent every request to a bot check (ShieldSquare), so no Minnesota page could be read.",
+  "NY": "health.ny.gov and NY State of Health could not be read when checked."
+ },
+ "states": {
+  "AK": {
+   "program": "Denali KidCare",
+   "agency": "Alaska Department of Health, Division of Public Assistance",
+   "page": "https://health.alaska.gov/en/services/denali-kidcare",
+   "apply_url": "https://alaskaconnect.ilinx.com/engage/dpa",
+   "apply_label": "Apply online (Alaska Connect)",
+   "phone": "800-478-7778",
+   "phone_label": "Division of Public Assistance, Virtual Contact Center"
+  },
+  "AL": {
+   "program": "ALL Kids",
+   "agency": "Alabama Department of Public Health",
+   "page": "https://www.alabamapublichealth.gov/allkids/",
+   "apply_url": "https://www.alabamapublichealth.gov/allkids/apply.html",
+   "apply_label": "Apply now",
+   "phone": "888-373-5437",
+   "phone_label": "ALL Kids Customer Service",
+   "income": "ALL Kids covers children in families with income above the Medicaid limit, up to 312 percent of the federal poverty level.",
+   "income_es": "ALL Kids cubre a niños en familias con ingresos por encima del límite de Medicaid, hasta el 312 por ciento del nivel federal de pobreza."
+  },
+  "AR": {
+   "program": "ARKids First",
+   "agency": "Arkansas Department of Human Services, Division of Medical Services",
+   "page": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arkids/"
+  },
+  "AZ": {
+   "program": "KidsCare",
+   "agency": "Arizona Health Care Cost Containment System, AHCCCS",
+   "page": "https://www.azahcccs.gov/Members/GetCovered/Categories/KidsCare.html",
+   "apply_url": "https://www.azahcccs.gov/Members/GetCovered/apply.html",
+   "apply_label": "How to apply",
+   "phone": "800-654-8713",
+   "phone_label": "AHCCCS, toll free",
+   "income": "KidsCare covers children in a family of four with income up to $6,188 a month (limits effective February 1, 2025).",
+   "income_es": "KidsCare cubre a niños en una familia de cuatro con ingresos de hasta $6,188 al mes (límites vigentes desde el 1 de febrero de 2025).",
+   "note": "KidsCare monthly premiums are stopped until further notice.",
+   "note_es": "Las primas mensuales de KidsCare están suspendidas hasta nuevo aviso."
+  },
+  "CA": {
+   "program": "Medi-Cal",
+   "agency": "California Department of Health Care Services",
+   "page": "https://www.dhcs.ca.gov/medi-cal/qualify/",
+   "apply_url": "https://www.dhcs.ca.gov/medi-cal/apply/",
+   "apply_label": "Apply for Medi-Cal",
+   "note": "Apply online, or call or visit your county office.",
+   "note_es": "Solicite en línea, o llame o visite la oficina de su condado."
+  },
+  "CO": {
+   "program": "Child Health Plan Plus (CHP+)",
+   "agency": "Colorado Department of Health Care Policy & Financing",
+   "page": "https://hcpf.colorado.gov/child-health-plan-plus",
+   "phone": "800-221-3943",
+   "phone_label": "Apply by phone",
+   "income": "CHP+ covers households with income under 260 percent of the federal poverty level, up to $6,966 a month for a family of four (April 1, 2025).",
+   "income_es": "CHP+ cubre hogares con ingresos menores al 260 por ciento del nivel federal de pobreza, hasta $6,966 al mes para una familia de cuatro (1 de abril de 2025)."
+  },
+  "CT": {
+   "program": "HUSKY A and HUSKY B",
+   "agency": "Connecticut Department of Social Services",
+   "page": "https://portal.ct.gov/dss/health-and-home-care/state-husky-a-and-husky-b-for-children-health-coverage",
+   "apply_url": "https://www.accesshealthct.com/",
+   "apply_label": "Apply through Access Health CT",
+   "phone": "855-805-4325",
+   "phone_label": "Access Health CT; applying by phone gets an immediate decision",
+   "income": "HUSKY A and HUSKY B cover children in households with income up to 323 percent of the federal poverty level.",
+   "income_es": "HUSKY A y HUSKY B cubren a niños en hogares con ingresos de hasta el 323 por ciento del nivel federal de pobreza.",
+   "sources": [
+    "https://portal.ct.gov/husky"
+   ]
+  },
+  "DC": {
+   "program": "DC Healthy Families",
+   "agency": "D.C. Department of Health Care Finance",
+   "page": "https://dhcf.dc.gov/service/dc-healthy-families",
+   "apply_url": "https://districtdirect.dc.gov",
+   "apply_label": "Apply online (District Direct)",
+   "phone": "202-727-5355",
+   "phone_label": "Public Benefits Call Center, to apply by phone"
+  },
+  "DE": {
+   "program": "Delaware Healthy Children Program",
+   "agency": "Delaware Health and Social Services, Division of Social Services",
+   "page": "https://dhss.delaware.gov/dss/division-of-social-services/delaware-healthy-children-program/",
+   "apply_url": "https://assist.dhss.delaware.gov/",
+   "apply_label": "Apply online (ASSIST)",
+   "phone": "800-996-9969",
+   "phone_label": "Application requests and help"
+  },
+  "FL": {
+   "program": "Florida KidCare",
+   "agency": "Florida Healthy Kids Corporation",
+   "page": "https://www.floridakidcare.org/requirements/",
+   "apply_url": "https://portal.floridakidcare.org/en/case-auth",
+   "apply_label": "Apply now",
+   "phone": "888-540-5437",
+   "phone_label": "1-888-540-KIDS, customer service",
+   "note": "Monthly costs depend on the child's age, household size and income.",
+   "note_es": "El costo mensual depende de la edad del niño, el tamaño del hogar y los ingresos."
+  },
+  "GA": {
+   "program": "PeachCare for Kids",
+   "agency": "Georgia Department of Community Health",
+   "page": "https://dch.georgia.gov/peachcare-kids",
+   "apply_url": "https://dch.georgia.gov/peachcare-kids/applications",
+   "apply_label": "Applications",
+   "phone": "877-427-3224",
+   "phone_label": "PeachCare for Kids",
+   "income": "PeachCare for Kids covers children in families with income up to 247 percent of the federal poverty guidelines, $6,422 a month for a family of four.",
+   "income_es": "PeachCare for Kids cubre a niños en familias con ingresos de hasta el 247 por ciento de las guías federales de pobreza, $6,422 al mes para una familia de cuatro.",
+   "sources": [
+    "https://dch.georgia.gov/programs/peachcare-kids/eligibility-criteria"
+   ]
+  },
+  "HI": {
+   "program": "Med-QUEST (Hawaii Medicaid)",
+   "agency": "Hawaii Department of Human Services, Med-QUEST Division",
+   "page": "https://medquest.hawaii.gov/en/members-applicants/get-started/how-to-apply.html",
+   "apply_url": "https://medical.mybenefits.hawaii.gov",
+   "apply_label": "Apply online",
+   "phone": "800-316-8005",
+   "phone_label": "Med-QUEST Customer Service, toll free"
+  },
+  "IA": {
+   "program": "Hawki (Healthy and Well Kids in Iowa)",
+   "agency": "Iowa Department of Health and Human Services",
+   "page": "https://hhs.iowa.gov/programs/welcome-iowa-medicaid/iowa-health-link/hawki",
+   "apply_url": "https://hhs.iowa.gov/medicaid/apply-medicaid",
+   "apply_label": "Apply for Medicaid and Hawki",
+   "phone": "800-257-8563",
+   "phone_label": "Hawki Member Services",
+   "note": "Depending on income, Hawki is free or costs $10 or $20 a child a month, with a family cap of $20 or $40.",
+   "note_es": "Según los ingresos, Hawki es gratis o cuesta $10 o $20 al mes por niño, con un tope familiar de $20 o $40."
+  },
+  "ID": {
+   "program": "Children's Medicaid and CHIP",
+   "agency": "Idaho Department of Health and Welfare",
+   "page": "https://healthandwelfare.idaho.gov/node/204",
+   "apply_url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/apply-medicaid-0",
+   "apply_label": "Apply for Medicaid",
+   "phone": "888-528-5861",
+   "phone_label": "Medicaid Customer Service"
+  },
+  "IL": {
+   "program": "All Kids",
+   "agency": "Illinois Department of Healthcare and Family Services",
+   "page": "https://hfs.illinois.gov/medicalprograms/allkids.html",
+   "apply_url": "https://abe.illinois.gov/abe/access/",
+   "apply_label": "Apply online (ABE)",
+   "phone": "866-255-5437",
+   "phone_label": "1-866-ALL-KIDS hotline"
+  },
+  "IN": {
+   "program": "Hoosier Healthwise",
+   "agency": "Indiana Medicaid, Family and Social Services Administration",
+   "page": "https://www.in.gov/medicaid/members/member-programs/hoosier-healthwise/",
+   "apply_url": "https://www.in.gov/medicaid/members/apply-for-medicaid",
+   "apply_label": "Apply for coverage",
+   "phone": "800-457-8283",
+   "phone_label": "Indiana Medicaid information line",
+   "income": "Hoosier Healthwise covers children in a family of four with income up to $7,012.50 a month (standards effective March 1, 2026).",
+   "income_es": "Hoosier Healthwise cubre a niños en una familia de cuatro con ingresos de hasta $7,012.50 al mes (normas vigentes desde el 1 de marzo de 2026).",
+   "note": "CHIP is part of Hoosier Healthwise, with a low monthly premium for older children in families with somewhat higher income.",
+   "note_es": "CHIP es parte de Hoosier Healthwise, con una prima mensual baja para niños mayores en familias con ingresos algo más altos.",
+   "sources": [
+    "https://www.in.gov/medicaid/members/apply-for-medicaid/eligibility-guide"
+   ]
+  },
+  "KS": {
+   "program": "KanCare",
+   "agency": "KanCare, the State of Kansas Medicaid program",
+   "page": "https://www.kancare.ks.gov/consumers/apply-for-kancare",
+   "phone": "800-792-4884",
+   "phone_label": "Request an application or ask which one to use"
+  },
+  "KY": {
+   "program": "Kentucky Children's Health Insurance Program (KCHIP)",
+   "agency": "Kentucky Department for Medicaid Services",
+   "page": "https://kidshealth.ky.gov/",
+   "apply_url": "https://kynect.ky.gov/",
+   "apply_label": "Apply on kynect",
+   "income": "KCHIP covers children in families with income at or below 218 percent of the federal poverty level.",
+   "income_es": "KCHIP cubre a niños en familias con ingresos iguales o menores al 218 por ciento del nivel federal de pobreza."
+  },
+  "LA": {
+   "program": "LaCHIP (Louisiana Children's Health Insurance Program)",
+   "agency": "Louisiana Department of Health",
+   "page": "https://ldh.la.gov/medicaid/lachip/",
+   "phone": "888-342-6207",
+   "phone_label": "Medicaid, toll free"
+  },
+  "MA": {
+   "program": "MassHealth",
+   "agency": "MassHealth, Executive Office of Health and Human Services",
+   "page": "https://www.mass.gov/how-to/apply-for-masshealth-the-health-safety-net-or-the-childrens-medical-security-plan",
+   "apply_url": "https://www.mass.gov/info-details/ma-login-accounts-for-new-applicants",
+   "apply_label": "Apply online with an MA Login account",
+   "phone": "800-841-2900",
+   "phone_label": "MassHealth Customer Service Center",
+   "note": "The same application also covers the Children's Medical Security Plan.",
+   "note_es": "La misma solicitud cubre también el Children's Medical Security Plan."
+  },
+  "MD": {
+   "program": "Maryland Children's Health Program (MCHP)",
+   "agency": "Maryland Department of Health",
+   "page": "https://health.maryland.gov/mmcp/chp/pages/home.aspx",
+   "apply_url": "https://health.maryland.gov/mmcp/eligibility/Pages/apply.aspx",
+   "apply_label": "How to apply",
+   "phone": "855-642-8572",
+   "phone_label": "Maryland Health Connection",
+   "income": "MCHP covers children in a household of four with income up to $8,855 a month (limits effective February 1, 2026).",
+   "income_es": "MCHP cubre a niños en un hogar de cuatro con ingresos de hasta $8,855 al mes (límites vigentes desde el 1 de febrero de 2026).",
+   "sources": [
+    "https://health.maryland.gov/mmcp/eligibility/Pages/incomelimits.aspx"
+   ]
+  },
+  "ME": {
+   "program": "MaineCare",
+   "agency": "Maine Department of Health and Human Services, Office for Family Independence",
+   "page": "https://www.maine.gov/dhhs/ofi/programs-services/health-care-assistance",
+   "income": "MaineCare covers children in a household of four with income up to $8,172 a month.",
+   "income_es": "MaineCare cubre a niños en un hogar de cuatro con ingresos de hasta $8,172 al mes.",
+   "note": "Apply online through My Maine Connection, or by mail, e-mail, fax or at a district office.",
+   "note_es": "Solicite en línea en My Maine Connection, o por correo, correo electrónico, fax o en una oficina del distrito."
+  },
+  "MI": {
+   "program": "MIChild and Healthy Kids",
+   "agency": "Michigan Department of Health and Human Services",
+   "page": "https://www.michigan.gov/fyit/health/insurance/health-care-programs-for-children",
+   "phone": "888-988-6300",
+   "phone_label": "MIChild",
+   "note": "Healthy Kids is Medicaid for children under 19; MIChild has a higher income limit.",
+   "note_es": "Healthy Kids es Medicaid para menores de 19 años; MIChild tiene un límite de ingresos más alto."
+  },
+  "MO": {
+   "program": "MO HealthNet for Kids",
+   "agency": "Missouri Department of Social Services, Family Support Division",
+   "page": "https://dss.mo.gov/node/17271",
+   "apply_url": "https://dss.mo.gov/healthcare/apply",
+   "apply_label": "Apply for MO HealthNet",
+   "phone": "855-373-9994",
+   "phone_label": "Apply by phone",
+   "note": "The premium, where there is one, depends on family income and size.",
+   "note_es": "La prima, cuando la hay, depende de los ingresos y el tamaño de la familia."
+  },
+  "MS": {
+   "program": "Children's Health Insurance Program (CHIP)",
+   "agency": "Mississippi Division of Medicaid",
+   "page": "https://medicaid.ms.gov/programs/childrens-health-insurance-program-chip/",
+   "phone": "800-421-2408",
+   "phone_label": "Division of Medicaid, toll free",
+   "note": "CHIP covers uninsured children under 19 who do not qualify for Medicaid.",
+   "note_es": "CHIP cubre a niños sin seguro menores de 19 años que no califican para Medicaid."
+  },
+  "MT": {
+   "program": "Healthy Montana Kids (HMK)",
+   "agency": "Montana Department of Public Health and Human Services",
+   "page": "https://dphhs.mt.gov/hmk",
+   "apply_url": "https://apply.mt.gov/",
+   "apply_label": "Apply online",
+   "phone": "888-706-1535",
+   "phone_label": "Public Assistance Helpline"
+  },
+  "NC": {
+   "program": "NC Medicaid",
+   "agency": "North Carolina Department of Health and Human Services",
+   "page": "https://medicaid.ncdhhs.gov/beneficiaries",
+   "apply_url": "https://medicaid.ncdhhs.gov/apply",
+   "apply_label": "Apply for Medicaid",
+   "phone": "888-245-0179",
+   "phone_label": "NC Medicaid Contact Center, weekdays 8 a.m. to 5 p.m.",
+   "note": "Children who had NC Health Choice moved to NC Medicaid on April 1, 2023.",
+   "note_es": "Los niños que tenían NC Health Choice pasaron a NC Medicaid el 1 de abril de 2023.",
+   "sources": [
+    "https://www.ncdhhs.gov/news/press-releases/2023/01/30/children-nc-health-choice-program-moving-nc-medicaid-april-1"
+   ]
+  },
+  "ND": {
+   "program": "Children's Health Insurance Program (CHIP)",
+   "agency": "North Dakota Health and Human Services",
+   "page": "https://www.hhs.nd.gov/applyforhelp",
+   "apply_url": "https://dhsbenefits.dhs.nd.gov/SSPPortal/public/?userType=client",
+   "apply_label": "Apply online",
+   "phone": "866-614-6005",
+   "phone_label": "Customer Support Center",
+   "note": "Apply for children's Medicaid and CHIP through the same Health and Human Services application.",
+   "note_es": "Solicite Medicaid y CHIP para niños con la misma solicitud de Health and Human Services."
+  },
+  "NE": {
+   "program": "Children's Health Insurance Program (CHIP)",
+   "agency": "Nebraska Department of Health and Human Services",
+   "page": "https://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+   "apply_url": "https://iserve.nebraska.gov/",
+   "apply_label": "Apply online (iServe Nebraska)",
+   "phone": "855-632-7633",
+   "phone_label": "ACCESSNebraska, weekdays 8 a.m. to 5 p.m."
+  },
+  "NH": {
+   "program": "Children's Medicaid and Expanded Children's Medicaid",
+   "agency": "New Hampshire Department of Health and Human Services",
+   "page": "https://www.dhhs.nh.gov/programs-services/medicaid/nh-medicaid-medical-assistance-eligibility/nh-medicaid-medical",
+   "phone": "844-275-3447",
+   "phone_label": "1-844-ASK-DHHS, Customer Service Center",
+   "income": "Children's Medicaid covers net income up to 196 percent of the federal poverty level; Expanded Children's Medicaid covers above that, up to 318 percent.",
+   "income_es": "Children's Medicaid cubre ingresos netos de hasta el 196 por ciento del nivel federal de pobreza; Expanded Children's Medicaid cubre por encima de eso, hasta el 318 por ciento.",
+   "note": "Check eligibility and apply through NH EASY.",
+   "note_es": "Revise su elegibilidad y solicite en NH EASY."
+  },
+  "NJ": {
+   "program": "NJ FamilyCare",
+   "agency": "New Jersey Department of Human Services, Division of Medical Assistance and Health Services",
+   "page": "https://nj.gov/humanservices/dmahs/individuals-families/familycare/children",
+   "apply_url": "https://njfamilycare.dhs.state.nj.us/",
+   "apply_label": "NJ FamilyCare",
+   "income": "NJ FamilyCare covers children in families with income at or below 355 percent of the federal poverty level, $9,763 a month for a family of four (2026).",
+   "income_es": "NJ FamilyCare cubre a niños en familias con ingresos iguales o menores al 355 por ciento del nivel federal de pobreza, $9,763 al mes para una familia de cuatro (2026)."
+  },
+  "NM": {
+   "program": "Children's Medicaid and CHIP",
+   "agency": "New Mexico Health Care Authority",
+   "page": "https://www.hca.nm.gov/wp-content/uploads/Eligibility-Pamphlet-7.1.2026.pdf",
+   "income": "Children qualify up to 300 percent of the federal poverty level through age 5 and up to 240 percent from age 6 to 18 ($8,250 and $6,600 a month for a family of four, July 2026).",
+   "income_es": "Los niños califican hasta el 300 por ciento del nivel federal de pobreza hasta los 5 años y hasta el 240 por ciento de los 6 a los 18 ($8,250 y $6,600 al mes para una familia de cuatro, julio de 2026).",
+   "note": "The Health Care Authority's Income Support Division offices decide eligibility.",
+   "note_es": "Las oficinas de la División de Apoyo de Ingresos de la Autoridad de Atención Médica deciden la elegibilidad."
+  },
+  "NV": {
+   "program": "Nevada Check Up",
+   "agency": "Nevada Division of Welfare and Supportive Services",
+   "page": "https://dwss.nv.gov/Medical/NCUMAIN/",
+   "phone": "702-668-4200",
+   "phone_label": "Las Vegas office (also Reno 775-687-1900, Carson City 775-684-3660)",
+   "note": "Quarterly premiums of $25, $50 or $80 a family depend on income.",
+   "note_es": "Las primas trimestrales de $25, $50 u $80 por familia dependen de los ingresos."
+  },
+  "OH": {
+   "program": "Healthy Start",
+   "agency": "Ohio Department of Medicaid",
+   "page": "https://education.ohio.gov/Topics/Student-Supports/School-Wellness/Student-Health-and-Medication-Supports/Programs-and-Services-to-Help-Cover-Medical-Expens",
+   "apply_url": "https://ssp.benefits.ohio.gov/apspssp/ssp.portal",
+   "apply_label": "Apply online (Ohio Benefits)",
+   "phone": "844-640-6446",
+   "phone_label": "Ohio Benefits",
+   "note": "You can also apply at your county Job and Family Services office.",
+   "note_es": "También puede solicitar en la oficina de Job and Family Services de su condado."
+  },
+  "OK": {
+   "program": "SoonerCare",
+   "agency": "Oklahoma Health Care Authority",
+   "page": "https://oklahoma.gov/ohca/individuals/mysoonercare/apply-for-soonercare-online/eligibility/income-guidelines.html",
+   "income": "SoonerCare covers children in a household of four with income up to $5,802 a month (effective April 1, 2026).",
+   "income_es": "SoonerCare cubre a niños en un hogar de cuatro con ingresos de hasta $5,802 al mes (vigente desde el 1 de abril de 2026)."
+  },
+  "OR": {
+   "program": "Oregon Health Plan (OHP)",
+   "agency": "Oregon Health Authority",
+   "page": "https://www.oregon.gov/oha/HSD/OHP/Pages/OHPcoversme.aspx",
+   "apply_url": "https://www.oregon.gov/oha/HSD/OHP/Pages/Apply.aspx",
+   "apply_label": "How to apply",
+   "phone": "800-699-9075",
+   "phone_label": "Application line, weekdays 7 a.m. to 6 p.m. Pacific",
+   "note": "OHP is open to all children and teens younger than 19 who meet income and other rules.",
+   "note_es": "OHP está abierto a todos los niños y adolescentes menores de 19 años que cumplan los requisitos de ingresos y otros."
+  },
+  "PA": {
+   "program": "Children's Health Insurance Program (CHIP)",
+   "agency": "Pennsylvania Department of Human Services",
+   "page": "https://www.pa.gov/agencies/dhs/resources/chip/eligibility-and-benefits.html",
+   "apply_url": "https://www.pa.gov/agencies/dhs/resources/chip/eligibility-and-benefits/apply-for-childrens-health-care",
+   "apply_label": "Apply for CHIP",
+   "phone": "877-395-8930",
+   "phone_label": "CHIP Statewide Change Center",
+   "note": "Most families get CHIP free; families above a set income get it at low cost.",
+   "note_es": "La mayoría de las familias recibe CHIP gratis; las familias por encima de cierto ingreso lo reciben a bajo costo."
+  },
+  "RI": {
+   "program": "RIte Care",
+   "agency": "Rhode Island Executive Office of Health and Human Services",
+   "page": "https://eohhs.ri.gov/consumer/families-children/health-care-programs",
+   "phone": "855-697-4347",
+   "phone_label": "Department of Human Services Call Center",
+   "income": "RIte Care covers children up to age 19 with income up to 261 percent of the federal poverty level.",
+   "income_es": "RIte Care cubre a niños menores de 19 años con ingresos de hasta el 261 por ciento del nivel federal de pobreza."
+  },
+  "SC": {
+   "program": "Partners for Healthy Children (Healthy Connections Medicaid)",
+   "agency": "South Carolina Department of Health and Human Services",
+   "page": "https://www.scdhhs.gov/income-limits",
+   "apply_url": "https://apply.scdhhs.gov/",
+   "apply_label": "Apply online",
+   "phone": "888-549-0820",
+   "phone_label": "Member Help Center",
+   "income": "Partners for Healthy Children covers children under 19 with income at or below 208 percent of the federal poverty level, $5,720 a month for a family of four.",
+   "income_es": "Partners for Healthy Children cubre a menores de 19 años con ingresos iguales o menores al 208 por ciento del nivel federal de pobreza, $5,720 al mes para una familia de cuatro."
+  },
+  "SD": {
+   "program": "South Dakota Children's Health Insurance Program (CHIP)",
+   "agency": "South Dakota Department of Social Services",
+   "page": "https://dss.sd.gov/economicassistance/medical_programs.aspx",
+   "apply_url": "https://eaportal.sd.gov",
+   "apply_label": "Apply online",
+   "phone": "605-773-3165",
+   "phone_label": "Department of Social Services",
+   "income": "CHIP covers children under 19 in a household of four with gross income up to $5,748 a month without private insurance, or $5,143 with it.",
+   "income_es": "CHIP cubre a menores de 19 años en un hogar de cuatro con ingresos brutos de hasta $5,748 al mes sin seguro privado, o $5,143 con seguro privado."
+  },
+  "TN": {
+   "program": "CoverKids",
+   "agency": "State of Tennessee, CoverKids",
+   "page": "https://www.tn.gov/coverkids/coverkids/eligibility.html",
+   "apply_url": "https://www.tn.gov/coverkids/coverkids/application.html",
+   "apply_label": "Application",
+   "income": "CoverKids covers children in families with income at or below 250 percent of the federal poverty level.",
+   "income_es": "CoverKids cubre a niños en familias con ingresos iguales o menores al 250 por ciento del nivel federal de pobreza.",
+   "sources": [
+    "https://www.tn.gov/coverkids/"
+   ]
+  },
+  "TX": {
+   "program": "Children's Medicaid and CHIP",
+   "agency": "Texas Health and Human Services Commission",
+   "page": "https://hhs.texas.gov/node/45501",
+   "apply_url": "https://www.yourtexasbenefits.com/Learn/Home",
+   "apply_label": "Apply (Your Texas Benefits)",
+   "income": "Children's Medicaid covers a family of four with income up to $3,564 a month; CHIP covers children whose families earn too much for Medicaid.",
+   "income_es": "Children's Medicaid cubre a una familia de cuatro con ingresos de hasta $3,564 al mes; CHIP cubre a niños cuyas familias ganan demasiado para Medicaid."
+  },
+  "UT": {
+   "program": "Children's Health Insurance Program (CHIP)",
+   "agency": "Utah Department of Health and Human Services",
+   "page": "https://chip.utah.gov/",
+   "apply_url": "https://jobs.utah.gov/mycase/",
+   "apply_label": "Apply online (myCase)",
+   "phone": "877-543-7669",
+   "phone_label": "1-877-KIDS-NOW"
+  },
+  "VA": {
+   "program": "FAMIS and Medicaid for Children",
+   "agency": "Virginia Department of Medical Assistance Services, Cover Virginia",
+   "page": "https://coverva.dmas.virginia.gov/learn/coverage-for-children/medicaid-for-children-and-famis",
+   "apply_url": "https://coverva.dmas.virginia.gov/apply/how-to-apply/",
+   "apply_label": "How to apply",
+   "phone": "855-242-8282",
+   "phone_label": "Cover Virginia",
+   "income": "FAMIS covers children in a family of four with income up to $5,638 a month, and Medicaid for Children up to $4,070 (2026 guidelines, January 13, 2026).",
+   "income_es": "FAMIS cubre a niños en una familia de cuatro con ingresos de hasta $5,638 al mes, y Medicaid for Children hasta $4,070 (guías de 2026, 13 de enero de 2026)."
+  },
+  "VT": {
+   "program": "Dr. Dynasaur",
+   "agency": "Vermont Health Connect, Department of Vermont Health Access",
+   "page": "https://info.healthconnect.vermont.gov/compare-plans/medicaid-and-dr-dynasaur",
+   "apply_url": "https://www.vermonthealthconnect.gov/",
+   "apply_label": "Apply online",
+   "phone": "855-899-9600",
+   "phone_label": "Vermont Health Connect",
+   "income": "Dr. Dynasaur covers children under 19 with household income below 312 percent of the federal poverty level.",
+   "income_es": "Dr. Dynasaur cubre a menores de 19 años con ingresos del hogar menores al 312 por ciento del nivel federal de pobreza."
+  },
+  "WA": {
+   "program": "Apple Health for Kids",
+   "agency": "Washington State Health Care Authority",
+   "page": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/children",
+   "apply_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/apply-or-renew-coverage",
+   "apply_label": "Apply for or renew Apple Health",
+   "note": "Coverage is free or low cost, depending on income.",
+   "note_es": "La cobertura es gratis o de bajo costo, según los ingresos."
+  },
+  "WI": {
+   "program": "BadgerCare Plus",
+   "agency": "Wisconsin Department of Health Services",
+   "page": "https://www.dhs.wisconsin.gov/badgercareplus/index.htm",
+   "apply_url": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm",
+   "apply_label": "Apply for BadgerCare Plus",
+   "phone": "800-362-3002",
+   "phone_label": "ForwardHealth Member Services"
+  },
+  "WV": {
+   "program": "West Virginia Children's Health Insurance Program (WVCHIP)",
+   "agency": "West Virginia Department of Human Services",
+   "page": "https://chip.wv.gov/node/21226",
+   "apply_url": "https://bms.wv.gov/members/applying-healthcare",
+   "apply_label": "Apply for coverage",
+   "phone": "877-982-2447",
+   "phone_label": "WVCHIP helpline, toll free",
+   "income": "WVCHIP covers a family of four with income up to $8,250 a month: up to $4,125 in WVCHIP Gold, up to $5,803 in WVCHIP Blue, and above that in the WV Premium Plan.",
+   "income_es": "WVCHIP cubre a una familia de cuatro con ingresos de hasta $8,250 al mes: hasta $4,125 en WVCHIP Gold, hasta $5,803 en WVCHIP Blue y por encima de eso en el WV Premium Plan."
+  },
+  "WY": {
+   "program": "Kid Care CHIP",
+   "agency": "Wyoming Department of Health",
+   "page": "https://health.wyo.gov/healthcarefin/chip/doesmychildqualify/",
+   "apply_url": "https://health.wyo.gov/healthcarefin/apply/",
+   "apply_label": "Apply",
+   "phone": "855-294-2127",
+   "phone_label": "Kid Care CHIP"
+  }
+ }
+}

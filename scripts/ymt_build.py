@@ -921,7 +921,7 @@ TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
 # Which guides are offered under which need, on the help page and every state page.
 TOPIC_NOTES = {
     'food-bills': ['wic', 'school-meals', 'immigrant-families'],
-    'pregnancy-baby': ['pregnancy-coverage', 'wic', 'leave-at-work'],
+    'pregnancy-baby': ['pregnancy-coverage', 'kids-health-coverage', 'wic', 'leave-at-work'],
     'single-parent': ['child-care-help', 'child-support', 'tax-credits', 'teen-parents'],
 }
 
@@ -1214,7 +1214,102 @@ def pl_section(data, root, lang='en'):
     return f'<ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul><p class="src">{note}</p>'
 
 
-TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section}
+# ---------------------------------------------------------------- health coverage for kids, by state
+# Added December 13, 2026: each state's own children's Medicaid and CHIP coverage (data/ymt/chip.json), read on the
+# state's own page: the program's name, the agency, where to apply, the phone, and the income limit only where the state's
+# page states it. It takes the place of the national Insure Kids Now listing in the pregnancy and new baby row of each
+# state page (ymt_lib.chip_record), shows in Spanish on each state's page for Latino families (chip_es_box), and lists
+# every state on help/kids-health-coverage.html and its Spanish twin (the guide's section with "table": "chip").
+def chip(data):
+    return data.get('chip') or {'states': {}}
+
+
+def chip_line(data, s, e, root, lang='en'):
+    """One state in the guide's list: the state (linked to its state page), the program (linked to the state's page),
+    the agency, the income limit where the state states one, else a phone or a line to ask, and where to apply."""
+    es = lang == 'es'
+    attrs = ' hreflang="en"' if es else ''
+    prog = (f'<a href="{esc(e["page"])}" rel="noopener"{attrs}>{esc(e["program"])}</a>' + (' (en inglés)' if es else ''))
+    income = e.get('income_es' if es else 'income')
+    if income:
+        line = esc(income)
+    else:
+        line = ('La página del estado no indica un límite de ingresos para niños; pregunte en la agencia.' if es
+                else "The state's page gives no income limit for children; ask the agency.")
+    phone = (f' <a href="{lib.tel_href(e["phone"])}">{esc(e["phone"])}</a>.' if e.get('phone') else '')
+    return (f'<li><a href="{root}states/{s["abbr"].lower()}.html"{attrs}>{esc(s["name"])}</a>: {prog} '
+            f'({esc(e["agency"])}). {line}{phone}</li>')
+
+
+def chip_section(data, root, lang='en'):
+    """The guide's list of every state: a sentence that sums it up, then each state, and the states with no entry,
+    pointed to the national Insure Kids Now line."""
+    c = chip(data)
+    es = lang == 'es'
+    items, with_income = '', 0
+    missing = []
+    for s in data['states']:
+        e = c['states'].get(s['abbr'])
+        if not e:
+            missing.append(s)
+            continue
+        with_income += bool(e.get('income'))
+        items += chip_line(data, s, e, root, lang)
+    n = len(c['states'])
+    when = lib.fecha(c['checked_on']) if es else lib.pretty_date(c['checked_on'])
+    names = pp_names([s['name'] for s in missing], lang) if missing else ''
+    if es:
+        summary = (f'La página del estado indica un límite de ingresos para niños en {with_income} de los {n} lugares de la '
+                   'lista; en los demás, la agencia tiene las cifras.')
+        label = 'El programa de Medicaid y CHIP para niños de cada estado'
+        note = (f'Revisado el {esc(when)} en la página de cada estado. Cada estado lleva a su página de ayuda, en inglés.'
+                + (f' Para {esc(names)}, cuya página no se pudo leer, llame a Insure Kids Now al '
+                   '<a href="tel:+18775437669">1-877-543-7669</a>.' if missing else ''))
+    else:
+        summary = (f"The state's page states an income limit for children in {with_income} of the {n} places listed; in "
+                   'the rest, the agency has the figures.')
+        label = "Each state's Medicaid and CHIP coverage for kids"
+        note = (f"Checked {esc(when)} on each state's own page. Each state links to its page of help."
+                + (f' For {esc(names)}, whose pages could not be read, call Insure Kids Now at '
+                   '<a href="tel:+18775437669">1-877-543-7669</a>.' if missing else ''))
+    return (f'<p>{esc(summary)}</p><ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul>'
+            f'<p class="src">{note}</p>')
+
+
+def chip_es_box(data, s, root='../../'):
+    """The Spanish card on a state's page for Latino families (es/latino/<st>.html): the state's children's Medicaid and
+    CHIP coverage, its income limit or a line to ask, where to apply and the phone, each linked to the state's page."""
+    e = chip(data)['states'].get(s['abbr'])
+    if not e:
+        return ''
+    where = 'el Distrito de Columbia' if s['abbr'] == 'DC' else s['name']
+    short = (f'{e["program"]} es seguro médico gratis o de bajo costo para niños y adolescentes en {where}. '
+             'Puede solicitar en cualquier momento del año.')
+    more = ('Cubre chequeos, vacunas, médico y hospital, recetas y cuidado dental. '
+            + (e.get('income_es') or 'Pregunte en la agencia cuál es el límite de ingresos para su familia.'))
+    if e.get('note_es'):
+        more += ' ' + e['note_es']
+    acts = ''
+    if e.get('phone'):
+        acts += f'<a class="btn call" href="{lib.tel_href(e["phone"])}">Llamar al {esc(e["phone"])}</a>'
+    if e.get('apply_url') and e['apply_url'] != e['page']:
+        acts += f'<a class="btn" href="{esc(e["apply_url"])}" rel="noopener" hreflang="en">Solicitar (en inglés)</a>'
+    acts += f'<a class="btn" href="{esc(e["page"])}" rel="noopener" hreflang="en">Sitio web (en inglés)</a>'
+    c = chip(data)
+    when = lib.fecha(c['checked_on'])
+    srcs = list(dict.fromkeys([e['page']] + e.get('sources', []) + [c['federal_source']]))
+    links = ' '.join(f'<a href="{esc(u)}" rel="noopener" hreflang="en">{i}</a>' for i, u in enumerate(srcs, 1))
+    return (f'<section class="wrap slim" id="seguro-ninos"><h2>Seguro médico para niños en {esc(s["name"])}</h2>'
+            f'<article class="card" id="{s["abbr"].lower()}-coverage-es"><h3>{esc(e["program"])}</h3>'
+            f'<p class="short">{esc(short)}</p><p class="actions">{acts}</p>'
+            f'<details class="more"><summary>Más sobre esto<span class="sr">: {esc(e["program"])}</span></summary>'
+            f'<p>{esc(more)}</p><p class="org">{esc(e["agency"])}</p>'
+            f'<p><a href="{root}es/{topic_path("kids-health-coverage")}#by-state">Vea todos los estados</a>.</p>'
+            f'<p class="src">Revisado el {esc(when)} en la página del estado. Fuentes (en inglés): {links}</p>'
+            '</details></article></section>')
+
+
+TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section, 'chip': chip_section}
 
 
 def topic_checked(data, t):
@@ -3242,7 +3337,8 @@ def build_community_state(data, sec, s, lang='en'):
         switch = (lang_switch(f'../../latino/{st.lower()}.html', f'{st.lower()}.html', 'es') if es else
                   lang_switch(f'{st.lower()}.html', f'../es/latino/{st.lower()}.html', 'en', es_label='En español'))
     body = (switch + hero(esc(title), lede, glance) + _community_finder(lang, total, name)
-            + _community_rows(sec, lang, groups) + links + _community_how(sec, lang, root)
+            + _community_rows(sec, lang, groups) + (chip_es_box(data, s, root) if es and sec == 'latino' else '')
+            + links + _community_how(sec, lang, root)
             + ('' if es else closing(root)))
     base = f"https://{data['site']['domain']}/"
     about = {'@type': 'CollectionPage', '@id': base + path, 'url': base + path, 'name': title,

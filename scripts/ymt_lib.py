@@ -97,6 +97,9 @@ def load():
         'childcare': read_json('childcare.json') if (DATA / 'childcare.json').exists() else {'states': {}},
         # The 13 states and D.C. with a paid family leave program, each read on the program's own page (paidleave.json "_how").
         'paidleave': read_json('paidleave.json') if (DATA / 'paidleave.json').exists() else {'states': {}},
+        # Health coverage for kids, by state: the state's own name for its children's Medicaid and CHIP coverage, the agency,
+        # its page for families, where to apply, the phone and the income limit where the state's page states one (chip.json "_how").
+        'chip': read_json('chip.json') if (DATA / 'chip.json').exists() else {'states': {}},
         # Help for moms outside the U.S.: listings that work anywhere, then a page per country.
         'world': read_json('world.json') if (DATA / 'world.json').exists() else {'worldwide': [], 'countries': []},
         # The ads for the ad slots (scripts/ads.py). The list is empty until an ad is sold.
@@ -166,15 +169,49 @@ def childcare_record(state, data):
     return r
 
 
+def chip_record(state, data):
+    """The state's own children's Medicaid and CHIP coverage (data/ymt/chip.json) as the health coverage listing in the
+    pregnancy and new baby row, in place of the national Insure Kids Now link, or None when the state has no entry. Every
+    fact comes from the state's page ("page") or the extra "sources"; what every state's CHIP covers and that families can
+    apply any time of year come from HealthCare.gov ("federal_source")."""
+    block = data.get('chip') or {}
+    e = block.get('states', {}).get(state['abbr'])
+    if not e:
+        return None
+    where = 'the District of Columbia' if state['abbr'] == 'DC' else state['name']
+    what = (f"{e['program']} is free or low-cost health coverage for children and teens in {where}: check-ups, shots, "
+            "doctor and hospital care, prescriptions and dental care. You can apply any time of year.")
+    what += ' ' + e['income'] if e.get('income') else ' Ask the agency about the income limit for your family size.'
+    if e.get('note'):
+        what += ' ' + e['note']
+    how = ('Read who qualifies on the agency\'s page, then apply online or call.' if e.get('apply_url')
+           else 'Read who qualifies on the agency\'s page, then call or apply the way it says.' if e.get('phone')
+           else 'Read who qualifies on the agency\'s page and apply the way it says.')
+    r = {'id': f"{state['abbr'].lower()}-coverage", 'section': 'pregnancy-baby', 'scope': state['abbr'],
+         'name': f"Health coverage for kids in {state['name']}", 'org': e['agency'], 'what': what, 'how': how,
+         'url': e['page'], 'sources': [e['page']] + e.get('sources', []) + [u for u in [block.get('federal_source')] if u],
+         'reviewed_on': block['checked_on']}
+    if e.get('apply_url') and e['apply_url'] != e['page']:
+        r['links'] = [{'label': e.get('apply_label') or 'Apply', 'url': e['apply_url']}]
+    for k in ('phone', 'phone_label'):
+        if e.get(k):
+            r[k] = e[k]
+    return r
+
+
 def state_records(state, data):
     """Every card shown on one state's page, in display order within a section."""
     meta = data['states_meta']
     rev = data['site']['reviewed_on']
     out = []
     cc = childcare_record(state, data)
+    kids = chip_record(state, data)
     for t in data['templates']:
         if t['id'] == 'childcare' and cc:
             out.append(cc)
+        if t['id'] == 'coverage' and kids:  # the state's own program takes the place of the national link
+            out.append(kids)
+            continue
         r = {k: _fill(v, state) for k, v in t.items()}
         r['id'] = f"{state['abbr'].lower()}-{t['id']}"
         r['scope'] = state['abbr']

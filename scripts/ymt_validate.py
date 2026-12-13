@@ -26,7 +26,9 @@ TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.h
                # Help paying for child care: the federal Office of Child Care (acf.gov is ACF's own site since 2025).
                'acf.gov',
                # Leave and rights at work: the Department of Labor (Women's Bureau, Wage and Hour Division) and the EEOC.
-               'www.dol.gov', 'www.eeoc.gov'}
+               'www.dol.gov', 'www.eeoc.gov',
+               # Health coverage for kids: Insure Kids Now, the U.S. Department of Health and Human Services' site for families.
+               'www.insurekidsnow.gov'}
 TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
               'routes', 'related', 'sources')
 
@@ -262,6 +264,67 @@ def check_paidleave(data, errors):
             errors.append(f'{who}: phone must be NNN-NNN-NNNN')
         if bool(e.get('starts')) != bool(e.get('starts_es')):
             errors.append(f'{who}: starts and starts_es go together')
+
+
+# Health coverage for kids (data/ymt/chip.json): a state's page must be a government site, or one of these state program
+# sites that are not on .gov, or an apply portal a state's page sends families to.
+CHIP_HOSTS = {'www.floridakidcare.org',  # Florida KidCare, run by Florida Healthy Kids Corporation for the state
+              'portal.floridakidcare.org',  # Florida KidCare's application, linked from floridakidcare.org
+              'www.accesshealthct.com',  # Connecticut's marketplace and HUSKY application, linked from portal.ct.gov
+              'www.yourtexasbenefits.com',  # Texas HHSC's application site, linked from hhs.texas.gov
+              'alaskaconnect.ilinx.com'}  # Alaska's online application, linked from health.alaska.gov
+
+
+def check_chip(data, errors):
+    """Problems with data/ymt/chip.json: a state that is not one of the 50 and D.C., a page that is not a government
+    site, a phone that is not NNN-NNN-NNNN, an income line or note with no Spanish, a state both listed and missing,
+    a guide with no list of every state."""
+    from urllib.parse import urlparse
+    c = data.get('chip') or {}
+    if not c.get('states'):
+        return
+    try:
+        if date.fromisoformat(c.get('checked_on', '')) > date.today():
+            errors.append('chip: checked_on is in the future')
+    except ValueError:
+        errors.append('chip: checked_on is YYYY-MM-DD')
+    guide = next((t for t in data['topics']['topics'] if t['slug'] == 'kids-health-coverage'), None)
+    if guide and not any(s.get('table') == 'chip' for s in guide['sections']):
+        errors.append('chip: help/kids-health-coverage has no section with "table": "chip"')
+    if guide and c.get('federal_source') not in [u for u, _l in guide['sources']]:
+        errors.append("chip: federal_source is not listed under the kids-health-coverage guide's sources")
+    codes = {s['abbr'] for s in data['states']}
+    for st in c.get('missing', {}):
+        if st in c['states']:
+            errors.append(f'chip {st}: both listed and missing')
+        if st not in codes:
+            errors.append(f'chip missing {st}: not a state code')
+    for st, e in c['states'].items():
+        who = f'chip {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        for key in ('program', 'agency', 'page'):
+            if not e.get(key):
+                errors.append(f'{who}: missing {key}')
+        for u in [e.get('page')] + e.get('sources', []):
+            if not u:
+                continue
+            check_url(who, u, errors)
+            h = urlparse(u).hostname or ''
+            if not (h.endswith('.gov') or h.endswith('.us') or h in CHIP_HOSTS):
+                errors.append(f'{who}: {u} is not a government site')
+        if e.get('apply_url'):
+            check_url(who, e['apply_url'], errors)
+            h = urlparse(e['apply_url']).hostname or ''
+            if not (h.endswith('.gov') or h.endswith('.us') or h in CHIP_HOSTS):
+                errors.append(f"{who}: {e['apply_url']} is neither a government site nor a known state apply portal")
+            if not e.get('apply_label'):
+                errors.append(f'{who}: apply_url needs an apply_label')
+        if e.get('phone') and not lib.PHONE.match(e['phone']):
+            errors.append(f'{who}: phone must be NNN-NNN-NNNN')
+        for key in ('income', 'note'):
+            if bool(e.get(key)) != bool(e.get(key + '_es')):
+                errors.append(f'{who}: {key} and {key}_es go together')
 
 
 def topic_words(t):
@@ -544,6 +607,7 @@ def main():
     check_postpartum(data, errors)
     check_childcare(data, errors)
     check_paidleave(data, errors)
+    check_chip(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).
     errors += lib.check_featured(data['featured'], data['counties'])
