@@ -10,6 +10,9 @@ visiting. Every row it writes names the source it came from and the date it was 
     python3 scripts/local_help.py SRC             parse SRC, normalize, place in counties, dedupe; write the table and index
     python3 scripts/local_help.py --check         check the table (also run by scripts/ymt_validate.py)
     python3 scripts/local_help.py --coverage      write the coverage report: which counties and countries are thinnest
+    python3 scripts/local_help.py --merge ID=RAW  re-read only the named sources from local copies (a list copied by hand,
+                                                  or a layer read where this sandbox cannot fetch) and merge them into the
+                                                  table and index, keeping every other source's rows as they are
 
 Files (all in data/ymt/local-help/):
     registry.json      every source: what it is, who publishes it, where to download it, how strong its evidence is,
@@ -52,7 +55,7 @@ COVERAGE = DIR / 'coverage.md'
 US = ROOT / 'assets' / 'us'
 
 FIELDS = ['id', 'need', 'name', 'org', 'street', 'city', 'state', 'zip', 'county_fips', 'serves_fips', 'latitude',
-          'longitude', 'phone', 'website', 'source_id', 'source_url', 'source_record', 'evidence', 'status',
+          'longitude', 'phone', 'website', 'hours', 'source_id', 'source_url', 'source_record', 'evidence', 'status',
           'first_seen', 'checked_on', 'recheck_on', 'note']
 
 # The needs, in the order the county row shows them. Labels are what a mom reads.
@@ -70,6 +73,7 @@ EVIDENCE = {'government', 'organization'}
 NEAR_MILES = {'wic': 40, 'healthy-start': 0, 'home-visiting': 0, 'health-dept': 0, 'diapers': 60, 'breastfeeding': 40,
               'postpartum': 0}
 NEAR_MAX = 3
+HOURS_MAX = 160   # characters of opening hours a card shows
 GAZ_COUNTIES = ('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_counties_national.zip',
                 '2023_Gaz_counties_national.txt')
 GAZ_ZCTA = ('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_zcta_national.zip',
@@ -110,6 +114,17 @@ def phone10(raw):
 def zip5(raw):
     m = re.match(r'\s*(\d{5})', str(raw or ''))
     return m.group(1) if m else ''
+
+
+def clean_hours(raw):
+    """Opening hours as the source gives them, on one line: 'Mo-Th 8-12, 1-5; Fr 8-12'. Anything that looks like markup or
+    a link is dropped, and a long text is cut at the last whole day that fits."""
+    h = clean(raw)
+    if not h or '<' in h or re.search(r'https?://|www\.', h, re.I):
+        return ''
+    while len(h) > HOURS_MAX and '; ' in h:
+        h = h.rsplit('; ', 1)[0]
+    return h if len(h) <= HOURS_MAX else ''
 
 
 def clean_url(raw):
@@ -319,8 +334,8 @@ def fetch_all(src_dir, only=None):
 
 # ---------------------------------------------------------------- parsers: raw source -> plain dicts
 # A parser returns dicts with any of: name, org, street, city, state, zip, county, county_fips, serves_zips (list),
-# serves_fips (list), serves_counties (list of county names in the row's state), lat, lon, phone, website, record (the
-# source's own id for the row), note.
+# serves_fips (list), serves_counties (list of county names in the row's state), lat, lon, phone, website, hours (the
+# opening hours as the source gives them), record (the source's own id for the row), note.
 
 def parse(src, raw):
     return PARSERS[src['parser']](src, raw)
@@ -357,6 +372,15 @@ def _pick(row, *keys):
 RAW_KEYS = {}   # the first raw row's column names per source, for the run report
 
 
+def _fill(fmt, row):
+    """'{Street_Address}, {Address_2}' filled from a row. Empty or 'null' columns drop out with the comma or brackets
+    around them, so '{A} ({B})' with no B is just A."""
+    vals = defaultdict(str, {k: clean(v) for k, v in row.items() if v not in (None, '') and clean(v).lower() != 'null'})
+    t = re.sub(r'\(\s*\)', '', fmt.format_map(vals))
+    t = re.sub(r'(,\s*)+(?=,|$)', '', t)
+    return clean(t).strip(' ,-')
+
+
 def parse_generic(src, raw):
     """Any CSV, JSON list, ArcGIS or GeoJSON whose column names the registry maps in parser_options.columns. Constant
     values (a state for a one-state layer) go in parser_options.constants."""
@@ -376,6 +400,8 @@ def parse_generic(src, raw):
         d.setdefault('lon', r.get('_lon', ''))
         if not d.get('lat'):
             d['lat'], d['lon'] = r.get('_lat', ''), r.get('_lon', '')
+        for k, fmt in opts.get('formats', {}).items():
+            d[k] = _fill(fmt, r)   # a field built from several columns: parser_options.formats
         d.update(opts.get('constants', {}))
         out.append(d)
     return out
@@ -585,7 +611,7 @@ def normalize(src, d, geo, checked):
         'need': need, 'name': name, 'org': clean(d.get('org')), 'street': title_case(d.get('street')),
         'city': title_case(d.get('city')), 'state': st, 'zip': z, 'county_fips': fips, 'serves_fips': ';'.join(sorted(serves)),
         'latitude': round(lat, 5) if lat is not None else '', 'longitude': round(lon, 5) if lon is not None else '',
-        'phone': phone10(d.get('phone')), 'website': clean_url(d.get('website')),
+        'phone': phone10(d.get('phone')), 'website': clean_url(d.get('website')), 'hours': clean_hours(d.get('hours')),
         # A hand-copied list gathered from several pages (one county's own site, another's federal directory entry)
         # cites each row's own page in a source_url column; anything else cites the source.
         'source_id': src['id'], 'source_url': clean_url(d.get('source_url')) or src.get('cite_url') or src['homepage'],
@@ -616,7 +642,7 @@ def dedupe(rows, priority=None):
     if priority is None:
         priority = {s['id']: s.get('priority', 1) for s in reg}
     # A state whose small offices share one phone line (a nurse covering three counties, say) lists each office on
-    # its own; for those sources a shared phone means the same place only in the same town.
+    # its own; for those sources a shared phone means the same place only at the same street in the same town.
     shared = {s['id'] for s in reg if s.get('offices_share_phones')}
 
     def key_name(n):
@@ -626,7 +652,8 @@ def dedupe(rows, priority=None):
     for r in rows:
         keys = {(r['need'], key_name(r['name']), r['zip'] or r['city'].lower())}
         if r['phone']:
-            keys.add((r['need'], 'tel', r['phone']) + ((r['city'].lower(),) if r['source_id'] in shared else ()))
+            # offices of one agency that share its phone line are one place only at the same address in the same town
+            keys.add((r['need'], 'tel', r['phone']) + ((r['city'].lower(), key_name(r['street'])) if r['source_id'] in shared else ()))
         hit = next((seen[k] for k in keys if k in seen), None)
         if hit is not None:
             if r['source_id'] != hit['source_id'] and f"Also listed by {r['source_id']}" not in hit['note']:
@@ -729,6 +756,52 @@ def build(src_dir):
     return rows
 
 
+def merge(paths):
+    """Re-read only the sources named in paths ({source id: local copy of what --fetch would download}) and merge them
+    into the table, keeping every other source's rows and index entries as they are. For a list copied by hand, or a
+    layer read where the full --fetch cannot run. Without the Census gazetteer files it places listings by ZIP code,
+    county name or the counties they serve, never by distance: a county that gains its own listing of a need loses the
+    neighbours' listings of that need (as build_index does), and the next full run adds the distance top-ups again."""
+    reg = {s['id']: s for s in load_registry()['sources']}
+    for sid in paths:
+        if sid not in reg or reg[sid]['status'] != 'active':
+            raise SystemExit(f'--merge: {sid} is not an active source in the registry')
+    old = read_listings()
+    first = {r['id']: r['first_seen'] for r in old}
+    geo = Geo(DIR / '_no_gazetteer')   # a folder that does not exist: ZIP and county names only
+    checked, report, new = today(), {}, []
+    for sid, path in paths.items():
+        made = [normalize(reg[sid], d, geo, checked) for d in parse(reg[sid], Path(path).read_bytes())]
+        good = [r for r in made if r]
+        report[sid] = f'{len(made)} in source, {len(good)} usable (merged)'
+        new += good
+    rows = dedupe([r for r in old if r['source_id'] not in paths] + new)
+    for r in rows:
+        r['first_seen'] = first.get(r['id']) or r['checked_on']
+    write_listings(rows)
+    keep = {r['id']: r for r in rows}
+    idx = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
+    idx = {f: [ref for ref in refs if ref[0] in keep] for f, refs in idx.items()}
+    cs = counties()
+    for r in rows:
+        if r['source_id'] in paths:
+            for f in {r['county_fips'], *r['serves_fips'].split(';')} - {''}:
+                if f in cs and [r['id'], 0] not in idx.setdefault(f, []):
+                    idx[f].append([r['id'], 0])
+    for f, refs in idx.items():
+        own = {keep[i]['need'] for i, m in refs if m == 0}
+        idx[f] = [[i, m] for i, m in refs if m == 0 or keep[i]['need'] not in own]
+    INDEX.write_text(json.dumps({f: v for f, v in sorted(idx.items()) if v}, separators=(',', ':'), sort_keys=True) + '\n',
+                     encoding='utf-8')
+    run = json.loads((DIR / 'last-run.json').read_text()) if (DIR / 'last-run.json').exists() else {'sources': {}}
+    run.setdefault('sources', {}).update(report)
+    (DIR / 'last-run.json').write_text(json.dumps(run, indent=1, sort_keys=True) + '\n')
+    for k, v in report.items():
+        print(f'{k}: {v}', file=sys.stderr)
+    print(f'{len(rows)} listings after removing duplicates', file=sys.stderr)
+    return rows
+
+
 # ---------------------------------------------------------------- checks and coverage
 
 def check():
@@ -751,6 +824,16 @@ def check():
             errors.append(f"registry {s['id']}: a {s.get('status')} source needs a why")
         if s.get('status') == 'active' and s.get('parser') not in PARSERS:
             errors.append(f"registry {s['id']}: unknown parser {s.get('parser')}")
+        if s.get('status') == 'active' and s.get('fetch', {}).get('kind') == 'file':
+            # a list copied by hand says where it was read and when, and the copy is in the repo
+            try:
+                date.fromisoformat(s.get('read_on', ''))
+            except ValueError:
+                errors.append(f"registry {s['id']}: a hand-copied list needs read_on (YYYY-MM-DD)")
+            if not str(s.get('cite_url') or s.get('homepage', '')).startswith('https://'):
+                errors.append(f"registry {s['id']}: a hand-copied list cites its page with https")
+            if not (ROOT / s['fetch'].get('path', '')).is_file():
+                errors.append(f"registry {s['id']}: {s['fetch'].get('path')} is missing")
     known = {s['id']: s for s in reg['sources']}
     cs = counties()
     seen = set()
@@ -772,6 +855,9 @@ def check():
             errors.append(f'{rid}: bad phone {r["phone"]}')
         if not (r['phone'] or r['website']):
             errors.append(f'{rid}: needs a phone or a website')
+        hrs = r.get('hours', '')
+        if hrs and (len(hrs) > HOURS_MAX or '<' in hrs or re.search(r'https?://|www\.', hrs, re.I)):
+            errors.append(f'{rid}: hours must be plain text of at most {HOURS_MAX} characters')
         if r['county_fips'] and r['county_fips'] not in cs:
             errors.append(f'{rid}: unknown county {r["county_fips"]}')
         for d in ('checked_on', 'recheck_on', 'first_seen'):
@@ -846,6 +932,7 @@ def main():
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--coverage', action='store_true')
     ap.add_argument('--sample', action='store_true', help='print a few rows of each source, for the run log')
+    ap.add_argument('--merge', nargs='+', metavar='ID=RAW', help='merge only these sources, read from local copies')
     a = ap.parse_args()
     if a.check:
         errs = check()
@@ -863,6 +950,10 @@ def main():
         return
     if a.coverage:
         print(coverage())
+        return
+    if a.merge:
+        merge(dict(x.split('=', 1) for x in a.merge))
+        coverage()
         return
     if not a.src:
         ap.error('SRC is required')

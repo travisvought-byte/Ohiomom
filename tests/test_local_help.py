@@ -137,6 +137,61 @@ class Parsers(unittest.TestCase):
         self.assertEqual(len(horizon['serves_fips'].split(';')), 4)   # Grant, Pope, Stevens and Traverse
         self.assertIn('27011', {r['county_fips'] for r in kept})   # Big Stone County
 
+    def test_a_texas_wic_office_keeps_its_hours_and_office_number(self):
+        src = REG['tx-hhs-wic']
+        rows = {d['record']: d for d in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
+        r = lh.normalize(src, rows['130-47 | Alpine WIC Clinic'], GEO, '2026-12-13')
+        self.assertEqual(r['county_fips'], '48043')   # Brewster County, from the ZIP code
+        self.assertEqual(r['phone'], '432-356-2259')
+        self.assertTrue(r['hours'].startswith('Tu '))
+        self.assertEqual(r['checked_on'], src['read_on'])   # as old as the day the list was read
+
+    def test_every_hand_copied_wic_office_can_be_called_and_placed(self):
+        for sid in ('tx-hhs-wic', 'nc-dhhs-wic'):
+            src = REG[sid]
+            rows = lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())
+            made = [lh.normalize(src, d, GEO, '2026-12-13') for d in rows]
+            self.assertTrue(all(r['phone'] for r in made if r), sid)
+            # only offices whose ZIP the state's own page gives wrong (Spearman, Boerne) or a post-office-box ZIP fail
+            self.assertLessEqual(sum(1 for r in made if r is None), 3, sid)
+
+    def test_an_nc_site_listed_under_five_counties_serves_them_all(self):
+        src = REG['nc-dhhs-wic']
+        rows = [d for d in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes()) if d['name'].startswith('Qualla')]
+        self.assertEqual(len(rows), 1)
+        r = lh.normalize(src, rows[0], GEO, '2026-12-13')
+        self.assertEqual(len({r['county_fips'], *r['serves_fips'].split(';')}), 5)   # Cherokee, Graham, Haywood, Jackson, Swain
+
+    def test_a_field_built_from_two_columns_drops_an_empty_one(self):
+        src = REG['ne-dhhs-wic']
+        raw = json.dumps({'features': [
+            {'attributes': {'OBJECTID': 3, 'Clinic_Name': 'York', 'Street_Address': '3401 N Lincoln Ave', 'Address_2': 'STE 104',
+                            'Town': 'York', 'Zip_Code': 68467.0, 'Phone_Number': '402-587-0706', 'Clinic_Building': 'BVCA FCS Building'},
+             'geometry': {'x': -97.594, 'y': 40.898}},
+            {'attributes': {'OBJECTID': 67, 'Clinic_Name': 'Fremont', 'Street_Address': '1750 W 23rd St', 'Address_2': 'null',
+                            'Town': 'Fremont', 'Zip_Code': 68025.0, 'Phone_Number': '402-727-0608', 'Clinic_Building': 'NENCAP Building'},
+             'geometry': {'x': -96.518, 'y': 41.452}}]}).encode()
+        a, b = (lh.normalize(src, d, GEO, '2026-12-13') for d in lh.parse(src, raw))
+        self.assertEqual(a['street'], '3401 N Lincoln Ave, STE 104')
+        self.assertEqual(b['street'], '1750 W 23rd St')
+        self.assertEqual((a['zip'], a['county_fips'], a['org']), ('68467', '31185', 'BVCA FCS Building'))
+
+    def test_offices_sharing_a_phone_in_one_town_keep_their_own_cards(self):
+        src = REG['tx-hhs-wic']
+        made = [lh.normalize(src, {'name': n, 'street': st, 'city': 'El Paso', 'state': 'TX', 'zip': z, 'phone': '(915) 212-4942',
+                                   'record': n}, GEO, '2026-12-13')
+                for n, st, z in (('Pershing WIC Center', '3707 Pershing Dr', '79903'), ('Westside WIC Center', '5195 Mace St', '79932'))]
+        self.assertEqual(len(lh.dedupe(made)), 2)
+        self.assertEqual(len(lh.dedupe(made + [dict(made[0], id='mh-000000000000')])), 2)   # the same office twice is one
+
+    def test_hours_are_plain_text_and_short(self):
+        self.assertEqual(lh.clean_hours(' Mo-Th 8-12,  1-5 '), 'Mo-Th 8-12, 1-5')
+        self.assertEqual(lh.clean_hours('see https://example.org/hours'), '')
+        self.assertEqual(lh.clean_hours('<b>Mo</b>'), '')
+        long = '; '.join(f'Day{i} 7:30-12, 12:30-6:30' for i in range(9))
+        self.assertLessEqual(len(lh.clean_hours(long)), lh.HOURS_MAX)
+        self.assertTrue(lh.clean_hours(long).startswith('Day0 '))
+
     def test_a_branch_office_named_for_a_county_is_listed_there(self):
         src = REG['nd-hhs-lphu']
         rows = {r['record']: r for r in lh.parse(src, (lh.ROOT / src['fetch']['path']).read_bytes())}
@@ -230,6 +285,43 @@ class Normalize(unittest.TestCase):
         self.assertGreater(idx['39041'][0][1], 0)
 
 
+class Merge(unittest.TestCase):
+    """--merge: one source re-read from a local copy, every other source's rows and index entries kept."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.saved = (lh.DIR, lh.LISTINGS, lh.INDEX)
+        lh.DIR, lh.LISTINGS, lh.INDEX = self.tmp, self.tmp / 'listings.csv', self.tmp / 'county-index.json'
+        other = lh.normalize(REG['ndbn-members'], {'name': 'Columbus Diaper Bank', 'state': 'OH', 'city': 'Columbus',
+                                                   'website': 'https://columbusdiaperbank.org'}, GEO, '2026-11-23')
+        wic = lh.normalize(REG['wa-doh-wic'], {'name': 'Far WIC', 'state': 'OH', 'zip': '43215', 'phone': '614-645-7000'},
+                           GEO, '2026-11-23')
+        other['first_seen'] = wic['first_seen'] = '2026-11-23'
+        lh.write_listings([other, wic])
+        # Delaware County had only a neighbour's WIC office, 20 miles away
+        lh.INDEX.write_text(json.dumps({'39049': [[other['id'], 0], [wic['id'], 0]], '39041': [[wic['id'], 20]]}))
+        self.other, self.wic = other, wic
+
+    def tearDown(self):
+        lh.DIR, lh.LISTINGS, lh.INDEX = self.saved
+
+    def test_a_county_that_gains_its_own_office_drops_the_neighbours(self):
+        raw = self.tmp / 'tx.json'
+        raw.write_text(json.dumps([{'name': 'Delaware WIC', 'street': '1 W Winter St', 'city': 'Delaware', 'state': 'OH',
+                                    'zip': '43015', 'phone': '740-368-1700', 'hours': 'Mo-Th 8-5', 'record': '1'}]))
+        rows = lh.merge({'tx-hhs-wic': raw})
+        mine = next(r for r in rows if r['source_id'] == 'tx-hhs-wic')
+        self.assertEqual(mine['hours'], 'Mo-Th 8-5')
+        idx = json.loads(lh.INDEX.read_text())
+        self.assertEqual(idx['39041'], [[mine['id'], 0]])                       # its own office, not the neighbour's
+        self.assertEqual(idx['39049'], [[self.other['id'], 0], [self.wic['id'], 0]])   # untouched
+        self.assertEqual({r['id'] for r in lh.read_listings()}, {self.other['id'], self.wic['id'], mine['id']})
+
+    def test_only_an_active_source_can_be_merged(self):
+        with self.assertRaises(SystemExit):
+            lh.merge({'az-wic': self.tmp / 'none.json'})
+
+
 class CountyRow(unittest.TestCase):
     """The row on a county page, fed a single made-up listing."""
 
@@ -282,6 +374,17 @@ class CountyRow(unittest.TestCase):
         visible = re.sub(r'<[^>]+>', '', card.split('<details class="more">')[0])
         self.assertLessEqual(len(visible), 330)
         self.assertIn('Chugach Census Area', visible)
+
+    def test_a_wic_card_shows_the_hours_and_says_to_call(self):
+        r = dict(self.row, need='wic', source_id='tx-hhs-wic', name='Alpine WIC Clinic', phone='432-356-2259',
+                 hours='Tu 9:15-12, 12:30-1:30', city='Alpine', state='TX', street='607 W Gallego Ave', zip='79830')
+        self.yb.local_help.cache.update(rows={r['id']: r}, index={'48043': [[r['id'], 0]]})
+        html = self.yb.mh_row('TX', '48043', {'n': 'Brewster County'}, 'Texas', 'tx', '../../')
+        self.assertIn('<span class="sr">Opening hours: </span>', html)
+        self.assertIn('Tu 9:15-12, 12:30-1:30. Call to check before you go.', html)
+        self.assertIn('<span aria-hidden="true">🕘 </span>', html)
+        self.assertIn('WIC in or near Brewster County', html)
+        self.assertIn('Texas Health and Human Services Commission', html)
 
     def test_no_listings_yet_means_no_row(self):
         self.yb.local_help.cache = None

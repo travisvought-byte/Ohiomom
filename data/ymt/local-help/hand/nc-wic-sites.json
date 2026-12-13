@@ -1,0 +1,1825 @@
+[
+ {
+  "name": "Alamance County Health Department",
+  "street": "319 N. Graham-Hopedale Rd.",
+  "city": "Burlington",
+  "state": "NC",
+  "zip": "27217",
+  "phone": "336-570-6745",
+  "county": "Alamance",
+  "serves_counties": [
+   "Alamance"
+  ],
+  "record": "Alamance | Alamance County Health Department | 319 N. Graham-Hopedale Rd."
+ },
+ {
+  "name": "Alexander County Health Department",
+  "street": "338 First Avenue SW, Suite 1",
+  "city": "Taylorsville",
+  "state": "NC",
+  "zip": "28681",
+  "phone": "828-632-9704",
+  "county": "Alexander",
+  "serves_counties": [
+   "Alexander"
+  ],
+  "record": "Alexander | Alexander County Health Department | 338 First Avenue SW, Suite 1"
+ },
+ {
+  "name": "Appalachian District Health Department, Alleghany Health Center",
+  "street": "157 Health Services Rd.",
+  "city": "Sparta",
+  "state": "NC",
+  "zip": "28675",
+  "phone": "336-246-9449",
+  "county": "Alleghany",
+  "serves_counties": [
+   "Alleghany"
+  ],
+  "record": "Alleghany | Appalachian District Health Department, Alleghany Health Center | 157 Health Services Rd."
+ },
+ {
+  "name": "Anson County Health Department",
+  "street": "110 Ashe St.",
+  "city": "Wadesboro",
+  "state": "NC",
+  "zip": "28170",
+  "phone": "704-694-9844",
+  "county": "Anson",
+  "serves_counties": [
+   "Anson"
+  ],
+  "record": "Anson | Anson County Health Department | 110 Ashe St."
+ },
+ {
+  "name": "Appalachian District Health Department, Ashe Health Center",
+  "street": "413 McConnell St.",
+  "city": "Jefferson",
+  "state": "NC",
+  "zip": "28640",
+  "phone": "336-246-9449",
+  "county": "Ashe",
+  "serves_counties": [
+   "Ashe"
+  ],
+  "record": "Ashe | Appalachian District Health Department, Ashe Health Center | 413 McConnell St."
+ },
+ {
+  "name": "Avery County Health Department, Toe River Health District",
+  "street": "545 Schultz Circle",
+  "city": "Newland",
+  "state": "NC",
+  "zip": "28657",
+  "phone": "828-733-6052",
+  "county": "Avery",
+  "serves_counties": [
+   "Avery"
+  ],
+  "record": "Avery | Avery County Health Department, Toe River Health District | 545 Schultz Circle"
+ },
+ {
+  "name": "Beaufort County Health Department",
+  "street": "1436 Highland Dr.",
+  "city": "Washington",
+  "state": "NC",
+  "zip": "27889",
+  "phone": "252-946-9705",
+  "county": "Beaufort",
+  "serves_counties": [
+   "Beaufort"
+  ],
+  "record": "Beaufort | Beaufort County Health Department | 1436 Highland Dr."
+ },
+ {
+  "name": "Bertie County Health Department, Albemarle Regional Health Services",
+  "street": "102 Rhodes Ave.",
+  "city": "Windsor",
+  "state": "NC",
+  "zip": "27983",
+  "phone": "252-794-6205",
+  "county": "Bertie",
+  "serves_counties": [
+   "Bertie"
+  ],
+  "record": "Bertie | Bertie County Health Department, Albemarle Regional Health Services | 102 Rhodes Ave."
+ },
+ {
+  "name": "Bladen County Health Department",
+  "street": "300 Mercer Mill Rd.",
+  "city": "Elizabethtown",
+  "state": "NC",
+  "zip": "28337",
+  "phone": "910-862-6900",
+  "county": "Bladen",
+  "serves_counties": [
+   "Bladen"
+  ],
+  "record": "Bladen | Bladen County Health Department | 300 Mercer Mill Rd."
+ },
+ {
+  "name": "Brunswick County Health Department",
+  "street": "25 Courthouse Dr. N.E.",
+  "city": "Bolivia",
+  "state": "NC",
+  "zip": "28422",
+  "phone": "910-253-2288",
+  "county": "Brunswick",
+  "serves_counties": [
+   "Brunswick"
+  ],
+  "record": "Brunswick | Brunswick County Health Department | 25 Courthouse Dr. N.E."
+ },
+ {
+  "name": "Brunswick County Health Department, Leland",
+  "street": "1492 Village Road",
+  "city": "Leland",
+  "state": "NC",
+  "zip": "28451",
+  "phone": "910-253-2877",
+  "county": "Brunswick",
+  "serves_counties": [
+   "Brunswick"
+  ],
+  "record": "Brunswick | Brunswick County Health Department, Leland | 1492 Village Road"
+ },
+ {
+  "name": "Buncombe County Health Center",
+  "street": "40 Coxe Ave.",
+  "city": "Asheville",
+  "state": "NC",
+  "zip": "28801",
+  "phone": "828-250-5500",
+  "county": "Buncombe",
+  "serves_counties": [
+   "Buncombe"
+  ],
+  "record": "Buncombe | Buncombe County Health Center | 40 Coxe Ave."
+ },
+ {
+  "name": "Buncombe County Health Center, New Leicester Highway",
+  "street": "339 New Leicester Highway, Suite 120",
+  "city": "Asheville",
+  "state": "NC",
+  "zip": "28806",
+  "phone": "828-250-5000",
+  "county": "Buncombe",
+  "serves_counties": [
+   "Buncombe"
+  ],
+  "record": "Buncombe | Buncombe County Health Center, New Leicester Highway | 339 New Leicester Highway, Suite 120"
+ },
+ {
+  "name": "Buncombe County Health Center, Hendersonville Road",
+  "street": "119 Hendersonville Rd",
+  "city": "Asheville",
+  "state": "NC",
+  "zip": "28803",
+  "phone": "828-771-5436",
+  "county": "Buncombe",
+  "serves_counties": [
+   "Buncombe"
+  ],
+  "record": "Buncombe | Buncombe County Health Center, Hendersonville Road | 119 Hendersonville Rd"
+ },
+ {
+  "name": "Burke County Health Department",
+  "street": "700 East Parker Rd.",
+  "city": "Morganton",
+  "state": "NC",
+  "zip": "28655",
+  "phone": "828-764-9213",
+  "county": "Burke",
+  "serves_counties": [
+   "Burke"
+  ],
+  "record": "Burke | Burke County Health Department | 700 East Parker Rd."
+ },
+ {
+  "name": "Cabarrus Health Alliance",
+  "street": "300 Mooresville Rd.",
+  "city": "Kannapolis",
+  "state": "NC",
+  "zip": "28081",
+  "phone": "704-920-1204",
+  "county": "Cabarrus",
+  "serves_counties": [
+   "Cabarrus"
+  ],
+  "record": "Cabarrus | Cabarrus Health Alliance | 300 Mooresville Rd."
+ },
+ {
+  "name": "Cabarrus Health Alliance, Concord (CHA at Brown Mill)",
+  "street": "526 Cabarrus Ave. W.",
+  "city": "Concord",
+  "state": "NC",
+  "zip": "28027",
+  "phone": "704-920-1204",
+  "county": "Cabarrus",
+  "serves_counties": [
+   "Cabarrus"
+  ],
+  "record": "Cabarrus | Cabarrus Health Alliance, Concord (CHA at Brown Mill) | 526 Cabarrus Ave. W."
+ },
+ {
+  "name": "Caldwell County Health Department",
+  "street": "2345 Morganton Blvd., Suite B",
+  "city": "Lenoir",
+  "state": "NC",
+  "zip": "28645",
+  "phone": "828-426-8407",
+  "county": "Caldwell",
+  "serves_counties": [
+   "Caldwell"
+  ],
+  "record": "Caldwell | Caldwell County Health Department | 2345 Morganton Blvd., Suite B"
+ },
+ {
+  "name": "Camden County Health Department, Albemarle Regional Health Services",
+  "street": "160 US Hwy 158 East, Building B",
+  "city": "Camden",
+  "state": "NC",
+  "zip": "27921",
+  "phone": "252-338-4460",
+  "county": "Camden",
+  "serves_counties": [
+   "Camden"
+  ],
+  "record": "Camden | Camden County Health Department, Albemarle Regional Health Services | 160 US Hwy 158 East, Building B"
+ },
+ {
+  "name": "Carteret County Health Department",
+  "street": "3820 A Bridges St.",
+  "city": "Morehead City",
+  "state": "NC",
+  "zip": "28557",
+  "phone": "252-222-7710",
+  "county": "Carteret",
+  "serves_counties": [
+   "Carteret"
+  ],
+  "record": "Carteret | Carteret County Health Department | 3820 A Bridges St."
+ },
+ {
+  "name": "Caswell County Health Department",
+  "street": "189 County Park Rd.",
+  "city": "Yanceyville",
+  "state": "NC",
+  "zip": "27379",
+  "phone": "336-694-4129",
+  "county": "Caswell",
+  "serves_counties": [
+   "Caswell"
+  ],
+  "record": "Caswell | Caswell County Health Department | 189 County Park Rd."
+ },
+ {
+  "name": "Prospect Hill Community Health Center, Piedmont Health Services",
+  "street": "322 Main St.",
+  "city": "Prospect Hill",
+  "state": "NC",
+  "zip": "27314",
+  "phone": "336-562-2340",
+  "county": "Caswell",
+  "serves_counties": [
+   "Caswell"
+  ],
+  "record": "Caswell | Prospect Hill Community Health Center, Piedmont Health Services | 322 Main St."
+ },
+ {
+  "name": "Catawba County Health Department",
+  "street": "3070 11th Ave Dr. SE",
+  "city": "Hickory",
+  "state": "NC",
+  "zip": "28602",
+  "phone": "828-695-5884",
+  "county": "Catawba",
+  "serves_counties": [
+   "Catawba"
+  ],
+  "record": "Catawba | Catawba County Health Department | 3070 11th Ave Dr. SE"
+ },
+ {
+  "name": "Moncure Community Health Center, Piedmont Health Services",
+  "street": "7228 Pittsboro-Moncure Rd.",
+  "city": "Moncure",
+  "state": "NC",
+  "zip": "27559",
+  "phone": "919-542-2195",
+  "county": "Chatham",
+  "serves_counties": [
+   "Chatham"
+  ],
+  "record": "Chatham | Moncure Community Health Center, Piedmont Health Services | 7228 Pittsboro-Moncure Rd."
+ },
+ {
+  "name": "Siler City Community Health Center, Piedmont Health Services",
+  "street": "224 South 10th Ave.",
+  "city": "Siler City",
+  "state": "NC",
+  "zip": "27344",
+  "phone": "919-742-5602",
+  "county": "Chatham",
+  "serves_counties": [
+   "Chatham"
+  ],
+  "record": "Chatham | Siler City Community Health Center, Piedmont Health Services | 224 South 10th Ave."
+ },
+ {
+  "name": "Qualla Boundary - Cherokee Indian WIC, Baby Love, CSC & MCC",
+  "street": "73 Kaiser Wilnoty Dr.",
+  "city": "Cherokee",
+  "state": "NC",
+  "zip": "28719",
+  "phone": "828-497-7297",
+  "county": "Cherokee",
+  "serves_counties": [
+   "Cherokee",
+   "Graham",
+   "Haywood",
+   "Jackson",
+   "Swain"
+  ],
+  "record": "Cherokee | Qualla Boundary - Cherokee Indian WIC, Baby Love, CSC & MCC | 73 Kaiser Wilnoty Dr."
+ },
+ {
+  "name": "Chowan County Health Department, Albemarle Regional Health Services",
+  "street": "202 W. Hicks St.",
+  "city": "Edenton",
+  "state": "NC",
+  "zip": "27932",
+  "phone": "252-482-6009",
+  "county": "Chowan",
+  "serves_counties": [
+   "Chowan"
+  ],
+  "record": "Chowan | Chowan County Health Department, Albemarle Regional Health Services | 202 W. Hicks St."
+ },
+ {
+  "name": "Clay County Health Department",
+  "street": "345 Court House Dr.",
+  "city": "Hayesville",
+  "state": "NC",
+  "zip": "28904",
+  "phone": "828-389-8052",
+  "county": "Clay",
+  "serves_counties": [
+   "Clay"
+  ],
+  "record": "Clay | Clay County Health Department | 345 Court House Dr."
+ },
+ {
+  "name": "Cleveland County Health Department",
+  "street": "200 S. Post Road",
+  "city": "Shelby",
+  "state": "NC",
+  "zip": "28152",
+  "phone": "980-484-5170",
+  "county": "Cleveland",
+  "serves_counties": [
+   "Cleveland"
+  ],
+  "record": "Cleveland | Cleveland County Health Department | 200 S. Post Road"
+ },
+ {
+  "name": "Columbus County Health Department",
+  "street": "800 Jefferson St. Unit 102",
+  "city": "Whiteville",
+  "state": "NC",
+  "zip": "28472",
+  "phone": "910-640-6615",
+  "county": "Columbus",
+  "serves_counties": [
+   "Columbus"
+  ],
+  "record": "Columbus | Columbus County Health Department | 800 Jefferson St. Unit 102"
+ },
+ {
+  "name": "Craven County Health Department",
+  "street": "2818 Neuse Blvd",
+  "city": "New Bern",
+  "state": "NC",
+  "zip": "28561",
+  "phone": "252-636-4920",
+  "county": "Craven",
+  "serves_counties": [
+   "Craven"
+  ],
+  "record": "Craven | Craven County Health Department | 2818 Neuse Blvd"
+ },
+ {
+  "name": "Cumberland County Health Department",
+  "street": "1235 Ramsey Street",
+  "city": "Fayetteville",
+  "state": "NC",
+  "zip": "28301",
+  "phone": "910-433-3730",
+  "county": "Cumberland",
+  "serves_counties": [
+   "Cumberland"
+  ],
+  "record": "Cumberland | Cumberland County Health Department | 1235 Ramsey Street"
+ },
+ {
+  "name": "Cumberland County Health Department, Spring Lake",
+  "street": "103 Laketree Blvd.",
+  "city": "Spring Lake",
+  "state": "NC",
+  "zip": "28390",
+  "phone": "910-321-6420",
+  "county": "Cumberland",
+  "serves_counties": [
+   "Cumberland"
+  ],
+  "record": "Cumberland | Cumberland County Health Department, Spring Lake | 103 Laketree Blvd."
+ },
+ {
+  "name": "Cumberland County Health Department, Hope Mills",
+  "street": "2622 Hope Mills Rd.",
+  "city": "Hope Mills",
+  "state": "NC",
+  "zip": "28306",
+  "phone": "910-433-3760",
+  "county": "Cumberland",
+  "serves_counties": [
+   "Cumberland"
+  ],
+  "record": "Cumberland | Cumberland County Health Department, Hope Mills | 2622 Hope Mills Rd."
+ },
+ {
+  "name": "Currituck County Health Department, Albemarle Regional Health Services",
+  "street": "2795 Caratoke Hwy.",
+  "city": "Currituck",
+  "state": "NC",
+  "zip": "27929",
+  "phone": "252-232-2271",
+  "county": "Currituck",
+  "serves_counties": [
+   "Currituck"
+  ],
+  "record": "Currituck | Currituck County Health Department, Albemarle Regional Health Services | 2795 Caratoke Hwy."
+ },
+ {
+  "name": "Dare County Health Department",
+  "street": "109 Exeter St.",
+  "city": "Manteo",
+  "state": "NC",
+  "zip": "27954",
+  "phone": "252-475-5068",
+  "county": "Dare",
+  "serves_counties": [
+   "Dare"
+  ],
+  "record": "Dare | Dare County Health Department | 109 Exeter St."
+ },
+ {
+  "name": "Dare County Health Department, Frisco",
+  "street": "50347 NC Hwy 12",
+  "city": "Frisco",
+  "state": "NC",
+  "zip": "27936",
+  "phone": "252-475-9326",
+  "county": "Dare",
+  "serves_counties": [
+   "Dare"
+  ],
+  "record": "Dare | Dare County Health Department, Frisco | 50347 NC Hwy 12"
+ },
+ {
+  "name": "Dare County Health Department, Kill Devil Hills",
+  "street": "2601 N. Croatan Hwy",
+  "city": "Kill Devil Hills",
+  "state": "NC",
+  "zip": "27948",
+  "phone": "252-475-5748",
+  "county": "Dare",
+  "serves_counties": [
+   "Dare"
+  ],
+  "record": "Dare | Dare County Health Department, Kill Devil Hills | 2601 N. Croatan Hwy"
+ },
+ {
+  "name": "Davidson County Health Department",
+  "street": "915 Greensboro St.",
+  "city": "Lexington",
+  "state": "NC",
+  "zip": "27292",
+  "phone": "336-242-2330",
+  "county": "Davidson",
+  "serves_counties": [
+   "Davidson"
+  ],
+  "record": "Davidson | Davidson County Health Department | 915 Greensboro St."
+ },
+ {
+  "name": "Davie County Health Department",
+  "street": "154 Government Center Drive",
+  "city": "Mocksville",
+  "state": "NC",
+  "zip": "27028",
+  "phone": "336-753-6750",
+  "county": "Davie",
+  "serves_counties": [
+   "Davie"
+  ],
+  "record": "Davie | Davie County Health Department | 154 Government Center Drive"
+ },
+ {
+  "name": "Duplin County Health Department",
+  "street": "340 Seminary Street",
+  "city": "Kenansville",
+  "state": "NC",
+  "zip": "28349",
+  "phone": "910-296-2130",
+  "county": "Duplin",
+  "serves_counties": [
+   "Duplin"
+  ],
+  "record": "Duplin | Duplin County Health Department | 340 Seminary Street"
+ },
+ {
+  "name": "Goshen Medical Center Faison",
+  "street": "444 SW Center St.",
+  "city": "Faison",
+  "state": "NC",
+  "zip": "28341",
+  "phone": "910-296-2130",
+  "county": "Duplin",
+  "serves_counties": [
+   "Duplin"
+  ],
+  "record": "Duplin | Goshen Medical Center Faison | 444 SW Center St."
+ },
+ {
+  "name": "Durham County Health Department, Lincoln Community Health Center",
+  "street": "1301 Fayetteville St.",
+  "city": "Durham",
+  "state": "NC",
+  "zip": "27717",
+  "phone": "919-956-4042",
+  "county": "Durham",
+  "serves_counties": [
+   "Durham"
+  ],
+  "record": "Durham | Durham County Health Department, Lincoln Community Health Center | 1301 Fayetteville St."
+ },
+ {
+  "name": "Edgecombe County Health Department",
+  "street": "122 East James St.",
+  "city": "Tarboro",
+  "state": "NC",
+  "zip": "27886",
+  "phone": "252-641-7550",
+  "county": "Edgecombe",
+  "serves_counties": [
+   "Edgecombe"
+  ],
+  "record": "Edgecombe | Edgecombe County Health Department | 122 East James St."
+ },
+ {
+  "name": "Edgecombe County Health Department, Rocky Mount Branch",
+  "street": "155 Atlantic Ave.",
+  "city": "Rocky Mount",
+  "state": "NC",
+  "zip": "27801",
+  "phone": "252-985-1097",
+  "county": "Edgecombe",
+  "serves_counties": [
+   "Edgecombe"
+  ],
+  "record": "Edgecombe | Edgecombe County Health Department, Rocky Mount Branch | 155 Atlantic Ave."
+ },
+ {
+  "name": "Forsyth County Health Department",
+  "street": "799 N. Highland Ave.",
+  "city": "Winston-Salem",
+  "state": "NC",
+  "zip": "27102",
+  "phone": "336-703-3336",
+  "county": "Forsyth",
+  "serves_counties": [
+   "Forsyth"
+  ],
+  "record": "Forsyth | Forsyth County Health Department | 799 N. Highland Ave."
+ },
+ {
+  "name": "Forsyth County Health Department, Downtown Health Plaza",
+  "street": "1200 N. Martin Luther King Jr. Dr.",
+  "city": "Winston-Salem",
+  "state": "NC",
+  "zip": "27101",
+  "phone": "336-713-9702",
+  "county": "Forsyth",
+  "serves_counties": [
+   "Forsyth"
+  ],
+  "record": "Forsyth | Forsyth County Health Department, Downtown Health Plaza | 1200 N. Martin Luther King Jr. Dr."
+ },
+ {
+  "name": "Forsyth County Health Department, Kernersville Site",
+  "street": "431 West Bodenhamer St.",
+  "city": "Kernersville",
+  "state": "NC",
+  "zip": "27285",
+  "phone": "336-703-3336",
+  "county": "Forsyth",
+  "serves_counties": [
+   "Forsyth"
+  ],
+  "record": "Forsyth | Forsyth County Health Department, Kernersville Site | 431 West Bodenhamer St."
+ },
+ {
+  "name": "Forsyth County Department of Social Services",
+  "street": "741 Highland Avenue",
+  "city": "Winston-Salem",
+  "state": "NC",
+  "zip": "27101",
+  "phone": "336-703-3361",
+  "county": "Forsyth",
+  "serves_counties": [
+   "Forsyth"
+  ],
+  "record": "Forsyth | Forsyth County Department of Social Services | 741 Highland Avenue"
+ },
+ {
+  "name": "Franklin County Health Department",
+  "street": "107 Industrial Dr.",
+  "city": "Louisburg",
+  "state": "NC",
+  "zip": "27549",
+  "phone": "919-496-6454",
+  "county": "Franklin",
+  "serves_counties": [
+   "Franklin"
+  ],
+  "record": "Franklin | Franklin County Health Department | 107 Industrial Dr."
+ },
+ {
+  "name": "Gaston County Health Department",
+  "street": "991 West Hudson Blvd.",
+  "city": "Gastonia",
+  "state": "NC",
+  "zip": "28052",
+  "phone": "704-853-5079",
+  "county": "Gaston",
+  "serves_counties": [
+   "Gaston"
+  ],
+  "record": "Gaston | Gaston County Health Department | 991 West Hudson Blvd."
+ },
+ {
+  "name": "Gaston County Library/Mobile Clinic",
+  "street": "605 East Main Street",
+  "city": "Cherryville",
+  "state": "NC",
+  "zip": "28021",
+  "phone": "704-853-5100",
+  "county": "Gaston",
+  "serves_counties": [
+   "Gaston"
+  ],
+  "record": "Gaston | Gaston County Library/Mobile Clinic | 605 East Main Street"
+ },
+ {
+  "name": "Gates County Health Department, Albemarle Regional Health Services",
+  "street": "29 Medical Center Rd.",
+  "city": "Gates",
+  "state": "NC",
+  "zip": "27937",
+  "phone": "252-357-1380",
+  "county": "Gates",
+  "serves_counties": [
+   "Gates"
+  ],
+  "record": "Gates | Gates County Health Department, Albemarle Regional Health Services | 29 Medical Center Rd."
+ },
+ {
+  "name": "Graham County Department of Public Health",
+  "street": "191 P & J Rd.",
+  "city": "Robbinsville",
+  "state": "NC",
+  "zip": "28771",
+  "phone": "828-479-7900",
+  "county": "Graham",
+  "serves_counties": [
+   "Graham"
+  ],
+  "record": "Graham | Graham County Department of Public Health | 191 P & J Rd."
+ },
+ {
+  "name": "Granville County Health Department",
+  "street": "1036 College Street",
+  "city": "Oxford",
+  "state": "NC",
+  "zip": "27565",
+  "phone": "919-693-1333",
+  "county": "Granville",
+  "serves_counties": [
+   "Granville"
+  ],
+  "record": "Granville | Granville County Health Department | 1036 College Street"
+ },
+ {
+  "name": "Greene County Health Department",
+  "street": "227 Kingold Blvd., Suite B",
+  "city": "Snow Hill",
+  "state": "NC",
+  "zip": "28580",
+  "phone": "252-747-3244",
+  "county": "Greene",
+  "serves_counties": [
+   "Greene"
+  ],
+  "record": "Greene | Greene County Health Department | 227 Kingold Blvd., Suite B"
+ },
+ {
+  "name": "Guilford County Health Department",
+  "street": "1100 E. Wendover Avenue",
+  "city": "Greensboro",
+  "state": "NC",
+  "zip": "27405",
+  "phone": "336-641-3214",
+  "county": "Guilford",
+  "serves_counties": [
+   "Guilford"
+  ],
+  "record": "Guilford | Guilford County Health Department | 1100 E. Wendover Avenue"
+ },
+ {
+  "name": "Guilford County Health Department, High Point",
+  "street": "501 E. Green Dr.",
+  "city": "High Point",
+  "state": "NC",
+  "zip": "27260",
+  "phone": "336-641-7571",
+  "county": "Guilford",
+  "serves_counties": [
+   "Guilford"
+  ],
+  "record": "Guilford | Guilford County Health Department, High Point | 501 E. Green Dr."
+ },
+ {
+  "name": "Halifax County Public Health Authority, Hollister",
+  "street": "204 Evans St.",
+  "city": "Hollister",
+  "state": "NC",
+  "zip": "27844",
+  "phone": "252-586-5154",
+  "county": "Halifax",
+  "serves_counties": [
+   "Halifax"
+  ],
+  "record": "Halifax | Halifax County Public Health Authority, Hollister | 204 Evans St."
+ },
+ {
+  "name": "Halifax County Public Health Authority, Roanoke Rapids",
+  "street": "116-A West 3rd Street",
+  "city": "Roanoke Rapids",
+  "state": "NC",
+  "zip": "27870",
+  "phone": "252-535-4848",
+  "county": "Halifax",
+  "serves_counties": [
+   "Halifax"
+  ],
+  "record": "Halifax | Halifax County Public Health Authority, Roanoke Rapids | 116-A West 3rd Street"
+ },
+ {
+  "name": "Halifax County Public Health Authority",
+  "street": "19 Dobbs St.",
+  "city": "Halifax",
+  "state": "NC",
+  "zip": "27839",
+  "phone": "252-583-5021",
+  "county": "Halifax",
+  "serves_counties": [
+   "Halifax"
+  ],
+  "record": "Halifax | Halifax County Public Health Authority | 19 Dobbs St."
+ },
+ {
+  "name": "Harnett County Health Department",
+  "street": "307 West Cornelius Harnett Blvd.",
+  "city": "Lillington",
+  "state": "NC",
+  "zip": "27546",
+  "phone": "910-893-7570",
+  "county": "Harnett",
+  "serves_counties": [
+   "Harnett"
+  ],
+  "record": "Harnett | Harnett County Health Department | 307 West Cornelius Harnett Blvd."
+ },
+ {
+  "name": "CommWell Health",
+  "street": "1508-B Maple Grove Church Road",
+  "city": "Dunn",
+  "state": "NC",
+  "zip": "28334",
+  "phone": "877-935-5255",
+  "county": "Harnett",
+  "serves_counties": [
+   "Harnett",
+   "Johnston",
+   "Sampson"
+  ],
+  "record": "Harnett | CommWell Health | 1508-B Maple Grove Church Road"
+ },
+ {
+  "name": "Dunn United Ministerial Association (DUMA)",
+  "street": "323 E. Broad St.",
+  "city": "Dunn",
+  "state": "NC",
+  "zip": "28334",
+  "phone": "910-893-7570",
+  "county": "Harnett",
+  "serves_counties": [
+   "Harnett"
+  ],
+  "record": "Harnett | Dunn United Ministerial Association (DUMA) | 323 E. Broad St."
+ },
+ {
+  "name": "Haywood County Health Department",
+  "street": "157 Paragon Parkway, Suite 800",
+  "city": "Clyde",
+  "state": "NC",
+  "zip": "28721",
+  "phone": "828-452-6675",
+  "county": "Haywood",
+  "serves_counties": [
+   "Haywood"
+  ],
+  "record": "Haywood | Haywood County Health Department | 157 Paragon Parkway, Suite 800"
+ },
+ {
+  "name": "Henderson County Department of Public Health",
+  "street": "1200 Spartanburg Hwy., Suite 100",
+  "city": "Hendersonville",
+  "state": "NC",
+  "zip": "28792",
+  "phone": "828-692-4223",
+  "county": "Henderson",
+  "serves_counties": [
+   "Henderson"
+  ],
+  "record": "Henderson | Henderson County Department of Public Health | 1200 Spartanburg Hwy., Suite 100"
+ },
+ {
+  "name": "Albemarle Regional Health Services, Hertford County",
+  "street": "828 S Academy Street",
+  "city": "Ahoskie",
+  "state": "NC",
+  "zip": "27910",
+  "phone": "252-862-4054",
+  "county": "Hertford",
+  "serves_counties": [
+   "Hertford"
+  ],
+  "record": "Hertford | Albemarle Regional Health Services, Hertford County | 828 S Academy Street"
+ },
+ {
+  "name": "Hoke County Health Department",
+  "street": "683 East Palmer Rd.",
+  "city": "Raeford",
+  "state": "NC",
+  "zip": "28376",
+  "phone": "910-875-2298",
+  "county": "Hoke",
+  "serves_counties": [
+   "Hoke"
+  ],
+  "record": "Hoke | Hoke County Health Department | 683 East Palmer Rd."
+ },
+ {
+  "name": "Hyde County Health Department",
+  "state": "NC",
+  "phone": "252-926-4379",
+  "county": "Hyde",
+  "serves_counties": [
+   "Hyde"
+  ],
+  "record": "Hyde | Hyde County Health Department | 252-926-4379"
+ },
+ {
+  "name": "Iredell County Health Department",
+  "street": "318 Turnersburg Hwy.",
+  "city": "Statesville",
+  "state": "NC",
+  "zip": "28625",
+  "phone": "704-878-5319",
+  "county": "Iredell",
+  "serves_counties": [
+   "Iredell"
+  ],
+  "record": "Iredell | Iredell County Health Department | 318 Turnersburg Hwy."
+ },
+ {
+  "name": "Iredell County Health Department, Government Center South",
+  "street": "610 E Center Ave.",
+  "city": "Mooresville",
+  "state": "NC",
+  "zip": "28115",
+  "phone": "704-664-4635",
+  "county": "Iredell",
+  "serves_counties": [
+   "Iredell"
+  ],
+  "record": "Iredell | Iredell County Health Department, Government Center South | 610 E Center Ave."
+ },
+ {
+  "name": "Jackson County Department of Public Health",
+  "street": "538 Scotts Creek Rd.",
+  "city": "Sylva",
+  "state": "NC",
+  "zip": "28779",
+  "phone": "828-587-8243",
+  "county": "Jackson",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson | Jackson County Department of Public Health | 538 Scotts Creek Rd."
+ },
+ {
+  "name": "Johnston County Public Health Department",
+  "street": "517 North Bright Leaf Blvd.",
+  "city": "Smithfield",
+  "state": "NC",
+  "zip": "27577",
+  "phone": "919-989-5255",
+  "county": "Johnston",
+  "serves_counties": [
+   "Johnston"
+  ],
+  "record": "Johnston | Johnston County Public Health Department | 517 North Bright Leaf Blvd."
+ },
+ {
+  "name": "CommWell Health of McGee's Crossroads",
+  "street": "70 Crepe Myrtle Drive, Suite 104",
+  "city": "Benson",
+  "state": "NC",
+  "zip": "27504",
+  "phone": "877-935-5255",
+  "county": "Johnston",
+  "serves_counties": [
+   "Johnston"
+  ],
+  "record": "Johnston | CommWell Health of McGee's Crossroads | 70 Crepe Myrtle Drive, Suite 104"
+ },
+ {
+  "name": "Jones County Health Department",
+  "street": "418 Highway 58 North",
+  "city": "Trenton",
+  "state": "NC",
+  "zip": "28585",
+  "phone": "252-448-9111",
+  "county": "Jones",
+  "serves_counties": [
+   "Jones"
+  ],
+  "record": "Jones | Jones County Health Department | 418 Highway 58 North"
+ },
+ {
+  "name": "Lee County Health Department",
+  "street": "106 Hillcrest Dr.",
+  "city": "Sanford",
+  "state": "NC",
+  "zip": "27331",
+  "phone": "919-718-4642",
+  "county": "Lee",
+  "serves_counties": [
+   "Lee"
+  ],
+  "record": "Lee | Lee County Health Department | 106 Hillcrest Dr."
+ },
+ {
+  "name": "Lenoir County Health Department",
+  "street": "201 North McLewean St.",
+  "city": "Kinston",
+  "state": "NC",
+  "zip": "28502",
+  "phone": "252-526-4300",
+  "county": "Lenoir",
+  "serves_counties": [
+   "Lenoir"
+  ],
+  "record": "Lenoir | Lenoir County Health Department | 201 North McLewean St."
+ },
+ {
+  "name": "Lincoln County Health Department",
+  "street": "200 Gamble Dr.",
+  "city": "Lincolnton",
+  "state": "NC",
+  "zip": "28092",
+  "phone": "704-736-8639",
+  "county": "Lincoln",
+  "serves_counties": [
+   "Lincoln"
+  ],
+  "record": "Lincoln | Lincoln County Health Department | 200 Gamble Dr."
+ },
+ {
+  "name": "McDowell County Health Department",
+  "street": "408 Spaulding Rd.",
+  "city": "Marion",
+  "state": "NC",
+  "zip": "28752",
+  "phone": "828-287-6238",
+  "county": "McDowell",
+  "serves_counties": [
+   "McDowell"
+  ],
+  "record": "McDowell | McDowell County Health Department | 408 Spaulding Rd."
+ },
+ {
+  "name": "Macon County Public Health",
+  "street": "1830 Lakeside Dr.",
+  "city": "Franklin",
+  "state": "NC",
+  "zip": "28734",
+  "phone": "828-349-2448",
+  "county": "Macon",
+  "serves_counties": [
+   "Macon"
+  ],
+  "record": "Macon | Macon County Public Health | 1830 Lakeside Dr."
+ },
+ {
+  "name": "Madison County Health Department",
+  "street": "493 Medical Park Dr.",
+  "city": "Marshall",
+  "state": "NC",
+  "zip": "28753",
+  "phone": "828-673-8221",
+  "county": "Madison",
+  "serves_counties": [
+   "Madison"
+  ],
+  "record": "Madison | Madison County Health Department | 493 Medical Park Dr."
+ },
+ {
+  "name": "Martin County Health Department, MTW Health District",
+  "street": "210 West Liberty St.",
+  "city": "Williamston",
+  "state": "NC",
+  "zip": "27892",
+  "phone": "252-793-1610",
+  "county": "Martin",
+  "serves_counties": [
+   "Martin"
+  ],
+  "record": "Martin | Martin County Health Department, MTW Health District | 210 West Liberty St."
+ },
+ {
+  "name": "Mecklenburg County Health Department, Beatties Ford Road",
+  "street": "2845 Beatties Ford Rd.",
+  "city": "Charlotte",
+  "state": "NC",
+  "zip": "28216",
+  "phone": "704-336-6500",
+  "county": "Mecklenburg",
+  "serves_counties": [
+   "Mecklenburg"
+  ],
+  "record": "Mecklenburg | Mecklenburg County Health Department, Beatties Ford Road | 2845 Beatties Ford Rd."
+ },
+ {
+  "name": "Mecklenburg County Health Department, Freedom Drive",
+  "street": "3205 Freedom Drive",
+  "city": "Charlotte",
+  "state": "NC",
+  "zip": "28208",
+  "phone": "704-336-6500",
+  "county": "Mecklenburg",
+  "serves_counties": [
+   "Mecklenburg"
+  ],
+  "record": "Mecklenburg | Mecklenburg County Health Department, Freedom Drive | 3205 Freedom Drive"
+ },
+ {
+  "name": "Stitt Road EBS Community Resource Center",
+  "street": "430 Stitt Road",
+  "city": "Charlotte",
+  "state": "NC",
+  "zip": "28213",
+  "phone": "980-201-0756",
+  "county": "Mecklenburg",
+  "serves_counties": [
+   "Mecklenburg"
+  ],
+  "record": "Mecklenburg | Stitt Road EBS Community Resource Center | 430 Stitt Road"
+ },
+ {
+  "name": "Mitchell County Health Department, Toe River District",
+  "street": "130 Forest Service Dr., Suite A",
+  "city": "Bakersville",
+  "state": "NC",
+  "zip": "28705",
+  "phone": "828-688-4668",
+  "county": "Mitchell",
+  "serves_counties": [
+   "Mitchell"
+  ],
+  "record": "Mitchell | Mitchell County Health Department, Toe River District | 130 Forest Service Dr., Suite A"
+ },
+ {
+  "name": "Montgomery County Health Department",
+  "street": "217 South Main St.",
+  "city": "Troy",
+  "state": "NC",
+  "zip": "27371",
+  "phone": "910-572-8174",
+  "county": "Montgomery",
+  "serves_counties": [
+   "Montgomery"
+  ],
+  "record": "Montgomery | Montgomery County Health Department | 217 South Main St."
+ },
+ {
+  "name": "Moore County Health Department",
+  "street": "705 Pinehurst Ave.",
+  "city": "Carthage",
+  "state": "NC",
+  "zip": "28327",
+  "phone": "910-947-3271",
+  "county": "Moore",
+  "serves_counties": [
+   "Moore"
+  ],
+  "record": "Moore | Moore County Health Department | 705 Pinehurst Ave."
+ },
+ {
+  "name": "Nash County Health Department",
+  "street": "214 South Barnes St.",
+  "city": "Nashville",
+  "state": "NC",
+  "zip": "27856",
+  "phone": "252-459-9828",
+  "county": "Nash",
+  "serves_counties": [
+   "Nash"
+  ],
+  "record": "Nash | Nash County Health Department | 214 South Barnes St."
+ },
+ {
+  "name": "Nash County Health Department, Rocky Mount Office",
+  "street": "322 S. Franklin St.",
+  "city": "Rocky Mount",
+  "state": "NC",
+  "zip": "27804",
+  "phone": "252-446-6042",
+  "county": "Nash",
+  "serves_counties": [
+   "Nash"
+  ],
+  "record": "Nash | Nash County Health Department, Rocky Mount Office | 322 S. Franklin St."
+ },
+ {
+  "name": "New Hanover County Health Department",
+  "street": "1650 Greenfield St.",
+  "city": "Wilmington",
+  "state": "NC",
+  "zip": "28401",
+  "phone": "910-798-3500",
+  "county": "New Hanover",
+  "serves_counties": [
+   "New Hanover"
+  ],
+  "record": "New Hanover | New Hanover County Health Department | 1650 Greenfield St."
+ },
+ {
+  "name": "Northampton County Health Department",
+  "street": "9495 NC Hwy. 305",
+  "city": "Jackson",
+  "state": "NC",
+  "zip": "27845",
+  "phone": "252-534-5841",
+  "county": "Northampton",
+  "serves_counties": [
+   "Northampton"
+  ],
+  "record": "Northampton | Northampton County Health Department | 9495 NC Hwy. 305"
+ },
+ {
+  "name": "Onslow County Health Department",
+  "street": "612 College St.",
+  "city": "Jacksonville",
+  "state": "NC",
+  "zip": "28540",
+  "phone": "910-347-5002",
+  "county": "Onslow",
+  "serves_counties": [
+   "Onslow"
+  ],
+  "record": "Onslow | Onslow County Health Department | 612 College St."
+ },
+ {
+  "name": "Onslow County Health Department, Tarawa Terrace",
+  "street": "2455 Iwo Jima Blvd.",
+  "city": "Tarawa Terrace",
+  "state": "NC",
+  "zip": "28543",
+  "phone": "910-353-0022",
+  "county": "Onslow",
+  "serves_counties": [
+   "Onslow"
+  ],
+  "record": "Onslow | Onslow County Health Department, Tarawa Terrace | 2455 Iwo Jima Blvd."
+ },
+ {
+  "name": "Orange County Health Department, Piedmont Health Services",
+  "street": "300 W. Tryon St.",
+  "city": "Hillsborough",
+  "state": "NC",
+  "zip": "27278",
+  "phone": "919-245-2422",
+  "county": "Orange",
+  "serves_counties": [
+   "Orange"
+  ],
+  "record": "Orange | Orange County Health Department, Piedmont Health Services | 300 W. Tryon St."
+ },
+ {
+  "name": "Carrboro Community Health Center (Piedmont Health Services)",
+  "street": "301 Lloyd St.",
+  "city": "Carrboro",
+  "state": "NC",
+  "zip": "27510",
+  "phone": "919-913-1698",
+  "county": "Orange",
+  "serves_counties": [
+   "Orange"
+  ],
+  "record": "Orange | Carrboro Community Health Center (Piedmont Health Services) | 301 Lloyd St."
+ },
+ {
+  "name": "UNC Family Medicine (Piedmont Health Services)",
+  "street": "590 Manning Dr.",
+  "city": "Chapel Hill",
+  "state": "NC",
+  "zip": "27599",
+  "phone": "919-685-6517",
+  "county": "Orange",
+  "serves_counties": [
+   "Orange"
+  ],
+  "record": "Orange | UNC Family Medicine (Piedmont Health Services) | 590 Manning Dr."
+ },
+ {
+  "name": "Piedmont Health Chapel Hill Dental (Piedmont Health Services)",
+  "street": "105 Conner Dr., Ste 2100",
+  "city": "Chapel Hill",
+  "state": "NC",
+  "zip": "27514",
+  "phone": "919-951-7582",
+  "county": "Orange",
+  "serves_counties": [
+   "Orange"
+  ],
+  "record": "Orange | Piedmont Health Chapel Hill Dental (Piedmont Health Services) | 105 Conner Dr., Ste 2100"
+ },
+ {
+  "name": "Pamlico County Health Department",
+  "street": "203 North St.",
+  "city": "Bayboro",
+  "state": "NC",
+  "zip": "28515",
+  "phone": "252-745-5256",
+  "county": "Pamlico",
+  "serves_counties": [
+   "Pamlico"
+  ],
+  "record": "Pamlico | Pamlico County Health Department | 203 North St."
+ },
+ {
+  "name": "Pasquotank County Health Department, Albemarle Regional Health Services",
+  "street": "711 Roanoke Ave.",
+  "city": "Elizabeth City",
+  "state": "NC",
+  "zip": "27907",
+  "phone": "252-338-4400",
+  "county": "Pasquotank",
+  "serves_counties": [
+   "Pasquotank"
+  ],
+  "record": "Pasquotank | Pasquotank County Health Department, Albemarle Regional Health Services | 711 Roanoke Ave."
+ },
+ {
+  "name": "Pender County Health Department",
+  "street": "298A Progress Drive",
+  "city": "Burgaw",
+  "state": "NC",
+  "zip": "28425",
+  "phone": "910-259-1294",
+  "county": "Pender",
+  "serves_counties": [
+   "Pender"
+  ],
+  "record": "Pender | Pender County Health Department | 298A Progress Drive"
+ },
+ {
+  "name": "Pender County Health Department, Hampstead Annex",
+  "street": "15060 U.S. Hwy 17",
+  "city": "Hampstead",
+  "state": "NC",
+  "zip": "28443",
+  "phone": "910-270-5001",
+  "county": "Pender",
+  "serves_counties": [
+   "Pender"
+  ],
+  "record": "Pender | Pender County Health Department, Hampstead Annex | 15060 U.S. Hwy 17"
+ },
+ {
+  "name": "Perquimans County Health Department, Albemarle Regional Health Services",
+  "street": "ARPDC St.",
+  "city": "Hertford",
+  "state": "NC",
+  "zip": "27944",
+  "phone": "252-426-2106",
+  "county": "Perquimans",
+  "serves_counties": [
+   "Perquimans"
+  ],
+  "record": "Perquimans | Perquimans County Health Department, Albemarle Regional Health Services | ARPDC St."
+ },
+ {
+  "name": "Person County Health Department",
+  "street": "355 A South Madison Blvd.",
+  "city": "Roxboro",
+  "state": "NC",
+  "zip": "27573",
+  "phone": "336-597-2204",
+  "county": "Person",
+  "serves_counties": [
+   "Person"
+  ],
+  "record": "Person | Person County Health Department | 355 A South Madison Blvd."
+ },
+ {
+  "name": "Pitt County Health Center - WIC",
+  "street": "201 Government Circle",
+  "city": "Greenville",
+  "state": "NC",
+  "zip": "27834",
+  "phone": "252-902-2393",
+  "county": "Pitt",
+  "serves_counties": [
+   "Pitt"
+  ],
+  "record": "Pitt | Pitt County Health Center - WIC | 201 Government Circle"
+ },
+ {
+  "name": "Polk County Health and Human Services Agency",
+  "street": "2881 NC 108 Hwy E",
+  "city": "Columbus",
+  "state": "NC",
+  "zip": "28722",
+  "phone": "828-894-8271",
+  "county": "Polk",
+  "serves_counties": [
+   "Polk"
+  ],
+  "record": "Polk | Polk County Health and Human Services Agency | 2881 NC 108 Hwy E"
+ },
+ {
+  "name": "Randolph County Public Health, WIC Program Center-Asheboro",
+  "street": "1461 North Fayetteville St.",
+  "city": "Asheboro",
+  "state": "NC",
+  "zip": "27203",
+  "phone": "336-318-6171",
+  "county": "Randolph",
+  "serves_counties": [
+   "Randolph"
+  ],
+  "record": "Randolph | Randolph County Public Health, WIC Program Center-Asheboro | 1461 North Fayetteville St."
+ },
+ {
+  "name": "Richmond County Health Department",
+  "street": "127 Caroline St.",
+  "city": "Rockingham",
+  "state": "NC",
+  "zip": "28379",
+  "phone": "910-997-8300",
+  "county": "Richmond",
+  "serves_counties": [
+   "Richmond"
+  ],
+  "record": "Richmond | Richmond County Health Department | 127 Caroline St."
+ },
+ {
+  "name": "Robeson County Health Department",
+  "street": "460 Country Club Rd.",
+  "city": "Lumberton",
+  "state": "NC",
+  "zip": "28360",
+  "phone": "910-671-6109",
+  "county": "Robeson",
+  "serves_counties": [
+   "Robeson"
+  ],
+  "record": "Robeson | Robeson County Health Department | 460 Country Club Rd."
+ },
+ {
+  "name": "Rockingham County Health Department",
+  "street": "371 NC Hwy 65 West",
+  "city": "Wentworth",
+  "state": "NC",
+  "zip": "27375",
+  "phone": "336-342-8200",
+  "county": "Rockingham",
+  "serves_counties": [
+   "Rockingham"
+  ],
+  "record": "Rockingham | Rockingham County Health Department | 371 NC Hwy 65 West"
+ },
+ {
+  "name": "Rowan County Health Department",
+  "street": "1811 E. Innes St.",
+  "city": "Salisbury",
+  "state": "NC",
+  "zip": "28146",
+  "phone": "704-216-8777",
+  "county": "Rowan",
+  "serves_counties": [
+   "Rowan"
+  ],
+  "record": "Rowan | Rowan County Health Department | 1811 E. Innes St."
+ },
+ {
+  "name": "Rutherford County Health Department, Foothills Health District",
+  "street": "221 Callahan-Koon Rd.",
+  "city": "Spindale",
+  "state": "NC",
+  "zip": "28160",
+  "phone": "828-287-6238",
+  "county": "Rutherford",
+  "serves_counties": [
+   "Rutherford"
+  ],
+  "record": "Rutherford | Rutherford County Health Department, Foothills Health District | 221 Callahan-Koon Rd."
+ },
+ {
+  "name": "Sampson County Health Department",
+  "street": "360 County Complex Rd.",
+  "city": "Clinton",
+  "state": "NC",
+  "zip": "28328",
+  "phone": "910-592-1131",
+  "county": "Sampson",
+  "serves_counties": [
+   "Sampson"
+  ],
+  "record": "Sampson | Sampson County Health Department | 360 County Complex Rd."
+ },
+ {
+  "name": "CommWell Health of Salemburg",
+  "street": "500 S. Fayetteville Street",
+  "city": "Salemburg",
+  "state": "NC",
+  "zip": "28385",
+  "phone": "877-935-5255",
+  "county": "Sampson",
+  "serves_counties": [
+   "Sampson"
+  ],
+  "record": "Sampson | CommWell Health of Salemburg | 500 S. Fayetteville Street"
+ },
+ {
+  "name": "Scotland County Health Department",
+  "street": "1405 West Blvd.",
+  "city": "Laurinburg",
+  "state": "NC",
+  "zip": "28352",
+  "phone": "910-277-2440",
+  "county": "Scotland",
+  "serves_counties": [
+   "Scotland"
+  ],
+  "record": "Scotland | Scotland County Health Department | 1405 West Blvd."
+ },
+ {
+  "name": "Stanly County Health Department",
+  "street": "1000 North First St., Ste 3",
+  "city": "Albemarle",
+  "state": "NC",
+  "zip": "28001",
+  "phone": "704-982-9171",
+  "county": "Stanly",
+  "serves_counties": [
+   "Stanly"
+  ],
+  "record": "Stanly | Stanly County Health Department | 1000 North First St., Ste 3"
+ },
+ {
+  "name": "Stokes County Health Department",
+  "street": "1009 N. Main St.",
+  "city": "Danbury",
+  "state": "NC",
+  "zip": "27016",
+  "phone": "336-593-2402",
+  "county": "Stokes",
+  "serves_counties": [
+   "Stokes"
+  ],
+  "record": "Stokes | Stokes County Health Department | 1009 N. Main St."
+ },
+ {
+  "name": "Southwest Service Center",
+  "street": "104 Hartgrove Rd.",
+  "city": "King",
+  "state": "NC",
+  "zip": "27021",
+  "phone": "336-985-2727",
+  "county": "Stokes",
+  "serves_counties": [
+   "Stokes"
+  ],
+  "record": "Stokes | Southwest Service Center | 104 Hartgrove Rd."
+ },
+ {
+  "name": "Surry County Health and Nutrition Center",
+  "street": "118 Hamby Rd.",
+  "city": "Dobson",
+  "state": "NC",
+  "zip": "27017",
+  "phone": "336-401-8450",
+  "county": "Surry",
+  "serves_counties": [
+   "Surry"
+  ],
+  "record": "Surry | Surry County Health and Nutrition Center | 118 Hamby Rd."
+ },
+ {
+  "name": "Swain County Health Department",
+  "street": "545 Center St.",
+  "city": "Bryson City",
+  "state": "NC",
+  "zip": "28713",
+  "phone": "828-488-3198",
+  "county": "Swain",
+  "serves_counties": [
+   "Swain"
+  ],
+  "record": "Swain | Swain County Health Department | 545 Center St."
+ },
+ {
+  "name": "Transylvania Public Health",
+  "street": "106 East Morgan St, Suite 105",
+  "city": "Brevard",
+  "state": "NC",
+  "zip": "28712",
+  "phone": "828-884-3135",
+  "county": "Transylvania",
+  "serves_counties": [
+   "Transylvania"
+  ],
+  "record": "Transylvania | Transylvania Public Health | 106 East Morgan St, Suite 105"
+ },
+ {
+  "name": "Tyrrell County Health Department, MTW Health District",
+  "street": "408 Bridge St.",
+  "city": "Columbia",
+  "state": "NC",
+  "zip": "27925",
+  "phone": "252-793-1750",
+  "county": "Tyrrell",
+  "serves_counties": [
+   "Tyrrell"
+  ],
+  "record": "Tyrrell | Tyrrell County Health Department, MTW Health District | 408 Bridge St."
+ },
+ {
+  "name": "Union County Health Department",
+  "street": "2330 Concord Avenue",
+  "city": "Monroe",
+  "state": "NC",
+  "zip": "28110",
+  "phone": "704-296-4800",
+  "county": "Union",
+  "serves_counties": [
+   "Union"
+  ],
+  "record": "Union | Union County Health Department | 2330 Concord Avenue"
+ },
+ {
+  "name": "Vance County Health Department",
+  "street": "115 Charles Rollins Rd.",
+  "city": "Henderson",
+  "state": "NC",
+  "zip": "27536",
+  "phone": "252-492-3147",
+  "county": "Vance",
+  "serves_counties": [
+   "Vance"
+  ],
+  "record": "Vance | Vance County Health Department | 115 Charles Rollins Rd."
+ },
+ {
+  "name": "Wake County Human Services, Swinburne Street",
+  "street": "200 Swinburne Street, Suite 1146",
+  "city": "Raleigh",
+  "state": "NC",
+  "zip": "27610",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Swinburne Street | 200 Swinburne Street, Suite 1146"
+ },
+ {
+  "name": "Wake County Human Services, Cary",
+  "street": "111 James Jackson Ave., Suite 201",
+  "city": "Cary",
+  "state": "NC",
+  "zip": "27513",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Cary | 111 James Jackson Ave., Suite 201"
+ },
+ {
+  "name": "Wake County Human Services, Fuquay-Varina",
+  "street": "130 N. Judd Parkway Northeast",
+  "city": "Fuquay Varina",
+  "state": "NC",
+  "zip": "27526",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Fuquay-Varina | 130 N. Judd Parkway Northeast"
+ },
+ {
+  "name": "Wake County Human Services, Millbrook Road",
+  "street": "2909 E. Millbrook Rd.",
+  "city": "Raleigh",
+  "state": "NC",
+  "zip": "27604",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Millbrook Road | 2909 E. Millbrook Rd."
+ },
+ {
+  "name": "Wake County Human Services, Wake Forest",
+  "street": "350 E. Holding Ave.",
+  "city": "Wake Forest",
+  "state": "NC",
+  "zip": "27587",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Wake Forest | 350 E. Holding Ave."
+ },
+ {
+  "name": "Wake County Human Services, Zebulon",
+  "street": "1002 Dogwood Dr.",
+  "city": "Zebulon",
+  "state": "NC",
+  "zip": "27597",
+  "phone": "919-250-4720",
+  "county": "Wake",
+  "serves_counties": [
+   "Wake"
+  ],
+  "record": "Wake | Wake County Human Services, Zebulon | 1002 Dogwood Dr."
+ },
+ {
+  "name": "Warren County Health Department",
+  "street": "544 West Ridgeway St.",
+  "city": "Warrenton",
+  "state": "NC",
+  "zip": "27589",
+  "phone": "252-257-2116",
+  "county": "Warren",
+  "serves_counties": [
+   "Warren"
+  ],
+  "record": "Warren | Warren County Health Department | 544 West Ridgeway St."
+ },
+ {
+  "name": "Washington County Health Department, MTW Health District",
+  "street": "198 NC Hwy 45 North",
+  "city": "Plymouth",
+  "state": "NC",
+  "zip": "27962",
+  "phone": "252-791-3111",
+  "county": "Washington",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington | Washington County Health Department, MTW Health District | 198 NC Hwy 45 North"
+ },
+ {
+  "name": "Appalachian District Health Department, Watauga Health Center",
+  "street": "126 Poplar Grove Connector Rd.",
+  "city": "Boone",
+  "state": "NC",
+  "zip": "28607",
+  "phone": "828-264-6641",
+  "county": "Watauga",
+  "serves_counties": [
+   "Watauga"
+  ],
+  "record": "Watauga | Appalachian District Health Department, Watauga Health Center | 126 Poplar Grove Connector Rd."
+ },
+ {
+  "name": "Wayne County Health Department",
+  "street": "1560 Clingman Street",
+  "city": "Goldsboro",
+  "state": "NC",
+  "zip": "27534",
+  "phone": "919-731-1276",
+  "county": "Wayne",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Wayne County Health Department | 1560 Clingman Street"
+ },
+ {
+  "name": "Wayne County WIC, Seymour Johnson AFB",
+  "street": "1330 Cannon Ave.",
+  "city": "Goldsboro",
+  "state": "NC",
+  "zip": "27530",
+  "phone": "919-705-1779",
+  "county": "Wayne",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Wayne County WIC, Seymour Johnson AFB | 1330 Cannon Ave."
+ },
+ {
+  "name": "Wayne County WIC, Mount Olive",
+  "street": "108 N West Main St.",
+  "city": "Mount Olive",
+  "state": "NC",
+  "zip": "28365",
+  "phone": "919-731-1680",
+  "county": "Wayne",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Wayne County WIC, Mount Olive | 108 N West Main St."
+ },
+ {
+  "name": "Wilkes County Health Department, Wilkes Health WIC",
+  "street": "126 Executive Drive",
+  "city": "Wilkesboro",
+  "state": "NC",
+  "zip": "28697",
+  "phone": "336-651-7451",
+  "county": "Wilkes",
+  "serves_counties": [
+   "Wilkes"
+  ],
+  "record": "Wilkes | Wilkes County Health Department, Wilkes Health WIC | 126 Executive Drive"
+ },
+ {
+  "name": "Wilson County Health Department",
+  "street": "1801 Glendale Dr. SW",
+  "city": "Wilson",
+  "state": "NC",
+  "zip": "27893",
+  "phone": "252-291-3111",
+  "county": "Wilson",
+  "serves_counties": [
+   "Wilson"
+  ],
+  "record": "Wilson | Wilson County Health Department | 1801 Glendale Dr. SW"
+ },
+ {
+  "name": "Yadkin County Human Services Agency",
+  "street": "217 East Willow St.",
+  "city": "Yadkinville",
+  "state": "NC",
+  "zip": "27055",
+  "phone": "336-849-7910",
+  "county": "Yadkin",
+  "serves_counties": [
+   "Yadkin"
+  ],
+  "record": "Yadkin | Yadkin County Human Services Agency | 217 East Willow St."
+ },
+ {
+  "name": "Yancey County Health Department",
+  "street": "202 Medical Campus Dr.",
+  "city": "Burnsville",
+  "state": "NC",
+  "zip": "28714",
+  "phone": "828-682-4198",
+  "county": "Yancey",
+  "serves_counties": [
+   "Yancey"
+  ],
+  "record": "Yancey | Yancey County Health Department | 202 Medical Campus Dr."
+ }
+]

@@ -2392,6 +2392,10 @@ def _mh_card(r, m, src, ctx):
     place = _place(r['street'], r['city'], r['state'], r['zip']) if r['street'] else ''
     if place:
         more.append(_p(place))
+    if r.get('hours'):
+        # as the source lists them; offices change hours, so the card says to call first
+        more.append(f'<p class="hours"><span class="sr">Opening hours: </span><span aria-hidden="true">🕘 </span>'
+                    f'{esc(r["hours"])}. Call to check before you go.</p>')
     url = _safe_url(r['source_url'])
     link = f' Source: <a href="{esc(url)}" rel="noopener">1</a>' if url else ''
     more.append(f'<p class="src">From {esc(src["publisher"])}: {esc(src["name"])}, copied {esc(_pretty(r["checked_on"]))}, '
