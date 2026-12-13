@@ -1317,6 +1317,114 @@
       "notes": "DHS's Find My WIC Agency page lists each county's WIC agencies and has no data file. It was copied by hand into hand/wi-wic-agencies.json on December 7, 2026, one row per office with every county it is listed under. Mailing boxes are left out of the street, the page's misspelling Heath is written Health, and the St. Croix Tribal Health Clinic uses the street it has under Barron and Burnett (Polk's entry gives 4040 for 4404). Vernon County's ZIP is left blank because the page's 54655 belongs to another town, so the row is placed by its county. The Bad River Health and Wellness entry is left out because its phone number on the page has a digit too many."
     },
     {
+      "id": "tx-hhs-wic",
+      "need": "wic",
+      "name": "Texas WIC offices",
+      "publisher": "Texas Health and Human Services Commission",
+      "homepage": "https://office.texaswic.org/",
+      "cite_url": "https://office.texaswic.org/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-13",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "hours": "hours",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/tx-wic-offices.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "Texas HHS's WIC office locator (office.texaswic.org) has a page for each town with WIC offices; each page shows the ten offices nearest that town, with the state's office number, address, phone and hours. It offers no data file. 75 town pages chosen to cover the state were read on December 13, 2026 and every office they show was copied into hand/tx-wic-offices.json (office number, name, street, town, ZIP, phone, hours). In the big metro areas a page shows only ten offices, so Houston, Dallas, Fort Worth, San Antonio, Austin and the Valley have more offices than are listed here; the next copy should read more town and ZIP pages there. Offices are placed by ZIP code. One office whose two pages gave different streets (Alto, 039-12) is left out until it is checked."
+    },
+    {
+      "id": "nc-dhhs-wic",
+      "need": "wic",
+      "name": "North Carolina WIC county directory",
+      "publisher": "North Carolina Department of Health and Human Services",
+      "homepage": "https://www.ncdhhs.gov/localWIC",
+      "cite_url": "https://www.ncdhhs.gov/localWIC",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-13",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/nc-wic-sites.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "NCDHHS's WIC County Directory map lists the WIC sites for each of the 100 counties; its 'Export Map Data' CSV (ncdhhs.gov/tablefield/export/paragraph/3632/field_map_data/en/0) gives each county's sites as one text field. It was read on December 13, 2026 and split into name, street, town, ZIP and phone in hand/nc-wic-sites.json. A site the directory lists under several counties (the Cherokee Indian WIC site serves five) is listed on each. Left out: two sites with no phone (Brunswick's Shallotte office, a second Cabarrus line) and a row under Macon County that names Cherokee County's health department with no town."
+    },
+    {
+      "id": "ne-dhhs-wic",
+      "need": "wic",
+      "name": "Nebraska WIC clinics",
+      "publisher": "Nebraska Department of Health and Human Services",
+      "homepage": "https://gis.ne.gov/Agency/rest/services/WomenInfantsChildrenClinicsWICDHHS/FeatureServer/0",
+      "cite_url": "https://dhhs.ne.gov/Pages/WIC-About.aspx",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 60,
+      "priority": 0,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "org": "Clinic_Building",
+          "city": "Town",
+          "zip": "Zip_Code",
+          "phone": "Phone_Number",
+          "record": [
+            "OBJECTID"
+          ]
+        },
+        "formats": {
+          "name": "{Clinic_Name} WIC Clinic",
+          "street": "{Street_Address}, {Address_2}"
+        },
+        "constants": {
+          "state": "NE"
+        }
+      },
+      "fetch": {
+        "kind": "arcgis",
+        "url": "https://gis.ne.gov/Agency/rest/services/WomenInfantsChildrenClinicsWICDHHS/FeatureServer/0"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment: many clinics meet only some days of the month. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The layer behind DHHS's interactive WIC clinic map (90 clinics, each with the building it meets in). First read December 13, 2026 with --merge; the monthly run fetches it like any map layer. Many clinics meet one or two days a month in a church or library, so the next step says to call first.",
+      "offices_share_phones": true
+    },
+    {
       "id": "dc-wic",
       "need": "wic",
       "name": "District of Columbia WIC sites",
