@@ -615,8 +615,21 @@ def build_index(data):
             f'<a href="county.html">Find your county</a><a href="world.html">Outside the U.S.? Help in {len(data.get('world', {}).get('countries', []))} countries</a></div>')
     lede = ('Single mom, new baby, behind on the rent, or just worn thin? Tell us who you are or pick what you need, '
             'and you will get a short list of who to call. Free, private, no sign-up.')
+    # Two quick ways in, as on findhelp.org and 211 (added December 19, 2026): search every listing for a word, or type a
+    # ZIP code to open that county's page. ymt.js sends the word to help.html#q= and the ZIP code to county.html#zip=
+    # (assets/county.js looks it up); the part after # is never sent. No form and no name, as on the help page, and the
+    # boxes stay hidden until the script shows them, so there is never a box that does nothing.
+    quick = ('<div class="quickfind" data-quickfind hidden>'
+             '<div class="qf"><label for="homeq">Search for help</label><span class="qrow">'
+             '<input id="homeq" type="search" autocomplete="off" enterkeyhint="search" placeholder="Diapers, rent, child care…">'
+             '<button class="btn big" type="button" data-go="search">Search</button></span></div>'
+             '<div class="qf"><label for="homezip">Help near you</label><span class="qrow">'
+             '<input id="homezip" type="search" inputmode="numeric" maxlength="5" autocomplete="postal-code" '
+             'enterkeyhint="go" placeholder="ZIP code" aria-describedby="homezipmsg">'
+             '<button class="btn big" type="button" data-go="zip">Find</button></span>'
+             '<span class="qmsg" id="homezipmsg" role="status"></span></div></div>')
     top = (f'<div class="herotop"><div class="herotext"><h1>Hi, mom. What do you need today?</h1>'
-           f'<p class="lede">{lede}</p></div>{extras.scene_block(False, sayings, "affirmations.html", "help.html#take-care")}</div>')
+           f'<p class="lede">{lede}</p>{quick}</div>{extras.scene_block(False, sayings, "affirmations.html", "help.html#take-care")}</div>')
     langs = (lang_switch('index.html', ES_HOME, 'en', es_label='En español: guías para mamás') if topics_es(data) else '')
     body = (langs + f'<section class="hero home"><div class="wrap">{top}{iam_block(iam_items())}<div class="tiles">{tiles}</div>{topics_chips(data)}{pick}'
             '</div></section>')
@@ -3004,7 +3017,7 @@ def advertise(site):
             f'at <strong>{esc(site["corrections_email"])}</strong>. Tell us who you are and what you would like to show.</p>')
 
 
-PRIVACY_UPDATED = '2026-11-23'
+PRIVACY_UPDATED = '2026-12-19'
 
 
 def build_privacy(data):
@@ -3018,8 +3031,12 @@ def build_privacy(data):
     updated = lib.pretty_date(when)
     lede = (f'What this site collects, what it does not, and the choices you have. '
             f'Last updated <time datetime="{when}">{updated}</time>.')
-    stored = (f'Apart from the {trivia.NAME} scores below, the {name} pages store nothing of their own on your device.' if rc else
-              f'The {name} pages store nothing of their own on your device.')
+    stored = (f'Apart from the {trivia.NAME} scores below and your saved list, the {name} pages store nothing of their own on your device.' if rc else
+              f'Apart from your saved list (below), the {name} pages store nothing of their own on your device.')
+    mylist_line = ('<li>If you tap <strong>Save</strong> on a listing, it goes in <strong>My list</strong>, kept in this browser '
+                   'only so you can come back to it. It is never sent. <strong>Text it to me</strong> and <strong>Email it to me</strong> '
+                   'open your own phone or email app with the list filled in, and nothing goes out unless you send it there. '
+                   '<strong>Clear the list</strong>, or clearing this site\'s data in your browser, erases it.</li>')
     trivia_line = (f'<li>The <a href="{trivia.PATH}">{trivia.NAME}</a> trivia page keeps your scores, day by day, in this browser only, '
                    'so it can show your streak and pick up where you left off. They are never sent. Clearing this site\'s data in your '
                    'browser erases them.</li>' if rc else '')
@@ -3032,7 +3049,7 @@ def build_privacy(data):
 <p>This page covers {name} at {esc(site["domain"])}, including the OhioMom pages and the Ohio family guide. It is run by Travis and Deborah Vought.</p>
 <h2 id="hosting">Who hosts the site</h2><p>The site is hosted on GitHub Pages. GitHub logs the internet address of each visitor for security purposes. The OhioMom pages also load a script from Wix, which runs their forms and may set a few cookies of its own. We do not control those. GitHub's and Wix's own privacy policies say what they collect.</p>
 <h2 id="counting">Visit counting</h2><p>We count visits with GoatCounter, a visit counter that does not use cookies and does not record who you are. For each page view it receives the address of the page (never a search or ZIP code you typed), the site that linked you here, your browser type and screen size, and a rough location (the country) worked out from your internet address. Your internet address itself is not stored. We use the totals to see which pages help people.</p>
-<h2 id="device">What stays on your device</h2><ul><li>{stored} Pages that show Google ads load Google's ad code, which can set its own cookies (see Advertising below). Nothing you type in a search box or ZIP code box is sent or saved.</li><li>The OhioMom pages remember the area you pick, and which quick polls you have answered, in this browser only. Wix may set a few cookies of its own on the OhioMom pages.</li>{trivia_line}<li>The <strong>Leave this site</strong> button, shown while the Get help now listings are open, takes you to a weather search. It cannot erase your browser history.</li></ul>
+<h2 id="device">What stays on your device</h2><ul><li>{stored} Pages that show Google ads load Google's ad code, which can set its own cookies (see Advertising below). Nothing you type in a search box or ZIP code box is sent or saved.</li><li>The OhioMom pages remember the area you pick, and which quick polls you have answered, in this browser only. Wix may set a few cookies of its own on the OhioMom pages.</li>{mylist_line}{trivia_line}<li>The <strong>Leave this site</strong> button, shown while the Get help now listings are open, takes you to a weather search. It cannot erase your browser history.</li></ul>
 <h2 id="forms">Sign-up and forms</h2><ul><li>There is no sign-up and no account.</li><li>The {name} pages have no forms. The Report a problem page opens your own email app, and nothing is sent until you send it from there.</li><li>The OhioMom pages have a few short forms: Report a problem, the message box and quick polls on Talk to us, and a question at the bottom of some pages, "Did you find what you came for?" What you send goes to our account on Wix, and we read it there. With a poll answer, a message or that question we also receive the page you were on and, if you picked one, your Ohio area. We ask for an email address only if you want a reply. Sending one saves an anonymous visitor ID in your browser so Wix can deliver it.</li><li>Please leave out private details about your situation. These forms are not watched for emergencies.</li></ul>
 <h2 id="ads">Advertising</h2><p>This site shows ads. Every ad is labeled "Advertisement" and kept apart from the resource listings. We use Google AdSense and ask Google to show only non-personalized ads, which are not chosen from your browsing on this or other sites. Google and its partners may still use cookies or similar technology to limit how often an ad is shown, to count ads and to stop fraud. Google's ad code never loads on the Find help, Christmas help or Worldwide pages, the OhioMom help pages, the family guide, or the About, Privacy, Terms and Report pages. You can turn off personalized ads at <a href="https://adssettings.google.com" rel="noopener">https://adssettings.google.com</a> and learn more at <a href="https://policies.google.com/technologies/ads" rel="noopener">https://policies.google.com/technologies/ads</a>, or opt out of many networks at <a href="https://optout.aboutads.info" rel="noopener">https://optout.aboutads.info</a>.</p><p>An ad never changes what is listed or the order of the listings. How we take ads is on the <a href="about.html#advertise">About page</a>.</p>
 <h2 id="selling">We do not sell your information</h2><p>We do not sell personal information.</p>

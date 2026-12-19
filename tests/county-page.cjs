@@ -247,6 +247,19 @@ function checkCards(d, label) {
     assert.match(d.getElementById('cmsg').textContent, /could not match that ZIP code/);
     assert(!d.querySelector('[data-county-find]').hidden, 'the choosers show once the script runs');
   }
+  // 4b. The front page's ZIP box sends visitors to county.html#zip=43338: looked up the same way, and the address is
+  // replaced rather than added, so Back goes to the front page.
+  {
+    const { w, d, asked } = finder('#zip=43338');
+    const before = w.history.length;
+    await settle(w);
+    await settle(w);
+    assert.equal(d.getElementById('zip').value, '43338');
+    assert.equal(w.location.hash, '#39117');
+    assert.equal(w.history.length, before, 'no extra step in the back button');
+    assert.equal(d.getElementById('cmsg').textContent, 'Opening Morrow County…');
+    assert.deepEqual(asked.map((a) => a[0]), ['assets/us/z4.json', 'assets/us/oh.json']);
+  }
 
   // 5. A state's two letters list its counties, each a link to its page; choosing a state does the same.
   {

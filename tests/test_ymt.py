@@ -153,7 +153,10 @@ class SiteTests(unittest.TestCase):
                         # The one field on these pages filters what is already on the page (or, on the county page,
                         # matches a ZIP code in the browser). With no form around it and no name, a browser has
                         # nowhere to send what is typed.
-                        allowed = {('search', 'zip')} if path.name == 'county.html' else {('search', 'q')}
+                        # The front page's two quick boxes (December 19, 2026) open the help page or county.html with
+                        # what was typed after the #, which a browser never sends.
+                        allowed = ({('search', 'zip')} if path.name == 'county.html' else
+                                   {('search', 'homeq'), ('search', 'homezip')} if path.relative_to(ROOT).as_posix() == 'index.html' else {('search', 'q')})
                         self.assertIn((a.get('type'), a.get('id')), allowed, f'{path}: unexpected <input>')
                         self.assertNotIn('name', a, f'{path}: the search field must not have a name')
         js = (ROOT / 'assets' / 'ymt.js').read_text(encoding='utf-8')
