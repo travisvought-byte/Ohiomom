@@ -1,0 +1,779 @@
+{
+ "_how": "Help with heating and energy bills (LIHEAP), by state and D.C., for the state pages (food and bills row). Every field comes from the Administration for Children and Families' LIHEAP state and territory contact listing (acf_source, updated by ACF on acf_updated), read on checked_on: the state agency and division, its mailing address, its office phone and fax, its web site, and the public inquiry line and email ACF tells families to use. The names and work emails of the state staff on that listing are left out on purpose: ACF lists them for agencies, and tells the public to use the public inquiry line. Phones are written NNN-NNN-NNNN; the number as ACF prints it is kept in *_listed. A web site that is not https is kept in the data but not shown. Built by scripts/ymt_build.py; checked by scripts/ymt_validate.py (check_liheap). What LIHEAP pays for comes from ACF's LIHEAP page (program_source), the source of the national energy card.",
+ "checked_on": "2026-12-19",
+ "acf_source": "https://acf.gov/ocs/data/map/liheap-map-state-and-territory-contact-listing",
+ "acf_updated": "2026-09-01",
+ "national_line": "866-674-6327",
+ "national_line_hours": "weekdays 9:00 a.m. to 7:00 p.m. Eastern",
+ "program_source": "https://acf.gov/ocs/programs/liheap",
+ "states": {
+  "AK": {
+   "agency": "Alaska Department of Health and Social Services",
+   "division": "Division of Public Assistance",
+   "address": "350 Main Street, Suite 317, Juneau, Alaska 99801",
+   "tel": [
+    "907-500-2176"
+   ],
+   "fax": "(907) 465-5254",
+   "web": "http://dhss.alaska.gov/dpa/Pages/hap/default.aspx",
+   "public_phone": "800-470-3058",
+   "public_phone_listed": "1-800-470-3058",
+   "tel_listed": [
+    "(907) 500-2176"
+   ]
+  },
+  "AL": {
+   "agency": "Alabama Department of Economic and Community Affairs",
+   "division": "Energy Division",
+   "address": "401 Adams Avenue, P.O. Box 5690, Montgomery, Alabama 36103-5690",
+   "tel": [
+    "334-353-3375",
+    "334-242-5866"
+   ],
+   "fax": "(334) 242-0552",
+   "web": "https://adeca.alabama.gov/Divisions/energy/liap/Pages/LIHEAP.aspx",
+   "public_phone": "800-392-8098",
+   "public_email": "homeenergyassist@adeca.alabama.gov",
+   "public_phone_listed": "1-800-392-8098",
+   "tel_listed": [
+    "(334) 353-3375",
+    "(334) 242-5866"
+   ]
+  },
+  "AR": {
+   "agency": "Arkansas Department of Environmental Quality",
+   "address": "5301 Northshore Drive, North Little Rock, Arkansas 72118-5317",
+   "tel": [
+    "501-682-0842"
+   ],
+   "web": "https://www.adeq.state.ar.us/energy/",
+   "public_phone": "501-682-8726",
+   "public_email": "AEOLIHEAP@arkansas.gov",
+   "public_phone_listed": "(501) 682-8726",
+   "tel_listed": [
+    "(501) 682-0842"
+   ]
+  },
+  "AZ": {
+   "agency": "Department of Economic Security",
+   "division": "Division of Community Assistance and Development",
+   "address": "1789 W. Jefferson Avenue, Phoenix, Arizona 85007",
+   "tel": [
+    "480-495-1185"
+   ],
+   "web": "https://des.az.gov/liheap",
+   "public_phone": "866-494-1981",
+   "public_email": "DCADCAPS@azdes.gov",
+   "public_phone_listed": "1-866-494-1981",
+   "tel_listed": [
+    "(480) 495-1185"
+   ]
+  },
+  "CA": {
+   "agency": "Department of Community Services and Development",
+   "address": "2389 Gateway Oaks Dr., Ste 100, Sacramento, California 95833",
+   "tel": [
+    "916-426-9985"
+   ],
+   "fax": "(916) 263-1406",
+   "web": "http://www.csd.ca.gov",
+   "public_phone": "866-675-6623",
+   "public_phone_listed": "1-866-675-6623",
+   "tel_listed": [
+    "(916) 426-9985"
+   ]
+  },
+  "CO": {
+   "agency": "Colorado Department of Human Services",
+   "division": "Energy Assistance Division",
+   "address": "1120 Lincoln Street, Suite 1007, Denver, Colorado 80203",
+   "fax": "(303) 861-0275",
+   "web": "https://www.colorado.gov/pacific/energyoffice/weatherization-assistance",
+   "public_phone": "866-432-8435",
+   "public_phone2": "303-861-0269",
+   "public_email": "cdhs_leap_program@state.co.us",
+   "public_phone_listed": "1-866-432-8435",
+   "public_phone2_listed": "303-861-0269"
+  },
+  "CT": {
+   "agency": "Department of Social Services",
+   "division": "Community, Energy & Refugee Services",
+   "address": "25 Sigourney Street, 10th Floor, Hartford, Connecticut 06106",
+   "tel": [
+    "860-424-5408"
+   ],
+   "fax": "(860) 424-4952",
+   "web": "http://www.ct.gov/staywarm",
+   "public_phone": "800-842-1132",
+   "public_phone_listed": "1-800-842-1132",
+   "tel_listed": [
+    "(860) 424-5408"
+   ]
+  },
+  "DC": {
+   "agency": "Department of Energy & Environment, Government of the District of Columbia",
+   "division": "Utility Affordability Division (UAD)",
+   "address": "1200 First Street NE, 3rd Floor, Washington, D.C. 20002",
+   "tel": [
+    "202-576-6126"
+   ],
+   "web": "http://www.doee.dc.gov",
+   "public_phone": "202-535-2600",
+   "public_phone_listed": "202-535-2600",
+   "tel_listed": [
+    "(202) 576-6126"
+   ]
+  },
+  "DE": {
+   "agency": "Department of Health and Social Services",
+   "address": "Herman Holloway Campus, Charles Debnam Building, 1901 North DuPont Highway, New Castle, Delaware 19720",
+   "tel": [
+    "302-255-9744"
+   ],
+   "fax": "(302) 255-4463",
+   "county_phones": [
+    [
+     "New Castle County",
+     "302-654-9295"
+    ],
+    [
+     "Kent County",
+     "302-674-1782"
+    ],
+    [
+     "Sussex County",
+     "302-856-6310"
+    ]
+   ],
+   "web": "https://www.dhss.delaware.gov/dhss/dss/liheap.html",
+   "public_phone": "800-464-4357",
+   "public_phone_listed": "1-800-464-HELP (4357)",
+   "tel_listed": [
+    "(302) 255-9744"
+   ]
+  },
+  "FL": {
+   "agency": "Florida Department of Commerce",
+   "division": "Bureau of Economic Self-Sufficiency",
+   "address": "107 East Madison Street, Tallahassee, Florida 32399-4120",
+   "tel": [
+    "850-717-8450"
+   ],
+   "fax": "(850) 488-2488",
+   "public_email": "deo.comments@deo.myflorida.com",
+   "web": "https://www.floridajobs.org/community-planning-and-development/community-services/low-income-home-energy-assistance-program",
+   "public_phone": "850-717-8450",
+   "public_phone_listed": "850-717-8450",
+   "tel_listed": [
+    "(850) 717-8450"
+   ]
+  },
+  "GA": {
+   "agency": "Georgia Department of Human Services",
+   "division": "Office of Family Independence",
+   "address": "47 Trinity Avenue, SW, 1st Floor, Atlanta, Georgia 30334",
+   "tel": [
+    "404-463-1679"
+   ],
+   "fax": "(707) 344-3433",
+   "web": "https://dfcs.georgia.gov/low-income-home-energy-assistance-program-liheap",
+   "public_phone": "877-423-4746",
+   "public_phone_listed": "1-877-423-4746",
+   "tel_listed": [
+    "(404) 463-1679"
+   ]
+  },
+  "HI": {
+   "agency": "Hawaii Department of Human Services",
+   "division": "Benefit, Employment, and Support Services Division, Financial Assistance Office",
+   "address": "1010 Richards Street, Suite 512, Honolulu, Hawaii 96813",
+   "tel": [
+    "808-586-5727"
+   ],
+   "fax": "(808) 586-5744",
+   "web": "https://humanservices.hawaii.gov/bessd/liheap/",
+   "public_phone": "808-586-5740",
+   "public_phone_listed": "1-808-586-5740",
+   "tel_listed": [
+    "(808) 586-5727"
+   ]
+  },
+  "IA": {
+   "agency": "Department of Human Rights",
+   "division": "Division of Community Action Agencies",
+   "address": "Lucas State Office Building, 321 E. 12th Street, 2nd Floor, Des Moines, Iowa 50319",
+   "tel": [
+    "515-281-4893"
+   ],
+   "fax": "(515) 242-6119",
+   "public_phone": "515-281-3861",
+   "public_phone_listed": "515-281-3861",
+   "tel_listed": [
+    "(515) 281-4893"
+   ]
+  },
+  "ID": {
+   "agency": "Idaho Department of Health and Welfare",
+   "division": "Division of Welfare",
+   "address": "Pete T. Cenarrusa Building, 450 W State Street, 2nd Floor, Boise, Idaho 83720",
+   "tel": [
+    "208-334-5739"
+   ],
+   "fax": "(208) 334-5817",
+   "apply_info_email": "help@capai.org",
+   "public_phone": "211",
+   "public_phone_listed": "2-1-1 (Idaho Careline)",
+   "tel_listed": [
+    "(208) 334-5739"
+   ]
+  },
+  "IL": {
+   "agency": "Department of Commerce and Economic Opportunity",
+   "division": "Office of Community Assistance",
+   "address": "500 East Monroe Street, Springfield, Illinois 62701",
+   "web": "http://www.liheapillinois.com",
+   "weatherization_web": "http://www.weatherizationillinois.com/",
+   "request_web": "http://www.HelpIllinoisFamilies.com",
+   "public_phone": "877-411-9276",
+   "public_phone_listed": "1-877-411-WARM (9276)"
+  },
+  "IN": {
+   "agency": "Indiana Housing and Community Development Authority",
+   "address": "30 South Meridian Street, Suite 900, Indianapolis, Indiana 46204",
+   "tel": [
+    "317-234-8489"
+   ],
+   "fax": "(317) 232-7778",
+   "web": "http://www.ihcda.in.gov",
+   "public_phone": "800-872-0371",
+   "public_phone_listed": "1-800-872-0371",
+   "tel_listed": [
+    "(317) 234-8489"
+   ]
+  },
+  "KS": {
+   "agency": "Kansas Social & Rehabilitation Services",
+   "address": "555 S. Kansas Avenue, Room 4082, Topeka, Kansas 66603-3444",
+   "tel": [
+    "785-296-0147"
+   ],
+   "fax": "(785) 296-6960",
+   "web": "http://www.dcf.ks.gov/services/ees/Pages/EnergyAssistance.aspx",
+   "public_phone": "888-369-4777",
+   "public_phone_listed": "1-888-369-4777",
+   "tel_listed": [
+    "(785) 296-0147"
+   ]
+  },
+  "KY": {
+   "agency": "Cabinet for Health and Family Services",
+   "division": "Division of Family Support",
+   "address": "Human Resources Building, 275 East Main Street, 3E-I, Frankfort, Kentucky 40601",
+   "tel": [
+    "502-564-3440"
+   ],
+   "fax": "(502) 564-4021",
+   "web": "https://chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx",
+   "public_phone": "800-456-3452",
+   "public_phone_listed": "1-800-456-3452",
+   "tel_listed": [
+    "(502) 564-3440, Ext. 3683"
+   ]
+  },
+  "LA": {
+   "agency": "Louisiana Housing Corporation",
+   "division": "Energy Assistance Department",
+   "address": "11637 Industriplex Blvd., Baton Rouge, Louisiana 70809",
+   "tel": [
+    "225-763-8700"
+   ],
+   "fax": "(225) 763-8752",
+   "web": "https://www.lhc.la.gov/energy-assistance",
+   "public_phone": "888-454-2001",
+   "public_phone_listed": "1-888-454-2001",
+   "tel_listed": [
+    "(225) 763-8700"
+   ]
+  },
+  "MA": {
+   "agency": "Executive Office of Housing and Livable Communities",
+   "division": "Division of Community Services, Community Services Programs",
+   "address": "100 Cambridge Street, Suite 300, Boston, Massachusetts 02114-2524",
+   "tel": [
+    "617-573-1406"
+   ],
+   "fax": "(617) 573-1460",
+   "web": "http://www.mass.gov/hed/community/energy/",
+   "heating_helpline_web": "http://www.mass.gov/hed/community/energy/heating-system-repair-and-replacement-program.html",
+   "public_phone": "800-632-8175",
+   "public_phone_listed": "1-800-632-8175",
+   "tel_listed": [
+    "(617) 573-1406"
+   ]
+  },
+  "MD": {
+   "agency": "Maryland Department of Human Services",
+   "division": "Office of Home Energy Programs, Family Investment Administration",
+   "address": "311 West Saratoga Street, Baltimore, Maryland 21201",
+   "tel": [
+    "301-784-7099"
+   ],
+   "fax": "(410) 333-0079",
+   "web": "http://dhr.maryland.gov/office-of-home-energy-programs/",
+   "tel_listed": [
+    "(301) 784-7099"
+   ]
+  },
+  "ME": {
+   "agency": "Maine State Housing Authority",
+   "address": "26 Edison Drive, Augusta, Maine 04330-6046",
+   "tel": [
+    "207-501-5840"
+   ],
+   "fax": "(207) 624-5780",
+   "web": "https://www.mainehousing.org/programs-services/energy/energydetails/liheap",
+   "public_phone": "800-452-4668",
+   "public_phone_listed": "1-800-452-4668",
+   "tel_listed": [
+    "(207) 501-5840"
+   ]
+  },
+  "MI": {
+   "agency": "Economic Stability Administration, Michigan Department of Health and Human Services (MDHHS)",
+   "division": "Economic Stability Administration",
+   "address": "235 S. Grand Ave, Suite 1401, Lansing, Michigan 48909",
+   "web": "http://www.michigan.gov/heatingassistance",
+   "offices_url": "https://www.michigan.gov/mdhhs/0,5885,7-339-73970_5461---,00.html",
+   "public_note": "Find your local MDHHS office or call 2-1-1 for more information and help applying for LIHEAP.",
+   "public_phone": "211",
+   "public_phone_listed": "2-1-1"
+  },
+  "MN": {
+   "agency": "Minnesota Department of Commerce",
+   "division": "Office of Energy Assistance Programs",
+   "address": "85 7th Place East, Suite 280, St. Paul, Minnesota 55101",
+   "tel": [
+    "651-539-1805"
+   ],
+   "fax": "(651) 539-0109",
+   "web": "https://mn.gov/commerce/consumers/consumer-assistance/energy-assistance/",
+   "public_phone": "800-657-3710",
+   "public_phone_listed": "1-800-657-3710",
+   "tel_listed": [
+    "(651) 539-1805"
+   ]
+  },
+  "MO": {
+   "agency": "Department of Social Services",
+   "address": "223 Municipal Circle, Raymore, Missouri 64083",
+   "tel": [
+    "816-318-9154"
+   ],
+   "public_email": "FSD.LIHEAP@dss.mo.gov",
+   "web": "https://mydss.mo.gov/utility-assistance/liheap",
+   "tel_listed": [
+    "(816) 318-9154"
+   ]
+  },
+  "MS": {
+   "agency": "Mississippi Dept. of Human Services",
+   "division": "Division of Community Services",
+   "address": "200 South Lamar Street, Jackson, Mississippi 39201",
+   "tel": [
+    "601-359-4765"
+   ],
+   "fax": "(601) 359-4370",
+   "web": "https://www.mdhs.ms.gov/community-services",
+   "public_phone": "800-421-0762",
+   "public_phone_listed": "1-800-421-0762",
+   "tel_listed": [
+    "(601) 359-4765"
+   ]
+  },
+  "MT": {
+   "agency": "Department of Public Health and Human Services",
+   "division": "Intergovernmental Human Services Bureau",
+   "address": "1400 Carter Drive, Helena, Montana 59620",
+   "tel": [
+    "406-447-4265"
+   ],
+   "fax": "(406) 447-4287",
+   "web": "https://dphhs.mt.gov/hcsd/energyassistance",
+   "public_phone": "800-332-2272",
+   "public_phone_listed": "1-800-332-2272",
+   "tel_listed": [
+    "(406) 447-4265"
+   ]
+  },
+  "NC": {
+   "agency": "N.C. Department of Health and Human Services",
+   "division": "Division of Social Services, Economic & Family Services",
+   "address": "820 S. Boylan Avenue - Hargrove Building, 2420 Mail Service Center, Raleigh, North Carolina 27699-2420",
+   "tel": [
+    "919-527-7253"
+   ],
+   "fax": "(919) 334-1265",
+   "web": "https://www.ncdhhs.gov/assistance/low-income-services",
+   "public_contact_url": "https://www.ncdhhs.gov/divisions/dss/social-services-contact-form",
+   "tel_listed": [
+    "(919) 527-7253"
+   ]
+  },
+  "ND": {
+   "agency": "North Dakota Department of Human Services",
+   "address": "State Capitol Building, Judicial Wing, 600 E. Boulevard, Dept. 325, Bismarck, North Dakota 58505-0250",
+   "tel": [
+    "701-328-5016"
+   ],
+   "fax": "(701) 328-1060",
+   "web": "http://www.nd.gov/dhs/services/financialhelp/energyassist.html",
+   "public_phone": "800-755-2716",
+   "public_phone_listed": "1-800-755-2716",
+   "tel_listed": [
+    "(701) 328-5016"
+   ]
+  },
+  "NE": {
+   "agency": "Department of Health and Human Services",
+   "division": "Office of Economic Assistance",
+   "address": "301 Centennial Mall South, Lincoln, Nebraska 68509",
+   "tel": [
+    "402-429-0204"
+   ],
+   "fax": "(402) 426-8960",
+   "web": "https://dhhs.ne.gov/Pages/Energy-Assistance.aspx",
+   "public_phone": "402-471-3121",
+   "public_phone_listed": "(402) 471-3121",
+   "tel_listed": [
+    "(402) 429-0204"
+   ]
+  },
+  "NH": {
+   "agency": "NH Department of Energy",
+   "address": "21 South Fruit Street, Suite 10, Concord, New Hampshire 03301",
+   "tel": [
+    "603-271-8317"
+   ],
+   "fax": "(603) 271-2615",
+   "tel_listed": [
+    "(603) 271-8317"
+   ]
+  },
+  "NJ": {
+   "agency": "Department of Community Affairs",
+   "division": "Division of Community Resources, Office of Low-Income Energy Conservation",
+   "address": "101 South Broad Street, P.O. Box 811, Trenton, New Jersey 08625-0811",
+   "tel": [
+    "609-815-3905"
+   ],
+   "fax": "(609) 292-9798",
+   "web": "https://www.nj.gov/dca/dhcr/offices/hea.shtml",
+   "public_phone": "800-510-3102",
+   "public_phone_listed": "1-800-510-3102",
+   "tel_listed": [
+    "(609) 815-3905"
+   ]
+  },
+  "NM": {
+   "agency": "New Mexico Health Care Authority",
+   "division": "Income Support Division",
+   "address": "39 B Plaza La Prensa, Santa Fe, New Mexico 87507",
+   "tel": [
+    "505-709-5747"
+   ],
+   "web": "https://www.hsd.state.nm.us/lookingforassistance/low_income_home_energy_assistance_program/",
+   "public_phone": "800-283-4465",
+   "public_phone_listed": "1800-283-4465",
+   "tel_listed": [
+    "(505) 709-5747"
+   ]
+  },
+  "NV": {
+   "agency": "Division of Welfare and Supportive Services",
+   "address": "1470 College Parkway, Carson City, Nevada 89706",
+   "tel": [
+    "775-684-0506"
+   ],
+   "fax": "(775) 684-0626",
+   "web": "https://dwss.nv.gov/",
+   "public_phone": "800-992-0900",
+   "area_phones": [
+    [
+     "Las Vegas area",
+     "702-486-1404"
+    ],
+    [
+     "Reno and Carson City",
+     "775-684-0730"
+    ]
+   ],
+   "public_phone_listed": "1-800-992-0900 (EXT. 4420)",
+   "public_phone_ext": "4420",
+   "tel_listed": [
+    "(775) 684-0506"
+   ]
+  },
+  "NY": {
+   "agency": "New York State Office of Temporary and Disability Assistance",
+   "division": "Division of Employment and Transitional Supports",
+   "address": "40 North Pearl Street, Albany, New York 12243-0001",
+   "tel": [
+    "518-473-0332"
+   ],
+   "fax": "(518) 474-9347",
+   "web": "http://otda.ny.gov/main/programs/heap/",
+   "public_phone": "800-342-3009",
+   "public_phone_listed": "1-800-342-3009",
+   "tel_listed": [
+    "(518) 473-0332"
+   ]
+  },
+  "OH": {
+   "agency": "Ohio Department of Development",
+   "division": "Office of Community Assistance",
+   "address": "77 South High Street, Columbus, Ohio 43215",
+   "tel": [
+    "614-728-2821"
+   ],
+   "fax": "(614) 728-6832",
+   "web": "http://development.ohio.gov/is/is_energyassist.htm",
+   "public_phone": "800-282-0880",
+   "tdd": "800-686-1557",
+   "public_phone_listed": "1-800-282-0880",
+   "tdd_listed": "1-800-686-1557",
+   "tel_listed": [
+    "(614) 728-2821"
+   ]
+  },
+  "OK": {
+   "agency": "Oklahoma Department of Human Services",
+   "division": "Family Support Services Division-LIHEAP Section",
+   "address": "P.O. Box 25352, Oklahoma City, Oklahoma 73125",
+   "tel": [
+    "405-982-3685"
+   ],
+   "fax": "(405) 521-4158",
+   "web": "https://oklahoma.gov/okdhs.html",
+   "public_phone": "866-411-1877",
+   "public_phone2": "405-522-5050",
+   "public_phone_listed": "1-866-411-1877",
+   "public_phone2_listed": "405-522-5050",
+   "tel_listed": [
+    "(405) 982-3685"
+   ]
+  },
+  "OR": {
+   "agency": "Oregon Housing & Community Services",
+   "address": "North Mall Office Building, 725 Summer Street, NE Suite B, Salem, Oregon 97301-1266",
+   "tel": [
+    "503-428-3810"
+   ],
+   "fax": "(503) 986-2006",
+   "web": "http://www.oregon.gov/ohcs/Pages/energy-weatherization-programs-oregon.aspx",
+   "public_phone": "800-453-5511",
+   "public_phone_listed": "1-800-453-5511",
+   "tel_listed": [
+    "(503) 428-3810"
+   ]
+  },
+  "PA": {
+   "agency": "Department of Human Services/Bureau of Policy",
+   "division": "Division of Federal Programs and Program Management",
+   "address": "Willow Oak Building, Room 225, P.O. Box 2675, Harrisburg, Pennsylvania 17110",
+   "tel": [
+    "717-772-7906"
+   ],
+   "fax": "(717) 772-6451",
+   "web": "https://www.dhs.pa.gov/Services/Assistance/Pages/LIHEAP.aspx",
+   "apply_url": "https://www.compass.state.pa.us/compass.web/CMHOM.aspx",
+   "public_phone": "866-857-7095",
+   "public_phone_listed": "1-866-857-7095",
+   "tel_listed": [
+    "(717) 772-7906"
+   ]
+  },
+  "RI": {
+   "agency": "Department of Human Services",
+   "division": "Division of External Affairs",
+   "address": "25 Howard Avenue, Building 57, Cranston, Rhode Island 02920",
+   "tel": [
+    "401-462-6424"
+   ],
+   "fax": "(401) 462-6425",
+   "web": "http://www.dhs.ri.gov/Programs/HEAPProgramInfo.php",
+   "public_phone": "401-462-6419",
+   "public_phone_listed": "(401) 462-6419",
+   "tel_listed": [
+    "(401) 462-6424"
+   ]
+  },
+  "SC": {
+   "agency": "Department of Administration",
+   "division": "Office of Economic Opportunity",
+   "address": "1205 Pendleton Street, Suite 357, Columbia, South Carolina 29201",
+   "tel": [
+    "803-734-0662"
+   ],
+   "fax": "(803) 734-0356",
+   "public_email": "oeo@admin.sc.gov",
+   "web": "https://oeo.sc.gov/managedsites/prd/oeo/programs.html",
+   "tel_listed": [
+    "(803) 734-0662"
+   ]
+  },
+  "SD": {
+   "agency": "Department of Social Services",
+   "division": "Office of Energy Assistance",
+   "address": "206 West Missouri Avenue, Pierre, South Dakota 57501-4517",
+   "tel": [
+    "605-773-3766"
+   ],
+   "fax": "(605) 773-6657",
+   "web": "http://dss.sd.gov/economicassistance/energyassistance/",
+   "public_phone": "800-233-8503",
+   "public_phone_listed": "1-800-233-8503",
+   "tel_listed": [
+    "(605) 773-3766"
+   ]
+  },
+  "TN": {
+   "agency": "Tennessee Housing Development Agency",
+   "address": "502 Deaderick Street, Third Floor, Nashville, Tennessee 37243",
+   "tel": [
+    "615-815-2032"
+   ],
+   "fax": "(615) 564-1292",
+   "web": "https://thda.org/help-for-homeowners/energy-assistance-programs/low-income-home-energy-assistance-program-liheap",
+   "public_phone": "615-815-2197",
+   "public_phone_listed": "(615) 815-2197",
+   "tel_listed": [
+    "(615) 815-2032"
+   ]
+  },
+  "TX": {
+   "agency": "Texas Department of Housing & Community Affairs",
+   "address": "P.O. Box 13941, Austin, Texas 78711-3941",
+   "tel": [
+    "512-475-3951"
+   ],
+   "fax": "(512) 475-3935",
+   "web": "http://www.tdhca.state.tx.us/community-affairs/index.htm",
+   "public_phone": "877-399-8939",
+   "other_phones": [
+    [
+     "Lite-Up Texas",
+     "866-454-8387"
+    ],
+    [
+     "Public Utility Commission complaints",
+     "888-782-8477"
+    ]
+   ],
+   "public_phone_listed": "1-877-399-8939",
+   "tel_listed": [
+    "(512) 475-3951"
+   ]
+  },
+  "UT": {
+   "agency": "Division of Housing & Community Development",
+   "address": "140 E 300 S, Salt Lake City, UT 84111",
+   "tel": [
+    "801-702-9137"
+   ],
+   "fax": "(801)-468-0211",
+   "web": "https://jobs.utah.gov/housing/scso/seal/heat.html",
+   "public_phone": "866-205-4357",
+   "public_phone_listed": "1-866-205-4357",
+   "tel_listed": [
+    "(801) 702-9137"
+   ]
+  },
+  "VA": {
+   "agency": "Virginia Department of Social Services",
+   "division": "Energy Assistance Program",
+   "address": "801 E. Main Street, Richmond, Virginia 23219",
+   "tel": [
+    "804-726-7386"
+   ],
+   "fax": "(804) 726-7358",
+   "web": "http://www.dss.virginia.gov/benefit/ea/index.cgi",
+   "public_phone": "800-230-6977",
+   "public_phone_listed": "1-800-230-6977",
+   "tel_listed": [
+    "(804) 726-7386"
+   ]
+  },
+  "VT": {
+   "agency": "Agency of Human Services, Department of Children and Families",
+   "address": "HC 1 South, 280 State Drive, Waterbury, Vermont 05671-1020",
+   "tel": [
+    "802-377-5617"
+   ],
+   "fax": "(802) 769-2186",
+   "web": "https://dcf.vermont.gov/benefits/eap",
+   "public_phone": "800-479-6151",
+   "public_phone2": "802-828-6896",
+   "public_phone_listed": "1-800-479-6151",
+   "public_phone2_listed": "1-802-828-6896",
+   "tel_listed": [
+    "(802) 377-5617"
+   ]
+  },
+  "WA": {
+   "agency": "Department of Commerce",
+   "division": "Community Services & Housing Division",
+   "address": "1011 Plum Street, S.W., P.O. Box 42525, Olympia, Washington 98504-8350",
+   "tel": [
+    "360-725-2862"
+   ],
+   "fax": "(360) 586-8440",
+   "web": "https://www.commerce.wa.gov/growing-the-economy/energy/low-income-home-energy-assistance/",
+   "tel_listed": [
+    "(360) 725-2862"
+   ]
+  },
+  "WI": {
+   "agency": "Wisconsin Department of Administration",
+   "division": "Division of Energy, Housing and Community Resources",
+   "address": "101 East Wilson Street, P.O. 7970, Madison, Wisconsin 53707-7970",
+   "tel": [
+    "608-264-8801"
+   ],
+   "fax": "(608) 267-6931",
+   "web": "https://energyandhousing.wi.gov/Pages/Home.aspx",
+   "public_phone": "866-432-8947",
+   "public_phone_listed": "1-866-432-8947",
+   "tel_listed": [
+    "(608) 264-8801"
+   ]
+  },
+  "WV": {
+   "agency": "West Virginia Department of Human Services",
+   "division": "Bureau Family Assistance, Office of Children and Family",
+   "address": "49 Mattaliano Drive, Philippi, West Virginia 26416",
+   "tel": [
+    "304-314-6043"
+   ],
+   "web": "https://dhhr.wv.gov/bfa/programs/Pages/LIEAP.aspx",
+   "public_phone": "800-642-8589",
+   "public_phone_listed": "1-800-642-8589",
+   "tel_listed": [
+    "(304) 314-6043"
+   ]
+  },
+  "WY": {
+   "agency": "Department of Family Services",
+   "address": "444 W. Collins Drive, Suite 2100, Casper, Wyoming 82601",
+   "tel": [
+    "307-473-3984"
+   ],
+   "fax": "(307) 347-6184",
+   "web": "http://dfsweb.wyo.gov",
+   "public_phone": "307-473-3984",
+   "public_phone_listed": "(307) 473-3984",
+   "tel_listed": [
+    "(307) 473-3984"
+   ]
+  }
+ }
+}

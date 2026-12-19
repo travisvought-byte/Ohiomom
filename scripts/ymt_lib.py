@@ -98,6 +98,9 @@ def load():
         # Cash help for families (TANF), by state: the agency, benefits portal, phone, the state's TANF program, its local
         # office finder and the tribal TANF programs, all from ACF's list of state and tribal TANF programs (tanf.json "_how").
         'tanf': read_json('tanf.json') if (DATA / 'tanf.json').exists() else {'states': {}},
+        # Help with heating and energy bills (LIHEAP), by state: the state's LIHEAP office, its public line and web site, from
+        # ACF's LIHEAP state and territory contact listing (liheap.json "_how").
+        'liheap': read_json('liheap.json') if (DATA / 'liheap.json').exists() else {'states': {}},
         # The 13 states and D.C. with a paid family leave program, each read on the program's own page (paidleave.json "_how").
         'paidleave': read_json('paidleave.json') if (DATA / 'paidleave.json').exists() else {'states': {}},
         # Health coverage for kids, by state: the state's own name for its children's Medicaid and CHIP coverage, the agency,
@@ -221,6 +224,58 @@ def tanf_record(state, data):
     return r
 
 
+def liheap_record(state, data):
+    """The state's own LIHEAP office (data/ymt/liheap.json) as a listing in the food and bills row, before the national
+    energy help line, or None when the state has no entry. Every fact comes from ACF's LIHEAP state and territory contact
+    listing ("acf_source"); what LIHEAP pays for comes from ACF's LIHEAP page, the national card's source."""
+    block = data.get('liheap') or {}
+    e = block.get('states', {}).get(state['abbr'])
+    if not e:
+        return None
+    where = 'the District of Columbia' if state['abbr'] == 'DC' else state['name']
+    office = e['agency'] + (f", {e['division']}" if e.get('division') else '')
+    what = (f"LIHEAP helps families with low income pay heating and cooling bills. The state LIHEAP office for {where} is "
+            f"{office}.")
+    extra = []
+    if e.get('public_phone_ext'):
+        extra.append(f"When you call, ask for extension {e['public_phone_ext']}.")
+    if e.get('public_phone2'):
+        extra.append(f"You can also call {e['public_phone2']}.")
+    for label, key in (('', 'county_phones'), ('', 'area_phones'), ('', 'other_phones')):
+        for name, num in e.get(key, []):
+            extra.append(f"{name}: {num}.")
+    if e.get('tdd'):
+        extra.append(f"TDD: {e['tdd']}.")
+    if e.get('public_email'):
+        extra.append(f"Email: {e['public_email']}.")
+    if e.get('apply_info_email'):
+        extra.append(f"For how to apply, email {e['apply_info_email']}.")
+    if e.get('public_note'):
+        extra.append(e['public_note'])
+    if extra:
+        what += ' ' + ' '.join(extra)
+    phone = e.get('public_phone') or (e.get('tel') or [''])[0]
+    how = ('Call the public line and ask how and where to apply for the area you live in.'
+           if e.get('public_phone') else 'Call the state LIHEAP office and ask how and where to apply for the area you live in.')
+    r = {'id': f"{state['abbr'].lower()}-liheap", 'section': 'food-bills', 'scope': state['abbr'],
+         'name': f"Heating help in {state['name']}: the state LIHEAP office", 'org': office, 'what': what, 'how': how,
+         'sources': [u for u in [block['acf_source'], block.get('program_source')] if u], 'reviewed_on': block['checked_on']}
+    web = https(e.get('web'))
+    if web:
+        r['url'] = web
+    links = [{'label': 'Apply online', 'url': e['apply_url']}] if https(e.get('apply_url')) else []
+    if https(e.get('offices_url')):
+        links.append({'label': 'Find your local office', 'url': e['offices_url']})
+    if https(e.get('public_contact_url')):
+        links.append({'label': 'Contact form', 'url': e['public_contact_url']})
+    if links:
+        r['links'] = links
+    if phone:
+        r['phone'] = phone
+        r['phone_label'] = 'Public inquiries' if e.get('public_phone') else 'State LIHEAP office'
+    return r
+
+
 def chip_record(state, data):
     """The state's own children's Medicaid and CHIP coverage (data/ymt/chip.json) as the health coverage listing in the
     pregnancy and new baby row, in place of the national Insure Kids Now link, or None when the state has no entry. Every
@@ -259,9 +314,12 @@ def state_records(state, data):
     cc = childcare_record(state, data)
     kids = chip_record(state, data)
     cash = tanf_record(state, data)
+    heat = liheap_record(state, data)
     for t in data['templates']:
         if t['id'] == 'energy' and cash:  # after SNAP and WIC, the state's cash help for families
             out.append(cash)
+        if t['id'] == 'energy' and heat:  # the state's own LIHEAP office comes before the national energy help line
+            out.append(heat)
         if t['id'] == 'childcare' and cc:
             out.append(cc)
         if t['id'] == 'coverage' and kids:  # the state's own program takes the place of the national link

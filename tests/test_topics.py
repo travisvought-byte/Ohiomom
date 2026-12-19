@@ -322,6 +322,38 @@ class TopicPageTests(unittest.TestCase):
         self.assertIn('tanf OH: benefits_url and benefits_label go together', found)
         self.assertIn('tanf: acf_source is not on acf.gov', found)
 
+    def test_heating_help_by_state(self):
+        """Every state page lists its own LIHEAP office (data/ymt/liheap.json) in the food and bills row, before the
+        national energy help line, with ACF's listing as its source and no staff names."""
+        h = DATA['liheap']
+        self.assertEqual(len(h['states']), len(DATA['states']))
+        for s in DATA['states']:
+            e = h['states'][s['abbr']]
+            text = read(f'states/{s["abbr"].lower()}.html')
+            row = re.search(r'<details class="need" id="food-bills">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            card = re.search(rf'<article class="card" id="{s["abbr"].lower()}-liheap">.*?</article>', row, re.S)
+            with self.subTest(state=s['abbr']):
+                self.assertIsNotNone(card)
+                card = card.group(0)
+                self.assertIn(ymt_build.esc(e['agency']), card)
+                self.assertIn(h['acf_source'], card)
+                self.assertIn(f'Checked {lib.pretty_date(h["checked_on"])}', card)
+                self.assertNotIn('href="http://', card)
+                self.assertIn(f'Call {e.get("public_phone") or e["tel"][0]}', card)
+                self.assertLess(row.index(f'id="{s["abbr"].lower()}-liheap"'), row.index(f'id="{s["abbr"].lower()}-energy"'))
+
+    def test_validator_refuses_bad_liheap_entries(self):
+        bad = copy.deepcopy(DATA)
+        bad['liheap']['states']['ZZ'] = {'agency': 'x'}
+        bad['liheap']['states']['OH'] = dict(bad['liheap']['states']['OH'], public_phone='1-800-282-0880', coordinator='A Person')
+        errors = []
+        ymt_validate.check_liheap(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn('liheap ZZ: not a state code', found)
+        self.assertIn('liheap ZZ: needs the public line or the office phone', found)
+        self.assertIn('liheap OH: 1-800-282-0880 must be NNN-NNN-NNNN', found)
+        self.assertIn('liheap OH: staff names and work emails stay out', found)
+
     def test_validator_refuses_bad_child_care_entries(self):
         bad = copy.deepcopy(DATA)
         bad['childcare']['states']['ZZ'] = {'program': 'x', 'agency': 'x', 'acf': {'office': 'x'}, 'page': 'https://example.com/cc'}
