@@ -49,7 +49,8 @@ class PictureTests(unittest.TestCase):
             built = card(ohio, sayings)
             self.assertIn(built, text, f'{rel}: the picture card on the page is the one the script makes')
             hero = text[text.index('<section class="hero home">'):text.index('<div class="tiles">')]
-            self.assertRegex(hero, r'<div class="herotop"><div class="herotext"><h1>[^<]+</h1><p class="lede">[^<]+</p></div>', rel)
+            # The national front page adds its two quick boxes (search, ZIP code) under the question (December 19, 2026).
+            self.assertRegex(hero, r'<div class="herotop"><div class="herotext"><h1>[^<]+</h1><p class="lede">[^<]+</p>(<div class="quickfind" data-quickfind hidden>.*?</span></div></div>)?</div>', rel)
             self.assertIn(built, hero, f'{rel}: the picture card sits in the hero, after the question')
             self.assertLess(text.index('<h1>'), text.index('<svg class="scene"'), f'{rel}: the question is read first')
 

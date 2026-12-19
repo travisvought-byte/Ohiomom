@@ -120,6 +120,19 @@
     try { hash = decodeURIComponent(window.location.hash.slice(1)); } catch (e) { hash = ''; }
     var mine = ++turn;
     var code = '';
+    // county.html#zip=43334, from the front page's ZIP box: look it up, then go on as if its county's code were asked
+    // for. The address is replaced, not added, so Back returns to the page the visitor came from.
+    if (/^zip=\d{5}$/.test(hash)) {
+      var z = hash.slice(4);
+      zipBox.value = z;
+      say('Looking up ' + z + '…');
+      loadZips(z.charAt(0)).then(function (table) {
+        if (mine !== turn) { return; }
+        if (table[z]) { say(''); history.replaceState(null, '', '#' + table[z]); route(); }
+        else { say('We could not match that ZIP code to a county. Choose your state and county instead.'); }
+      }).catch(function () { if (mine === turn) { say('We could not look that up just now. Choose your state and county instead.'); } });
+      return;
+    }
     if (/^\d{5}$/.test(hash)) { code = BY_FIPS[hash.slice(0, 2)] || ''; }
     else if (/^[a-z]{2}$/.test(hash) && STATES[hash]) { code = hash; }
     if (!code) { showHome(); return; }

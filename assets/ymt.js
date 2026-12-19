@@ -1,4 +1,4 @@
-// Yoga Mom Talk: small helpers. No network requests, no storage, no tracking.
+// Yoga Mom Talk: small helpers. No network requests, no tracking. (My list, below, keeps saved listings in this browser only.)
 (function () {
   'use strict';
   // "Leave this site": replace this page in history so Back does not return to it. It is only on pages with a safety
@@ -38,6 +38,32 @@
     });
   });
 
+  // The front page's two quick boxes. Search opens the help page with the word after the #, and the ZIP box opens
+  // county.html with the ZIP code after the # (assets/county.js looks it up there). The part after # is never sent.
+  var quick = document.querySelector('[data-quickfind]');
+  if (quick) {
+    var qbox = document.getElementById('homeq');
+    var zbox = document.getElementById('homezip');
+    var zmsg = document.getElementById('homezipmsg');
+    var go = {
+      search: function () {
+        var v = qbox.value.trim();
+        window.location.href = 'help.html' + (v ? '#q=' + encodeURIComponent(v).replace(/%20/g, '+') : '#everything');
+      },
+      zip: function () {
+        var z = zbox.value.replace(/\D/g, '');
+        if (z.length !== 5) { zmsg.textContent = 'A ZIP code has five digits.'; zbox.focus(); return; }
+        window.location.href = 'county.html#zip=' + z;
+      }
+    };
+    quick.querySelectorAll('[data-go]').forEach(function (b) {
+      b.addEventListener('click', function () { go[b.getAttribute('data-go')](); });
+    });
+    qbox.addEventListener('keydown', function (e) { if (e.key === 'Enter') { go.search(); } });
+    zbox.addEventListener('keydown', function (e) { if (e.key === 'Enter') { go.zip(); } });
+    quick.hidden = false;
+  }
+
   // Search and "Show everything". This only hides and shows listings that are already on the page.
   // Nothing typed here is sent anywhere or kept.
   var finder = document.querySelector('[data-finder]');
@@ -62,7 +88,9 @@
     nursing: ['breastfeeding'], iep: ['school'], veteran: ['veterans'], military: ['veterans', 'military'],
     xmas: ['christmas'], holiday: ['christmas', 'holiday'], holidays: ['christmas', 'holiday'], toys: ['toy'],
     gifts: ['gift', 'christmas'], presents: ['gift', 'christmas'], present: ['gift', 'christmas'], santa: ['santa'],
-    tots: ['toys for tots'], angel: ['angel tree'], dinner: ['meal'], turkey: ['meal']
+    tots: ['toys for tots'], angel: ['angel tree'], dinner: ['meal'], turkey: ['meal'],
+    crib: ['safe sleep'], cribs: ['safe sleep'], bassinet: ['safe sleep'], sleep: ['safe sleep'], pump: ['breastfeeding'],
+    breastfeed: ['breastfeeding'], postpartum: ['postpartum', 'mental health'], diaper: ['diaper']
   };
   var cards = [];
   rows.forEach(function (row) {
@@ -175,6 +203,17 @@
   fc.defer = true;
   fc.src = new URL('field-comments.js', me.src).href;
   document.head.appendChild(fc);
+})();
+
+// My list (assets/mylist.js, added December 19, 2026): a Save button on every listing, and a list kept in this browser
+// only that can be printed, texted or emailed to yourself, or shared. Nothing is sent by the site.
+(function () {
+  var me = document.currentScript;
+  if (!me || !me.src || !/\/assets\/ymt\.js(\?|$)/.test(me.src)) return;
+  var ml = document.createElement('script');
+  ml.defer = true;
+  ml.src = new URL('mylist.js', me.src).href;
+  document.head.appendChild(ml);
 })();
 
 // Christmas help that has closed (added December 8, 2026). Works from the date in the visitor's browser, so no rebuild
