@@ -1031,31 +1031,48 @@ def download(url, tries=5):
         time.sleep(wait)
 
 
-def fetch(src):
+def fetch(src, previous=None):
+    """Download every raw file into SRC. When a federal server refuses or fails for good and PREVIOUS (the files
+    the last successful refresh downloaded) holds that file, the refresh keeps last month's copy of that one file
+    and lists it in SRC/reused.txt, so one refusing server no longer stops every county page from updating: on
+    December 19, 2026 data.hrsa.gov refused GitHub's servers (HTTP 403) and the whole December refresh stopped."""
     src.mkdir(parents=True, exist_ok=True)
     (src / 'hud').mkdir(exist_ok=True)
     jobs = [(name, url, member) for name, (url, member) in SOURCES.items()]
     jobs += [(f'hud/{st}.json', HUD_URL.format(st=st), None) for st in sorted(STATE_FIPS)]
+    reused = []
     for name, url, member in jobs:
         dest = src / name
         if dest.exists() and dest.stat().st_size > 0:
             continue
         print('fetching', name, 'from', url, file=sys.stderr, flush=True)  # stdout is the list of addresses (--urls)
-        blob = download(url)
-        if member:
-            blob = zipfile.ZipFile(io.BytesIO(blob)).read(member)
+        try:
+            blob = download(url)
+            if member:
+                blob = zipfile.ZipFile(io.BytesIO(blob)).read(member)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, zipfile.BadZipFile) as e:
+            old = previous / name if previous else None
+            if not (old and old.exists() and old.stat().st_size > 0):
+                raise
+            print(f'  {name}: {e}; keeping the copy from the last refresh', file=sys.stderr, flush=True)
+            blob = old.read_bytes()
+            reused.append(f'{name}\t{e}')
         dest.write_bytes(blob)
+    if reused:
+        (src / 'reused.txt').write_text('\n'.join(reused) + '\n', encoding='utf-8')
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('src', type=Path)
     ap.add_argument('--fetch', action='store_true', help='download the raw files into SRC first')
+    ap.add_argument('--previous', type=Path, default=None,
+                    help='with --fetch: folder holding the last refresh\'s raw files, used for any file a server refuses')
     ap.add_argument('--urls', action='store_true', help='print the website addresses the build would link')
     ap.add_argument('--asof', default=None, help='date the federal files were downloaded, YYYY-MM-DD (default: today)')
     args = ap.parse_args()
     if args.fetch:
-        fetch(args.src)
+        fetch(args.src, args.previous)
     if args.urls:
         print('\n'.join(candidate_urls(args.src)))
         return
