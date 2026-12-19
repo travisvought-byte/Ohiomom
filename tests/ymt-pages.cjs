@@ -59,6 +59,27 @@ function checkNeeds(file, count) {
 }
 checkNeeds('help.html', 10); // raising a grandchild (kinship) is a need of its own
 for (const f of fs.readdirSync('states').filter((f) => f.endsWith('.html'))) checkNeeds('states/' + f, 9);
+// Christmas help leads from October 1 to Christmas Day and moves to the end the rest of the year (nothing is hidden).
+function loadOn(file, today) {
+  const dom = new JSDOM(fs.readFileSync(file, 'utf8'), { url: 'https://example.org/' + file, runScripts: 'outside-only' });
+  dom.window.ymtToday = today;
+  dom.window.eval(script);
+  return dom.window.document;
+}
+for (const [today, inSeason] of [['2026-12-19', true], ['2026-12-26', false], ['2027-06-01', false], ['2027-10-01', true]]) {
+  const d = loadOn('states/wy.html', today);
+  const needs = all(d, 'details.need').map((n) => n.id);
+  const nav = all(d, '.mainnav a').map((a) => a.getAttribute('href'));
+  const sum = d.querySelector('details.need#christmas .nsum').textContent;
+  assert.equal(needs.indexOf('christmas') === needs.length - 1, !inSeason, `${today}: Christmas section position`);
+  assert.equal(nav[0].endsWith('christmas.html'), inSeason, `${today}: Christmas link first in the menu only in season`);
+  assert(nav.some((h) => h.endsWith('christmas.html')), `${today}: the Christmas link stays in the menu`);
+  assert.equal(sum.includes('start now'), inSeason, `${today}: "start now" only in season`);
+  const home = loadOn('index.html', today);
+  const tiles = all(home, '.tiles > a');
+  assert.equal(tiles[0].classList.contains('t9'), inSeason, `${today}: Christmas tile first only in season`);
+}
+
 // Christmas help: four needs and the Toys for Tots campaigns of every state.
 checkNeeds('christmas.html', 5);
 checkCards(load('connect.html').d, 'connect.html');
