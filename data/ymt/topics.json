@@ -1553,6 +1553,112 @@
           "Insure Kids Now (U.S. Department of Health and Human Services)"
         ]
       ]
+    },
+    {
+      "slug": "cash-help",
+      "checked_on": "2026-12-19",
+      "nav": "Cash help for families (TANF)",
+      "icon": "coins",
+      "h1": "Cash help for families, state by state",
+      "title": "Cash help for families (TANF) in every state: program, where to apply and tribal programs",
+      "desc": "Cash help for families with children and low income in every state (TANF): the program, where to apply, phone, local offices and tribal programs.",
+      "lede": "Every state gives monthly cash help to families with children and low income through its own program, paid for with federal TANF money. Each state names its program and takes applications its own way, so start with your state below.",
+      "glance": [
+        [
+          "coins",
+          "TANF is federal money, but the federal government does not pay families directly: your state's program does."
+        ],
+        [
+          "house-heart",
+          "One of its purposes is to help children be cared for in their own homes or in the homes of relatives."
+        ],
+        [
+          "blocks",
+          "Besides cash, states use TANF money for services such as work programs and child care."
+        ],
+        [
+          "pin",
+          "Your state's program, where to apply and its phone are in the list below, with tribal programs after it."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "How the help works",
+          "paras": [
+            "Temporary Assistance for Needy Families (TANF) replaced the old welfare program, Aid to Families with Dependent Children, in 1996. The federal government gives each state, D.C., the territories and many tribes a block grant, $16.6 billion a year in all, and they use it for income support for families with children and low income, and for services such as work-related activities, child care and refundable tax credits.",
+            "The federal government does not pay TANF cash to families directly. You apply to your state's program, or to a tribal TANF program if a tribe near you runs one. States have wide flexibility in how they run their programs, and they must meet federal work participation requirements."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "Your state's program",
+          "table": "tanf",
+          "paras": [
+            "Each state below links to its TANF program page, its online benefits portal where it has one, its phone and its local offices, as the Administration for Children and Families lists them. A state's benefits portal also has information about programs beyond TANF cash help."
+          ]
+        },
+        {
+          "id": "tribal",
+          "h2": "Tribal TANF programs",
+          "table": "tanf_tribal",
+          "paras": [
+            "Some tribes and tribal groups run their own TANF programs, listed here as the Administration for Children and Families lists them. If you belong to one of these tribes or live where it serves, contact its program and ask whether it can serve your family."
+          ]
+        }
+      ],
+      "steps_h2": "How to apply",
+      "steps": [
+        [
+          "pin",
+          "Find [your state in the list](#by-state) and open its program page to see who qualifies."
+        ],
+        [
+          "doc",
+          "Check the program page for what to bring when you apply, and gather those papers."
+        ],
+        [
+          "phone",
+          "Apply online through your state's benefits portal, or call or visit a local office."
+        ]
+      ],
+      "cards": [
+        {
+          "use": "us-tanf-child-only"
+        }
+      ],
+      "routes": [
+        [
+          "pin",
+          "Native families",
+          "Tribal TANF programs are [listed above](#tribal). [Nina's Map](guide:nina) gathers tribal and Native help state by state."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers benefits for military and veteran families."
+        ],
+        [
+          "blocks",
+          "Children with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, SSI and school rights in every state."
+        ]
+      ],
+      "related": [
+        "child-care-help",
+        "tax-credits",
+        "wic"
+      ],
+      "sources": [
+        [
+          "https://acf.gov/ofa/programs-services/tanf",
+          "Temporary Assistance for Needy Families (TANF), Office of Family Assistance (Administration for Children and Families)"
+        ],
+        [
+          "https://acf.gov/ofa/data/map/about/help-for-families",
+          "Help for Families: State and Tribal TANF Program Contact Information (Administration for Children and Families)"
+        ]
+      ]
     }
   ]
 }

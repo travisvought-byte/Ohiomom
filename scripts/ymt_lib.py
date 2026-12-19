@@ -95,6 +95,9 @@ def load():
         # Help paying for child care, by state: the agency that runs the state's Child Care and Development Fund program,
         # its page for families, where to apply and the income limit where the agency states one (childcare.json "_how").
         'childcare': read_json('childcare.json') if (DATA / 'childcare.json').exists() else {'states': {}},
+        # Cash help for families (TANF), by state: the agency, benefits portal, phone, the state's TANF program, its local
+        # office finder and the tribal TANF programs, all from ACF's list of state and tribal TANF programs (tanf.json "_how").
+        'tanf': read_json('tanf.json') if (DATA / 'tanf.json').exists() else {'states': {}},
         # The 13 states and D.C. with a paid family leave program, each read on the program's own page (paidleave.json "_how").
         'paidleave': read_json('paidleave.json') if (DATA / 'paidleave.json').exists() else {'states': {}},
         # Health coverage for kids, by state: the state's own name for its children's Medicaid and CHIP coverage, the agency,
@@ -169,6 +172,55 @@ def childcare_record(state, data):
     return r
 
 
+def https(u):
+    """A link the site may show: ACF's list keeps a few addresses that are not https, and those stay in the data only."""
+    return u if isinstance(u, str) and u.startswith('https://') else ''
+
+
+def tanf_record(state, data):
+    """The state's own cash assistance program for families (data/ymt/tanf.json) as a listing in the food and bills row,
+    or None when the state has no entry. Every fact comes from the Administration for Children and Families' list of
+    state and tribal TANF programs ("acf_source") and its TANF overview ("overview_source")."""
+    block = data.get('tanf') or {}
+    e = block.get('states', {}).get(state['abbr'])
+    if not e:
+        return None
+    where = 'the District of Columbia' if state['abbr'] == 'DC' else state['name']
+    what = (f"{e['program']} is the cash assistance program for families with children and low income in {where}, "
+            f"run by {e['agency']} with federal TANF money. Besides monthly cash help, states use that money for services "
+            "such as work programs and child care.")
+    tribes = e.get('tribal') or []
+    if tribes:
+        n = len(tribes)
+        what += (f" {n} tribal TANF program{'s' if n != 1 else ''} also serve{'' if n != 1 else 's'} families in {where}; "
+                 "the cash help guide lists them.")
+    portal = https(e.get('benefits_url'))
+    how = (f"Read who qualifies on the program page, then apply online through {e['benefits_label']}, or call or visit your "
+           "local office." if portal else "Read who qualifies on the program page, then call or visit your local office to apply.")
+    r = {'id': f"{state['abbr'].lower()}-tanf", 'section': 'food-bills', 'scope': state['abbr'],
+         'name': f"Cash help for families in {state['name']}", 'org': e['agency'], 'what': what, 'how': how,
+         'sources': [u for u in [block.get('acf_source'), block.get('overview_source')] if u],
+         'reviewed_on': block['checked_on']}
+    page = https(e.get('program_url')) or https(e.get('agency_url'))
+    if page:
+        r['url'] = page
+    links = []
+    if portal:
+        links.append({'label': f"Apply: {e['benefits_label']}", 'url': portal})
+    if https(e.get('program2_url')):
+        links.append({'label': e['program2'], 'url': e['program2_url']})
+    if https(e.get('apply_url')):
+        links.append({'label': e.get('apply_label') or 'Apply', 'url': e['apply_url']})
+    if https(e.get('offices_url')):
+        links.append({'label': 'Find your local office', 'url': e['offices_url']})
+    if links:
+        r['links'] = links
+    if e.get('phone'):
+        r['phone'] = e['phone']
+        r['phone_label'] = e.get('phone_label') or 'General information'
+    return r
+
+
 def chip_record(state, data):
     """The state's own children's Medicaid and CHIP coverage (data/ymt/chip.json) as the health coverage listing in the
     pregnancy and new baby row, in place of the national Insure Kids Now link, or None when the state has no entry. Every
@@ -206,7 +258,10 @@ def state_records(state, data):
     out = []
     cc = childcare_record(state, data)
     kids = chip_record(state, data)
+    cash = tanf_record(state, data)
     for t in data['templates']:
+        if t['id'] == 'energy' and cash:  # after SNAP and WIC, the state's cash help for families
+            out.append(cash)
         if t['id'] == 'childcare' and cc:
             out.append(cc)
         if t['id'] == 'coverage' and kids:  # the state's own program takes the place of the national link

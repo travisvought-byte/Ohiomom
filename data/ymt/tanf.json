@@ -1,0 +1,1378 @@
+{
+ "_how": "Cash assistance for families (TANF), by state and D.C., for the state pages (food and bills row) and help/cash-help.html and its Spanish twin. Every field comes from the Administration for Children and Families' list of state and tribal TANF programs (acf_source, updated by ACF on acf_updated), read on checked_on: the state agency and its site, the general benefits portal, the general information phone, the state TANF program and its page, the local office finder, and the tribal TANF programs ACF lists for the state. Phones are written NNN-NNN-NNNN; the number as ACF prints it is kept in phone_listed. Two plain slips on the ACF page are corrected and the printed words kept: Louisiana's program name (program_listed) and Minnesota's agency name (agency_listed). Links are kept as ACF gives them; a link that is not https is kept in the data but not shown on the site. Territories ACF lists are kept under territories. Built by scripts/ymt_build.py; checked by scripts/ymt_validate.py (check_tanf).",
+ "checked_on": "2026-12-19",
+ "acf_source": "https://acf.gov/ofa/data/map/about/help-for-families",
+ "acf_updated": "2026-10-05",
+ "overview_source": "https://acf.gov/ofa/programs-services/tanf",
+ "overview_updated": "2026-10-06",
+ "states": {
+  "AK": {
+   "agency": "Alaska Department of Health",
+   "agency_url": "https://health.alaska.gov/en/",
+   "benefits_label": "myAlaska.gov",
+   "benefits_url": "https://my.alaska.gov/",
+   "phone": "800-478-7778",
+   "program": "Alaska Public Assistance",
+   "program_url": "http://dhss.alaska.gov/dpa/Pages/atap/default.aspx",
+   "offices_url": "https://health.alaska.gov/en/division-of-public-assistance/",
+   "offices_note": "scroll down to Office Locations",
+   "tribal": [
+    {
+     "name": "Association of Village Council Presidents",
+     "url": "https://avcp.org/",
+     "programs": [
+      [
+       "Family Resources - TANF",
+       "https://avcp.org/family-resources/benefits-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Bristol Bay Native Association",
+     "url": "https://bbna.com/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://bbna.com/our-programs/workforce-development/tribal-temporary-assistance-for-needy-families-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Central Council Tlingit & Haida Indian Tribes of Alaska",
+     "url": "http://www.ccthita.org",
+     "programs": [
+      [
+       "Temporary Assistance for Needy Families (TANF)",
+       "https://tlingitandhaida.gov/service/temporary-assistance-for-needy-families-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Cook Inlet Tribal Council, Inc.",
+     "url": "https://citci.org/",
+     "programs": [
+      [
+       "Financial Assistance",
+       "https://citci.org/assistance/"
+      ]
+     ]
+    },
+    {
+     "name": "Kodiak Area Native Association",
+     "url": "http://kodiakhealthcare.org/",
+     "programs": [
+      [
+       "Workforce Development",
+       "https://kodiakhealthcare.org/what-we-do/community-services/workforce-development/"
+      ]
+     ]
+    },
+    {
+     "name": "Maniilaq Association",
+     "url": "https://www.maniilaq.org/",
+     "programs": [
+      [
+       "Workforce Development",
+       "https://www.maniilaq.org/tribal-services/workforce-development/"
+      ]
+     ]
+    },
+    {
+     "name": "Tanana Chiefs Conference",
+     "url": "https://www.tananachiefs.org/",
+     "programs": [
+      [
+       "Temporary Assistance",
+       "https://www.tananachiefs.org/services/tcc_tanf/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(800) 478-7778"
+  },
+  "AL": {
+   "agency": "Alabama Department of Human Resources",
+   "agency_url": "https://dhr.alabama.gov/",
+   "benefits_label": "MyAlabama.gov",
+   "benefits_url": "https://myalabama.gov/home/index",
+   "phone": "334-242-1310",
+   "program": "Alabama Family Assistance Program",
+   "program_url": "https://dhr.alabama.gov/family-assistance/",
+   "offices_url": "https://dhr.alabama.gov/county-office-contact/",
+   "tribal": [],
+   "phone_listed": "(334) 242-1310"
+  },
+  "AR": {
+   "agency": "Arkansas Workforce Connections",
+   "agency_url": "https://dws.arkansas.gov/",
+   "benefits_label": "Access Arkansas",
+   "benefits_url": "https://access.arkansas.gov/Learn/Home",
+   "phone": "855-372-1084",
+   "program": "Arkansas Temporary Assistance for Needy Families",
+   "program_url": "https://humanservices.arkansas.gov/divisions-shared-services/temporary-assistance-for-needy-families/",
+   "offices_url": "https://humanservices.arkansas.gov/contact-us/county-offices-map/",
+   "tribal": [],
+   "phone_listed": "(855) 372-1084"
+  },
+  "AZ": {
+   "agency": "Arizona Department of Economic Security",
+   "agency_url": "https://des.az.gov/",
+   "benefits_label": "Basic Needs",
+   "benefits_url": "https://des.az.gov/services/basic-needs",
+   "phone": "855-432-7587",
+   "program": "Arizona Cash Assistance",
+   "program_url": "https://des.az.gov/ca",
+   "offices_url": "https://azdes-community.my.salesforce-sites.com/EOL/",
+   "tribal": [
+    {
+     "name": "Hopi Tribe",
+     "url": "https://www.hopi-nsn.gov/",
+     "programs": [
+      [
+       "Department of Education and Workforce Development",
+       "https://www.hopi-nsn.gov/tribal-services/department-of-education/"
+      ]
+     ]
+    },
+    {
+     "name": "Navajo Nation",
+     "url": "https://www.navajo-nsn.gov/",
+     "programs": [
+      [
+       "Department for Self-Reliance",
+       "https://nntanf.org/services/"
+      ]
+     ]
+    },
+    {
+     "name": "Pascua Yaqui Tribe",
+     "url": "https://www.pascuayaqui-nsn.gov",
+     "programs": [
+      [
+       "Social Services",
+       "https://www.pascuayaqui-nsn.gov/social-services/"
+      ]
+     ]
+    },
+    {
+     "name": "Salt River Pima-Maricopa Indian Community",
+     "url": "https://www.srpmic-nsn.gov",
+     "programs": [
+      [
+       "Life Enhancement and Resource Network (LEARN)",
+       "https://srpmic-nsn.gov/government/socialservices/"
+      ]
+     ]
+    },
+    {
+     "name": "San Carlos Apache Tribe",
+     "url": "https://itcaonline.com/member-tribes/san-carlos-apache-tribe/",
+     "programs": []
+    },
+    {
+     "name": "White Mountain Apache Tribe",
+     "url": "http://www.wmat.us",
+     "programs": []
+    }
+   ],
+   "phone_listed": "(855) 432-7587"
+  },
+  "CA": {
+   "agency": "California Department of Social Services",
+   "agency_url": "https://www.cdss.ca.gov/",
+   "benefits_label": "BenefitsCal",
+   "benefits_url": "http://www.benefitscal.org/",
+   "phone": "916-651-8848",
+   "program": "California Work Opportunity and Responsibility to Kids (CalWORKs)",
+   "program_url": "http://www.cdss.ca.gov/Benefits-Services/Cash-Assistance",
+   "offices_url": "https://www.cdss.ca.gov/county-offices",
+   "tribal": [
+    {
+     "name": "California Tribal TANF Partnership (Robinson Rancheria)",
+     "url": "https://cttp.net",
+     "programs": []
+    },
+    {
+     "name": "Federated Indians of Graton Rancheria",
+     "url": "https://gratonrancheria.com",
+     "programs": [
+      [
+       "TANF",
+       "https://gratonrancheria.com/government/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Hoopa Valley Tribe",
+     "url": "http://www.hoopa-nsn.gov",
+     "programs": [
+      [
+       "Tribal TANF Program",
+       "https://www.hoopa-nsn.gov/hoopa-valley-tribal-tanf-program/"
+      ]
+     ]
+    },
+    {
+     "name": "Karuk Tribe",
+     "url": "https://www.karuk.us/",
+     "programs": [
+      [
+       "Karuk Tribal TANF Program",
+       "https://www.karuk.us/index.php/departments/tanf-dept"
+      ]
+     ]
+    },
+    {
+     "name": "Morongo Band of Mission Indians",
+     "url": "http://www.morongonation.org",
+     "programs": [
+      [
+       "Tribal TANF Program",
+       "https://morongonation.org/morongo-tribal-tanf-program"
+      ]
+     ]
+    },
+    {
+     "name": "North Fork Rancheria",
+     "url": "https://www.northforkrancheria-nsn.gov/",
+     "programs": [
+      [
+       "TANF",
+       "https://www.northforkrancheria-nsn.gov/departments/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Owens Valley Career Development Center",
+     "url": "http://www.ovcdc.com",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.ovcdc.com/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Pechanga Band of Indians",
+     "url": "https://www.pechanga-nsn.gov",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.pechanga-nsn.gov/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Round Valley Indian Tribes",
+     "url": "https://www.rvit.org/",
+     "programs": []
+    },
+    {
+     "name": "Scotts Valley Band of Pomo Indians",
+     "url": "https://www.scottsvalley-nsn.gov/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.scottsvalley-nsn.gov/tribal-departments/tribal-tanf-temporary-assistance-for-needy-families"
+      ]
+     ]
+    },
+    {
+     "name": "Shingle Springs Band of Miwok Indians",
+     "url": "https://www.shinglespringsrancheria.com",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.shinglespringsrancheria.com/tribal-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Soboba Band of Luiseño Indians",
+     "url": "https://www.soboba-nsn.gov",
+     "programs": [
+      [
+       "Tribal TANF",
+       "http://sobobatanf.org/"
+      ]
+     ]
+    },
+    {
+     "name": "Southern California Tribal Chairmen's Association",
+     "url": "https://sctca.net/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://sctca.net/tribal-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Tolowa Dee Ni’ Nation",
+     "url": "https://www.tolowa-nsn.gov/",
+     "programs": [
+      [
+       "Self-Sufficiency Division",
+       "https://www.tolowa.gov/270/Xasr-dvtlh-srii-dvn-Self-Sufficiency-Div"
+      ]
+     ]
+    },
+    {
+     "name": "Torres Martinez Desert Cahuilla Indians",
+     "url": "http://torresmartinez.org/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://torresmartinez.org/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Tuolumne Band of Me-Wuk Indians",
+     "url": "https://mewuk.com/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://mewuk.com/tuolumne-me-wuk-tribal-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Washoe Tribe of Nevada & California",
+     "url": "https://washoetribe.us/",
+     "programs": [
+      [
+       "Native TANF Program",
+       "https://washoetribe.us/departmentlandingpage/275-Page-washoe-native-tanf-program"
+      ]
+     ]
+    },
+    {
+     "name": "Yurok Tribe",
+     "url": "https://www.yuroktribe.org/",
+     "programs": [
+      [
+       "Health and Human Services",
+       "https://www.yuroktribe.org/health-and-human-services"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(916) 651-8848"
+  },
+  "CO": {
+   "agency": "Colorado Department of Human Services",
+   "agency_url": "https://cdhs.colorado.gov/",
+   "benefits_label": "Colorado PEAK",
+   "benefits_url": "https://peak.my.site.com/peak/s/peak-landing-page?language=en_US",
+   "phone": "800-536-5298",
+   "program": "Colorado Works",
+   "program_url": "https://www.colorado.gov/pacific/cdhs/colorado-works-tanf",
+   "offices_url": "https://cdhs.colorado.gov/contact-your-county",
+   "tribal": [],
+   "phone_listed": "(800) 536-5298"
+  },
+  "CT": {
+   "agency": "Connecticut Social Services",
+   "agency_url": "https://portal.ct.gov/dss?language=en_US",
+   "benefits_label": "ConneCT",
+   "benefits_url": "https://connect.ct.gov/access/jsp/access/Home.jsp",
+   "phone": "855-626-6632",
+   "program": "Connecticut Cash Assistance",
+   "program_url": "https://portal.ct.gov/dss/find-benefits-and-support/cash-assistance?language=en_US",
+   "offices_url": "https://portal.ct.gov/dss/about-the-department-of-social-services/contact?language=en_US",
+   "tribal": [],
+   "phone_listed": "(855) 6-CONNECT (1-855-626-6632)"
+  },
+  "DC": {
+   "agency": "DC Department of Human Services",
+   "agency_url": "https://dhs.dc.gov/",
+   "benefits_label": "Apply for Benefits",
+   "benefits_url": "https://dhs.dc.gov/page/apply-recertify-benefits",
+   "phone": "202-671-4200",
+   "program": "DC TANF",
+   "program_url": "https://dhs.dc.gov/service/tanf-district-families",
+   "offices_url": "https://dhs.dc.gov/service/find-service-center-near-you",
+   "tribal": [],
+   "phone_listed": "(202) 671-4200"
+  },
+  "DE": {
+   "agency": "Delaware Health and Social Services",
+   "agency_url": "https://dhss.delaware.gov/",
+   "benefits_label": "General Assistance",
+   "benefits_url": "https://dhss.delaware.gov/dss/division-of-social-services/general-assistance/",
+   "phone": "302-255-9500",
+   "program": "Delaware TANF",
+   "program_url": "https://dhss.delaware.gov/dss/division-of-social-services/temporary-assistance-for-needy-families-tanf/",
+   "apply_label": "Delaware ASSIST",
+   "apply_url": "https://assist.dhss.delaware.gov/",
+   "offices_url": "https://dhss.delaware.gov/dss/division-of-social-services/state-service-centers/",
+   "tribal": [],
+   "phone_listed": "(302) 255-9500"
+  },
+  "FL": {
+   "agency": "Florida Department of Children and Families",
+   "agency_url": "https://www.myflfamilies.com/",
+   "benefits_label": "Public Benefits and Services",
+   "benefits_url": "https://www.myflfamilies.com/services/public-assistance",
+   "phone": "850-300-4323",
+   "program": "Florida Temporary Cash Assistance",
+   "program_url": "https://www.myflfamilies.com/services/public-assistance/temporary-cash-assistance",
+   "offices_url": "https://www.myflfamilies.com/contact-us",
+   "tribal": [],
+   "phone_listed": "(850) 300-4323"
+  },
+  "GA": {
+   "agency": "Georgia Department of Human Services",
+   "agency_url": "https://dhs.georgia.gov/",
+   "benefits_label": "Georgia Gateway",
+   "benefits_url": "https://gateway.ga.gov/access/",
+   "phone": "877-423-4746",
+   "program": "Georgia Temporary Assistance for Needy Families",
+   "program_url": "https://dfcs.georgia.gov/temporary-assistance-needy-families",
+   "offices_url": "https://dfcs.georgia.gov/locations",
+   "tribal": [],
+   "phone_listed": "(877) 423-4746"
+  },
+  "HI": {
+   "agency": "Hawaii Department of Human Services",
+   "agency_url": "https://humanservices.hawaii.gov/",
+   "benefits_label": "Benefit, Employment and Support Services Division (BESSD)",
+   "benefits_url": "http://humanservices.hawaii.gov/bessd/",
+   "phone": "855-643-1643",
+   "phone_label": "Public Assistance Information",
+   "program": "Hawaii Temporary Assistance for Needy Families",
+   "program_url": "http://humanservices.hawaii.gov/bessd/tanf/",
+   "offices_url": "https://humanservices.hawaii.gov/bessd/files/2023/05/Statewide-Processing-Centers-05-11-23.pdf",
+   "tribal": [],
+   "phone_listed": "(855) 643-1643"
+  },
+  "IA": {
+   "agency": "Iowa Department of Health & Human Services",
+   "agency_url": "https://hhs.iowa.gov/",
+   "benefits_label": "Assistance Programs",
+   "benefits_url": "https://hhs.iowa.gov/assistance-programs",
+   "phone": "800-972-2017",
+   "program": "Iowa Family Investment Program (FIP)",
+   "program_url": "https://hhs.iowa.gov/programs/programs-and-services/cash-assistance/fip-tanf",
+   "offices_url": "https://hhs.iowa.gov/hhs-office-locations",
+   "tribal": [],
+   "phone_listed": "(800) 972-2017"
+  },
+  "ID": {
+   "agency": "Idaho Department of Health and Welfare",
+   "agency_url": "https://healthandwelfare.idaho.gov/",
+   "benefits_label": "",
+   "benefits_url": "",
+   "phone": "877-456-1233",
+   "program": "Temporary Assistance for Families in Idaho (TAFI)",
+   "program_url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/about-tafi",
+   "offices_url": "https://healthandwelfare.idaho.gov/offices",
+   "tribal": [
+    {
+     "name": "Coeur d'Alene Tribe",
+     "url": "https://www.cdatribe-nsn.gov/",
+     "programs": [
+      [
+       "Department of Social Services",
+       "https://www.cdatribe-nsn.gov/ss/"
+      ]
+     ]
+    },
+    {
+     "name": "Nez Perce Tribe",
+     "url": "http://www.nezperce.org",
+     "programs": [
+      [
+       "Social Services",
+       "https://nezperce.org/government/social-services/"
+      ]
+     ]
+    },
+    {
+     "name": "Shoshone-Bannock Tribes of the Fort Hall Reservation",
+     "url": "https://www.sbtribes.com",
+     "programs": [
+      [
+       "477 Human Services",
+       "https://www.sbtribes.com/477-human-services/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(877) 456-1233"
+  },
+  "IL": {
+   "agency": "Illinois Department of Human Services",
+   "agency_url": "https://www.dhs.state.il.us/page.aspx?item=27893",
+   "benefits_label": "Cash, SNAP (Food Stamps) & Medical Assistance",
+   "benefits_url": "https://www.dhs.state.il.us/page.aspx?item=33698",
+   "phone": "800-843-6154",
+   "program": "Illinois Temporary Assistance for Needy Families",
+   "program_url": "http://www.dhs.state.il.us/page.aspx?item=30358",
+   "offices_url": "https://www.dhs.state.il.us/page.aspx?module=12",
+   "tribal": [],
+   "phone_listed": "(800) 843-6154"
+  },
+  "IN": {
+   "agency": "Indiana Family and Social Services Administration",
+   "agency_url": "https://www.in.gov/fssa/",
+   "benefits_label": "Division of Family Resources (DFR) Programs and Services",
+   "benefits_url": "https://www.in.gov/fssa/dfr/dfr-programs-and-services/",
+   "phone": "800-403-0864",
+   "program": "Indiana Temporary Assistance for Needy Families",
+   "program_url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/about-tanf/",
+   "offices_url": "https://www.in.gov/fssa/dfr/ebt-hoosier-works-card/find-my-local-dfr-office/",
+   "tribal": [],
+   "phone_listed": "(800) 403-0864"
+  },
+  "KS": {
+   "agency": "Kansas Department for Children and Families",
+   "agency_url": "https://www.dcf.ks.gov/Pages/default.aspx",
+   "benefits_label": "DCF Self-Service Portal",
+   "benefits_url": "https://cssp.kees.ks.gov/apspssp/sspNonMed.portal",
+   "phone": "888-369-4777",
+   "tty": "785-296-1491",
+   "program": "Kansas Successful Families Program",
+   "program_url": "http://www.dcf.ks.gov/services/ees/Pages/Cash/TANF.aspx",
+   "offices_url": "https://www.dcf.ks.gov/Pages/contacts.aspx",
+   "tribal": [
+    {
+     "name": "Prairie Band Potawatomi Nation",
+     "url": "https://www.pbpindiantribe.com/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.pbpindiantribe.com/ttanf"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(888) 369-4777"
+  },
+  "KY": {
+   "agency": "Kentucky Division of Family Support",
+   "agency_url": "https://chfs.ky.gov/agencies/dcbs/dfs/Pages/default.aspx",
+   "benefits_label": "kynect benefits",
+   "benefits_url": "https://kynect.ky.gov/benefits/s/?language=en_US",
+   "phone": "502-564-3440",
+   "program": "Kentucky Transitional Assistance Program (K-TAP)",
+   "program_url": "https://chfs.ky.gov/agencies/dcbs/dfs/fssb/Pages/ktap.aspx",
+   "offices_url": "",
+   "tribal": [],
+   "phone_listed": "(502) 564-3440"
+  },
+  "LA": {
+   "agency": "Louisiana Department of Health",
+   "agency_url": "https://ldh.la.gov/",
+   "benefits_label": "",
+   "benefits_url": "",
+   "phone": "888-524-3578",
+   "program": "Louisiana Family Independence Temporary Assistance Program (FITAP)",
+   "program_url": "https://ldh.la.gov/page/fitap",
+   "offices_url": "https://ldh.la.gov/directory/category/snap-community-partners",
+   "tribal": [],
+   "phone_listed": "(888) 524-3578",
+   "program_listed": "Louisiana Family Independance Temporary Assistance (FITAP)"
+  },
+  "MA": {
+   "agency": "Massachusetts Department of Transitional Assistance",
+   "agency_url": "https://www.mass.gov/orgs/department-of-transitional-assistance",
+   "benefits_label": "Economic assistance (cash benefits)",
+   "benefits_url": "https://www.mass.gov/economic-assistance-cash-benefits",
+   "phone": "800-249-2007",
+   "program": "Transitional Aid to Families with Dependent Children (TAFDC)",
+   "program_url": "https://www.mass.gov/service-details/check-tafdc-eligibility-and-how-to-apply",
+   "offices_url": "https://www.mass.gov/orgs/department-of-transitional-assistance/locations",
+   "tribal": [],
+   "phone_listed": "(800) 249-2007"
+  },
+  "MD": {
+   "agency": "Maryland Department of Human Services",
+   "agency_url": "https://dhs.maryland.gov/",
+   "benefits_label": "Maryland Benefits",
+   "benefits_url": "https://benefits.maryland.gov/home/#/",
+   "phone": "800-332-6347",
+   "program": "Maryland Temporary Cash Assistance",
+   "program_url": "https://dhs.maryland.gov/weathering-tough-times/temporary-cash-assistance/",
+   "offices_url": "https://dhs.maryland.gov/local-offices/",
+   "tribal": [],
+   "phone_listed": "(800) 332-6347"
+  },
+  "ME": {
+   "agency": "Maine HHS Office for Family Independence",
+   "agency_url": "https://www.maine.gov/dhhs/ofi/programs-services",
+   "benefits_label": "My Maine Connection",
+   "benefits_url": "https://apps1.web.maine.gov/benefits/account/login.html",
+   "phone": "855-797-4357",
+   "phone_label": "Office of Family Independence Main Line",
+   "program": "Maine Temporary Assistance for Needy Families",
+   "program_url": "https://www.maine.gov/dhhs/ofi/programs-services/tanf",
+   "offices_url": "https://www.maine.gov/dhhs/about/contact/offices",
+   "tribal": [],
+   "phone_listed": "1-855-797-4357"
+  },
+  "MI": {
+   "agency": "Michigan Department of Health & Human Services",
+   "agency_url": "https://www.michigan.gov/mdhhs/",
+   "benefits_label": "MI Bridges",
+   "benefits_url": "https://newmibridges.michigan.gov/",
+   "phone": "",
+   "program": "Michigan Cash Assistance",
+   "program_url": "https://www.michigan.gov/mdhhs/0,5885,7-339-71547_5526---,00.html",
+   "offices_url": "https://www.michigan.gov/mdhhs/inside-mdhhs/county-offices",
+   "tribal": []
+  },
+  "MN": {
+   "agency": "Minnesota Department of Human Services",
+   "agency_url": "https://mn.gov/dhs/",
+   "benefits_label": "MN Benefits",
+   "benefits_url": "https://mnbenefits.mn.gov/",
+   "phone": "651-431-2000",
+   "program": "Minnesota Family Investment Program (MFIP)",
+   "program_url": "https://dcyf.mn.gov/programs-directory/minnesota-family-investment-program-mfip",
+   "offices_url": "https://mn.gov/dhs/about-us/contact-us/county-and-tribal-nation-offices/",
+   "tribal": [
+    {
+     "name": "Mille Lacs Band of Ojibwe",
+     "url": "http://millelacsband.com",
+     "programs": []
+    },
+    {
+     "name": "Red Lake Band of Chippewa Indians",
+     "url": "https://www.redlakenation.org/",
+     "programs": []
+    }
+   ],
+   "phone_listed": "(651) 431-2000",
+   "agency_listed": "Michigan Department of Human Services"
+  },
+  "MO": {
+   "agency": "Missouri Department of Social Services",
+   "agency_url": "https://dss.mo.gov/",
+   "benefits_label": "",
+   "benefits_url": "",
+   "phone": "855-373-4636",
+   "program": "Missouri Temporary Assistance (TA)",
+   "program_url": "https://mydss.mo.gov/temporary-assistance",
+   "offices_url": "https://dss.mo.gov/dss-map",
+   "tribal": [],
+   "phone_listed": "(855) 373-4636"
+  },
+  "MS": {
+   "agency": "Mississippi Department of Human Services",
+   "agency_url": "https://www.mdhs.ms.gov/",
+   "benefits_label": "MS Access",
+   "benefits_url": "https://www.access.ms.gov/consumer/home/",
+   "phone": "800-948-3050",
+   "program": "Mississippi Temporary Assistance for Needy Families",
+   "program_url": "https://www.mdhs.ms.gov/help/tanf/",
+   "offices_url": "https://www.mdhs.ms.gov/contact/",
+   "tribal": [],
+   "phone_listed": "(800) 948-3050"
+  },
+  "MT": {
+   "agency": "Montana Department of Public Health and Human Services",
+   "agency_url": "https://dphhs.mt.gov/",
+   "benefits_label": "Apply for Benefits",
+   "benefits_url": "https://apply.mt.gov/",
+   "phone": "888-706-1535",
+   "program": "Montana Temporary Assistance for Needy Families",
+   "program_url": "https://dphhs.mt.gov/hcsd/TANF",
+   "offices_url": "https://dphhs.mt.gov/hcsd/OfficeofPublicAssistance",
+   "tribal": [
+    {
+     "name": "Blackfeet Nation",
+     "url": "https://blackfeetnation.com",
+     "programs": []
+    },
+    {
+     "name": "Chippewa-Cree Tribe",
+     "url": "https://tribalnations.mt.gov/Directory/ChippewaCreeTribe",
+     "programs": []
+    },
+    {
+     "name": "Confederated Salish and Kootenai Tribes of the Flathead Reservation",
+     "url": "http://www.cskt.org",
+     "programs": [
+      [
+       "Department of Human Resource Development",
+       "https://cskt.org/dhrd/"
+      ]
+     ]
+    },
+    {
+     "name": "Fort Belknap Indian Community",
+     "url": "https://ftbelknap.org",
+     "programs": []
+    }
+   ],
+   "phone_listed": "(888) 706-1535"
+  },
+  "NC": {
+   "agency": "North Carolina Division of Social Services",
+   "agency_url": "https://www.ncdhhs.gov/divisions/social-services",
+   "benefits_label": "North Carolina ePASS",
+   "benefits_url": "https://epass.nc.gov/",
+   "phone": "919-527-6300",
+   "program": "North Carolina Work First",
+   "program_url": "https://www.ncdhhs.gov/divisions/social-services/work-first-family-assistance",
+   "offices_url": "https://www.ncdhhs.gov/divisions/social-services/local-dss-directory",
+   "tribal": [
+    {
+     "name": "Eastern Band of Cherokee Indians",
+     "url": "https://phhs.ebci-nsn.gov/",
+     "programs": [
+      [
+       "Temporary Assistance to Needy Families",
+       "https://phhs.ebci-nsn.gov/tanf/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(919) 527-6300 or (800) 662-7030",
+   "phone2": "800-662-7030"
+  },
+  "ND": {
+   "agency": "North Dakota Health and Human Services",
+   "agency_url": "https://www.hhs.nd.gov/",
+   "benefits_label": "Apply for Help",
+   "benefits_url": "https://www.hhs.nd.gov/applyforhelp",
+   "phone": "866-614-6005",
+   "program": "North Dakota Temporary Assistance for Needy Families",
+   "program_url": "http://www.nd.gov/dhs/services/financialhelp/tanfjobs.html",
+   "offices_url": "https://www.hhs.nd.gov/service-locations/human-service/zones",
+   "tribal": [],
+   "phone_listed": "(866) 614-6005"
+  },
+  "NE": {
+   "agency": "Nebraska Department of Health and Human Services",
+   "agency_url": "https://dhhs.ne.gov/Pages/default.aspx",
+   "benefits_label": "ACCESS Nebraska",
+   "benefits_url": "https://dhhs.ne.gov/Pages/ACCESSNebraska.aspx",
+   "phone": "800-383-4278",
+   "program": "Nebraska Temporary Assistance for Needy Families",
+   "program_url": "https://dhhs.ne.gov/Pages/TANF.aspx",
+   "offices_url": "https://dhhs.ne.gov/Pages/Public-Assistance-Offices.aspx",
+   "tribal": [
+    {
+     "name": "Omaha Tribe of Nebraska",
+     "url": "https://www.omahatribe.com/",
+     "programs": [
+      [
+       "Tribal TANF/General Assistance",
+       "https://www.omahatribe.com/tribe-departments/tanf-general-assistance/"
+      ]
+     ]
+    },
+    {
+     "name": "Santee Sioux Nation",
+     "url": "http://santeesiouxnation.net/",
+     "programs": []
+    },
+    {
+     "name": "Winnebago Tribe of Nebraska",
+     "url": "http://www.winnebagotribe.com/",
+     "programs": [
+      [
+       "Human Services",
+       "https://winnebagotribe.com/human-services/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(800) 383-4278"
+  },
+  "NH": {
+   "agency": "New Hampshire Department of Health and Human Services",
+   "agency_url": "https://www.dhhs.nh.gov/",
+   "benefits_label": "NH EASY Gateway to Services",
+   "benefits_url": "https://nheasy.nh.gov/#/",
+   "phone": "844-275-3447",
+   "phone_label": "Customer Service Center",
+   "program": "New Hampshire Financial Assistance to Needy Families (FANF)",
+   "program_url": "https://www.dhhs.nh.gov/financial-assistance-0/temporary-assistance-needy-families-tanf",
+   "offices_url": "https://www.dhhs.nh.gov/about-dhhs/locations-facilities",
+   "tribal": [],
+   "phone_listed": "(844) 275-3447"
+  },
+  "NJ": {
+   "agency": "New Jersey Division of Family Development",
+   "agency_url": "https://www.nj.gov/humanservices/dfd/",
+   "benefits_label": "MyNJHelps",
+   "benefits_url": "https://www.mynjhelps.gov",
+   "phone": "800-792-9773",
+   "program": "Work First New Jersey",
+   "program_url": "https://www.state.nj.us/humanservices/dfd/programs/workfirstnj/",
+   "offices_url": "https://nj.gov/humanservices/dfd/counties/",
+   "tribal": [],
+   "phone_listed": "(800) 792-9773"
+  },
+  "NM": {
+   "agency": "New Mexico Health Care Authority",
+   "agency_url": "https://www.hca.nm.gov/",
+   "benefits_label": "Looking for Assistance",
+   "benefits_url": "https://www.hsd.state.nm.us/LookingForAssistance/",
+   "phone": "800-283-4465",
+   "program": "NM Works",
+   "program_url": "https://www.hsd.state.nm.us/lookingforassistance/temporary_assistance_for_needy_families/",
+   "offices_url": "https://www.hca.nm.gov/lookingforassistance/field_offices_1/",
+   "tribal": [
+    {
+     "name": "Pueblo of Zuni",
+     "url": "https://www.ashiwi.org",
+     "programs": []
+    },
+    {
+     "name": "Santo Domingo Pueblo",
+     "url": "https://santodomingotribe.org",
+     "programs": [
+      [
+       "Temporary Assistance for Needy Families",
+       "https://santodomingopueblo.com/temporary-assistance-to-needy-families/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(800) 283-4465"
+  },
+  "NV": {
+   "agency": "Nevada Division of Social Services",
+   "agency_url": "https://www.dss.nv.gov/",
+   "benefits_label": "Access Nevada",
+   "benefits_url": "https://accessnevada.nv.gov/public/landing-page",
+   "phone": "800-992-0900",
+   "program": "Nevada Temporary Assistance for Needy Families",
+   "program_url": "https://www.dss.nv.gov/programs/tanf/",
+   "offices_url": "https://www.dss.nv.gov/contact/",
+   "tribal": [
+    {
+     "name": "Washoe Tribe of Nevada and California",
+     "url": "https://washoetribe.us/",
+     "programs": [
+      [
+       "Native TANF Program",
+       "https://washoetribe.us/departmentlandingpage/275-Page-washoe-native-tanf-program"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(800) 992-0900"
+  },
+  "NY": {
+   "agency": "New York Office of Temporary and Disability Assistance (OTDA)",
+   "agency_url": "https://otda.ny.gov/",
+   "benefits_label": "myBenefits",
+   "benefits_url": "https://mybenefits.ny.gov/mybenefits/begin",
+   "benefits2_label": "ACCESS HRA (NYC)",
+   "benefits2_url": "https://a069-access.nyc.gov/accesshra/",
+   "phone": "800-342-3009",
+   "phone2": "718-557-1399",
+   "phone2_label": "Infoline (New York City)",
+   "program": "New York Temporary Assistance (TA)",
+   "program_url": "https://otda.ny.gov/programs/temporary-assistance/",
+   "program2": "New York City Cash Assistance",
+   "program2_url": "https://www1.nyc.gov/site/hra/help/cash-assistance.page",
+   "offices_url": "https://otda.ny.gov/workingfamilies/dss.asp",
+   "tribal": [],
+   "phone_listed": "(800) 342-3009",
+   "phone2_listed": "(718) 557-1399"
+  },
+  "OH": {
+   "agency": "Ohio Department of Job & Family Services",
+   "agency_url": "https://jfs.ohio.gov/",
+   "benefits_label": "Ohio Benefits",
+   "benefits_url": "https://benefits.ohio.gov/",
+   "phone": "844-640-6446",
+   "program": "Ohio Works First (OWF)",
+   "program_url": "https://benefits.ohio.gov/home/resources/assistance-programs/02-cash",
+   "offices_url": "https://jfs.ohio.gov/about/local-agencies-directory",
+   "tribal": [],
+   "phone_listed": "(844) 640-6446"
+  },
+  "OK": {
+   "agency": "Oklahoma Human Services",
+   "agency_url": "https://oklahoma.gov/okdhs.html",
+   "benefits_label": "OKDHS Live! Online Benefits Resource",
+   "benefits_url": "https://www.okdhslive.org/",
+   "phone": "405-522-5050",
+   "program": "Oklahoma Temporary Assistance for Needy Families",
+   "program_url": "https://oklahoma.gov/okdhs/services/tanf/tanfhome.html",
+   "offices_url": "https://oklahoma.gov/okdhs/contact-us.html",
+   "tribal": [
+    {
+     "name": "Cherokee Nation",
+     "url": "https://www.cherokee.org/",
+     "programs": [
+      [
+       "JOBS/Tribal TANF",
+       "https://www.cherokee.gov/departments/career-services/jobstribal-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Muscogee (Creek) Nation",
+     "url": "https://www.mcn-nsn.gov/",
+     "programs": [
+      [
+       "Tribal TANF Program",
+       "https://www.muscogeenation.com/department-of-community-and-human-services/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Osage Nation",
+     "url": "https://www.osagenation-nsn.gov/",
+     "programs": [
+      [
+       "Financial Assistance",
+       "https://www.osagenation-nsn.gov/services/financial-assistance"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(405) 522-5050"
+  },
+  "OR": {
+   "agency": "Oregon Department of Human Services",
+   "agency_url": "https://www.oregon.gov/odhs/Pages/default.aspx",
+   "benefits_label": "Oregon DHS Benefits and Assistance",
+   "benefits_url": "https://www.oregon.gov/odhs/benefits/pages/default.aspx",
+   "phone": "503-945-5600",
+   "program": "Oregon Temporary Assistance for Needy Families",
+   "program_url": "https://www.oregon.gov/odhs/cash/Pages/tanf.aspx",
+   "offices_url": "https://www.oregon.gov/odhs/pages/office-finder.aspx",
+   "tribal": [
+    {
+     "name": "Confederated Tribes of the Siletz Indians",
+     "url": "https://www.ctsi.nsn.us",
+     "programs": [
+      [
+       "477 Self Sufficiency Program",
+       "https://www.ctsi.nsn.us/tribal-services/social-services/477-ssp/"
+      ]
+     ]
+    },
+    {
+     "name": "Klamath Tribes",
+     "url": "https://klamathtribes.org/",
+     "programs": [
+      [
+       "Social Services Department",
+       "https://klamathtribes.org/social-services/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(503) 945-5600"
+  },
+  "PA": {
+   "agency": "Pennsylvania Department of Human Services",
+   "agency_url": "https://www.pa.gov/agencies/dhs",
+   "benefits_label": "Cash Assistance",
+   "benefits_url": "https://www.pa.gov/agencies/dhs/resources/cash-assistance",
+   "phone": "800-692-7462",
+   "program": "Pennsylvania Temporary Assistance for Needy Families",
+   "program_url": "https://www.pa.gov/agencies/dhs/resources/cash-assistance/tanf",
+   "offices_url": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+   "tribal": [],
+   "phone_listed": "(800) 692-7462"
+  },
+  "RI": {
+   "agency": "Rhode Island Department of Human Services",
+   "agency_url": "https://dhs.ri.gov/",
+   "benefits_label": "HealthSourceRI",
+   "benefits_url": "https://healthyrhode.ri.gov/HIXWebI3/DisplayHomePage",
+   "phone": "855-697-4347",
+   "program": "Rhode Island Works",
+   "program_url": "https://dhs.ri.gov/programs-and-services/ri-works-program",
+   "offices_url": "https://dhs.ri.gov/office-locator-tool",
+   "tribal": [],
+   "phone_listed": "1-855-MY-RIDHS (1-855-697-4347)"
+  },
+  "SC": {
+   "agency": "South Carolina Department of Social Services",
+   "agency_url": "https://dss.sc.gov/",
+   "benefits_label": "DSS Benefits Portals",
+   "benefits_url": "https://benefitsportal.dss.sc.gov/",
+   "phone": "800-616-1309",
+   "program": "South Carolina TANF",
+   "program_url": "https://dss.sc.gov/assistance-programs/tanf/",
+   "offices_url": "https://dss.sc.gov/contact-dss/",
+   "tribal": [],
+   "phone_listed": "(800) 616-1309"
+  },
+  "SD": {
+   "agency": "South Dakota Department of Social Services",
+   "agency_url": "https://dss.sd.gov/",
+   "benefits_label": "Economic Assistance",
+   "benefits_url": "https://dss.sd.gov/economicassistance/default.aspx",
+   "phone": "605-773-4678",
+   "program": "South Dakota Temporary Assistance for Needy Families",
+   "program_url": "https://dss.sd.gov/economicassistance/tanf.aspx",
+   "offices_url": "https://dss.sd.gov/findyourlocaloffice/",
+   "tribal": [
+    {
+     "name": "Sisseton-Wahpeton Oyate of the Lake Traverse Reservation",
+     "url": "https://www.swo-nsn.gov/",
+     "programs": [
+      [
+       "Employment Training Service Center",
+       "https://swo-nsn.gov/departments/human-services-department/etdemo/?page_id=803"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(605) 773-4678"
+  },
+  "TN": {
+   "agency": "Tennessee Department of Human Services",
+   "agency_url": "https://www.tn.gov/humanservices.html",
+   "benefits_label": "Services for Families",
+   "benefits_url": "https://www.tn.gov/humanservices/for-families.html",
+   "phone": "866-311-4287",
+   "program": "Tennessee Families First",
+   "program_url": "https://www.tn.gov/humanservices/for-families/families-first-tanf.html",
+   "offices_url": "https://www.tn.gov/content/tn/humanservices/for-families/supplemental-nutrition-assistance-program-snap/office-locator-family-assistance.html",
+   "tribal": [],
+   "phone_listed": "(866) 311-4287"
+  },
+  "TX": {
+   "agency": "Texas Health and Human Services",
+   "agency_url": "https://www.hhs.texas.gov/",
+   "benefits_label": "Your Texas Benefits",
+   "benefits_url": "https://www.yourtexasbenefits.com/Learn/Home",
+   "phone": "877-541-7905",
+   "program": "Texas Temporary Assistance for Needy Families",
+   "program_url": "https://hhs.texas.gov/services/financial/cash/tanf-cash-help",
+   "offices_url": "https://www.yourtexasbenefits.com/Screener/FindanOffice",
+   "tribal": [],
+   "phone_listed": "(877) 541-7905"
+  },
+  "UT": {
+   "agency": "Utah Department of Workforce Services",
+   "agency_url": "https://jobs.utah.gov/index.html",
+   "benefits_label": "Apply for Assistance",
+   "benefits_url": "https://jobs.utah.gov/assistance/index.html",
+   "phone": "801-526-9675",
+   "program": "Utah Financial Assistance",
+   "program_url": "https://jobs.utah.gov/customereducation/services/financialhelp/index.html",
+   "offices_url": "https://jobs.utah.gov/office-search/map#/",
+   "tribal": [],
+   "phone_listed": "801-526-WORK (9675)"
+  },
+  "VA": {
+   "agency": "Virginia Department of Social Services",
+   "agency_url": "https://www.dss.virginia.gov/",
+   "benefits_label": "CommonHelp",
+   "benefits_url": "https://commonhelp.virginia.gov/access/",
+   "phone": "804-726-7000",
+   "program": "Virginia Temporary Assistance for Needy Families",
+   "program_url": "https://www.dss.virginia.gov/benefit/tanf/index.cgi",
+   "offices_url": "https://www.dss.virginia.gov/localagency/",
+   "tribal": [],
+   "phone_listed": "(804) 726-7000"
+  },
+  "VT": {
+   "agency": "Vermont Department for Children and Families",
+   "agency_url": "https://dcf.vermont.gov/",
+   "benefits_label": "MyBenefits",
+   "benefits_url": "https://dcf.vermont.gov/esd/applicants/mybenefits",
+   "benefits2_label": "Benefits & Services",
+   "benefits2_url": "https://dcf.vermont.gov/benefits",
+   "phone": "800-479-6151",
+   "phone_label": "Benefit Service Line",
+   "program": "Vermont Reach Up",
+   "program_url": "https://dcf.vermont.gov/benefits/reachup",
+   "offices_url": "https://dcf.vermont.gov/esd/contact/districts",
+   "tribal": [],
+   "phone_listed": "1-800-479-6151"
+  },
+  "WA": {
+   "agency": "Washington State Department of Social and Health Services",
+   "agency_url": "https://www.dshs.wa.gov/",
+   "benefits_label": "Washington Connection",
+   "benefits_url": "https://www.washingtonconnection.org/home/",
+   "phone": "877-501-2233",
+   "program": "Washington TANF Program",
+   "program_url": "https://www.dshs.wa.gov/esa/community-services-offices/temporary-assistance-needy-families",
+   "program2": "Washington WorkFirst",
+   "program2_url": "https://workfirst.wa.gov/tanf",
+   "offices_url": "https://www.dshs.wa.gov/adult-and-aging-services/getting-started-long-term-care/local-services-and-resources-contacts",
+   "tribal": [
+    {
+     "name": "Confederated Tribes of the Colville Reservation",
+     "url": "https://www.colvilletribes.com/",
+     "programs": [
+      [
+       "TANF Program",
+       "https://www.cct-ene.com/tanf"
+      ]
+     ]
+    },
+    {
+     "name": "Lower Elwha Klallam Tribe",
+     "url": "https://www.elwha.org/",
+     "programs": [
+      [
+       "Tribal TANF",
+       "https://www.elwha.org/departments/social-services/tribal-tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Lummi Nation",
+     "url": "https://www.lummi-nsn.gov/",
+     "programs": [
+      [
+       "Workforce Development",
+       "https://www.lummi-nsn.gov/Website.php?PageID=424"
+      ]
+     ]
+    },
+    {
+     "name": "Nooksack Indian Tribe",
+     "url": "https://nooksacktribe.org/",
+     "programs": [
+      [
+       "Social Services Department",
+       "https://nooksacktribe.org/departments/social-services/"
+      ]
+     ]
+    },
+    {
+     "name": "Port Gamble S'Klallam Tribe",
+     "url": "https://www.pgst.nsn.us",
+     "programs": [
+      [
+       "Tribal Family Assistance",
+       "https://pgst.nsn.us/tribal-family-assistance/"
+      ]
+     ]
+    },
+    {
+     "name": "Quileute Tribe",
+     "url": "https://quileutenation.org",
+     "programs": [
+      [
+       "TANF",
+       "https://quileutetribe.com/government/human-services/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Quinault Indian Nation",
+     "url": "https://www.quinaultindiannation.com",
+     "programs": [
+      [
+       "TANF/NEW Opportunities",
+       "https://www.quinaultindiannation.com/170/TANF-New-Opps"
+      ]
+     ]
+    },
+    {
+     "name": "South Puget Inter-Tribal Planning Agency",
+     "url": "https://spipa.org",
+     "programs": [
+      [
+       "Cash Assistance Service",
+       "https://spipa.org/workforce-development/cash-assistance-service/"
+      ]
+     ]
+    },
+    {
+     "name": "Spokane Tribe of Indians",
+     "url": "https://spokanetribe.com",
+     "programs": [
+      [
+       "Tribal 477",
+       "https://www.spokanetribe.com/government/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Tulalip Tribes",
+     "url": "https://www.tulaliptribes-nsn.gov",
+     "programs": [
+      [
+       "TANF",
+       "https://www.tulaliptribes-nsn.gov/TribalServices/TANF"
+      ]
+     ]
+    },
+    {
+     "name": "Upper Skagit Indian Tribe",
+     "url": "https://upperskagittribe-nsn.gov",
+     "programs": [
+      [
+       "Elders, Social and Employment Services",
+       "https://upperskagittribe-nsn.gov/departments/elders-social-and-employment-services/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(877) 501-2233"
+  },
+  "WI": {
+   "agency": "Wisconsin Department of Children and Families",
+   "agency_url": "https://dcf.wisconsin.gov/",
+   "benefits_label": "ACCESS Wisconsin",
+   "benefits_url": "https://access.wisconsin.gov/",
+   "phone": "608-266-1865",
+   "program": "Wisconsin Works (W-2)",
+   "program_url": "https://dcf.wisconsin.gov/w2/parents/w2",
+   "offices_url": "https://dcf.wisconsin.gov/w2/parents/locator",
+   "tribal": [
+    {
+     "name": "Bad River Band of Lake Superior Tribe of Chippewa Indians",
+     "url": "https://www.badriver-nsn.gov/",
+     "programs": [
+      [
+       "Social & Family Services",
+       "http://www.badriver-nsn.gov/social-family-services/economic-support/"
+      ]
+     ]
+    },
+    {
+     "name": "Forest County Potawatomi",
+     "url": "http://www.fcpotawatomi.com",
+     "programs": [
+      [
+       "Economic Support",
+       "https://www.fcpotawatomi.com/family-services/economic-support/"
+      ]
+     ]
+    },
+    {
+     "name": "Lac Courte Oreilles Band of Lake Superior Chippewa Indians",
+     "url": "http://www.lco-nsn.gov",
+     "programs": [
+      [
+       "TANF",
+       "https://lco-nsn.gov/tanf/"
+      ]
+     ]
+    },
+    {
+     "name": "Lac du Flambeau Band of Lake Superior Chippewa Indians",
+     "url": "https://www.ldftribe.com/",
+     "programs": [
+      [
+       "Economic Support",
+       "https://www.ldftribe.com/departments/2/Health_Human_Services/Economic_Support.html"
+      ]
+     ]
+    },
+    {
+     "name": "Menominee Indian Tribe of Wisconsin",
+     "url": "http://www.menominee-nsn.gov",
+     "programs": []
+    },
+    {
+     "name": "Oneida Nation of Wisconsin",
+     "url": "https://oneida-nsn.gov",
+     "programs": [
+      [
+       "Economic Support Services",
+       "https://oneida-nsn.gov/divisions/human-services/economic-support/"
+      ]
+     ]
+    },
+    {
+     "name": "Red Cliff Band of Lake Superior Chippewa Indians",
+     "url": "https://www.redcliff-nsn.gov/",
+     "programs": [
+      [
+       "TANF",
+       "https://www.redcliff-nsn.gov/divisions___services/family_services___human_services/tanf_-_temporary_assistance_for_needy_families.php"
+      ]
+     ]
+    },
+    {
+     "name": "Sokaogon Chippewa Community of the Mole Lake Band of Chippewa",
+     "url": "https://sokaogonchippewa.com",
+     "programs": [
+      [
+       "Family Services",
+       "https://sokaogonchippewa.com/family-services/"
+      ]
+     ]
+    },
+    {
+     "name": "Stockbridge Munsee Community Band of Mohican Indians",
+     "url": "https://www.mohican.com/",
+     "programs": [
+      [
+       "Economic Support",
+       "https://mohican-nsn.gov/economic-support/"
+      ]
+     ]
+    }
+   ],
+   "phone_listed": "(608) 266-1865"
+  },
+  "WV": {
+   "agency": "West Virginia Bureau for Family Assistance",
+   "agency_url": "https://bfa.wv.gov/",
+   "benefits_label": "WVpath",
+   "benefits_url": "https://www.wvpath.wv.gov/",
+   "phone": "304-558-0684",
+   "program": "West Virginia Works",
+   "program_url": "https://bfa.wv.gov/page/wv-works",
+   "offices_url": "https://dohs.wv.gov/field-offices",
+   "tribal": [],
+   "phone_listed": "(304) 558-0684"
+  },
+  "WY": {
+   "agency": "Wyoming Department of Family Services",
+   "agency_url": "https://dfs.wyo.gov/",
+   "benefits_label": "Assistance Programs",
+   "benefits_url": "https://dfs.wyo.gov/assistance-programs/",
+   "phone": "800-457-3659",
+   "program": "Wyoming Personal Opportunities with Employment Responsibilities (POWER)",
+   "program_url": "https://dfs.wyo.gov/assistance-programs/cash-assistance/",
+   "offices_url": "https://dfs.wyo.gov/about/contact-us/",
+   "tribal": [
+    {
+     "name": "Eastern Shoshone Tribe",
+     "url": "https://easternshoshone.org",
+     "programs": []
+    },
+    {
+     "name": "Northern Arapaho Tribe",
+     "url": "https://narf.org/nill/tribes/arapahoe_wind_river.html",
+     "programs": []
+    }
+   ],
+   "phone_listed": "(800) 457-3659"
+  }
+ },
+ "territories": {
+  "GU": {
+   "name": "Guam",
+   "agency": "Guam Department of Public Health and Social Services",
+   "agency_url": "https://dphss.guam.gov/",
+   "phone": "671-635-7429",
+   "phone_listed": "(671) 635-7429",
+   "program": "Welfare Program",
+   "program_url": "https://dphss.guam.gov/services/welfare"
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "agency": "Administración de Desarrollo Socioeconómico de La Familia",
+   "agency_url": "https://serviciosenlinea.adsef.pr.gov/",
+   "phone": "787-289-7600",
+   "phone_listed": "(787) 289-7600",
+   "program": "Programa de Ayuda Temporal para Familias Necesitadas (TANF)",
+   "program_url": "https://serviciosenlinea.adsef.pr.gov/programas/programa-tanf"
+  },
+  "VI": {
+   "name": "U.S. Virgin Islands",
+   "agency": "U.S. Virgin Islands Department of Human Services",
+   "agency_url": "https://dhs.vi.gov/",
+   "offices_url": "https://dhs.vi.gov/contact-us/",
+   "program": "Division of Family Assistance",
+   "program_url": "https://dhs.vi.gov/family-assistance-programs/"
+  }
+ }
+}

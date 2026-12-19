@@ -35,6 +35,7 @@
     "afro": "organización, tierras, fondos y ayuda para comunidades negras"
   },
   "listings": {
+    "us-tanf-child-only": {"name": "Ayuda en efectivo para el niño (TANF \"solo para el niño\")", "org": "El programa TANF de su estado, supervisado por la Administración para Niños y Familias de EE. UU.", "what": "TANF, el programa de ayuda en efectivo para familias, puede ayudar a niños que viven con familiares. Una ayuda solo para el niño a menudo se llama un caso \"child-only\".", "how": "Solicite donde su estado recibe solicitudes de ayuda en efectivo y pregunte por una ayuda solo para los niños a su cuidado. La hoja GrandFacts de su estado lista sus beneficios públicos."},
     "us-childcare": {
       "name": "Ayuda con el cuidado de niños, licencias y manutención: la página de su estado",
       "org": "ChildCare.gov, Departamento de Salud y Servicios Humanos de EE. UU.",
@@ -943,6 +944,76 @@
         [
           "https://www.insurekidsnow.gov/",
           "Insure Kids Now (Departamento de Salud y Servicios Humanos de EE. UU.)"
+        ]
+      ]
+    },
+    {
+      "slug": "cash-help",
+      "nav": "Ayuda en efectivo para familias (TANF)",
+      "h1": "Ayuda en efectivo para familias, estado por estado",
+      "title": "Ayuda en efectivo para familias (TANF) en cada estado: programa, dónde solicitar y programas tribales",
+      "desc": "Ayuda en efectivo para familias con hijos y bajos ingresos en cada estado (TANF): el programa, dónde solicitar, teléfono, oficinas y programas tribales.",
+      "lede": "Cada estado da ayuda mensual en efectivo a familias con hijos y bajos ingresos con su propio programa, pagado con dinero federal de TANF. Cada estado le pone su nombre y recibe solicitudes a su manera, así que empiece por su estado, más abajo.",
+      "glance": [
+        "TANF es dinero federal, pero el gobierno federal no paga directamente a las familias: lo hace el programa de su estado.",
+        "Uno de sus propósitos es ayudar a que los niños se críen en su propio hogar o en el hogar de familiares.",
+        "Además del efectivo, los estados usan el dinero de TANF para servicios como programas de trabajo y cuidado de niños.",
+        "El programa de su estado, dónde solicitar y su teléfono están en la lista de abajo, seguidos de los programas tribales."
+      ],
+      "sections": [
+        {
+          "id": "what",
+          "h2": "Cómo funciona la ayuda",
+          "paras": [
+            "La Asistencia Temporal para Familias Necesitadas (TANF) reemplazó en 1996 al antiguo programa de asistencia social, Ayuda a Familias con Hijos Dependientes. El gobierno federal da a cada estado, a D.C., a los territorios y a muchas tribus una subvención en bloque, $16.6 mil millones al año en total, y la usan para apoyo de ingresos a familias con hijos y bajos ingresos, y para servicios como actividades de trabajo, cuidado de niños y créditos tributarios reembolsables.",
+            "El gobierno federal no paga el efectivo de TANF directamente a las familias. Usted solicita al programa de su estado, o a un programa TANF tribal si una tribu cercana tiene uno. Los estados tienen mucha flexibilidad para administrar sus programas, y deben cumplir requisitos federales de participación en el trabajo."
+          ]
+        },
+        {
+          "id": "by-state",
+          "h2": "El programa de su estado",
+          "table": "tanf",
+          "paras": [
+            "Cada estado de la lista lleva a la página de su programa TANF, a su portal de beneficios en línea donde lo tiene, a su teléfono y a sus oficinas locales, como los indica la Administración para Niños y Familias. Las páginas están en inglés. El portal de beneficios de cada estado también tiene información sobre programas además de la ayuda en efectivo de TANF."
+          ]
+        },
+        {
+          "id": "tribal",
+          "h2": "Programas TANF tribales",
+          "table": "tanf_tribal",
+          "paras": [
+            "Algunas tribus y grupos tribales tienen sus propios programas TANF, que aparecen aquí como los lista la Administración para Niños y Familias. Si usted pertenece a una de estas tribus o vive donde atiende, comuníquese con su programa y pregunte si puede atender a su familia."
+          ]
+        }
+      ],
+      "steps_h2": "Cómo solicitar",
+      "steps": [
+        "Busque [su estado en la lista](#by-state) y abra la página de su programa para ver quién califica.",
+        "Vea en la página del programa qué debe llevar al solicitar, y reúna esos papeles.",
+        "Solicite en línea en el portal de beneficios de su estado, o llame o vaya a una oficina local."
+      ],
+      "routes": [
+        [
+          "Familias nativas",
+          "Los programas TANF tribales están [en la lista de arriba](#tribal). [Nina's Map](guide:nina) reúne ayuda tribal y para nativos, estado por estado."
+        ],
+        [
+          "Familias militares y de veteranos",
+          "La [Veteran Resource Guide](guide:vets), en inglés, cubre los beneficios para familias militares y de veteranos."
+        ],
+        [
+          "Niños con discapacidad",
+          "[Mobility Talk](guide:mob) explica programas para personas con discapacidad, SSI y derechos en la escuela en cada estado."
+        ]
+      ],
+      "sources": [
+        [
+          "https://acf.gov/ofa/programs-services/tanf",
+          "Asistencia Temporal para Familias Necesitadas (TANF), Oficina de Asistencia Familiar (Administración para Niños y Familias)"
+        ],
+        [
+          "https://acf.gov/ofa/data/map/about/help-for-families",
+          "Ayuda para familias: información de contacto de los programas TANF estatales y tribales (Administración para Niños y Familias)"
         ]
       ]
     }

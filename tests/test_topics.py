@@ -21,7 +21,7 @@ import ymt_validate  # noqa: E402
 DATA = lib.load()
 TOPICS = ymt_build.topics(DATA)
 WANTED = {'wic', 'school-meals', 'child-support', 'pregnancy-coverage', 'tax-credits', 'teen-parents', 'immigrant-families',
-          'child-care-help', 'leave-at-work', 'kids-health-coverage'}
+          'child-care-help', 'leave-at-work', 'kids-health-coverage', 'cash-help'}
 
 
 class Page(HTMLParser):
@@ -110,6 +110,11 @@ class TopicPageTests(unittest.TestCase):
             reused |= {e['page'] for e in DATA['paidleave']['states'].values()}
             # The kids' coverage list links each state program's page and apply page, which data/ymt/chip.json and its checks cover.
             reused |= {u for e in DATA['chip']['states'].values() for u in (e['page'], e.get('apply_url')) if u}
+            # The cash help lists link each state's TANF pages and the tribal programs, which data/ymt/tanf.json and its checks cover.
+            reused |= {u for e in DATA['tanf']['states'].values() for k in ('program_url', 'program2_url', 'benefits_url', 'offices_url')
+                           for u in [e.get(k)] if u}
+            reused |= {u for e in DATA['tanf']['states'].values() for tr in e.get('tribal', [])
+                           for u in [tr['url']] + [x[1] for x in tr.get('programs', [])]}
             for href in re.findall(r'href="(https://[^"]+)"', main):
                 with self.subTest(page=path, href=href):
                     if href in guides or href in reused:
@@ -262,6 +267,60 @@ class TopicPageTests(unittest.TestCase):
                         self.assertIn(ymt_build.esc(income), rest)
                 with_income = sum(1 for e in cc['states'].values() if e.get('income'))
                 self.assertIn(f' {with_income} ', section)
+
+    def test_cash_help_by_state(self):
+        """Every state page lists its own TANF cash help program (data/ymt/tanf.json) in the food and bills row, after SNAP
+        and WIC, with ACF's list as its source; the guide and its Spanish twin list every state and the tribal programs."""
+        t = DATA['tanf']
+        self.assertEqual(len(t['states']), len(DATA['states']))
+        for s in DATA['states']:
+            e = t['states'][s['abbr']]
+            text = read(f'states/{s["abbr"].lower()}.html')
+            row = re.search(r'<details class="need" id="food-bills">.*?(?=<details class="need"|</section>)', text, re.S).group(0)
+            card = re.search(rf'<article class="card" id="{s["abbr"].lower()}-tanf">.*?</article>', row, re.S)
+            with self.subTest(state=s['abbr']):
+                self.assertIsNotNone(card)
+                card = card.group(0)
+                self.assertIn(ymt_build.esc(e['program']), card)
+                self.assertIn(t['acf_source'], card)
+                self.assertIn(f'Checked {lib.pretty_date(t["checked_on"])}', card)
+                self.assertNotIn('href="http://', card)
+                if e.get('phone'):
+                    self.assertIn(f'Call {e["phone"]}', card)
+                if lib.https(e.get('benefits_url')):
+                    self.assertIn(f'href="{ymt_build.esc(e["benefits_url"])}"', card)
+                self.assertLess(row.index(f'id="{s["abbr"].lower()}-wic"'), row.index(f'id="{s["abbr"].lower()}-tanf"'))
+        tribes = sum(len(e.get('tribal', [])) for e in t['states'].values())
+        for rel in ('help/cash-help.html', 'es/help/cash-help.html'):
+            text = read(rel)
+            section = re.search(r'<section class="wrap slim" id="by-state">.*?</section>', text, re.S).group(0)
+            items = re.findall(r'<li><a href="[^"]*states/([a-z]{2})\.html"[^>]*>[^<]+</a>: (.*?)</li>', section)
+            tribal = re.search(r'<section class="wrap slim" id="tribal">.*?</section>', text, re.S).group(0)
+            with self.subTest(page=rel):
+                self.assertEqual(len(items), len(DATA['states']))
+                self.assertNotIn('href="http://', section + tribal)
+                for code, rest in items:
+                    e = t['states'][code.upper()]
+                    if lib.https(e['program_url']):
+                        self.assertIn(f'href="{ymt_build.esc(e["program_url"])}"', rest)
+                    if e.get('tribal'):
+                        self.assertIn(f'href="#tribal-{code}"', rest)
+                        self.assertIn(f'id="tribal-{code}"', tribal)
+                self.assertEqual(tribal.count('<li>'), tribes)
+
+    def test_validator_refuses_bad_tanf_entries(self):
+        bad = copy.deepcopy(DATA)
+        bad['tanf']['states']['ZZ'] = {'program': 'x', 'agency': 'x', 'agency_url': 'http://x.example', 'program_url': 'http://y.example'}
+        bad['tanf']['states']['OH'] = dict(bad['tanf']['states']['OH'], phone='(844) 640-6446', benefits_label='')
+        bad['tanf']['acf_source'] = 'https://example.org/tanf'
+        errors = []
+        ymt_validate.check_tanf(bad, errors)
+        found = '\n'.join(errors)
+        self.assertIn('tanf ZZ: not a state code', found)
+        self.assertIn('tanf ZZ: neither the program page nor the agency site is https', found)
+        self.assertIn('tanf OH: phone must be NNN-NNN-NNNN', found)
+        self.assertIn('tanf OH: benefits_url and benefits_label go together', found)
+        self.assertIn('tanf: acf_source is not on acf.gov', found)
 
     def test_validator_refuses_bad_child_care_entries(self):
         bad = copy.deepcopy(DATA)

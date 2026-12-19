@@ -223,6 +223,53 @@ def check_childcare(data, errors):
                 errors.append(f'{who}: {key} and {key}_es go together')
 
 
+# Cash help for families (data/ymt/tanf.json): every field comes from ACF's list of state and tribal TANF programs.
+def check_tanf(data, errors):
+    """Problems with data/ymt/tanf.json: a state that is not one of the 50 and D.C., a missing program, agency or link,
+    a phone that is not NNN-NNN-NNNN, a source that is not on acf.gov, a guide without the two lists."""
+    from urllib.parse import urlparse
+    t = data.get('tanf') or {}
+    if not t.get('states'):
+        return
+    for key in ('checked_on', 'acf_updated'):
+        try:
+            if date.fromisoformat(t.get(key, '')) > date.today():
+                errors.append(f'tanf: {key} is in the future')
+        except ValueError:
+            errors.append(f'tanf: {key} is YYYY-MM-DD')
+    for key in ('acf_source', 'overview_source'):
+        if urlparse(t.get(key, '')).hostname != 'acf.gov':
+            errors.append(f'tanf: {key} is not on acf.gov')
+    guide = next((g for g in data['topics']['topics'] if g['slug'] == 'cash-help'), None)
+    if guide and {s.get('table') for s in guide['sections']} < {'tanf', 'tanf_tribal'}:
+        errors.append('tanf: help/cash-help needs sections with "table": "tanf" and "table": "tanf_tribal"')
+    codes = {s['abbr'] for s in data['states']}
+    for st, e in t['states'].items():
+        who = f'tanf {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        for key in ('program', 'agency', 'agency_url', 'program_url'):
+            if not e.get(key):
+                errors.append(f'{who}: missing {key}')
+        for key in ('agency_url', 'program_url', 'benefits_url', 'offices_url', 'program2_url', 'apply_url'):
+            u = e.get(key)
+            if u and urlparse(u).scheme not in ('http', 'https'):
+                errors.append(f'{who}: {key} is not a web address')
+        if not (lib.https(e.get('program_url')) or lib.https(e.get('agency_url'))):
+            errors.append(f'{who}: neither the program page nor the agency site is https, so the card has no link')
+        for key in ('phone', 'phone2', 'tty'):
+            if e.get(key) and not lib.PHONE.match(e[key]):
+                errors.append(f'{who}: {key} must be NNN-NNN-NNNN')
+        if bool(e.get('benefits_url')) != bool(e.get('benefits_label')):
+            errors.append(f'{who}: benefits_url and benefits_label go together')
+        for tr in e.get('tribal', []):
+            if not tr.get('name') or not tr.get('url'):
+                errors.append(f'{who}: a tribal program needs its name and site')
+            for pair in tr.get('programs', []):
+                if len(pair) != 2 or not pair[0] or urlparse(pair[1]).scheme not in ('http', 'https'):
+                    errors.append(f'{who}: tribal program link is [label, address]')
+
+
 # Paid family leave (data/ymt/paidleave.json): a program page must be a government site, or the Connecticut Paid Leave
 # Authority's own site (a state authority whose site is not on .gov).
 PL_HOSTS = {'www.ctpaidleave.org'}
@@ -606,6 +653,7 @@ def main():
     # Medicaid after pregnancy, by state (data/ymt/postpartum.json).
     check_postpartum(data, errors)
     check_childcare(data, errors)
+    check_tanf(data, errors)
     check_paidleave(data, errors)
     check_chip(data, errors)
 
