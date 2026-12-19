@@ -63,6 +63,13 @@ AOO_FAMILY = 'https://abuseofoffice.org/family-court/'
 # The family court guide on Abuse of Office: custody, child support and divorce, every step, with a page for every state.
 AOO_GUIDE = 'https://abuseofoffice.org/family-court-guide/'
 NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
+# The Free Compliance School on travisvought.com (December 19, 2026): a free course for child care providers on Ohio
+# DCY licensing rules, background checks, safe sleep, medication and emergency plans, and the builder that fills in
+# its policy templates. Linked from the child care guide for parents who run or are starting a child care business.
+CS_CHILDCARE = 'https://travisvought.com/compliance/childcare/'
+CS_BUILDER = 'https://travisvought.com/compliance/builder/?courses=childcare'
+# Named link targets in data/ymt/topics.json for pages on sister sites that are not a guide's home page.
+SISTER_PAGES = {'aoo-family': AOO_FAMILY, 'aoo-guide': AOO_GUIDE, 'cs-childcare': CS_CHILDCARE, 'cs-builder': CS_BUILDER}
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
 MEN = 'https://earthrules.org/men/index.html'
@@ -943,6 +950,8 @@ def topic_href(target, root=''):
         return AOO_FAMILY
     if target == 'aoo-guide':
         return AOO_GUIDE
+    if target in SISTER_PAGES:
+        return SISTER_PAGES[target]
     if target.startswith(('https://', 'tel:', '#')):
         return target
     return root + target

@@ -101,7 +101,7 @@ class TopicPageTests(unittest.TestCase):
             self.assertIsNotNone(sources, path)
             self.assertIn(f'Checked {lib.pretty_date(ymt_build.topic_checked(DATA, t))}', sources.group(1))
             listed = set(re.findall(r'href="(https://[^"]+)"', sources.group(1)))
-            guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY, ymt_build.AOO_GUIDE}
+            guides = {g[1] for g in ymt_build.GUIDES.values()} | {ymt_build.AOO_FAMILY, ymt_build.AOO_GUIDE, ymt_build.CS_CHILDCARE, ymt_build.CS_BUILDER}
             reused = {r['url'] for r in DATA['resources']} | {u for r in DATA['resources'] for u in r['sources']}
             reused |= {link['url'] for r in DATA['resources'] for link in r.get('links', [])}
             # The child care list links each state's agency page, which data/ymt/childcare.json and its checks cover.
