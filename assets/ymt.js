@@ -208,6 +208,22 @@
   moved.forEach(function(el){el.parentNode.appendChild(el);});
 })();
 
+// Christmas out of season (added December 19, 2026). From December 26 until October 1, when sign-ups for the next
+// Christmas start, Christmas help moves to the end instead of leading: the link in the menus, the tile on the front
+// page and the Christmas section on each state page. Nothing is hidden, and the words "start now" give way to a note
+// that programs open again in the fall. Works from the date in the visitor's browser, so no rebuild is needed.
+(function(){
+  var today=window.ymtToday;
+  if(!today){try{today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});}catch(e){var d=new Date();today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}}
+  var md=today.slice(5);
+  if(md>='10-01'&&md<='12-25')return;
+  var last=function(el){if(el&&el.parentNode)el.parentNode.appendChild(el);};
+  Array.prototype.forEach.call(document.querySelectorAll('.mainnav a[href$="christmas.html"], .footnav a[href$="christmas.html"], .tiles > a.t9, details.need#christmas'),last);
+  Array.prototype.forEach.call(document.querySelectorAll('details.need#christmas .nsum, .tiles > a.t9 .ttext > span'),function(el){
+    el.textContent=el.textContent.replace(/ ?Many sign-ups close early(, so start now)?\./,' Most programs take sign-ups again in the fall.');
+  });
+})();
+
 // Visit counter (GoatCounter, added November 19, 2026 at the owner's request). It sets no cookie and does not record
 // who the visitor is. It sends only the page's path, never a search, ZIP code or anything typed (those stay in the
 // page or after the #, which is not sent). The path carries the site name so these pages stay apart from the owner's

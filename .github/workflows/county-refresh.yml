@@ -35,27 +35,18 @@ jobs:
         run: python3 scripts/county_links.py "$RUNNER_TEMP/src" --recheck
       - name: Rebuild the county data and the pages
         run: |
-          python3 scripts/county_data.py "$RUNNER_TEMP/src"
-          python3 scripts/ohio_map.py
-          python3 scripts/christmas_data.py
-          python3 scripts/ymt_build.py
-          python3 scripts/coverage.py | tee "$RUNNER_TEMP/coverage.txt"
+          set -o pipefail
+          echo "ASOF=$(date +%F)" >> "$GITHUB_ENV"
+          bash scripts/county_refresh.sh rebuild "$RUNNER_TEMP/src" "$(date +%F)" | tee "$RUNNER_TEMP/coverage.txt"
       - name: Every check the pull request would get
-        run: |
-          python3 scripts/validate.py
-          python3 scripts/build.py --check
-          python3 scripts/ymt_validate.py
-          python3 scripts/ymt_build.py --check
-          python3 scripts/prerender_ohio.py --check
-          python3 scripts/home_extras.py --check
-          python3 scripts/ohio_map.py --check
-          python3 scripts/christmas_data.py --check
-          python3 -m unittest discover tests
-          npm test
+        run: bash scripts/county_refresh.sh check
       - name: Commit to main when anything changed
         # Every check above passed, so the refresh goes straight to main and yogamomtalk.com picks it up.
-        # (This repository does not let workflows open pull requests, so the old pull-request step only left a
-        # branch and an issue waiting for someone.)
+        # (This repository does not let workflows open pull requests.) The run takes about an hour, so main often
+        # moves meanwhile: on December 10, 2026 a page change merged during the run and the rebase stopped on the
+        # generated pages, so December's data was never saved. Now, when the rebase stops, the refresh starts over
+        # from the new main with the same downloaded files and the same website checks, runs every check again,
+        # and tries once more (three times at most).
         if: github.ref == 'refs/heads/main'
         run: |
           if [ -z "$(git status --porcelain)" ]; then
@@ -65,8 +56,27 @@ jobs:
           month="$(date +%B\ %Y)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/county-links.json "$RUNNER_TEMP/county-links.json"
           git add -A
           git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
-          git commit -m "Refresh the county pages from the federal directories ($month)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git commit -q -m "Refresh the county pages from the federal directories ($month)"
+          for try in 1 2 3; do
+            git fetch -q origin main
+            if git rebase -q origin/main && git push origin HEAD:main; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "main moved during the run; rebuilding on the new main (try $try)"
+            git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/county-links.json" data/county-links.json
+            bash scripts/county_refresh.sh rebuild "$RUNNER_TEMP/src" "$ASOF" > /dev/null
+            bash scripts/county_refresh.sh check
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "Nothing changed after rebuilding on the new main." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git add -A
+            git commit -q -m "Refresh the county pages from the federal directories ($month)"
+          done
+          echo "main kept moving; the refresh was not saved" >> "$GITHUB_STEP_SUMMARY"
+          exit 1
