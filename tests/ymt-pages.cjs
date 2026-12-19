@@ -172,6 +172,44 @@ assert.equal(all(load('help.html').d, 'details[open]').length, 0);
   for (const banned of ['fetch(', 'XMLHttpRequest', 'sendBeacon', 'document.cookie', 'localStorage', 'sessionStorage']) assert(!script.includes(banned), banned);
   // Without the script the search bar stays hidden, so there is never a box that does nothing.
   assert(new JSDOM(fs.readFileSync('help.html', 'utf8')).window.document.querySelector('[data-finder]').hidden);
+  // One-tap searches under the box (December 19, 2026): each fills the box and finds listings.
+  {
+    const { d } = load('help.html');
+    const chips = all(d, '.finder .qpop a[data-q]');
+    assert(chips.length >= 8);
+    for (const want of ['food', 'diapers', 'formula', 'rent', 'child care', 'health insurance', 'postpartum']) {
+      assert(chips.some((a) => a.getAttribute('data-q') === want), want);
+    }
+    for (const a of chips) {
+      a.click();
+      assert.equal(d.getElementById('q').value, a.getAttribute('data-q'));
+      assert(shown(d).length > 0, `"${a.textContent}" finds listings`);
+    }
+    const after = all(d, '.finder .qpop a[data-q]').find((a) => a.getAttribute('data-q') === 'postpartum');
+    after.click();
+    assert(shown(d).some((c) => c.id.endsWith('us-tlc-mama')) && shown(d).some((c) => c.id.endsWith('us-psi')), 'feeling low after a baby finds the hotline and PSI');
+  }
+  // Offices near you by ZIP code, at the top of the help page: shown by the script, sends the ZIP code after the #.
+  {
+    const raw = new JSDOM(fs.readFileSync('help.html', 'utf8')).window.document.querySelector('.hero [data-zipfind]');
+    assert(raw && raw.hidden && raw.getAttribute('data-to') === 'county.html', 'hidden until the script runs');
+    const { d } = load('help.html');
+    const zf = d.querySelector('.hero [data-zipfind]');
+    assert(!zf.hidden);
+    assert.equal(d.querySelector('label[for="helpzip"]').textContent, 'Offices near you: your ZIP code');
+    d.getElementById('helpzip').value = '123';
+    zf.querySelector('button').click();
+    assert.match(zf.querySelector('[role="status"]').textContent, /five digits/);
+  }
+  // A line that takes texts is a Text button that opens her own messages app with the word filled in.
+  {
+    const { d } = load('help.html');
+    assert.equal(d.querySelector('#us-ndvh .actions a.text').getAttribute('href'), 'sms:88788?&body=START');
+    assert.equal(d.querySelector('#us-988 .actions a.text').getAttribute('href'), 'sms:988');
+    assert.equal(d.querySelector('#us-vcl .actions a.text').getAttribute('href'), 'sms:838255');
+    assert(d.querySelector('[id$="us-tlc-mama"] .actions a[href="sms:8338526262"]'));
+    assert.equal(all(d, 'p.textline').length, 0, 'no texting line left as words on the help page');
+  }
 }
 
 // 5. The OhioMom front page: the question, eight things to choose from, "See everything" and the area picker.
@@ -179,11 +217,34 @@ assert.equal(all(load('help.html').d, 'details[open]').length, 0);
 {
   const d = new JSDOM(fs.readFileSync('ohio/index.html', 'utf8')).window.document;
   assert.equal(all(d, '.hero .tile').length, 10, 'eight needs, the holiday page and "See everything"');
-  assert.equal(all(d, '[data-events], [data-poll], .card, .event').length, 0, 'no events, polls or listings on the OhioMom front page');
+  assert.equal(all(d, '[data-events], [data-poll], .event').length, 0, 'no events or polls on the OhioMom front page');
+  // Start here (December 19, 2026): the needs Ohio moms ask for most, each closed until chosen, then its listings with a
+  // call or apply button. The only listings on the front page, and none shows until she picks a need.
+  const start = all(d, '.starthere details.need');
+  assert.equal(start.length, 8, 'eight needs to start from');
+  assert.equal(all(d, '.card').filter((c) => !c.closest('.starthere details.need')).length, 0, 'no listing outside Start here');
+  for (const row of start) {
+    assert(!row.open, `#${row.id} starts closed`);
+    const cards = all(row, 'article.card');
+    assert(cards.length >= 1, `#${row.id}: a listing`);
+    for (const c of cards) {
+      assert(c.querySelector('.actions a[href^="tel:"], .actions a[href^="http"]'), `#${row.id}: a way to act`);
+      assert.match(c.querySelector('.meta').textContent, /Checked against published sources \w+ \d+, \d{4}/, `#${row.id}: its checked date`);
+    }
+    for (const a of all(row, 'a[href]')) {
+      const href = a.getAttribute('href');
+      if (/^(https?:|tel:|sms:|mailto:)/.test(href)) continue;
+      const [page, frag] = href.split('#');
+      assert(fs.existsSync('ohio/' + page), `#${row.id}: ${href} is a page`);
+      if (frag) assert(new JSDOM(fs.readFileSync('ohio/' + page, 'utf8')).window.document.getElementById(frag), `#${row.id}: ${href}`);
+    }
+  }
+  assert.deepEqual(start.map((r) => r.id), ['start-food', 'start-wic', 'start-diapers', 'start-rent', 'start-childcare', 'start-coverage', 'start-heat', 'start-low']);
+  assert(d.querySelector('#start-low a[href="sms:8338526262"]'), 'the maternal mental health line can be texted in one tap');
   assert(d.querySelector('#place') && d.querySelector('[data-region-buttons]'), 'area picker stays');
   const fold = d.querySelector('details.mapfold');
   assert(fold && !fold.open && fold.querySelector('#map'), 'the map opens on request');
-  assert.equal(all(d, 'main > section').length, 2);
+  assert.equal(all(d, 'main > section').length, 3);
 }
 console.log('PASS front pages show no listings, needs open only when chosen, cards fold their details');
 

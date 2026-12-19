@@ -12,6 +12,8 @@ The pages under ohio/ are hand-kept source, so this script writes each picture i
 - Ohio's counties (help.html and counties.html): the 88 counties from ohio/assets/map.json with the six that have their
   own page shaded. On counties.html it is a named picture with the six labeled; on help.html, whose words are
   translated, it is decoration beside the county tiles that say the same.
+- Start here (front page, December 19, 2026): the eight needs Ohio moms ask for most, each closed until chosen, with
+  the listings for it copied card for card from the OhioMom page that keeps them (START_HERE below).
 - A small drawing beside the heading of the pages that have no listings to count (Meet moms, Things to do, Talk to us,
   Tell us, Yoga, All resources): decoration only, drawn for this site.
 
@@ -198,6 +200,79 @@ def ohio_map(page, named):
             f'<figcaption>The six shaded counties have a full local guide: {listed}. Every county is in the list below.</figcaption></figure>')
 
 
+# Start here, on the OhioMom front page (added December 19, 2026). Benchmarked on benefits.ohio.gov, Help Me Grow, 211
+# and findhelp.org, which put the few things most families need first, each one tap from a phone call or an
+# application. Each need opens to the listings themselves, copied card for card from the OhioMom help page that keeps
+# them (with their buttons and checked dates), so the two can never disagree: change the listing there and run this
+# script. (id, icon, what she needs, [(page, listing name)], where to see more, the words of that link)
+START_HERE = [
+    ('start-food', '🧺', 'Food, cash or Medicaid', [('help/bills.html', 'Food, cash and Medicaid: one application')],
+     'help/bills.html', 'More help with food and bills'),
+    ('start-wic', '🍼', 'WIC: food and formula for babies and kids under 5',
+     [('help/bills.html', 'WIC: food for pregnancy, babies and children under 5')],
+     'help/pregnancy-baby.html#food-diapers-and-a-safe-place-to-sleep', 'Food, diapers and a safe place to sleep'),
+    ('start-diapers', '🧷', 'Diapers', [('help/pregnancy-baby.html', 'Free diapers from a diaper bank')],
+     'help/pregnancy-baby.html#food-diapers-and-a-safe-place-to-sleep', 'Food, diapers and a safe place to sleep'),
+    ('start-rent', '🔑', 'Rent or an eviction notice',
+     [('help/housing.html', 'Got an eviction notice? Start here'),
+      ('help/housing.html', 'Emergency help for families from your county (PRC)')],
+     'help/housing.html#rent', 'More help with rent and housing'),
+    ('start-childcare', '🧸', 'Child care', [('help/single-parent.html', 'Help paying for child care')],
+     'help/single-parent.html', 'More for parenting on your own'),
+    ('start-coverage', '🩺', 'Health coverage when you are pregnant',
+     [('help/pregnancy-baby.html', 'Health coverage during pregnancy and after birth')],
+     'help/pregnancy-baby.html#coverage-and-prenatal-care', 'Coverage and prenatal care'),
+    ('start-heat', '🔥', 'Heat and electric bills', [('help/bills.html', 'Help with heating and electric bills (HEAP)')],
+     'help/bills.html', 'More help with food and bills'),
+    ('start-low', '☕', 'Feeling low after a baby',
+     [('wellbeing.html', 'National Maternal Mental Health Hotline'), ('wellbeing.html', 'Postpartum Support International')],
+     'wellbeing.html', 'More people to talk to'),
+]
+START_INTRO = ('<h2 id="start-h">Start here</h2><p class="small">What Ohio moms ask for most, with who to call or where to '
+               'apply first. Tap one to open it.</p>')
+
+
+def listing(page, name):
+    """The card for one listing on an OhioMom page, by its name, with its links made to work from the front page."""
+    text = BLOCK.sub('', (OHIO / page).read_text(encoding='utf-8'))
+    m = re.search(r'<article class="card"[^>]*><h3>' + re.escape(html.escape(name, quote=True)) + r'</h3>.*?</article>', text, re.S)
+    if not m:
+        sys.exit(f'Start here: no listing named {name!r} on ohio/{page}')
+    folder = page.rsplit('/', 1)[0] + '/' if '/' in page else ''
+
+    def fix(h):
+        href = h.group(1)
+        if not folder or re.match(r'^(?:[a-z]+:|#|/)', href):
+            return h.group(0)
+        parts = (folder + href).split('/')
+        out = []
+        for part in parts:
+            if part == '..' and out and out[-1] != '..':
+                out.pop()
+            else:
+                out.append(part)
+        return f'href="{"/".join(out)}"'
+    return re.sub(r'href="([^"]*)"', fix, m.group(0))
+
+
+def start_here(page, text):
+    rows = ''
+    for rid, ico, label, items, more, more_label in START_HERE:
+        cards = ''.join(listing(p, n) for p, n in items)
+        n = len(items)
+        rows += (f'<details class="need" id="{rid}"><summary><h3><span class="sico" aria-hidden="true">{ico}</span> '
+                 f'{html.escape(label)}</h3><span class="nsum">{html.escape(" · ".join(name for _, name in items))}</span>'
+                 f'<span class="ncount">{n} option{"s" if n != 1 else ""}</span></summary><div class="cards">{cards}</div>'
+                 f'<p class="small"><a href="{more}">{html.escape(more_label)}</a></p></details>')
+    return f'<section class="wrap starthere" aria-labelledby="start-h">{START_INTRO}<div class="needs">{rows}</div></section>'
+
+
+def before(anchor):
+    def where(text):
+        return text.index(anchor)
+    return where
+
+
 def hero_end(text):
     """Where the end of the page's hero is: just before the first </div></section> after <section class="hero."""
     start = text.index('<section class="hero')
@@ -221,6 +296,7 @@ COUNTIES_HERO = '<section class="hero slim"><div class="wrap"><h1>Find your coun
 
 # page: [(where it goes, what it draws)]. Each block is written fresh from the page as it stands without its blocks.
 PLAN = {
+    'index.html': [(before('<section class="wrap near">'), start_here)],
     'help.html': [(after(COUNTY_P), lambda p, t: ohio_map(p, False))],
     'counties.html': [(hero_end, lambda p, t: ohio_map(p, True))],
     'help/housing.html': [(hero_end, glance_rows)],

@@ -379,6 +379,21 @@ def split_first(text):
     return text.strip(), ''
 
 
+TEXT_LINE = re.compile(r'^Text (?:([A-Za-z]+) to )?(\+?\d[\d -]{1,16}\d)$')
+
+
+def sms_href(text):
+    """A listing's texting line ("Text START to 88788", "Text 838255", "Text 988") as a one-tap Text button, as 211,
+    988 and the crisis lines' own sites offer (December 19, 2026). The word to send is filled in; the visitor's own
+    messages app opens and she presses Send. A country page's local number works the same way inside that country.
+    '' when the line says something else (two numbers, WhatsApp), which then stays as words."""
+    m = TEXT_LINE.match(text or '')
+    if not m:
+        return ''
+    word, number = m.group(1), re.sub(r'[ -]', '', m.group(2))
+    return f'sms:{number}' + (f'?&body={word}' if word else '')
+
+
 def card(r, root='', cid=None):
     """A short card: the name, one line, and the buttons. Everything else waits behind "More about this"."""
     rid = esc(cid or r['id'])
@@ -386,11 +401,14 @@ def card(r, root='', cid=None):
     cls = 'card urgent' if r.get('urgent') else 'card'
     closes = f' data-closes="{esc(r["closes"])}"' if r.get('closes') else ''
     out = [f'<article class="{cls}" id="{rid}"{closes}><h3>{esc(r["name"])}</h3><p class="short">{esc(short)}</p>']
-    if r.get('text'):
+    sms = sms_href(r.get('text', ''))
+    if r.get('text') and not sms:
         out.append(f'<p class="textline">{esc(r["text"])}</p>')
     acts = []
     if r.get('phone'):
         acts.append(f'<a class="btn call" href="{dial_href(r)}">Call {esc(r["phone"])}</a>')
+    if sms:
+        acts.append(f'<a class="btn text" href="{esc(sms)}">{esc(r["text"])}</a>')
     if r.get('url'):
         acts.append(f'<a class="btn" href="{esc(r["url"])}" rel="noopener">Website</a>')
     out.append('<p class="actions">' + ''.join(acts) + '</p>')
@@ -608,6 +626,9 @@ def icon_summary(caption, points, root=''):
 # checked to find listings on the help page (tests/mylist.cjs checks it stays that way).
 QUICK_SEARCHES = [('Diapers', 'diapers'), ('Formula', 'formula'), ('Rent', 'rent'), ('Child care', 'child+care'),
                   ('Heat bill', 'heat'), ('Health insurance', 'health+insurance'), ('Free legal help', 'lawyer')]
+# The help page's one-tap searches (December 19, 2026): the front page's, plus food and feeling low after a baby, the
+# needs findhelp.org, 211 and Postpartum Support International put first. tests/ymt-pages.cjs checks each finds listings.
+HELP_SEARCHES = [('Food', 'food')] + QUICK_SEARCHES[:6] + [('After a baby: feeling low', 'postpartum')] + QUICK_SEARCHES[6:]
 
 
 def build_index(data):
@@ -719,7 +740,11 @@ def build_help(data):
             'every state. For your state\'s own offices, <a href="states.html">choose your state</a>. '
             'Someone you love in jail or prison? <a href="inside.html">Start here</a>.')
     glance = needs_glance(''.join(rows), 'At a glance: every need on this page')
-    body = (hero('Find help', lede, glance) + finder('Search every listing', 'shelter, rent, WIC, child care…') + needs(''.join(rows))
+    # Local offices by ZIP code, as 211 and findhelp.org ask first (December 19, 2026): the listings here are national,
+    # and the county page has the WIC office, health department, housing help and legal aid near her.
+    near = zip_find('helpzip', 'Offices near you: your ZIP code', 'county.html')
+    body = (hero('Find help', lede, near + glance)
+            + finder('Search every listing', 'shelter, rent, WIC, child care…', pop=HELP_SEARCHES) + needs(''.join(rows))
             + topics_section(data) + made_for_you() + '<section class="wrap slim"><p>In danger right now? Call 911. Domestic violence shelter addresses are never listed here, for safety.</p></section>')
     return page(data, 'help.html', 'Find help for moms',
                 'Free national help for moms: crisis lines, housing and shelter, food and bills, pregnancy and baby, kids who learn differently and single parents.', body,
@@ -2179,14 +2204,21 @@ def county_pick(data, s):
         f'<option value="{code}/{county_slug(c["name"])}.html">{esc(c["name"])}</option>' for c in counties)
     # Or a ZIP code (December 19, 2026): the front page's ZIP lookup (county.html#zip=, assets/county.js), for the mom who
     # does not know her county's name. Hidden until the script shows it, so there is never a box that does nothing.
-    zipbox = ('<div class="quickfind statezip" data-zipfind data-to="../county.html" hidden><div class="qf">'
-              '<label for="statezip">Or type your ZIP code</label><span class="qrow">'
-              '<input id="statezip" type="search" inputmode="numeric" maxlength="5" autocomplete="postal-code" '
-              'enterkeyhint="go" placeholder="ZIP code" aria-describedby="statezipmsg">'
-              '<button class="btn big" type="button">Find</button></span>'
-              '<span class="qmsg" id="statezipmsg" role="status"></span></div></div>')
+    zipbox = zip_find('statezip', 'Or type your ZIP code', '../county.html')
     return (f'<div class="statepick"><label for="countypick">Local help in your {noun}</label>'
             f'<select id="countypick" data-state-pick>{options}</select><a href="#counties">See the list</a></div>{zipbox}')
+
+
+def zip_find(box_id, label, to):
+    """A ZIP code box that opens the county page for that ZIP code (county.html#zip=, assets/county.js; the ZIP code goes
+    after the # and is never sent). Hidden until assets/ymt.js shows it, so there is never a box that does nothing.
+    On state pages and, from December 19, 2026, the help page."""
+    return (f'<div class="quickfind statezip" data-zipfind data-to="{to}" hidden><div class="qf">'
+            f'<label for="{box_id}">{esc(label)}</label><span class="qrow">'
+            f'<input id="{box_id}" type="search" inputmode="numeric" maxlength="5" autocomplete="postal-code" '
+            f'enterkeyhint="go" placeholder="ZIP code" aria-describedby="{box_id}msg">'
+            '<button class="btn big" type="button">Find</button></span>'
+            f'<span class="qmsg" id="{box_id}msg" role="status"></span></div></div>')
 
 
 def county_list(data, s):

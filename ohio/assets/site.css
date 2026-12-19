@@ -273,6 +273,11 @@ body.county .brandline{font-weight:700;margin:0 0 .4rem}
 /* Christmas help that has closed: the line the page adds after the deadline (ohio/assets/site.js) */
 .closedtag{display:inline-block;margin:.2rem 0 .4rem;padding:.15rem .7rem;border:1px solid #8a5a00;border-radius:2rem;background:#fff4d6;color:#4d3200;font-size:.88rem;font-weight:700}
 li .closedtag{margin:0 0 0 .3rem}
+/* Start here on the front page (scripts/ohio_visuals.py, December 19, 2026): the needs Ohio moms ask for most, each opening to its listings. */
+.starthere{margin-top:1.4rem}.starthere>.small{margin:.2rem 0 .3rem}
+.starthere .need>summary h3{grid-area:title;align-self:end;min-width:0;font-family:inherit;font-size:1.08rem;line-height:1.25;margin:0;letter-spacing:0}
+.starthere .sico{margin-right:.15rem}.starthere .need>p.small{margin:0 1rem 1rem}
+@media (max-width:760px){.starthere .need>p.small{margin:0 .7rem 1rem}}
 /* home-extras:start. Front-page picture and affirmations. Copied from templates/home-extras.css by scripts/home_extras.py; edit the template. */
 .herotop{display:flex;align-items:center;gap:1rem 2.2rem}
 .herotext{flex:1 1 0;min-width:0}

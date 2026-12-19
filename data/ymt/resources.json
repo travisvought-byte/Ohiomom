@@ -124,6 +124,7 @@
     "https://988lifeline.org/"
    ],
    "reviewed_on": "2026-11-15",
+   "text": "Text 988",
    "phone": "988",
    "urgent": true,
    "chip": "Suicide and crisis line"
@@ -597,6 +598,7 @@
     "https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline"
    ],
    "reviewed_on": "2026-11-15",
+   "text": "Text 833-852-6262",
    "phone": "833-852-6262",
    "phone_label": "1-833-TLC-MAMA",
    "urgent": true
@@ -656,6 +658,7 @@
     "https://parentsanonymous.org/helplines"
    ],
    "reviewed_on": "2026-11-15",
+   "text": "Text 855-427-2736",
    "phone": "855-427-2736"
   },
   {
