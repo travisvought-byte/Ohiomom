@@ -186,7 +186,7 @@ async function loadDirectory(hash = '', { missing = [], area = null } = {}) {
       assert(c.querySelector(':scope > details.more') && !c.querySelector('details[open]'), `${name}: details start closed`);
       assert(!c.id && !c.querySelector('[id]'), `${name}: no ids are copied in`);
       assert(!c.querySelector('a[target]') && !c.querySelector('a.report'), `${name}: every card behaves alike`);
-      for (const a of all(c, 'a[href]')) assert(/^(https:|tel:|mailto:)/.test(a.getAttribute('href')), `${name}: ${a.getAttribute('href')}`);
+      for (const a of all(c, 'a[href]')) assert(/^(https:|tel:|sms:|mailto:)/.test(a.getAttribute('href')), `${name}: ${a.getAttribute('href')}`);
     }
     // Links that were relative on their own page still work from here.
     const prc = all(d, '[data-directory-list] article.card').find((c) => c.querySelector('h3').textContent.startsWith('Emergency help for families'));

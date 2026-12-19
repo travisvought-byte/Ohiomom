@@ -156,10 +156,11 @@ class SiteTests(unittest.TestCase):
                         # The front page's two quick boxes (December 19, 2026) open the help page or county.html with
                         # what was typed after the #, which a browser never sends.
                         # A state page adds a ZIP box that opens county.html#zip= the same way, and a box that
-                        # narrows its own list of counties (December 19, 2026).
+                        # narrows its own list of counties (December 19, 2026), and so does the help page.
                         rel = path.relative_to(ROOT).as_posix()
                         allowed = ({('search', 'zip')} if path.name == 'county.html' else
                                    {('search', 'homeq'), ('search', 'homezip')} if rel == 'index.html' else
+                                   {('search', 'q'), ('search', 'helpzip')} if rel == 'help.html' else
                                    {('search', 'q'), ('search', 'statezip'), ('search', 'countyq')} if re.fullmatch(r'states/[a-z]{2}\.html', rel)
                                    else {('search', 'q')})
                         self.assertIn((a.get('type'), a.get('id')), allowed, f'{path}: unexpected <input>')
@@ -175,7 +176,7 @@ class SiteTests(unittest.TestCase):
         for path in PAGES:
             for tag, a in parse(path).tags:
                 href = a.get('href') if tag in ('a', 'link') else a.get('src') if tag == 'script' else None
-                if not href or href.startswith(('http://', 'https://', 'mailto:', 'tel:')):
+                if not href or href.startswith(('http://', 'https://', 'mailto:', 'tel:', 'sms:')):
                     continue
                 target_part, _, frag = href.partition('#')
                 if target_part.startswith('/'):
@@ -433,6 +434,13 @@ class SiteTests(unittest.TestCase):
         """The front page asks what she needs. Listings appear only after she chooses."""
         for rel, choices in (('index.html', 10), ('ohio/index.html', 10)):
             text = (ROOT / rel).read_text(encoding='utf-8')
+            if rel == 'ohio/index.html':
+                # OhioMom's Start here (December 19, 2026): eight needs, each closed until she picks it, with the
+                # listings for it inside. Nothing else on the page is a listing.
+                start = re.search(r'<section class="wrap starthere".*?</section>', text, re.S).group(0)
+                self.assertEqual(start.count('<details class="need"'), 8)
+                self.assertNotRegex(start, r'<details[^>]*\sopen', 'Start here opens only when asked')
+                text = text.replace(start, '')
             self.assertNotIn('class="card', text, f'{rel}: a front page shows no listing cards')
             self.assertEqual(text.count('class="tile '), choices, f'{rel}: the needs to choose from')
         home = (ROOT / 'index.html').read_text(encoding='utf-8')
