@@ -40,6 +40,7 @@ import io
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 import zipfile
 from collections import Counter, defaultdict
@@ -1008,6 +1009,28 @@ def candidate_urls(src):
 
 
 # ------------------------------------------------------------------ fetching
+def download(url, tries=5):
+    """One federal file. A busy server (HTTP 429 or 5xx) or a dropped connection is tried again, up to TRIES times,
+    waiting longer each time: on December 10, 2026 one 503 from a federal server ended the whole monthly refresh."""
+    import time
+    req = urllib.request.Request(url, headers={'User-Agent': 'YogaMomTalk county data build (+https://www.yogamomtalk.com/about.html)'})
+    for attempt in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500 or attempt == tries:
+                raise
+            why = f'HTTP {e.code}'
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if attempt == tries:
+                raise
+            why = str(e)
+        wait = 30 * attempt
+        print(f'  {why}; trying again in {wait} seconds ({attempt} of {tries})', flush=True)
+        time.sleep(wait)
+
+
 def fetch(src):
     src.mkdir(parents=True, exist_ok=True)
     (src / 'hud').mkdir(exist_ok=True)
@@ -1018,9 +1041,7 @@ def fetch(src):
         if dest.exists() and dest.stat().st_size > 0:
             continue
         print('fetching', name, flush=True)
-        req = urllib.request.Request(url, headers={'User-Agent': 'YogaMomTalk county data build (+https://www.yogamomtalk.com/about.html)'})
-        with urllib.request.urlopen(req, timeout=180) as resp:
-            blob = resp.read()
+        blob = download(url)
         if member:
             blob = zipfile.ZipFile(io.BytesIO(blob)).read(member)
         dest.write_bytes(blob)

@@ -178,10 +178,10 @@
   },
   {
    "id": "dew-autism-schol",
-   "title": "Autism Scholarship Program: information for parents",
-   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship-Program/Autism-Scholarship-Program-Information-for-Parents",
+   "title": "Autism Scholarship",
+   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship",
    "publisher": "Ohio Department of Education and Workforce",
-   "reviewed_on": "2026-11-08"
+   "reviewed_on": "2026-12-19"
   },
   {
    "id": "dew-jpsn",
@@ -469,6 +469,13 @@
    "url": "https://education.ohio.gov/Topics/Special-Education/Students-with-Disabilities/Deaf-and-Hearing-Impaired-%E2%80%94-Information-and-Resour",
    "publisher": "Ohio Department of Education and Workforce",
    "reviewed_on": "2026-11-08"
+  },
+  {
+   "id": "ocdb-dhh-family",
+   "title": "Family Engagement for the Deaf and Hard of Hearing",
+   "url": "https://deafandblindoutreach.org/family-engagement-dhh",
+   "publisher": "The Outreach Center for Deafness and Blindness (OCALI)",
+   "reviewed_on": "2026-12-19"
   },
   {
    "id": "dew-blind",
@@ -1173,11 +1180,11 @@
    "scope": "OH",
    "name": "Autism Scholarship Program",
    "org": "Ohio Department of Education and Workforce",
-   "what": "Pays for special education from approved providers for children whose school district has found autism and written an IEP.",
-   "how": "Read the parent information. Then check with your district that your child's IEP lists autism before you apply.",
-   "phone": "",
-   "phone_label": "",
-   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship-Program/Autism-Scholarship-Program-Information-for-Parents",
+   "what": "Pays for special education from approved providers for children with autism, from age 3. A child qualifies with an IEP for autism from the home school district, or with a private autism diagnosis written into an Autism Education Plan by that district.",
+   "how": "Read the state's page, then ask your school district for an IEP or an Autism Education Plan before you apply.",
+   "phone": "614-728-3480",
+   "phone_label": "Autism Scholarship Program",
+   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship",
    "stages": [
     "school"
    ],
@@ -1236,12 +1243,12 @@
    "id": "oh-osd",
    "scope": "OH",
    "name": "Help for Ohio children who are deaf or hard of hearing",
-   "org": "Ohio School for the Deaf statewide services",
-   "what": "The Ohio School for the Deaf helps families and local schools across the state, not just its own students. Ohio Hands & Voices and parent mentors who know hearing loss are also available.",
-   "how": "Read the state's list of programs, then ask your school district or Help Me Grow to connect you with statewide services.",
+   "org": "The Outreach Center for Deafness and Blindness (OCALI, with the Ohio Department of Education)",
+   "what": "A statewide center that helps families of children who are deaf or hard of hearing find information, parent mentors and support, from early intervention through school. Its free guide, Your Child's Journey, explains communication choices and Ohio's education and health systems.",
+   "how": "Open the family page, read Your Child's Journey, and ask for a parent mentor in your area.",
    "phone": "",
    "phone_label": "",
-   "url": "https://education.ohio.gov/Topics/Special-Education/Students-with-Disabilities/Deaf-and-Hearing-Impaired-%E2%80%94-Information-and-Resour",
+   "url": "https://deafandblindoutreach.org/family-engagement-dhh",
    "stages": [
     "early",
     "school"
@@ -1250,7 +1257,7 @@
     "sensory"
    ],
    "sources": [
-    "dew-deaf"
+    "ocdb-dhh-family"
    ]
   },
   {
