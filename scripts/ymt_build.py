@@ -471,12 +471,15 @@ NO_MATCH_US = 'Nothing matches. Try another word, or dial 211 and say what you n
 NO_MATCH_WORLD = 'Nothing matches. Try another word, or open Get help now.'
 
 
-def finder(what, hint, none=NO_MATCH_US):
+def finder(what, hint, none=NO_MATCH_US, pop=()):
     """Search and "Show everything" for a page of needs. It only hides and shows what is already on the page.
-    none: the line shown when nothing matches (assets/ymt.js reads it from the page)."""
+    none: the line shown when nothing matches (assets/ymt.js reads it from the page). pop: (label, word) pairs shown as
+    one-tap searches under the box, as 211 and findhelp.org show their most-asked needs (state pages, December 19, 2026)."""
+    chips = ('<p class="qpop"><span class="qpoplabel">Often searched:</span> '
+             + ' '.join(f'<a href="#q={q}" data-q="{esc(q.replace("+", " "))}">{esc(t)}</a>' for t, q in pop) + '</p>') if pop else ''
     return (f'<section class="wrap finder" id="everything" data-finder data-none="{esc(none)}" hidden><label for="q">{esc(what)}</label>'
             f'<div class="finderrow"><input id="q" type="search" placeholder="{esc(hint)}" autocomplete="off" enterkeyhint="search">'
-            f'<button type="button" class="btn" data-show-all aria-pressed="false">Show everything</button></div>'
+            f'<button type="button" class="btn" data-show-all aria-pressed="false">Show everything</button></div>{chips}'
             f'<p class="quiet" data-count role="status"></p>'
             f'<p class="quiet">Nothing you type here is sent or saved.</p></section>')
 
@@ -1889,7 +1892,7 @@ def build_state(data, s):
             intro += (f' This page is the U.S. state. Looking for the country? '
                       f'<a href="../countries/{c["slug"]}.html">{esc(c["name"])}</a>.')
     body = (hero(f'{esc(s["name"])}: help for moms', intro, county_pick(data, s) + local, 'slim')
-            + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…') + needs(rows)
+            + finder(f'Search every {s["name"]} listing', 'shelter, rent, WIC, child care…', pop=QUICK_SEARCHES) + needs(rows)
             + county_list(data, s) + native_line(s, extra=community_lines(s))
             + '<section class="wrap slim"><p><strong>Meet other moms.</strong> Find a group near you or online. <a href="../connect.html">Meet moms</a></p></section>'
             + featured_slot(data, s['abbr'], s['name']) + kind_word('#take-care', '../')
@@ -2174,8 +2177,16 @@ def county_pick(data, s):
     noun = county_noun(s['abbr'])
     options = f'<option value="">Choose your {noun}</option>' + ''.join(
         f'<option value="{code}/{county_slug(c["name"])}.html">{esc(c["name"])}</option>' for c in counties)
+    # Or a ZIP code (December 19, 2026): the front page's ZIP lookup (county.html#zip=, assets/county.js), for the mom who
+    # does not know her county's name. Hidden until the script shows it, so there is never a box that does nothing.
+    zipbox = ('<div class="quickfind statezip" data-zipfind data-to="../county.html" hidden><div class="qf">'
+              '<label for="statezip">Or type your ZIP code</label><span class="qrow">'
+              '<input id="statezip" type="search" inputmode="numeric" maxlength="5" autocomplete="postal-code" '
+              'enterkeyhint="go" placeholder="ZIP code" aria-describedby="statezipmsg">'
+              '<button class="btn big" type="button">Find</button></span>'
+              '<span class="qmsg" id="statezipmsg" role="status"></span></div></div>')
     return (f'<div class="statepick"><label for="countypick">Local help in your {noun}</label>'
-            f'<select id="countypick" data-state-pick>{options}</select><a href="#counties">See the list</a></div>')
+            f'<select id="countypick" data-state-pick>{options}</select><a href="#counties">See the list</a></div>{zipbox}')
 
 
 def county_list(data, s):
@@ -2186,11 +2197,21 @@ def county_list(data, s):
     code = s['abbr'].lower()
     items = ''.join(f'<li><a href="{code}/{county_slug(c["name"])}.html">{esc(c["name"])}</a></li>' for c in counties)
     many = county_noun(s['abbr'], plural=True)
+    one = county_noun(s['abbr'])
+    # A long list narrows as she types (December 19, 2026), so a phone need not scroll past a hundred names. Hidden until
+    # the script shows it; the full list of links stays on the page for everyone and for search engines.
+    narrow = ''
+    if len(counties) > 12:
+        narrow = (f'<div class="countyfilter" data-countyfilter data-one="1 {esc(one)} matches." data-many=" {esc(many)} match." hidden>'
+                  f'<label for="countyq">Find your {esc(one)}</label>'
+                  f'<input id="countyq" type="search" autocomplete="off" enterkeyhint="search" placeholder="Type its name" '
+                  f'aria-controls="countylist" aria-describedby="countyqmsg">'
+                  f'<span class="qmsg" id="countyqmsg" role="status"></span></div>')
     whose = (f'for each of {esc(s["name"])}\'s {len(counties)} {esc(many)}' if len(counties) > 1
              else f'for {"the " if s["name"].startswith("District") else ""}{esc(s["name"])}')
     return (f'<section class="wrap" id="counties"><h2>Local help by {esc(county_noun(s["abbr"]))}</h2>'
             f'<p class="quiet">Public housing, housing counselors, legal aid, health centers, school districts and Head Start, '
-            f'{whose}.</p>{state_glance(s, len(counties), many)}<ul class="statelist countylist">{items}</ul></section>')
+            f'{whose}.</p>{state_glance(s, len(counties), many)}{narrow}<ul class="statelist countylist" id="countylist">{items}</ul></section>')
 
 
 def state_glance(s, n_counties, many):

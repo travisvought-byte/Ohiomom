@@ -345,6 +345,18 @@ li .closedtag{margin:0 0 0 .3rem}
 .qpop a{display:inline-flex;align-items:center;min-height:2.2rem;padding:.15rem .75rem;border:1.5px solid var(--line);border-radius:2rem;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
 .qpop a:hover,.qpop a:focus-visible{border-color:var(--teal);color:var(--teal)}
 .qmsg{min-height:1.2em;font-size:.95rem;font-weight:600}
+/* State pages (December 19, 2026): ZIP box under the county picker, and a box that narrows a long county list */
+.statezip{margin-top:.9rem;max-width:22rem;grid-template-columns:1fr}
+.finder .qpop{margin:.6rem 0 .2rem}
+.countyfilter[hidden]{display:none}
+.countyfilter{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;margin:1rem 0 .8rem;max-width:34rem}
+.countyfilter label{font-weight:800}
+.countyfilter input{flex:1 1 12rem;min-width:0;min-height:2.9rem}
+.countyfilter .qmsg{flex-basis:100%}
+.countylist li[hidden]{display:none}
+.countyfilter input{font:inherit;color:var(--ink);background:#fff;border:1.5px solid #877a90;border-radius:.8rem;padding:.6rem .8rem}
+.countyfilter input:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+@media print{.countyfilter,.statezip{display:none!important}}
 /* home-extras:start. Front-page picture and affirmations. Copied from templates/home-extras.css by scripts/home_extras.py; edit the template. */
 .herotop{display:flex;align-items:center;gap:1rem 2.2rem}
 .herotext{flex:1 1 0;min-width:0}

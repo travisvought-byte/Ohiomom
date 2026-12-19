@@ -64,6 +64,45 @@
     quick.hidden = false;
   }
 
+  // A state page's ZIP box (December 19, 2026): the same lookup as the front page's ZIP box, from a page one folder
+  // down. The ZIP code goes after the # and is never sent.
+  document.querySelectorAll('[data-zipfind]').forEach(function (zf) {
+    var input = zf.querySelector('input');
+    var msg = zf.querySelector('[role="status"]');
+    function goZip() {
+      var z = input.value.replace(/\D/g, '');
+      if (z.length !== 5) { msg.textContent = 'A ZIP code has five digits.'; input.focus(); return; }
+      window.location.href = zf.getAttribute('data-to') + '#zip=' + z;
+    }
+    zf.querySelector('button').addEventListener('click', goZip);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { goZip(); } });
+    zf.hidden = false;
+  });
+
+  // A long county list narrows as she types: a name matches where any of its words starts ("lake" finds Lake and
+  // Salt Lake). The links all stay in the page; this only hides the ones that do not match.
+  document.querySelectorAll('[data-countyfilter]').forEach(function (cf) {
+    var input = cf.querySelector('input');
+    var msg = cf.querySelector('[role="status"]');
+    var list = document.getElementById(input.getAttribute('aria-controls'));
+    if (!list) { return; }
+    var items = Array.prototype.slice.call(list.querySelectorAll('li'));
+    var norm = function (t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+    var names = items.map(function (li) { return norm(li.textContent); });
+    input.addEventListener('input', function () {
+      var t = norm(input.value);
+      var n = 0;
+      items.forEach(function (li, i) {
+        var ok = t === ' ' || names[i].indexOf(t) !== -1;
+        li.hidden = !ok;
+        if (ok) { n++; }
+      });
+      msg.textContent = t === ' ' ? '' : n === 1 ? cf.getAttribute('data-one') : n ? n + cf.getAttribute('data-many')
+        : 'No match. Check the spelling, or type your ZIP code at the top of the page.';
+    });
+    cf.hidden = false;
+  });
+
   // Search and "Show everything". This only hides and shows listings that are already on the page.
   // Nothing typed here is sent anywhere or kept.
   var finder = document.querySelector('[data-finder]');
@@ -146,6 +185,17 @@
     finder.hidden = false;
     box.addEventListener('input', apply);
     box.addEventListener('search', apply);
+    // One-tap searches under the box: fill it in and search, and keep the address shareable (#q=word).
+    Array.prototype.forEach.call(finder.querySelectorAll('a[data-q]'), function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        box.value = a.getAttribute('data-q');
+        apply();
+        if (window.history && history.replaceState) {
+          history.replaceState(null, '', '#q=' + encodeURIComponent(box.value).replace(/%20/g, '+'));
+        }
+      });
+    });
     allButton.addEventListener('click', function () {
       showAll = !showAll;
       rows.forEach(function (row) { row.open = showAll; });

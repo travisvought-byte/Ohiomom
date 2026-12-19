@@ -155,8 +155,13 @@ class SiteTests(unittest.TestCase):
                         # nowhere to send what is typed.
                         # The front page's two quick boxes (December 19, 2026) open the help page or county.html with
                         # what was typed after the #, which a browser never sends.
+                        # A state page adds a ZIP box that opens county.html#zip= the same way, and a box that
+                        # narrows its own list of counties (December 19, 2026).
+                        rel = path.relative_to(ROOT).as_posix()
                         allowed = ({('search', 'zip')} if path.name == 'county.html' else
-                                   {('search', 'homeq'), ('search', 'homezip')} if path.relative_to(ROOT).as_posix() == 'index.html' else {('search', 'q')})
+                                   {('search', 'homeq'), ('search', 'homezip')} if rel == 'index.html' else
+                                   {('search', 'q'), ('search', 'statezip'), ('search', 'countyq')} if re.fullmatch(r'states/[a-z]{2}\.html', rel)
+                                   else {('search', 'q')})
                         self.assertIn((a.get('type'), a.get('id')), allowed, f'{path}: unexpected <input>')
                         self.assertNotIn('name', a, f'{path}: the search field must not have a name')
         js = (ROOT / 'assets' / 'ymt.js').read_text(encoding='utf-8')
@@ -184,8 +189,8 @@ class SiteTests(unittest.TestCase):
                     # The county finder reads a county's code, or a state's two letters, from the address.
                     self.assertTrue(frag in COUNTY_CODES or frag.upper() in STATE_CODES or frag in ids.get(target, set()),
                                     f'{path}: no county {href}')
-                elif frag.startswith('q=') and target.name == 'help.html':
-                    continue  # help.html#q=word searches the help page for the word (assets/ymt.js)
+                elif frag.startswith('q=') and (target.name == 'help.html' or 'data-finder' in target.read_text(encoding='utf-8')):
+                    continue  # help.html#q=word, and #q=word on a state page, search that page for the word (assets/ymt.js)
                 elif frag and target.suffix == '.html':
                     self.assertIn(frag, ids.get(target, set()), f'{path}: missing anchor {href}')
 
