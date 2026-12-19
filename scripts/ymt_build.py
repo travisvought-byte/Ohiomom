@@ -752,17 +752,20 @@ def campaigns_map(data, by):
 
 def christmas_when(nat):
     """When Christmas help closes, from the listings on the page: Angel Tree sign-ups in the fall, Toys for Tots
-    campaigns from the end of November into December, Operation Santa's postmark date, and 211 any day."""
+    campaigns from the end of November into December, Operation Santa's postmark date while the listing gives one, and
+    211 any day. A passed postmark date comes off the listing (owner direction, December 19, 2026: take down what has
+    passed), and its step comes off with it until USPS posts the next one."""
     santa = re.search(r'postmarked by ([A-Z][a-z]+ \d{1,2}), (\d{4})', nat['us-operation-santa']['how'])
-    if not santa:
-        sys.exit('scripts/ymt_build.py: the Operation Santa listing no longer gives a postmark date; update christmas_when')
     closes = nat['us-operation-santa'].get('closes', '')
-    if not closes or lib.pretty_date(closes) != f'{santa.group(1)}, {santa.group(2)}':
+    if santa and (not closes or lib.pretty_date(closes) != f'{santa.group(1)}, {santa.group(2)}'):
         sys.exit('scripts/ymt_build.py: the Operation Santa "closes" date no longer matches its postmark date')
+    if closes and not santa:
+        sys.exit('scripts/ymt_build.py: the Operation Santa listing has a "closes" date but no postmark date')
     steps = [('gift', 'In the fall', 'Many Salvation Army <a href="#xmas-gifts--us-angel-tree">Angel Tree</a> sign-ups close.', ''),
-             ('gift', 'Late November and December', '<a href="#toys-for-tots">Toys for Tots campaigns</a> close, each on its own date.', ''),
-             ('letter', santa.group(1), 'Last postmark for a letter to <a href="#xmas-gifts--us-operation-santa">Operation Santa</a>.', closes),
-             ('phone', 'Any day', 'If something has closed, dial <a href="tel:211">211</a> and ask what is still open.', '')]
+             ('gift', 'Late November and December', '<a href="#toys-for-tots">Toys for Tots campaigns</a> close, each on its own date.', '')]
+    if santa:
+        steps.append(('letter', santa.group(1), 'Last postmark for a letter to <a href="#xmas-gifts--us-operation-santa">Operation Santa</a>.', closes))
+    steps.append(('phone', 'Any day', 'If something has closed, dial <a href="tel:211">211</a> and ask what is still open.', ''))
     items = ''.join(f'<li{f" data-closes={chr(34)}{closes_on}{chr(34)} data-closed-text={chr(34)}Closed for 2026{chr(34)}" if closes_on else ""}>'
                     f'{icon(ico)}<span><strong>{esc(when)}</strong> {text}</span></li>' for ico, when, text, closes_on in steps)
     return (f'<section class="wrap"><figure class="when"><figcaption>When Christmas help closes</figcaption>'

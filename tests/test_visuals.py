@@ -106,13 +106,20 @@ class DiagramTests(unittest.TestCase):
                 self.assertNotIn(f'<ul class="{cls}"', text)
         when = re.search(r'<figure class="when">.*?</figure>', read(ROOT / 'christmas.html'), re.S).group(0)
         self.assertIn('<ol role="list">', when)
-        self.assertEqual(len(re.findall(r'<li[ >]', when)), 4)
+        santa = next(r for r in lib.load()['resources'] if r['id'] == 'us-operation-santa')
+        has_date = bool(re.search(r'postmarked by [A-Z][a-z]+ \d{1,2},', santa['how']))
+        self.assertEqual(len(re.findall(r'<li[ >]', when)), 4 if has_date else 3)
 
     def test_christmas_dates_come_from_the_listing(self):
+        # The postmark step shows only while the listing gives a date; a passed date comes off (December 19, 2026).
         data = lib.load()
         santa = next(r for r in data['resources'] if r['id'] == 'us-operation-santa')
-        date = re.search(r'postmarked by ([A-Z][a-z]+ \d{1,2}),', santa['how']).group(1)
-        self.assertIn(f'<strong>{date}</strong>', read(ROOT / 'christmas.html'))
+        found = re.search(r'postmarked by ([A-Z][a-z]+ \d{1,2}),', santa['how'])
+        text = read(ROOT / 'christmas.html')
+        if found:
+            self.assertIn(f'<strong>{found.group(1)}</strong>', text)
+        else:
+            self.assertNotIn('Last postmark for a letter', text)
 
     def test_toys_for_tots_tiles_match_cards(self):
         text = read(ROOT / 'christmas.html')
