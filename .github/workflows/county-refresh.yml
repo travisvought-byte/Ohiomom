@@ -29,8 +29,28 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+      # Last successful refresh's raw files. If a federal server refuses one file this month, the refresh keeps
+      # last month's copy of that file (listed in the run summary) instead of stopping every county page.
+      - name: Restore last refresh's federal files
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/previous
+          key: county-src-${{ github.run_id }}
+          restore-keys: county-src-
       - name: Download the federal directories (about 90 MB)
-        run: python3 scripts/county_data.py "$RUNNER_TEMP/src" --fetch --urls > "$RUNNER_TEMP/urls.txt"
+        run: |
+          python3 scripts/county_data.py "$RUNNER_TEMP/src" --fetch --previous "$RUNNER_TEMP/previous" --urls > "$RUNNER_TEMP/urls.txt"
+          if [ -f "$RUNNER_TEMP/src/reused.txt" ]; then
+            { echo "Kept last refresh's copy of these files (the server refused this month):"; sed 's/^/- /' "$RUNNER_TEMP/src/reused.txt"; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Save this refresh's federal files for next month
+        if: github.ref == 'refs/heads/main'
+        run: rm -rf "$RUNNER_TEMP/previous" && cp -r "$RUNNER_TEMP/src" "$RUNNER_TEMP/previous" && rm -f "$RUNNER_TEMP/previous/reused.txt"
+      - uses: actions/cache/save@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/previous
+          key: county-src-${{ github.run_id }}
       - name: Check every website address again (about half an hour)
         run: python3 scripts/county_links.py "$RUNNER_TEMP/src" --recheck
       - name: Rebuild the county data and the pages
