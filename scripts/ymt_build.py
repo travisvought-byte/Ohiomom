@@ -927,7 +927,7 @@ def build_kinship(data):
 TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
 # Which guides are offered under which need, on the help page and every state page.
 TOPIC_NOTES = {
-    'food-bills': ['wic', 'school-meals', 'immigrant-families'],
+    'food-bills': ['cash-help', 'wic', 'school-meals', 'immigrant-families'],
     'pregnancy-baby': ['pregnancy-coverage', 'kids-health-coverage', 'wic', 'leave-at-work'],
     'single-parent': ['child-care-help', 'child-support', 'tax-credits', 'teen-parents'],
 }
@@ -1154,6 +1154,92 @@ def cc_section(data, root, lang='en'):
             f'<p class="src">{note}</p>')
 
 
+# ---------------------------------------------------------------- cash help for families (TANF), by state
+# Added December 19, 2026: each state's cash assistance program for families (data/ymt/tanf.json), from the
+# Administration for Children and Families' list of state and tribal TANF programs: the program and its page, the agency,
+# the benefits portal, the phone and the local office finder. It shows as a listing in the food and bills row of each
+# state page (ymt_lib.tanf_record) and as two lists on help/cash-help.html and its Spanish twin: every state ("table":
+# "tanf") and the tribal TANF programs ACF lists, state by state ("table": "tanf_tribal"). A link that is not https stays
+# in the data and is not shown.
+def tanf(data):
+    return data.get('tanf') or {'states': {}}
+
+
+def tanf_section(data, root, lang='en'):
+    t = tanf(data)
+    es = lang == 'es'
+    attrs = ' hreflang="en"' if es else ''
+    eng = ' (en inglés)' if es else ''
+    items = ''
+    for s in data['states']:
+        e = t['states'].get(s['abbr'])
+        if not e:
+            continue
+        page = lib.https(e.get('program_url'))
+        prog = f'<a href="{esc(page)}" rel="noopener"{attrs}>{esc(e["program"])}</a>{eng}' if page else esc(e['program'])
+        if lib.https(e.get('program2_url')):
+            prog += (' y ' if es else ' and ') + f'<a href="{esc(e["program2_url"])}" rel="noopener"{attrs}>{esc(e["program2"])}</a>{eng}'
+        parts = []
+        portal = lib.https(e.get('benefits_url'))
+        if portal:
+            parts.append(('Solicite en ' if es else 'Apply through ')
+                         + f'<a href="{esc(portal)}" rel="noopener"{attrs}>{esc(e["benefits_label"])}</a>{eng}')
+        if e.get('phone'):
+            parts.append(('Llame al ' if es else 'Call ') + f'<a href="tel:{esc(e["phone"].replace("-", ""))}">{esc(e["phone"])}</a>')
+        offices = lib.https(e.get('offices_url'))
+        if offices:
+            parts.append(f'<a href="{esc(offices)}" rel="noopener"{attrs}>' + ('oficinas locales' if es else 'local offices')
+                         + f'</a>{eng}')
+        tribes = len(e.get('tribal') or [])
+        if tribes:
+            parts.append(f'<a href="#tribal-{s["abbr"].lower()}">'
+                         + (f'{tribes} programa{"s" if tribes != 1 else ""} tribal{"es" if tribes != 1 else ""}' if es
+                            else f'{tribes} tribal program{"s" if tribes != 1 else ""}') + '</a>')
+        items += (f'<li><a href="{root}states/{s["abbr"].lower()}.html"{attrs}>{esc(s["name"])}</a>: {prog} '
+                  f'({esc(e["agency"])}). ' + '. '.join(parts) + ('.' if parts else '') + '</li>')
+    when = lib.fecha(t['checked_on']) if es else lib.pretty_date(t['checked_on'])
+    upd = lib.fecha(t['acf_updated']) if es else lib.pretty_date(t['acf_updated'])
+    if es:
+        label = 'El programa de ayuda en efectivo para familias de cada estado'
+        note = (f'Revisado el {esc(when)} en la lista de programas TANF estatales y tribales de la Administración para '
+                f'Niños y Familias (actualizada el {esc(upd)}). Cada estado lleva a su página de ayuda, en inglés.')
+    else:
+        label = "Each state's cash help program for families"
+        note = (f'Checked {esc(when)} on the Administration for Children and Families\' list of state and tribal TANF programs '
+                f'(updated {esc(upd)}). Each state links to its page of help.')
+    return f'<ul class="pplist" role="list" aria-label="{esc(label)}">{items}</ul><p class="src">{note}</p>'
+
+
+def tanf_tribal_section(data, root, lang='en'):
+    t = tanf(data)
+    es = lang == 'es'
+    attrs = ' hreflang="en"' if es else ''
+    eng = ' (en inglés)' if es else ''
+    out, total = '', 0
+    for s in data['states']:
+        tribes = (t['states'].get(s['abbr']) or {}).get('tribal') or []
+        if not tribes:
+            continue
+        lis = ''
+        for tr in tribes:
+            total += 1
+            name = (f'<a href="{esc(tr["url"])}" rel="noopener"{attrs}>{esc(tr["name"])}</a>{eng}' if lib.https(tr.get('url'))
+                    else esc(tr['name']))
+            progs = [f'<a href="{esc(u)}" rel="noopener"{attrs}>{esc(lbl)}</a>{eng}' for lbl, u in tr.get('programs', []) if lib.https(u)]
+            lis += f'<li>{name}' + (f': {", ".join(progs)}' if progs else '') + '</li>'
+        out += (f'<h3 id="tribal-{s["abbr"].lower()}">{esc(s["name"])}</h3>'
+                f'<ul class="pplist" role="list" aria-label="' + esc(f'Programas TANF tribales en {s["name"]}' if es
+                                                                     else f'Tribal TANF programs in {s["name"]}') + f'">{lis}</ul>')
+    when = lib.fecha(t['checked_on']) if es else lib.pretty_date(t['checked_on'])
+    if es:
+        note = (f'{total} programas tribales en {out.count("<h3")} estados, revisados el {esc(when)} en la lista de la '
+                'Administración para Niños y Familias.')
+    else:
+        note = (f'{total} tribal programs in {out.count("<h3")} states, checked {esc(when)} on the Administration for Children '
+                'and Families\' list.')
+    return out + f'<p class="src">{note}</p>'
+
+
 # ---------------------------------------------------------------- paid family leave, by state
 # Added December 13, 2026: the 13 states and D.C. that the U.S. Department of Labor counts as having a paid family leave
 # program (data/ymt/paidleave.json), each read on the program's own page. It shows as one line in the pregnancy and new
@@ -1318,7 +1404,8 @@ def chip_es_box(data, s, root='../../'):
             '</details></article></section>')
 
 
-TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section, 'chip': chip_section}
+TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section, 'chip': chip_section,
+          'tanf': tanf_section, 'tanf_tribal': tanf_tribal_section}
 
 
 def topic_checked(data, t):
