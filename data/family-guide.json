@@ -178,10 +178,10 @@
   },
   {
    "id": "dew-autism-schol",
-   "title": "Autism Scholarship Program: information for parents",
-   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship-Program/Autism-Scholarship-Program-Information-for-Parents",
+   "title": "Autism Scholarship",
+   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship",
    "publisher": "Ohio Department of Education and Workforce",
-   "reviewed_on": "2026-11-08"
+   "reviewed_on": "2026-12-19"
   },
   {
    "id": "dew-jpsn",
@@ -1180,11 +1180,11 @@
    "scope": "OH",
    "name": "Autism Scholarship Program",
    "org": "Ohio Department of Education and Workforce",
-   "what": "Pays for special education from approved providers for children whose school district has found autism and written an IEP.",
-   "how": "Read the parent information. Then check with your district that your child's IEP lists autism before you apply.",
-   "phone": "",
-   "phone_label": "",
-   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship-Program/Autism-Scholarship-Program-Information-for-Parents",
+   "what": "Pays for special education from approved providers for children with autism, from age 3. A child qualifies with an IEP for autism from the home school district, or with a private autism diagnosis written into an Autism Education Plan by that district.",
+   "how": "Read the state's page, then ask your school district for an IEP or an Autism Education Plan before you apply.",
+   "phone": "614-728-3480",
+   "phone_label": "Autism Scholarship Program",
+   "url": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/Autism-Scholarship",
    "stages": [
     "school"
    ],
