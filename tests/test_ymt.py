@@ -184,6 +184,8 @@ class SiteTests(unittest.TestCase):
                     # The county finder reads a county's code, or a state's two letters, from the address.
                     self.assertTrue(frag in COUNTY_CODES or frag.upper() in STATE_CODES or frag in ids.get(target, set()),
                                     f'{path}: no county {href}')
+                elif frag.startswith('q=') and target.name == 'help.html':
+                    continue  # help.html#q=word searches the help page for the word (assets/ymt.js)
                 elif frag and target.suffix == '.html':
                     self.assertIn(frag, ids.get(target, set()), f'{path}: missing anchor {href}')
 

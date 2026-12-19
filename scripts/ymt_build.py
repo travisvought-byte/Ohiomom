@@ -601,6 +601,12 @@ def icon_summary(caption, points, root=''):
 
 
 # ---------------------------------------------------------------- pages
+# The front page's "Often searched" words: each opens the help page searched for it (assets/ymt.js, #q=). Each was
+# checked to find listings on the help page (tests/mylist.cjs checks it stays that way).
+QUICK_SEARCHES = [('Diapers', 'diapers'), ('Formula', 'formula'), ('Rent', 'rent'), ('Child care', 'child+care'),
+                  ('Heat bill', 'heat'), ('Health insurance', 'health+insurance'), ('Free legal help', 'lawyer')]
+
+
 def build_index(data):
     """The front page asks one question and shows no listings. Every listing is one choice away.
     Beside the question is the picture, with the day's affirmation in Deborah's speech bubble (scripts/home_extras.py)."""
@@ -622,7 +628,9 @@ def build_index(data):
     quick = ('<div class="quickfind" data-quickfind hidden>'
              '<div class="qf"><label for="homeq">Search for help</label><span class="qrow">'
              '<input id="homeq" type="search" autocomplete="off" enterkeyhint="search" placeholder="Diapers, rent, child care…">'
-             '<button class="btn big" type="button" data-go="search">Search</button></span></div>'
+             '<button class="btn big" type="button" data-go="search">Search</button></span>'
+             '<span class="qpop"><span class="qpoplabel">Often searched:</span> '
+             + ' '.join(f'<a href="help.html#q={q}">{esc(t)}</a>' for t, q in QUICK_SEARCHES) + '</span></div>'
              '<div class="qf"><label for="homezip">Help near you</label><span class="qrow">'
              '<input id="homezip" type="search" inputmode="numeric" maxlength="5" autocomplete="postal-code" '
              'enterkeyhint="go" placeholder="ZIP code" aria-describedby="homezipmsg">'

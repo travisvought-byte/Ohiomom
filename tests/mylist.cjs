@@ -100,6 +100,15 @@ const all = (d, sel) => [...d.querySelectorAll(sel)];
     assert(box && d.querySelector(`label[for="${box.id}"]`), 'labeled');
     assert(!box.hasAttribute('name'), 'no name');
   }
+  // Every "Often searched" word finds listings on the help page.
+  const pops = all(d, '.qpop a');
+  assert(pops.length >= 5);
+  for (const a of pops) {
+    const href = a.getAttribute('href');
+    const page = new JSDOM(fs.readFileSync('help.html', 'utf8'), { url: 'https://www.yogamomtalk.com/' + href, runScripts: 'outside-only' });
+    page.window.eval(ymt);
+    assert.match(page.window.document.querySelector('[data-count]').textContent, /^\d+ of \d+ listings match/, href);
+  }
   z.value = '433';
   d.querySelector('[data-go="zip"]').click();
   assert.equal(d.getElementById('homezipmsg').textContent, 'A ZIP code has five digits.');

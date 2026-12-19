@@ -88,7 +88,9 @@
     nursing: ['breastfeeding'], iep: ['school'], veteran: ['veterans'], military: ['veterans', 'military'],
     xmas: ['christmas'], holiday: ['christmas', 'holiday'], holidays: ['christmas', 'holiday'], toys: ['toy'],
     gifts: ['gift', 'christmas'], presents: ['gift', 'christmas'], present: ['gift', 'christmas'], santa: ['santa'],
-    tots: ['toys for tots'], angel: ['angel tree'], dinner: ['meal'], turkey: ['meal']
+    tots: ['toys for tots'], angel: ['angel tree'], dinner: ['meal'], turkey: ['meal'],
+    crib: ['safe sleep'], cribs: ['safe sleep'], bassinet: ['safe sleep'], sleep: ['safe sleep'], pump: ['breastfeeding'],
+    breastfeed: ['breastfeeding'], postpartum: ['postpartum', 'mental health'], diaper: ['diaper']
   };
   var cards = [];
   rows.forEach(function (row) {
