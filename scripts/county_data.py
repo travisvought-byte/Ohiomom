@@ -1027,7 +1027,7 @@ def download(url, tries=5):
                 raise
             why = str(e)
         wait = 30 * attempt
-        print(f'  {why}; trying again in {wait} seconds ({attempt} of {tries})', flush=True)
+        print(f'  {why}; trying again in {wait} seconds ({attempt} of {tries})', file=sys.stderr, flush=True)
         time.sleep(wait)
 
 
@@ -1040,7 +1040,7 @@ def fetch(src):
         dest = src / name
         if dest.exists() and dest.stat().st_size > 0:
             continue
-        print('fetching', name, flush=True)
+        print('fetching', name, 'from', url, file=sys.stderr, flush=True)  # stdout is the list of addresses (--urls)
         blob = download(url)
         if member:
             blob = zipfile.ZipFile(io.BytesIO(blob)).read(member)

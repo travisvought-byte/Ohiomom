@@ -270,6 +270,45 @@ def check_tanf(data, errors):
                     errors.append(f'{who}: tribal program link is [label, address]')
 
 
+# Heating help (data/ymt/liheap.json): every field comes from ACF's LIHEAP state and territory contact listing.
+def check_liheap(data, errors):
+    """Problems with data/ymt/liheap.json: a state that is not one of the 50 and D.C., no agency, no way to reach the
+    office, a phone that is not NNN-NNN-NNNN (or 211), a source that is not on acf.gov, a staff name or staff email."""
+    from urllib.parse import urlparse
+    h = data.get('liheap') or {}
+    if not h.get('states'):
+        return
+    for key in ('checked_on', 'acf_updated'):
+        try:
+            if date.fromisoformat(h.get(key, '')) > date.today():
+                errors.append(f'liheap: {key} is in the future')
+        except ValueError:
+            errors.append(f'liheap: {key} is YYYY-MM-DD')
+    if urlparse(h.get('acf_source', '')).hostname != 'acf.gov':
+        errors.append('liheap: acf_source is not on acf.gov')
+    codes = {s['abbr'] for s in data['states']}
+    for st, e in h['states'].items():
+        who = f'liheap {st}'
+        if st not in codes:
+            errors.append(f'{who}: not a state code')
+        if not e.get('agency'):
+            errors.append(f'{who}: missing agency')
+        if not (e.get('public_phone') or e.get('tel')):
+            errors.append(f'{who}: needs the public line or the office phone')
+        phones = [e.get('public_phone'), e.get('public_phone2'), e.get('tdd')] + list(e.get('tel') or [])
+        phones += [n for key in ('county_phones', 'area_phones', 'other_phones') for _, n in e.get(key, [])]
+        for p in phones:
+            if p and not lib.PHONE.match(p):
+                errors.append(f'{who}: {p} must be NNN-NNN-NNNN')
+        for key in ('name', 'coordinator', 'staff', 'staff_email'):
+            if e.get(key):
+                errors.append(f'{who}: staff names and work emails stay out (see "_how")')
+        for key in ('web', 'apply_url', 'offices_url', 'public_contact_url'):
+            u = e.get(key)
+            if u and urlparse(u).scheme not in ('http', 'https'):
+                errors.append(f'{who}: {key} is not a web address')
+
+
 # Paid family leave (data/ymt/paidleave.json): a program page must be a government site, or the Connecticut Paid Leave
 # Authority's own site (a state authority whose site is not on .gov).
 PL_HOSTS = {'www.ctpaidleave.org'}
@@ -654,6 +693,7 @@ def main():
     check_postpartum(data, errors)
     check_childcare(data, errors)
     check_tanf(data, errors)
+    check_liheap(data, errors)
     check_paidleave(data, errors)
     check_chip(data, errors)
 
