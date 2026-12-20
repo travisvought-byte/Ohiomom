@@ -1957,6 +1957,84 @@
       "next": "Call the WIC clinic and ask for breastfeeding help; if you are not on WIC yet, ask to apply at the same time.",
       "notes": "The Ohio Department of Health's WIC page, read December 20, 2026, says WIC provides 'nutrition education, breastfeeding education and support'. One listing per county: the county's lowest-numbered clinic in the department's WIC Clinic List (see oh-odh-wic), copied by script from hand/oh-wic-clinics.json into hand/oh-wic-breastfeeding.json. Some counties' clinics share one phone line, so the source is marked offices_share_phones.",
       "offices_share_phones": true
+    },
+    {
+      "id": "oh-lll-ohio-groups",
+      "need": "breastfeeding",
+      "name": "La Leche League of Ohio local groups",
+      "publisher": "La Leche League of Ohio",
+      "homepage": "https://www.lllohio.org/",
+      "cite_url": "https://www.lllohio.org/find-help",
+      "evidence": "organization",
+      "status": "active",
+      "recheck_days": 60,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "hours": "hours",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-lll-ohio-groups.json"
+      },
+      "what": "Free breastfeeding help from trained La Leche League volunteer leaders, at group meetings and one to one. Moms who are pregnant are welcome too.",
+      "next": "Open La Leche League of Ohio's Find Help page for the meeting details and its Contact a Leader list.",
+      "notes": "La Leche League of Ohio's Find Help page (lllohio.org, a La Leche League Alliance Area), read December 20, 2026 in a browser and copied by hand into hand/oh-lll-ohio-groups.json. Its Local Meeting Information table lists each group's region, county, name, day, time and meeting place. Copied: group name, county, town, meeting day and time, and meeting places that are public buildings (a library, churches). Not copied: volunteer leaders' names, personal phone numbers and emails, which the table and the page's Contact a Leader list print; each listing sends moms to that page instead. Left out: the Northern Kentucky group (not in Ohio). Groups already in La Leche League USA's map (lllusa-groups) are a different network."
+    },
+    {
+      "id": "oh-hospital-lactation",
+      "need": "breastfeeding",
+      "name": "Ohio hospital lactation services",
+      "publisher": "OhioHealth; Knox Community Hospital",
+      "homepage": "https://www.ohiohealth.com/services/womens-health/breastfeeding/",
+      "cite_url": "https://www.ohiohealth.com/services/womens-health/breastfeeding/",
+      "evidence": "organization",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 1,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "hours": "hours",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-hospital-lactation.json"
+      },
+      "what": "Hospital lactation consultants who see moms after the birth (and often before): latch and feeding help, pumping, low supply, going back to work.",
+      "next": "Call and ask for an outpatient lactation appointment; ask whether you need a referral and what your insurance covers.",
+      "notes": "Hospitals' own breastfeeding pages read December 20, 2026 and copied by hand into hand/oh-hospital-lactation.json, each row citing its page. OhioHealth's Breastfeeding page (read in a browser) lists a lactation phone line at 12 locations; copied are the six whose hospital page names the town (Columbus, Delaware, Marion, Mansfield). Left out until their town is confirmed on an OhioHealth page: Berger, Dublin Methodist, the Fourth Trimester Clinic, O'Bleness, Pickerington Methodist and Southeastern Medical Center. Knox Community Hospital's Lactation Services page gives the department line and the hospital address; consultants' direct lines and emails are not copied. Not yet read (site search needs scripts or the page could not be found): University Hospitals, MetroHealth, Cleveland Clinic, TriHealth, UC Health, Cincinnati Children's, Premier Health, Kettering Health, ProMedica, Mercy Health, Summa Health, Aultman, Licking Memorial, Lake Health."
     }
   ]
 }

@@ -205,6 +205,8 @@
   "oh-hmg-healthystart": "5 in source, 5 usable (merged)",
   "oh-hmg-intake": "1 in source, 1 usable (merged)",
   "oh-hmg-providers": "176 in source, 176 usable (merged)",
+  "oh-hospital-lactation": "7 in source, 7 usable (merged)",
+  "oh-lll-ohio-groups": "10 in source, 10 usable (merged)",
   "oh-oaf-foodbanks": "12 in source, 12 usable (merged)",
   "oh-odh-lhd": "113 in source, 113 usable",
   "oh-odh-lhd columns": "Business_Name, LocationLat, LocationLong, Location_Address_Line_1, Location_City, Location_Zip, VoicePhone, Website, _lat, _lon",
