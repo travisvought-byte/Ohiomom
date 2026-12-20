@@ -2630,6 +2630,7 @@ def local_help():
 MH_NEEDS = [  # in the order the row shows them: (need, heading)
     ('wic', 'WIC'),
     ('family-services', 'County Job and Family Services'),
+    ('food-bank', 'Food bank'),
     ('health-dept', 'Health department'),
     ('home-visiting', 'Home visits for new parents'),
     ('healthy-start', 'Healthy Start'),
@@ -2896,7 +2897,7 @@ def mh_needs(fips):
     links = lh.get('links', {})
     have = {lh['rows'][i]['need'] for i, _m in mh_refs(lh, fips)
             if i in lh['rows'] and (lh['rows'][i]['phone'] or links.get(lh['rows'][i]['website']) in ('ok', 'refused'))}
-    say = {'wic': 'WIC', 'family-services': 'the county Job and Family Services office', 'health-dept': 'the health department', 'home-visiting': 'home visits for new parents',
+    say = {'wic': 'WIC', 'family-services': 'the county Job and Family Services office', 'food-bank': 'the regional food bank', 'health-dept': 'the health department', 'home-visiting': 'home visits for new parents',
            'healthy-start': 'Healthy Start', 'breastfeeding': 'breastfeeding support', 'diapers': 'free diapers',
            'postpartum': 'support after the baby comes'}
     return [say.get(need, h.lower()) for need, h in MH_NEEDS if need in have]

@@ -3,7 +3,7 @@
 
 This is the data-mining pipeline behind the "Help for moms and babies" row of every county page. It works like the
 federal layer in scripts/county_data.py, but for help that is about pregnancy, babies and new moms: WIC offices,
-Healthy Start projects, county family services offices (food, cash, Medicaid and child care), local health departments, diaper banks, breastfeeding groups, postpartum support and home
+Healthy Start projects, county family services offices (food, cash, Medicaid and child care), regional food banks, local health departments, diaper banks, breastfeeding groups, postpartum support and home
 visiting. Every row it writes names the source it came from and the date it was copied. Nothing is typed in by hand.
 
     python3 scripts/local_help.py --fetch SRC     download every active source in the registry into SRC (needs the internet)
@@ -62,6 +62,7 @@ FIELDS = ['id', 'need', 'name', 'org', 'street', 'city', 'state', 'zip', 'county
 NEEDS = {
     'wic': ('WIC office', 'WIC offices'),
     'family-services': ('county family services office', 'county family services offices'),
+    'food-bank': ('food bank', 'food banks'),
     'healthy-start': ('Healthy Start program', 'Healthy Start programs'),
     'home-visiting': ('home visiting program', 'home visiting programs'),
     'health-dept': ('health department', 'health departments'),
@@ -71,7 +72,7 @@ NEEDS = {
 }
 EVIDENCE = {'government', 'organization'}
 # How far a county's own listings are topped up from neighbours, in miles from the middle of the county.
-NEAR_MILES = {'wic': 40, 'family-services': 0, 'healthy-start': 0, 'home-visiting': 0, 'health-dept': 0, 'diapers': 60, 'breastfeeding': 40,
+NEAR_MILES = {'wic': 40, 'family-services': 0, 'food-bank': 0, 'healthy-start': 0, 'home-visiting': 0, 'health-dept': 0, 'diapers': 60, 'breastfeeding': 40,
               'postpartum': 0}
 NEAR_MAX = 3
 HOURS_MAX = 160   # characters of opening hours a card shows

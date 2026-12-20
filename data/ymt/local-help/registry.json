@@ -188,6 +188,116 @@
       "notes": "The County Department of Job and Family Services entry for each of Ohio's 88 counties, from ODJFS's County Agency Directory (PDF, edition updated February 6, 2023), read December 20, 2026 (the state's directory page says the county office handles cash assistance, food assistance, child care and adult protective services): street, city, ZIP, main phone and website as printed. The child support (CSEA) and children services (PCSA) entries in the same directory are not copied here. Post office boxes, a building name and phone extensions go in the note. Wayne County's website is left out because the directory's link breaks across a line. Hocking, Ross and Vinton share one phone line (South Central Ohio Job and Family Services), so the source is marked offices_share_phones."
     },
     {
+      "id": "oh-odh-wic",
+      "need": "wic",
+      "name": "Ohio WIC Clinic List",
+      "publisher": "Ohio Department of Health",
+      "homepage": "https://odh.ohio.gov/know-our-programs/women-infants-children/wic-clinics",
+      "cite_url": "https://odh.ohio.gov/know-our-programs/women-infants-children/media/wic-clinic-directory",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 60,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "offices_share_phones": true,
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "hours": "hours",
+          "note": "note",
+          "record": "record",
+          "county_fips": "county_fips"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "Every clinic in the Ohio Department of Health's WIC Clinic List (PDF 'WIC Clinic List Master Copy updated 12.01.26', linked from the department's WIC Clinic Directory page and printed 12/3/2026), read December 20, 2026 and copied by hand into hand/oh-wic-clinics.json: 171 clinics in all 88 counties, with clinic number, name, first phone, hours, street, city and ZIP as printed. The second number in the list's phone/fax column, a building name, a mailing box and a phone extension are kept in the note. Left out: Cuyahoga's administrative office (marked no clinic), Franklin County WIC Admin (same address as Columbus Public Health WIC), Sunbury WIC (address 'TBD: Mobile Clinic Operations') and Highland's mobile WIC (no address). Several clinics of one county share a phone, so the source is marked offices_share_phones."
+    },
+    {
+      "id": "oh-oaf-foodbanks",
+      "need": "food-bank",
+      "name": "Ohio's 12 Feeding America food banks and the counties each serves",
+      "publisher": "Ohio Association of Foodbanks",
+      "homepage": "https://ohiofoodbanks.org/foodbanks/",
+      "evidence": "organization",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "hours": "hours",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-food-banks.json"
+      },
+      "what": "Your regional food bank supplies the food pantries, meal sites and mobile distributions in your county, and can tell you where to get free groceries this week.",
+      "next": "Call or use the food bank's website to find a pantry or a free food distribution near you.",
+      "notes": "Each member food bank's page on ohiofoodbanks.org (address, website and the Ohio counties it serves) read December 20, 2026 and copied by hand into hand/oh-food-banks.json; together they cover all 88 counties (Preble is served by both Shared Harvest and The Foodbank). Each row cites its own member page. The main phone, and office hours where printed, come from each food bank's own website read the same day; West Ohio Food Bank's site printed no phone on the pages read, and the Southeast Ohio Foodbank row carries the main line of HAPCAP, which runs it."
+    },
+    {
+      "id": "oh-hmg-intake",
+      "need": "home-visiting",
+      "name": "Help Me Grow Home Visiting: statewide central intake",
+      "publisher": "Ohio Help Me Grow (Ohio Department of Children and Youth)",
+      "homepage": "https://www.helpmegrow.org/HomeVisiting.aspx",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 180,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "state": "state",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-help-me-grow.json"
+      },
+      "what": "Help Me Grow Home Visiting is free: a trained home visitor supports you during pregnancy and with your baby or young child, at home.",
+      "next": "Call Help Me Grow or sign up on its website; one referral connects you to the home visiting program for your county.",
+      "notes": "Help Me Grow's own site (helpmegrow.org, the Ohio Department of Children and Youth's Help Me Grow program; central intake and referral run statewide by Bright Beginnings) read December 20, 2026: one statewide phone, (800) 755-GROW (4769), and an online referral, for every Ohio county. Copied by hand into hand/oh-help-me-grow.json as one listing serving all 88 counties. The site's per-county contact list sits behind a county picker that could not be read from here, so county providers are not copied yet."
+    },
+    {
       "id": "tx-dshs-phr",
       "need": "health-dept",
       "name": "Texas: DSHS Public Health Regions for counties with no local health department",
