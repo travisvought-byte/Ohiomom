@@ -1798,6 +1798,165 @@
         "kind": "get",
         "url": "https://llli.org/"
       }
+    },
+    {
+      "id": "oh-hmg-providers",
+      "need": "home-visiting",
+      "name": "Help Me Grow Home Visiting Programs by County (Ohio)",
+      "publisher": "Ohio Help Me Grow (Ohio Department of Children and Youth)",
+      "homepage": "https://brightbeginningskids.knack.com/communityresourcedirectories#hvproviders/",
+      "cite_url": "https://brightbeginningskids.knack.com/communityresourcedirectories#hvproviders/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "dedupe_by_record": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "state": "state",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        },
+        "filter": {
+          "column": "need",
+          "match": "^home-visiting$"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-hmg-providers.json"
+      },
+      "what": "A free home visiting program in your county: a nurse or trained home visitor supports you during pregnancy and with your baby or toddler, at home.",
+      "next": "Call Help Me Grow at (800) 755-GROW (4769) to be referred, or call the agency directly where its card shows its own number and says to.",
+      "notes": "Help Me Grow's Community Resource Directories page 'Home Visiting Programs by County' (brightbeginningskids.knack.com, run for Help Me Grow by Bright Beginnings, marked Updated September 2026) links one PDF per county (helpmegrow.org/Downloads/<County>_HV_SFY27_Q1.pdf, 'Home Visiting Programs - Enrolling Prenatally to Age 3', dated 09/11/26). All 88 were read December 20, 2026 in a browser and copied by hand into hand/oh-hmg-providers.json: every program and agency, with the age at enrollment, income requirement, visit frequency, serve-until age and other referral requirements as printed, kept in the listing's org line. The lists print a phone only for some agencies (mostly Early Head Start and Healthy Start); the others are reached through Help Me Grow central intake, (800) 755-GROW (4769), so those listings carry that line and the Home Visiting page. One listing per program and agency serves every county whose list names it with the same details; each row cites the PDF of its first county. Rows share the intake line, so the source is marked dedupe_by_record. No street addresses are printed, so these listings have no map pins."
+    },
+    {
+      "id": "oh-hmg-healthystart",
+      "need": "healthy-start",
+      "name": "Help Me Grow Home Visiting Programs by County: Healthy Start programs (Ohio)",
+      "publisher": "Ohio Help Me Grow (Ohio Department of Children and Youth)",
+      "homepage": "https://brightbeginningskids.knack.com/communityresourcedirectories#hvproviders/",
+      "cite_url": "https://brightbeginningskids.knack.com/communityresourcedirectories#hvproviders/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "dedupe_by_record": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "state": "state",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        },
+        "filter": {
+          "column": "need",
+          "match": "^healthy-start$"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-hmg-providers.json"
+      },
+      "what": "A Healthy Start program supports moms during pregnancy and the baby's first months with home visits and help getting care.",
+      "next": "Call the program at the number shown; these programs take referrals directly.",
+      "notes": "The Healthy Start rows (MomsFirst in Cuyahoga, My Baby & Me in Franklin, Cradle Cincinnati Connections in Hamilton, the Toledo-Lucas County Health Department in Lucas and Five Rivers Health Center in Montgomery) of the same Help Me Grow county lists read December 20, 2026; see oh-hmg-providers. Same hand file, filtered by its need column."
+    },
+    {
+      "id": "oh-diaper-partners",
+      "need": "diapers",
+      "name": "Diaper distribution partners of Ohio diaper banks",
+      "publisher": "Heart of Ohio Diaper Bank; Project MKC",
+      "homepage": "https://www.heartofohiodiaperbank.org/distribution-partners",
+      "cite_url": "https://www.heartofohiodiaperbank.org/distribution-partners",
+      "evidence": "organization",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "hours": "hours",
+          "note": "note",
+          "record": "record",
+          "source_url": "source_url"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-diaper-partners.json"
+      },
+      "what": "A local agency that hands out free diapers from a diaper bank to families who need them.",
+      "next": "Call before you go: ask whether you qualify, what to bring and when they hand out diapers.",
+      "notes": "Two National Diaper Bank Network members' own partner lists, read December 20, 2026 and copied by hand into hand/oh-diaper-partners.json, each row citing its page. Heart of Ohio Diaper Bank's Distribution Partners page: 32 partners under county headings (Stark, Belmont, Carroll, Harrison, Holmes, Medina, Summit, Tuscarawas, Wayne) with address, phone, website and diaper hours as printed. Project MKC's Basic Needs Bank page: partner agencies under county headings (Mahoning, Trumbull, Columbiana, Ashtabula, Summit, Cuyahoga, Portage, Jefferson, Lorain) with address and phone; it says Project MKC does not hand out diapers from its office. Left out: partners printed with only a post office box or with no phone, one listed as a domestic violence program (address withheld), a military base, and one printed with an unreadable phone. Two partners of different addresses share a phone, so the source is marked offices_share_phones. The other Ohio members (Columbus, Greater Cleveland, Bottoms Up, Sweet Cheeks, Gem City, HTC, Junior League of Toledo) publish no partner list with addresses or no named counties on the pages read."
+    },
+    {
+      "id": "oh-wic-breastfeeding",
+      "need": "breastfeeding",
+      "name": "Ohio WIC breastfeeding education and support",
+      "publisher": "Ohio Department of Health",
+      "homepage": "https://odh.ohio.gov/know-our-programs/Women-Infants-Children",
+      "cite_url": "https://odh.ohio.gov/know-our-programs/Women-Infants-Children",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 60,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "county_fips": "county_fips",
+          "phone": "phone",
+          "hours": "hours",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-wic-breastfeeding.json"
+      },
+      "what": "WIC gives breastfeeding education and support to the pregnant women and new moms it serves.",
+      "next": "Call the WIC clinic and ask for breastfeeding help; if you are not on WIC yet, ask to apply at the same time.",
+      "notes": "The Ohio Department of Health's WIC page, read December 20, 2026, says WIC provides 'nutrition education, breastfeeding education and support'. One listing per county: the county's lowest-numbered clinic in the department's WIC Clinic List (see oh-odh-wic), copied by script from hand/oh-wic-clinics.json into hand/oh-wic-breastfeeding.json. Some counties' clinics share one phone line, so the source is marked offices_share_phones.",
+      "offices_share_phones": true
     }
   ]
 }

@@ -472,7 +472,11 @@ def parse_lll(src, raw):
             continue
         addr = clean(r.get('address'))
         m = re.search(r'(?:^|,)\s*([^,]+?),\s*([A-Z]{2})\s*(\d{5})?(?:,\s*(USA|United States))?\s*$', addr)
-        out.append({'name': 'La Leche League: ' + clean(r.get('title')), 'street': '', 'city': m.group(1) if m else '',
+        title = clean(r.get('title'))
+        if re.match(r'(?i)leader\b', title):
+            # a title that is a volunteer leader's own name, not the group's: name the group by its town instead
+            title = f"{m.group(1)} group" if m else 'Local group'
+        out.append({'name': 'La Leche League: ' + title, 'street': '', 'city': m.group(1) if m else '',
                     'state': m.group(2) if m else '', 'zip': (m.group(3) or '') if m else '', 'lat': r.get('lat'),
                     'lon': r.get('lng'), 'website': r.get('link') or src.get('default_website', ''), 'record': r.get('id'),
                     'org': 'La Leche League USA', 'note': addr})
@@ -646,6 +650,9 @@ def dedupe(rows, priority=None):
     # A state whose small offices share one phone line (a nurse covering three counties, say) lists each office on
     # its own; for those sources a shared phone means the same place only at the same street in the same town.
     shared = {s['id'] for s in reg if s.get('offices_share_phones')}
+    # A list whose rows share one sign-up line (a statewide intake number) and carry no street keeps every row: each
+    # is its own program in its own counties, so only the row's own id makes it the same place.
+    by_record = {s['id'] for s in reg if s.get('dedupe_by_record')}
 
     def key_name(n):
         return re.sub(r'[^a-z0-9]', '', re.sub(r'\b(inc|the|of|program|office|clinic|county|department|dept)\b', '', n.lower()))
@@ -653,7 +660,9 @@ def dedupe(rows, priority=None):
     kept, seen = [], {}
     for r in rows:
         keys = {(r['need'], key_name(r['name']), r['zip'] or r['city'].lower())}
-        if r['phone']:
+        if r['source_id'] in by_record:
+            keys = {(r['need'], 'rec', r['source_id'], r['id'])}
+        elif r['phone']:
             # offices of one agency that share its phone line are one place only at the same address in the same town
             keys.add((r['need'], 'tel', r['phone']) + ((r['city'].lower(), key_name(r['street'])) if r['source_id'] in shared else ()))
         hit = next((seen[k] for k in keys if k in seen), None)
