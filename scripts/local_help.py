@@ -3,7 +3,7 @@
 
 This is the data-mining pipeline behind the "Help for moms and babies" row of every county page. It works like the
 federal layer in scripts/county_data.py, but for help that is about pregnancy, babies and new moms: WIC offices,
-Healthy Start projects, local health departments, diaper banks, breastfeeding groups, postpartum support and home
+Healthy Start projects, county family services offices (food, cash, Medicaid and child care), local health departments, diaper banks, breastfeeding groups, postpartum support and home
 visiting. Every row it writes names the source it came from and the date it was copied. Nothing is typed in by hand.
 
     python3 scripts/local_help.py --fetch SRC     download every active source in the registry into SRC (needs the internet)
@@ -61,6 +61,7 @@ FIELDS = ['id', 'need', 'name', 'org', 'street', 'city', 'state', 'zip', 'county
 # The needs, in the order the county row shows them. Labels are what a mom reads.
 NEEDS = {
     'wic': ('WIC office', 'WIC offices'),
+    'family-services': ('county family services office', 'county family services offices'),
     'healthy-start': ('Healthy Start program', 'Healthy Start programs'),
     'home-visiting': ('home visiting program', 'home visiting programs'),
     'health-dept': ('health department', 'health departments'),
@@ -70,7 +71,7 @@ NEEDS = {
 }
 EVIDENCE = {'government', 'organization'}
 # How far a county's own listings are topped up from neighbours, in miles from the middle of the county.
-NEAR_MILES = {'wic': 40, 'healthy-start': 0, 'home-visiting': 0, 'health-dept': 0, 'diapers': 60, 'breastfeeding': 40,
+NEAR_MILES = {'wic': 40, 'family-services': 0, 'healthy-start': 0, 'home-visiting': 0, 'health-dept': 0, 'diapers': 60, 'breastfeeding': 40,
               'postpartum': 0}
 NEAR_MAX = 3
 HOURS_MAX = 160   # characters of opening hours a card shows
@@ -670,8 +671,11 @@ def build_index(rows, geo):
     need with none of those, the nearest few within NEAR_MILES of the middle of the county."""
     index = defaultdict(list)
     where, need_of = {}, {}
+    from us_geo import STATE_FIPS  # noqa: E402
+    state_of = {}
     for r in rows:
         need_of[r['id']] = r['need']
+        state_of[r['id']] = STATE_FIPS.get(r['state'], '')
         if r['latitude'] != '' and r['longitude'] != '':
             where[r['id']] = (float(r['latitude']), float(r['longitude']))
         elif r['zip'] in geo.zc:
@@ -688,7 +692,9 @@ def build_index(rows, geo):
         for need, limit in NEAR_MILES.items():
             if not limit or need in needs_here:
                 continue
-            cand = sorted((round(miles(clat, clon, lat, lon)), i) for i, (lat, lon) in by_need.get(need, []))
+            cand = sorted((round(miles(clat, clon, lat, lon)), i) for i, (lat, lon) in by_need.get(need, [])
+                          # WIC is run by each state: a mom enrolls in her own state's program
+                          if need != 'wic' or state_of[i] == f[:2])
             for m, i in cand[:NEAR_MAX]:
                 if m <= limit:
                     index[f].append([i, max(m, 1)])

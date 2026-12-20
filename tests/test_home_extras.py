@@ -320,7 +320,8 @@ class AffirmationTests(unittest.TestCase):
             scene = json.loads(block[:block.index('</script>')])
             self.assertEqual(len(scene['d']), len(sayings), f'{rel}: a picture for each affirmation')
         sitemap = read('sitemap.xml')
-        self.assertIn('<url><loc>https://www.yogamomtalk.com/affirmations.html</loc></url>', sitemap)
+        # The page prints no checked date, so its lastmod is the day its file last changed (data/ymt/page-dates.json).
+        self.assertRegex(sitemap, r'<url><loc>https://www\.yogamomtalk\.com/affirmations\.html</loc><lastmod>\d{4}-\d\d-\d\d</lastmod></url>')
         self.assertNotIn('jokes.html', sitemap, 'the old address only passes visitors on')
 
     def test_no_affirmation_block_without_an_approved_affirmation(self):

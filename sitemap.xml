@@ -52,8 +52,8 @@
   <url><loc>https://www.yogamomtalk.com/aapi/wi.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/aapi/wv.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/aapi/wy.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/about.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/affirmations.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/about.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/affirmations.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/christmas.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/connect.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/countries/afghanistan.html</loc><lastmod>2026-11-23</lastmod></url>
@@ -226,7 +226,7 @@
   <url><loc>https://www.yogamomtalk.com/countries/vietnam.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/countries/zambia.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/countries/zimbabwe.html</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/county.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/county.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/es/help.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/es/help/cash-help.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/es/help/child-care-help.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -304,7 +304,7 @@
   <url><loc>https://www.yogamomtalk.com/help/tax-credits.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/help/teen-parents.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/help/wic.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/</loc></url>
+  <url><loc>https://www.yogamomtalk.com/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/inside.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/kinship.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/latino/ak.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -359,23 +359,23 @@
   <url><loc>https://www.yogamomtalk.com/latino/wi.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/latino/wv.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/latino/wy.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/about.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/all.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/connect.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/counties.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/about.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/all.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/connect.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/counties.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/cuyahoga.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/delaware.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/franklin.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/hamilton.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/knox.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/counties/morrow.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/es/help.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/es/help.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/es/help/bills.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/es/help/housing.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/es/help/pregnancy-baby.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/es/help/single-parent.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/events.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/help.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/events.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/help.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/help/bills.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/help/family-inside.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/help/housing.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -383,31 +383,31 @@
   <url><loc>https://www.yogamomtalk.com/ohio/help/pregnancy-baby.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/help/single-parent.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/holidays.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/ht/help.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/ht/help.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ht/help/bills.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ht/help/housing.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ht/help/pregnancy-baby.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ht/help/single-parent.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/index.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/listen.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/listen.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/map.html</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/ne/help.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/ne/help.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ne/help/bills.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ne/help/housing.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ne/help/pregnancy-baby.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/ne/help/single-parent.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/near-you.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/report.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/so/help.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/near-you.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/report.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/so/help.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/so/help/bills.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/so/help/housing.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/so/help/pregnancy-baby.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/so/help/single-parent.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/ohio/wellbeing.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/ohio/yoga.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/ohio/yoga.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/report.html</loc></url>
-  <url><loc>https://www.yogamomtalk.com/states.html</loc></url>
+  <url><loc>https://www.yogamomtalk.com/report.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ak.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ak/aleutians-east-borough.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ak/aleutians-west-census-area.html</loc><lastmod>2026-11-16</lastmod></url>
@@ -510,7 +510,7 @@
   <url><loc>https://www.yogamomtalk.com/states/ar.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/arkansas-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/ashley-county.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/ar/baxter-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/ar/baxter-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/benton-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/boone-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/bradley-county.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -568,7 +568,7 @@
   <url><loc>https://www.yogamomtalk.com/states/ar/pope-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/prairie-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/pulaski-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/ar/randolph-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/ar/randolph-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/saline-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/scott-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ar/searcy-county.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -1209,7 +1209,7 @@
   <url><loc>https://www.yogamomtalk.com/states/il/stark-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/il/stephenson-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/il/tazewell-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/il/union-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/il/union-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/il/vermilion-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/il/wabash-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/il/warren-county.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -2489,94 +2489,94 @@
   <url><loc>https://www.yogamomtalk.com/states/ny/wyoming-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ny/yates-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/oh.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/adams-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/allen-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/ashland-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/ashtabula-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/athens-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/auglaize-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/belmont-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/brown-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/butler-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/carroll-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/champaign-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/clark-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/clermont-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/clinton-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/columbiana-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/coshocton-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/crawford-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/cuyahoga-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/darke-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/defiance-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/delaware-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/erie-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/fairfield-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/fayette-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/franklin-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/fulton-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/gallia-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/geauga-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/greene-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/guernsey-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/hamilton-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/hancock-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/hardin-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/harrison-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/henry-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/highland-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/hocking-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/holmes-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/huron-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/jackson-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/jefferson-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/knox-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/lake-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/lawrence-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/licking-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/logan-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/lorain-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/lucas-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/madison-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/mahoning-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/marion-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/medina-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/meigs-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/mercer-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/miami-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/monroe-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/montgomery-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/morgan-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/morrow-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/muskingum-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/noble-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/ottawa-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/paulding-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/perry-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/pickaway-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/pike-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/portage-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/preble-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/putnam-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/richland-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/ross-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/sandusky-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/scioto-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/seneca-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/shelby-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/stark-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/summit-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/trumbull-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/tuscarawas-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/union-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/van-wert-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/vinton-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/warren-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/washington-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/wayne-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/williams-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/wood-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/oh/wyandot-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/adams-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/allen-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/ashland-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/ashtabula-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/athens-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/auglaize-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/belmont-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/brown-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/butler-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/carroll-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/champaign-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/clark-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/clermont-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/clinton-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/columbiana-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/coshocton-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/crawford-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/cuyahoga-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/darke-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/defiance-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/delaware-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/erie-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/fairfield-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/fayette-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/franklin-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/fulton-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/gallia-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/geauga-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/greene-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/guernsey-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/hamilton-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/hancock-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/hardin-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/harrison-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/henry-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/highland-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/hocking-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/holmes-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/huron-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/jackson-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/jefferson-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/knox-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/lake-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/lawrence-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/licking-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/logan-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/lorain-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/lucas-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/madison-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/mahoning-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/marion-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/medina-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/meigs-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/mercer-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/miami-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/monroe-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/montgomery-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/morgan-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/morrow-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/muskingum-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/noble-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/ottawa-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/paulding-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/perry-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/pickaway-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/pike-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/portage-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/preble-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/putnam-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/richland-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/ross-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/sandusky-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/scioto-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/seneca-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/shelby-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/stark-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/summit-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/trumbull-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/tuscarawas-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/union-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/van-wert-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/vinton-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/warren-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/washington-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/wayne-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/williams-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/wood-county.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/oh/wyandot-county.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ok.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ok/adair-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/ok/alfalfa-county.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -2666,7 +2666,7 @@
   <url><loc>https://www.yogamomtalk.com/states/or/curry-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/deschutes-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/douglas-county.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/or/gilliam-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/or/gilliam-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/grant-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/harney-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/hood-river-county.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -2683,7 +2683,7 @@
   <url><loc>https://www.yogamomtalk.com/states/or/morrow-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/multnomah-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/polk-county.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/or/sherman-county.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/or/sherman-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/tillamook-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/umatilla-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/or/union-county.html</loc><lastmod>2026-11-16</lastmod></url>
@@ -2832,7 +2832,7 @@
   <url><loc>https://www.yogamomtalk.com/states/sd/custer-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/davison-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/day-county.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/sd/deuel-county.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/sd/deuel-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/dewey-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/douglas-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/edmunds-county.html</loc><lastmod>2026-11-16</lastmod></url>
@@ -2854,7 +2854,7 @@
   <url><loc>https://www.yogamomtalk.com/states/sd/kingsbury-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/lake-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/lawrence-county.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/sd/lincoln-county.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/sd/lincoln-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/lyman-county.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/marshall-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/mccook-county.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -2863,7 +2863,7 @@
   <url><loc>https://www.yogamomtalk.com/states/sd/mellette-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/miner-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/minnehaha-county.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://www.yogamomtalk.com/states/sd/moody-county.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://www.yogamomtalk.com/states/sd/moody-county.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/oglala-lakota-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/pennington-county.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.yogamomtalk.com/states/sd/perkins-county.html</loc><lastmod>2026-12-07</lastmod></url>

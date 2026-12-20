@@ -6,8 +6,10 @@
 
 Edit data or this script, never the built pages. The Ohio pages under ohio/ are separate source, not built here.
 """
+import hashlib
 import json
 import re
+import subprocess
 from collections import defaultdict
 import sys
 import unicodedata
@@ -2627,6 +2629,7 @@ def local_help():
 
 MH_NEEDS = [  # in the order the row shows them: (need, heading)
     ('wic', 'WIC'),
+    ('family-services', 'County Job and Family Services'),
     ('health-dept', 'Health department'),
     ('home-visiting', 'Home visits for new parents'),
     ('healthy-start', 'Healthy Start'),
@@ -2674,6 +2677,15 @@ def _mh_card(r, m, src, ctx):
             f'{"".join(more)}</details></article>')
 
 
+def mh_refs(lh, fips):
+    """The county's index entries, less a nearby WIC office across a state line: WIC is run by each state, so a mom
+    enrolls in her own state's program, and another state's office is no help to her."""
+    from us_geo import STATE_FIPS  # noqa: E402
+    home = {v: k for k, v in STATE_FIPS.items()}.get(fips[:2], '')
+    return [(i, m) for i, m in lh['index'].get(fips, [])
+            if not (m and i in lh['rows'] and lh['rows'][i]['need'] == 'wic' and lh['rows'][i]['state'] != home)]
+
+
 def mh_row(st, fips, c, sname, code, root):
     """The 'Help for moms and babies' row of a county page: WIC, the health department, home visiting, breastfeeding
     groups and diaper banks, each from its own published list. None before the pipeline has run."""
@@ -2682,7 +2694,7 @@ def mh_row(st, fips, c, sname, code, root):
         return None
     ctx = {'county': c['n'], 'fips': fips, 'links': lh.get('links', {})}
     # a listing with no phone and no website that loaded gives a mom nothing to do, so it waits for the next check
-    refs = [(lh['rows'][i], m) for i, m in lh['index'].get(fips, [])
+    refs = [(lh['rows'][i], m) for i, m in mh_refs(lh, fips)
             if i in lh['rows'] and (lh['rows'][i]['phone'] or ctx['links'].get(lh['rows'][i]['website']) in ('ok', 'refused'))]
     groups, present = [], []
     for need, heading in MH_NEEDS:
@@ -2704,7 +2716,7 @@ def mh_row(st, fips, c, sname, code, root):
                           + f'<div class="cards">{cards}</div>'
                           + f'<p class="src">From {esc("; ".join(x["publisher"] for x in srcs))}, copied {esc(_pretty(copied))}, '
                           f'not confirmed by phone. Sources: {links}</p>')
-            present.append(heading if need in ('wic', 'healthy-start') else heading.lower())
+            present.append(heading if need in ('wic', 'healthy-start') else heading[:1].lower() + heading[1:])
     inside = sum(1 for _r, m in refs if m == 0)
     tail = (f'<p class="quiet">WIC, help paying for child care, health coverage for you and your baby and more are on '
             f'<a href="{root}states/{code}.html#pregnancy-baby">the {esc(sname)} page</a>. '
@@ -2882,9 +2894,9 @@ def mh_needs(fips):
     if lh is None:
         return []
     links = lh.get('links', {})
-    have = {lh['rows'][i]['need'] for i, _m in lh['index'].get(fips, [])
+    have = {lh['rows'][i]['need'] for i, _m in mh_refs(lh, fips)
             if i in lh['rows'] and (lh['rows'][i]['phone'] or links.get(lh['rows'][i]['website']) in ('ok', 'refused'))}
-    say = {'wic': 'WIC', 'health-dept': 'the health department', 'home-visiting': 'home visits for new parents',
+    say = {'wic': 'WIC', 'family-services': 'the county Job and Family Services office', 'health-dept': 'the health department', 'home-visiting': 'home visits for new parents',
            'healthy-start': 'Healthy Start', 'breastfeeding': 'breastfeeding support', 'diapers': 'free diapers',
            'postpartum': 'support after the baby comes'}
     return [say.get(need, h.lower()) for need, h in MH_NEEDS if need in have]
@@ -3698,6 +3710,47 @@ def build_all(data):
     return files
 
 
+# A page whose content prints no checked date still gets a true <lastmod>: the day its published file last changed. Each
+# such page's final content is fingerprinted (SHA-256) and the fingerprint and day are kept in PAGE_DATES. The day moves to
+# today only when the page's bytes change, so a rebuild that changes nothing changes no date, and --check stays exact.
+# A page seen for the first time takes the day of the last commit that touched it, when the build leaves it as committed.
+PAGE_DATES = 'data/ymt/page-dates.json'
+SITEMAP_LOC = re.compile(r'<url><loc>https://[^/]+/([^<]*)</loc></url>')
+
+
+def _git_day(rel, content):
+    """The day of the last commit that touched rel, if this build leaves the file exactly as committed."""
+    try:
+        old = subprocess.run(['git', 'show', f'HEAD:{rel}'], cwd=ROOT, capture_output=True)
+        if old.returncode != 0 or old.stdout != content.encode('utf-8'):
+            return None
+        out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', rel], cwd=ROOT, capture_output=True, text=True)
+        return out.stdout.strip() or None
+    except OSError:
+        return None
+
+
+def date_undated(files):
+    """Give every sitemap page that has no lastmod yet the day its file last changed, and keep PAGE_DATES."""
+    from datetime import date
+    store_path = ROOT / PAGE_DATES
+    store = json.loads(store_path.read_text(encoding='utf-8')) if store_path.exists() else {}
+    kept = {}
+
+    def one(m):
+        rel = m.group(1) or 'index.html'
+        content = files[rel] if rel in files else (ROOT / rel).read_text(encoding='utf-8') if (ROOT / rel).is_file() else None
+        if content is None:
+            return m.group(0)
+        sha = hashlib.sha256(content.encode('utf-8')).hexdigest()
+        old = store.get(rel)
+        day = old['date'] if old and old['sha256'] == sha else ((None if old else _git_day(rel, content)) or date.today().isoformat())
+        kept[rel] = {'sha256': sha, 'date': day}
+        return m.group(0).replace('</loc></url>', f'</loc><lastmod>{day}</lastmod></url>')
+    files['sitemap.xml'] = SITEMAP_LOC.sub(one, files['sitemap.xml'])
+    files[PAGE_DATES] = json.dumps(dict(sorted(kept.items())), indent=1) + '\n'
+
+
 def ohio_ad_files(data):
     """The OhioMom pages that may carry an ad, with this build's ad (or none) last in <main>. The rest of each page is
     hand-kept source and is left as it is (scripts/ads.py)."""
@@ -3719,6 +3772,7 @@ def main():
         sys.exit(1)
     files = build_all(data)
     files.update(ohio_ad_files(data))
+    date_undated(files)
     stale = []
     for rel, content in files.items():
         p = ROOT / rel

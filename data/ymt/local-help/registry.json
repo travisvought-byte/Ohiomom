@@ -151,6 +151,43 @@
       "notes": "All 113 Ohio health districts, from the state's 2022 layer (Ohio OneSource). Only organization fields are requested; the layer also names staff, which is not copied."
     },
     {
+      "id": "oh-odjfs-cdjfs",
+      "need": "family-services",
+      "name": "County Agency Directory: County Departments of Job and Family Services",
+      "publisher": "Ohio Department of Job and Family Services",
+      "homepage": "https://jfs.ohio.gov/about/local-agencies-directory",
+      "cite_url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/County/County_Directory.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 90,
+      "priority": 0,
+      "read_on": "2026-12-20",
+      "offices_share_phones": true,
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "website": "website",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/oh-county-jfs.json"
+      },
+      "what": "Your county Job and Family Services office is where you apply for food assistance (SNAP), cash assistance and help paying for child care.",
+      "next": "Call and ask how to apply for food, cash or child care help, and what to bring.",
+      "notes": "The County Department of Job and Family Services entry for each of Ohio's 88 counties, from ODJFS's County Agency Directory (PDF, edition updated February 6, 2023), read December 20, 2026 (the state's directory page says the county office handles cash assistance, food assistance, child care and adult protective services): street, city, ZIP, main phone and website as printed. The child support (CSEA) and children services (PCSA) entries in the same directory are not copied here. Post office boxes, a building name and phone extensions go in the note. Wayne County's website is left out because the directory's link breaks across a line. Hocking, Ross and Vinton share one phone line (South Central Ohio Job and Family Services), so the source is marked offices_share_phones."
+    },
+    {
       "id": "tx-dshs-phr",
       "need": "health-dept",
       "name": "Texas: DSHS Public Health Regions for counties with no local health department",

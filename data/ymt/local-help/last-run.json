@@ -203,6 +203,7 @@
   "ny-county-hd columns": "city, county, name, phone, record, serves_counties, source_url, state, street, website, zip",
   "oh-odh-lhd": "113 in source, 113 usable",
   "oh-odh-lhd columns": "Business_Name, LocationLat, LocationLong, Location_Address_Line_1, Location_City, Location_Zip, VoicePhone, Website, _lat, _lon",
+  "oh-odjfs-cdjfs": "88 in source, 88 usable (merged)",
   "ok-osdh-chd": "8 in source, 8 usable",
   "ok-osdh-chd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
   "or-oha-lpha": "11 in source, 11 usable",

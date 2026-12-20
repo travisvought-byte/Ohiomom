@@ -619,11 +619,21 @@ class SiteTests(unittest.TestCase):
             self.assertNotIn('?', loc)
 
     def test_sitemap_dates_come_from_the_pages_checked_dates(self):
-        """lastmod is the newest checked, copied or updated date the page prints, never the day of the build."""
+        """lastmod is the newest checked, copied or updated date the page prints, never the day of the build. A page that
+        prints none takes the day its file last changed, kept with the file's fingerprint in data/ymt/page-dates.json."""
+        import hashlib
         sm = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
+        kept = json.loads((ROOT / ymt_build.PAGE_DATES).read_text(encoding='utf-8'))
+        self.assertEqual(len(re.findall(r'<loc>', sm)), len(re.findall(r'<lastmod>\d{4}-\d\d-\d\d</lastmod>', sm)),
+                         'every page in the sitemap has a date')
         for loc, when in re.findall(r'<loc>https://www\.yogamomtalk\.com/([^<]*)</loc><lastmod>([^<]+)</lastmod>', sm):
             rel = re.sub(r'^ohio/(es|so|ht|ne)/', 'ohio/', loc or 'index.html')
-            self.assertEqual(ymt_build.lastmod((ROOT / rel).read_text(encoding='utf-8')), when, loc)
+            printed = ymt_build.lastmod((ROOT / rel).read_text(encoding='utf-8'))
+            if printed is None:
+                page = (ROOT / (loc or 'index.html')).read_bytes()
+                self.assertEqual(kept[loc or 'index.html'], {'sha256': hashlib.sha256(page).hexdigest(), 'date': when}, loc)
+            else:
+                self.assertEqual(printed, when, loc)
         self.assertEqual(ymt_build.lastmod('<main><p>Checked November 15, 2026. Postmarked by December 5, 2026.</p>'
                                            '<p>copied November 16, 2026 · checked 2026-11-08</p></main>'), '2026-11-16')
         self.assertIsNone(ymt_build.lastmod('<main><p>Sign up by December 5, 2026.</p></main>'))
