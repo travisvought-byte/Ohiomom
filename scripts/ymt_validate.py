@@ -28,7 +28,14 @@ TOPIC_HOSTS = {'www.fna.usda.gov', 'www.acf.hhs.gov', 'www.medicaid.gov', 'www.h
                # Leave and rights at work: the Department of Labor (Women's Bureau, Wage and Hour Division) and the EEOC.
                'www.dol.gov', 'www.eeoc.gov',
                # Health coverage for kids: Insure Kids Now, the U.S. Department of Health and Human Services' site for families.
-               'www.insurekidsnow.gov'}
+               'www.insurekidsnow.gov',
+               # Diabetes in the family (December 21, 2026): the CDC, NIDDK, Medicare, the Administration for Community Living
+               # and the Justice Department's ADA site, plus the national groups and insulin makers whose own pages are cited for
+               # their own programs (the American Diabetes Association, Breakthrough T1D, the Diabetes Education & Camping
+               # Association, Lilly and Novo Nordisk).
+               'www.cdc.gov', 'www.niddk.nih.gov', 'www.medicare.gov', 'acl.gov', 'eldercare.acl.gov', 'www.ada.gov',
+               'diabetes.org', 'www.breakthrought1d.org', 'www.diabetescamps.org', 'insulinaffordability.lilly.com',
+               'www.novocare.com'}
 TOPIC_KEYS = ('slug', 'nav', 'icon', 'h1', 'title', 'desc', 'lede', 'glance', 'sections', 'steps_h2', 'steps', 'cards',
               'routes', 'related', 'sources')
 

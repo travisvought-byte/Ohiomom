@@ -138,7 +138,7 @@ function checkCards(d, label) {
     assert.equal(links.length, 9);
     // Then the plain guides to programs (help/<slug>.html), which hold in every state.
     const guides = all(guideList, 'a').map((a) => a.getAttribute('href'));
-    assert.equal(guides.length, 11);
+    assert.equal(guides.length, 12);
     for (const g of guides) assert(/^\.\.\/\.\.\/help\/[a-z-]+\.html$/.test(g) && fs.existsSync(g.slice(6)), g);
     for (const a of links) {
       const [page, frag] = a.getAttribute('href').split('#');

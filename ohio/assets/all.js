@@ -20,12 +20,12 @@
   // first one read is the one shown. The second part is the need a listing gets when its row does not say.
   var SOURCES = [
     ['help/bills.html', 'food'], ['help/pregnancy-baby.html', 'baby'], ['help/single-parent.html', 'parent'], ['help/kinship.html', 'parent'],
-    ['wellbeing.html', 'care'], ['help/housing.html', 'housing'], ['holidays.html', 'holiday'], ['help/family-inside.html', 'inside'], ['../family-guide.html', 'kids'], ['../states/oh.html', '']
+    ['wellbeing.html', 'care'], ['help/housing.html', 'housing'], ['holidays.html', 'holiday'], ['help/family-inside.html', 'inside'], ['help/diabetes.html', 'diabetes'], ['../family-guide.html', 'kids'], ['../states/oh.html', '']
   ];
   var NEEDS = [
     ['housing', 'Housing and shelter'], ['safety', 'Safety and crisis lines'], ['food', 'Food and bills'],
     ['baby', 'Pregnancy and new baby'], ['kids', 'My child learns or grows differently'], ['parent', 'Parenting on my own'],
-    ['care', 'Take care of me'], ['military', 'Military and veteran families'], ['inside', 'A loved one in jail or prison'], ['holiday', 'Holiday help'], ['groups', 'Meet other moms']
+    ['care', 'Take care of me'], ['military', 'Military and veteran families'], ['inside', 'A loved one in jail or prison'], ['diabetes', 'Diabetes in the family'], ['holiday', 'Holiday help'], ['groups', 'Meet other moms']
   ];
   // The need for each row and section name used on the pages above and on the county pages.
   var NEED_OF = {
@@ -34,7 +34,7 @@
     'pregnancy-baby': 'baby', health: 'baby', early: 'baby kids',
     'kids-differently': 'kids', disability: 'kids', dd: 'kids', fcfc: 'kids',
     'single-parent': 'parent', 'child-support': 'parent', legal: 'parent housing',
-    'take-care': 'care', wellbeing: 'care', military: 'military', holiday: 'holiday', inside: 'inside'
+    'take-care': 'care', wellbeing: 'care', military: 'military', holiday: 'holiday', inside: 'inside', diabetes: 'diabetes'
   };
   // The Ohio page of the national site repeats these in a general form. OhioMom has its own, fuller listing for each.
   var OHIO_HAS_ITS_OWN = ['oh-snap', 'oh-wic', 'oh-energy', 'oh-211', 'oh-coverage', 'oh-health-centers', 'oh-diapers',
@@ -52,7 +52,8 @@
     suicide: ['988'], electric: ['energy', 'heating', 'utility'], gas: ['energy', 'heating'], heat: ['heating', 'energy'],
     utilities: ['utility', 'energy', 'heating'], insurance: ['coverage', 'medicaid'], doctor: ['health center', 'prenatal'],
     pregnant: ['pregnancy', 'prenatal'], nursing: ['breastfeeding'], iep: ['school'], veteran: ['veterans'], vet: ['veterans'],
-    jail: ['jail', 'prison'], prison: ['prison', 'jail'], inmate: ['prison', 'jail'], incarcerated: ['prison', 'jail'], visitation: ['visit'], reentry: ['re-entry', 'release']
+    jail: ['jail', 'prison'], prison: ['prison', 'jail'], inmate: ['prison', 'jail'], incarcerated: ['prison', 'jail'], visitation: ['visit'], reentry: ['re-entry', 'release'],
+    sugar: ['diabetes', 'insulin'], diabetic: ['diabetes'], t1d: ['diabetes', 'type 1'], insulin: ['insulin', 'diabetes'], glucose: ['diabetes', 'blood sugar']
   };
 
   var items = [];      // { el, name, text, needs, counties, region, at }
