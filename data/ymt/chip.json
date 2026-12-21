@@ -1,11 +1,8 @@
 {
- "_how": "Health coverage for children in each state and D.C.: the state's own name for its children's Medicaid and CHIP coverage, the agency, the official page for families, where to apply, the phone, and the income limit for children only where the state's page states it (\"income\", in English and Spanish). Every fact in an entry comes from its \"page\", read on checked_on, or from its \"sources\". A state left out (Minnesota, New York) had no page that could be read when checked, so its state page keeps the national Insure Kids Now listing. Built into each state page (pregnancy and new baby row), the Spanish state pages for Latino families, and the list on help/kids-health-coverage.html by scripts/ymt_build.py.",
+ "_how": "Health coverage for children in each state and D.C.: the state's own name for its children's Medicaid and CHIP coverage, the agency, the official page for families, where to apply, the phone, and the income limit for children only where the state's page states it (\"income\", in English and Spanish). Every fact in an entry comes from its \"page\", read on checked_on, or from its \"sources\". Minnesota and New York were added on December 21, 2026 from MNsure and NY State of Health, after mn.gov and health.ny.gov could not be read; neither page states a children's income limit, so neither entry has one. Built into each state page (pregnancy and new baby row), the Spanish state pages for Latino families, and the list on help/kids-health-coverage.html by scripts/ymt_build.py.",
  "checked_on": "2026-12-13",
  "federal_source": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
- "missing": {
-  "MN": "mn.gov sent every request to a bot check (ShieldSquare), so no Minnesota page could be read.",
-  "NY": "health.ny.gov and NY State of Health could not be read when checked."
- },
+ "missing": {},
  "states": {
   "AK": {
    "program": "Denali KidCare",
@@ -240,6 +237,17 @@
    "note": "Healthy Kids is Medicaid for children under 19; MIChild has a higher income limit.",
    "note_es": "Healthy Kids es Medicaid para menores de 19 años; MIChild tiene un límite de ingresos más alto."
   },
+  "MN": {
+   "program": "Medical Assistance and MinnesotaCare",
+   "agency": "Minnesota Department of Human Services, through MNsure",
+   "page": "https://www.mnsure.org/financial-help/ma-mncare/index.jsp",
+   "apply_url": "https://www.mnsure.org/new-customers/apply/with-fin-help/index.jsp",
+   "apply_label": "Apply through MNsure (application with financial help)",
+   "phone": "855-366-7873",
+   "phone_label": "MNsure Contact Center",
+   "note": "Medical Assistance has no monthly premium; MinnesotaCare may have one, based on household size and income.",
+   "note_es": "Medical Assistance no cobra prima mensual; MinnesotaCare puede cobrar una, según el tamaño y los ingresos del hogar."
+  },
   "MO": {
    "program": "MO HealthNet for Kids",
    "agency": "Missouri Department of Social Services, Family Support Division",
@@ -340,6 +348,20 @@
    "phone_label": "Las Vegas office (also Reno 775-687-1900, Carson City 775-684-3660)",
    "note": "Quarterly premiums of $25, $50 or $80 a family depend on income.",
    "note_es": "Las primas trimestrales de $25, $50 u $80 por familia dependen de los ingresos."
+  },
+  "NY": {
+   "program": "Child Health Plus and children's Medicaid",
+   "agency": "NY State of Health, New York State Department of Health",
+   "page": "https://nystateofhealth.ny.gov/",
+   "apply_url": "https://nystateofhealth.ny.gov/individual/",
+   "apply_label": "Apply through NY State of Health",
+   "phone": "855-355-5777",
+   "phone_label": "NY State of Health",
+   "note": "Children can apply for coverage any time during the year.",
+   "note_es": "Los niños pueden solicitar cobertura en cualquier momento del año.",
+   "sources": [
+    "https://info.nystateofhealth.ny.gov/resource/glance-cards-english"
+   ]
   },
   "OH": {
    "program": "Healthy Start",

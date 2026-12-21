@@ -1486,7 +1486,9 @@
           "zip": "zip",
           "phone": "phone",
           "hours": "hours",
-          "record": "record"
+          "record": "record",
+          "county": "county",
+          "serves_counties": "serves_counties"
         }
       },
       "fetch": {
@@ -1495,7 +1497,7 @@
       },
       "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
       "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
-      "notes": "Texas HHS's WIC office locator (office.texaswic.org) has a page for each town with WIC offices; each page shows the ten offices nearest that town, with the state's office number, address, phone and hours. It offers no data file. 75 town pages chosen to cover the state were read on December 13, 2026 and every office they show was copied into hand/tx-wic-offices.json (office number, name, street, town, ZIP, phone, hours). In the big metro areas a page shows only ten offices, so Houston, Dallas, Fort Worth, San Antonio, Austin and the Valley have more offices than are listed here; the next copy should read more town and ZIP pages there. Offices are placed by ZIP code. One office whose two pages gave different streets (Alto, 039-12) is left out until it is checked."
+      "notes": "Texas HHS's WIC office locator (office.texaswic.org) has a page for each town with WIC offices; each page shows the ten offices nearest that town, with the state's office number, address, phone and hours. It offers no data file. 75 town pages chosen to cover the state were read on December 13, 2026 and every office they show was copied into hand/tx-wic-offices.json (office number, name, street, town, ZIP, phone, hours). In the big metro areas a page shows only ten offices, so Houston, Dallas, Fort Worth, San Antonio, Austin and the Valley have more offices than are listed here; the next copy should read more town and ZIP pages there. Offices are placed by ZIP code. One office whose two pages gave different streets (Alto, 039-12) is left out until it is checked. On December 21, 2026, 14 more town pages (Brownsville, Galveston, Beaumont, Waxahachie, New Braunfels, Abilene, Texarkana, Terrell, Rio Grande City, Bastrop, Corsicana, Floresville, Wharton and Pampa) were read for counties that had no office yet, and their new offices were added (name, street, town, ZIP, phone, office number; hours left off because those pages show only part of the week); read_on stays at the first copy's date. Three offices whose ZIP on the page belongs to another place (Spearman 79801, Boerne 78800, McAllen III 78502) are placed by their county instead (Hansford, Kendall, Hidalgo), and the New Braunfels and Abilene-Taylor County offices, whose ZIP codes lie mostly in the next county, are also listed on Comal and Taylor counties."
     },
     {
       "id": "nc-dhhs-wic",
@@ -1866,6 +1868,44 @@
       },
       "next": "Call to make a WIC appointment: many Montana agencies also hold clinics in smaller towns a day or two a month, so ask where and when the nearest one meets. Ask what to bring: usually proof of who you are, where you live and your income.",
       "notes": "The WIC Local Agency Phone List attached to Montana's WIC state plan gives each county and tribal WIC agency's main clinic (street, town, ZIP, phone) and the smaller towns it visits, and is undated. Its main clinics were copied by hand into hand/mt-wic-clinics.json on December 21, 2026, with the state's 406 area code added (the list prints seven digits). Satellite clinics are left out because the list gives them no street, and opening hours are left out because the list's layout does not tie them to a clinic clearly. Staff names are left out. Offices are placed by ZIP code, so a tribal clinic shows on the county it sits in."
+    },
+    {
+      "id": "ks-kdhe-wic",
+      "need": "wic",
+      "name": "Kansas WIC programs",
+      "publisher": "Kansas Department of Health and Environment",
+      "homepage": "https://www.kdhe.ks.gov/1728/Find-a-WIC-Program",
+      "cite_url": "https://www.kdhe.ks.gov/1728/Find-a-WIC-Program",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/ks-wic-programs.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "KDHE's Find a WIC Program directory lists 118 WIC programs, ten to a page, and has no data file. Only its first page (Allen through Chautauqua) could be read on December 21, 2026: the page's Next link does not work without a browser, and this sandbox does not run one. Those listings were copied by hand into hand/ks-wic-programs.json (one of two Chase County entries at neighbouring streets is kept). The other 108 programs still need copying; Kansas counties without a WIC listing still show their county health department."
     },
     {
       "id": "dc-wic",

@@ -1,0 +1,133 @@
+[
+ {
+  "county": "Allen",
+  "name": "Allen County WIC Program",
+  "street": "411 N Washington Ave",
+  "city": "Iola",
+  "zip": "66749",
+  "phone": "620-365-2191",
+  "fax": "620-365-3128",
+  "state": "KS",
+  "serves_counties": [
+   "Allen"
+  ],
+  "record": "Allen | Allen County WIC Program | 411 N Washington Ave"
+ },
+ {
+  "county": "Anderson",
+  "name": "Anderson County WIC Program",
+  "street": "301 S. Vine Street",
+  "city": "Garnett",
+  "zip": "66032",
+  "phone": "785-448-6559",
+  "fax": "785-448-2608",
+  "state": "KS",
+  "serves_counties": [
+   "Anderson"
+  ],
+  "record": "Anderson | Anderson County WIC Program | 301 S. Vine Street"
+ },
+ {
+  "county": "Barber",
+  "name": "Barber County WIC Program, Kiowa",
+  "org": "Kiowa District Hospital",
+  "street": "1002 S 4th Street",
+  "city": "Kiowa",
+  "zip": "67070",
+  "phone": "620-886-3294",
+  "fax": "620-886-3747",
+  "state": "KS",
+  "serves_counties": [
+   "Barber"
+  ],
+  "record": "Barber | Barber County WIC Program, Kiowa | 1002 S 4th Street"
+ },
+ {
+  "county": "Barber",
+  "name": "Barber County WIC Program, Medicine Lodge",
+  "street": "211 E Kansas",
+  "city": "Medicine Lodge",
+  "zip": "67104",
+  "phone": "620-886-3294",
+  "fax": "620-886-3747",
+  "state": "KS",
+  "serves_counties": [
+   "Barber"
+  ],
+  "record": "Barber | Barber County WIC Program, Medicine Lodge | 211 E Kansas"
+ },
+ {
+  "county": "Barton",
+  "name": "Barton County WIC Program",
+  "org": "Barton County Health Department",
+  "street": "1300 Kansas Ave",
+  "city": "Great Bend",
+  "zip": "67530",
+  "phone": "620-793-1909",
+  "fax": "620-793-1903",
+  "state": "KS",
+  "serves_counties": [
+   "Barton"
+  ],
+  "record": "Barton | Barton County WIC Program | 1300 Kansas Ave"
+ },
+ {
+  "county": "Bourbon",
+  "name": "Bourbon County WIC Program",
+  "org": "Buck Run Community Center",
+  "street": "524 S Lowman St",
+  "city": "Fort Scott",
+  "zip": "66701",
+  "phone": "620-223-4464",
+  "fax": "620-223-1686",
+  "note": "Crawford County Health Department provides WIC services for Bourbon County.",
+  "state": "KS",
+  "serves_counties": [
+   "Bourbon"
+  ],
+  "record": "Bourbon | Bourbon County WIC Program | 524 S Lowman St"
+ },
+ {
+  "county": "Butler",
+  "name": "Butler County WIC Program",
+  "street": "206 N Griffith St, Suite B",
+  "city": "El Dorado",
+  "zip": "67042",
+  "phone": "316-321-3400",
+  "fax": "316-321-1338",
+  "state": "KS",
+  "serves_counties": [
+   "Butler"
+  ],
+  "record": "Butler | Butler County WIC Program | 206 N Griffith St, Suite B"
+ },
+ {
+  "county": "Chase",
+  "name": "Chase County WIC Program",
+  "org": "Chase County Health Department",
+  "street": "301 S Walnut Street",
+  "city": "Cottonwood Falls",
+  "zip": "66845",
+  "phone": "620-273-6377",
+  "fax": "620-273-3593",
+  "state": "KS",
+  "serves_counties": [
+   "Chase"
+  ],
+  "record": "Chase | Chase County WIC Program | 301 S Walnut Street"
+ },
+ {
+  "county": "Chautauqua",
+  "name": "Chautauqua County WIC",
+  "street": "215 North Chautauqua",
+  "city": "Sedan",
+  "zip": "67361",
+  "phone": "620-725-5850",
+  "fax": "620-725-5856",
+  "state": "KS",
+  "serves_counties": [
+   "Chautauqua"
+  ],
+  "record": "Chautauqua | Chautauqua County WIC | 215 North Chautauqua"
+ }
+]
