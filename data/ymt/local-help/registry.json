@@ -1572,6 +1572,43 @@
       "offices_share_phones": true
     },
     {
+      "id": "in-idoh-wic",
+      "need": "wic",
+      "name": "Indiana WIC clinic locations",
+      "publisher": "Indiana Department of Health",
+      "homepage": "https://secure.in.gov/health/wic/wic-clients",
+      "cite_url": "https://secure.in.gov/health/wic/wic-clients",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "keep_note": false,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "hours": "hours",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/in-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment: many small clinics are open only a day or two a week. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "IDOH's WIC Clients page (modified June 8, 2026) has a table for each county with every WIC clinic's name, street, town, ZIP, phone, fax and hours, and no data file. It was copied by hand into hand/in-wic-clinics.json on December 21, 2026 (fax numbers and the building a clinic meets in are kept). Hours are shortened to one line. Left out: the Owen County office the page marks temporarily closed, the Marion County mobile unit (no fixed address) and the breastfeeding drop-in center (breastfeeding help only, not WIC sign-up). The page lists no clinic in Spencer County. Kosciusko's office is the street the page gave as a temporary location through July 31, 2026; check it at the next copy. Mailing boxes are left out of the street."
+    },
+    {
       "id": "dc-wic",
       "need": "wic",
       "name": "District of Columbia WIC sites",

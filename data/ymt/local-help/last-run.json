@@ -167,6 +167,7 @@
   "il-idph-lhd columns": "city, county, name, phone, record, serves_counties, state, street, website, zip",
   "in-idoh-lhd": "92 in source, 92 usable",
   "in-idoh-lhd columns": "city, county, medical_officer, name, phone, state, street, web_address, zip",
+  "in-idoh-wic": "118 in source, 118 usable (merged)",
   "ks-county-hd": "15 in source, 15 usable",
   "ks-county-hd columns": "city, county, name, phone, record, serves_counties, source_url, state, street, website, zip",
   "la-ldh-phu": "9 in source, 9 usable",
