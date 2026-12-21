@@ -11,7 +11,8 @@ to the visitor's area and to today's date.
 The markup below mirrors the card and event templates in ohio/assets/site.js
 (functions k, E and F1 there). Change both together.
 
-    python3 scripts/prerender_ohio.py           write the lists, as of today
+    python3 scripts/prerender_ohio.py           write the lists, as of today in Ohio
+    python3 scripts/prerender_ohio.py --today YYYY-MM-DD   write them as of that day
     python3 scripts/prerender_ohio.py --check   fail if a page is out of step
                                                 with data.json (uses the date
                                                 already written in the page)
@@ -180,6 +181,8 @@ def main():
     check = '--check' in sys.argv
     site = Site(json.loads(DATA.read_text()))
     today = datetime.datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+    if '--today' in sys.argv:
+        today = datetime.date.fromisoformat(sys.argv[sys.argv.index('--today') + 1]).isoformat()
     stale = []
     for rel, blocks in TARGETS.items():
         path = ROOT / rel
