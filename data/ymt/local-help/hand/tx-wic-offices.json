@@ -342,11 +342,11 @@
   "street": "3001 N 23rd St, Suite 8",
   "city": "McAllen",
   "state": "TX",
-  "zip": "78502",
   "phone": "(956) 683-1822",
   "hours": "Mo,Th 8-6; Tu,We,Fr 8-5",
   "office_number": "012-30",
-  "record": "012-30 | McAllen III WIC Clinic"
+  "record": "012-30 | McAllen III WIC Clinic",
+  "county": "Hidalgo"
  },
  {
   "name": "Alamo II WIC Clinic",
@@ -975,7 +975,10 @@
   "phone": "(325) 692-1680",
   "hours": "Mo-Fr 8-6",
   "office_number": "034-01",
-  "record": "034-01 | Abilene-Taylor County WIC Program"
+  "record": "034-01 | Abilene-Taylor County WIC Program",
+  "serves_counties": [
+   "Taylor"
+  ]
  },
  {
   "name": "Denton Clinic",
@@ -2112,11 +2115,11 @@
   "street": "1415 East Blanco Rd",
   "city": "Boerne",
   "state": "TX",
-  "zip": "78800",
   "phone": "(830) 249-3932",
   "hours": "Mo 8:45-12,12:45-4:30",
   "office_number": "089-64",
-  "record": "089-64 | Boerne WIC Clinic"
+  "record": "089-64 | Boerne WIC Clinic",
+  "county": "Kendall"
  },
  {
   "name": "Fredericksburg WIC Clinic",
@@ -2491,10 +2494,10 @@
   "street": "First Baptist Church, 123 S. Bernice Street",
   "city": "Spearman",
   "state": "TX",
-  "zip": "79801",
   "phone": "(806) 893-3814",
   "office_number": "130-26",
-  "record": "130-26 | Spearman WIC Clinic"
+  "record": "130-26 | Spearman WIC Clinic",
+  "county": "Hansford"
  },
  {
   "name": "Parkway WIC Clinic",
@@ -3314,5 +3317,508 @@
   "hours": "Mo-Th 7:30-12:30,1:30-6",
   "office_number": "133-08",
   "record": "133-08 | 29th Street WIC Clinic"
+ },
+ {
+  "name": "Lucio WIC Clinic",
+  "street": "1204 Jose Colunga Jr. St",
+  "city": "Brownsville",
+  "state": "TX",
+  "zip": "78521",
+  "phone": "(888) 942-4847",
+  "office_number": "003-02",
+  "record": "003-02 | Lucio WIC Clinic"
+ },
+ {
+  "name": "Fruity WIC Clinic",
+  "street": "4430 E 14th St, Suite C",
+  "city": "Brownsville",
+  "state": "TX",
+  "zip": "78521",
+  "phone": "(888) 942-4847",
+  "office_number": "003-10",
+  "record": "003-10 | Fruity WIC Clinic"
+ },
+ {
+  "name": "Browne WIC Clinic",
+  "street": "9901 California Rd",
+  "city": "Brownsville",
+  "state": "TX",
+  "zip": "78521",
+  "phone": "(888) 942-4847",
+  "office_number": "003-12",
+  "record": "003-12 | Browne WIC Clinic"
+ },
+ {
+  "name": "Garden Plaza WIC Clinic",
+  "street": "1225 N. Expressway, Suite 2D",
+  "city": "Brownsville",
+  "state": "TX",
+  "zip": "78520",
+  "phone": "(888) 942-4847",
+  "office_number": "003-06",
+  "record": "003-06 | Garden Plaza WIC Clinic"
+ },
+ {
+  "name": "Cameron Park WIC Clinic",
+  "street": "2102 Gregory Ave",
+  "city": "Brownsville",
+  "state": "TX",
+  "zip": "78526",
+  "phone": "(888) 942-4847",
+  "office_number": "003-21",
+  "record": "003-21 | Cameron Park WIC Clinic"
+ },
+ {
+  "name": "Los Fresnos WIC Clinic",
+  "street": "111 N Arroyo Blvd",
+  "city": "Los Fresnos",
+  "state": "TX",
+  "zip": "78566",
+  "phone": "(888) 942-4847",
+  "office_number": "003-11",
+  "record": "003-11 | Los Fresnos WIC Clinic"
+ },
+ {
+  "name": "La Paloma WIC Clinic",
+  "street": "35005 Leal Rd",
+  "city": "San Benito",
+  "state": "TX",
+  "zip": "78586",
+  "phone": "(888) 942-4847",
+  "office_number": "003-14",
+  "record": "003-14 | La Paloma WIC Clinic"
+ },
+ {
+  "name": "Port Isabel WIC Clinic",
+  "street": "142 Champion Ave",
+  "city": "Port Isabel",
+  "state": "TX",
+  "zip": "78578",
+  "phone": "(888) 942-4847",
+  "office_number": "003-04",
+  "record": "003-04 | Port Isabel WIC Clinic"
+ },
+ {
+  "name": "San Benito WIC Clinic",
+  "street": "1390 W Expressway 83",
+  "city": "San Benito",
+  "state": "TX",
+  "zip": "78586",
+  "phone": "(888) 942-4847",
+  "office_number": "003-01",
+  "record": "003-01 | San Benito WIC Clinic"
+ },
+ {
+  "name": "Rio Hondo WIC Clinic",
+  "street": "125 Colorado Ave",
+  "city": "Rio Hondo",
+  "state": "TX",
+  "zip": "78583",
+  "phone": "(888) 942-4847",
+  "office_number": "003-15",
+  "record": "003-15 | Rio Hondo WIC Clinic"
+ },
+ {
+  "name": "Island Community Health Center WIC",
+  "street": "4700 Broadway Ave J, Suite F 102",
+  "city": "Galveston",
+  "state": "TX",
+  "zip": "77551",
+  "phone": "(409) 763-7207",
+  "office_number": "011-02",
+  "record": "011-02 | Island Community Health Center WIC"
+ },
+ {
+  "name": "Texas City WIC Office",
+  "street": "9850-B Emmett F. Lowry Expressway, Suite B 101",
+  "city": "Texas City",
+  "state": "TX",
+  "zip": "77591",
+  "phone": "(409) 949-3471",
+  "office_number": "011-01",
+  "record": "011-01 | Texas City WIC Office"
+ },
+ {
+  "name": "Dickinson WIC Clinic",
+  "street": "2401 Termini St, Suite B-100",
+  "city": "Dickinson",
+  "state": "TX",
+  "zip": "77539",
+  "phone": "(281) 337-7606",
+  "office_number": "011-04",
+  "record": "011-04 | Dickinson WIC Clinic"
+ },
+ {
+  "name": "UTMB League City WIC",
+  "street": "1100 Gulf Freeway, Ste 108",
+  "city": "League City",
+  "state": "TX",
+  "zip": "77573",
+  "phone": "(281) 557-9400",
+  "office_number": "077-15",
+  "record": "077-15 | UTMB League City WIC"
+ },
+ {
+  "name": "Chambers County Health Department WIC",
+  "street": "102 Airport Rd",
+  "city": "Anahuac",
+  "state": "TX",
+  "zip": "77514",
+  "phone": "(409) 267-2772",
+  "office_number": "070-01",
+  "record": "070-01 | Chambers County Health Department WIC"
+ },
+ {
+  "name": "Winnie WIC Clinic",
+  "street": "108 E Fear Rd",
+  "city": "Winnie",
+  "state": "TX",
+  "zip": "77665",
+  "phone": "(409) 267-2772",
+  "office_number": "070-02",
+  "record": "070-02 | Winnie WIC Clinic"
+ },
+ {
+  "name": "Beaumont Public Health Department WIC",
+  "street": "3040 College St",
+  "city": "Beaumont",
+  "state": "TX",
+  "zip": "77701",
+  "phone": "(409) 654-3652",
+  "office_number": "040-01",
+  "record": "040-01 | Beaumont Public Health Department WIC"
+ },
+ {
+  "name": "City of Port Arthur Health Department WIC",
+  "street": "5860 9th Avenue",
+  "city": "Port Arthur",
+  "state": "TX",
+  "zip": "77642",
+  "phone": "(409) 983-8875",
+  "office_number": "030-01",
+  "record": "030-01 | City of Port Arthur Health Department WIC"
+ },
+ {
+  "name": "UTMB Vidor WIC",
+  "street": "365 Claiborne St",
+  "city": "Vidor",
+  "state": "TX",
+  "zip": "77662",
+  "phone": "(409) 883-9115",
+  "office_number": "077-17",
+  "record": "077-17 | UTMB Vidor WIC"
+ },
+ {
+  "name": "UTMB Orange WIC",
+  "street": "2014 N 10th St",
+  "city": "Orange",
+  "state": "TX",
+  "zip": "77630",
+  "phone": "(409) 883-9115",
+  "office_number": "077-16",
+  "record": "077-16 | UTMB Orange WIC"
+ },
+ {
+  "name": "Sour Lake WIC",
+  "street": "615 Hwy 105 W",
+  "city": "Sour Lake",
+  "state": "TX",
+  "zip": "77659",
+  "phone": "(409) 246-8383",
+  "office_number": "063-05",
+  "record": "063-05 | Sour Lake WIC"
+ },
+ {
+  "name": "Waxahachie WIC Clinic",
+  "street": "110 Amanda Ln",
+  "city": "Waxahachie",
+  "state": "TX",
+  "zip": "75165",
+  "phone": "(972) 937-4777",
+  "office_number": "131-90",
+  "record": "131-90 | Waxahachie WIC Clinic"
+ },
+ {
+  "name": "Ennis WIC Clinic",
+  "street": "2604 N Kaufman St, Ste C",
+  "city": "Ennis",
+  "state": "TX",
+  "zip": "75119",
+  "phone": "(972) 875-0285",
+  "office_number": "131-91",
+  "record": "131-91 | Ennis WIC Clinic"
+ },
+ {
+  "name": "New Braunfels WIC",
+  "street": "705 Landa St",
+  "city": "New Braunfels",
+  "state": "TX",
+  "zip": "78130",
+  "phone": "(512) 393-8040",
+  "office_number": "036-06",
+  "record": "036-06 | New Braunfels WIC",
+  "serves_counties": [
+   "Comal"
+  ]
+ },
+ {
+  "name": "Kyle WIC Clinic",
+  "street": "150 W Lockhart Street",
+  "city": "Kyle",
+  "state": "TX",
+  "zip": "78640",
+  "phone": "(512) 393-8040",
+  "office_number": "036-20",
+  "record": "036-20 | Kyle WIC Clinic"
+ },
+ {
+  "name": "Texarkana-Bowie County Clinic",
+  "street": "902 W 12th St",
+  "city": "Texarkana",
+  "state": "TX",
+  "zip": "75501",
+  "phone": "(903) 798-3250",
+  "office_number": "065-01",
+  "record": "065-01 | Texarkana-Bowie County Clinic"
+ },
+ {
+  "name": "Atlanta WIC Clinic",
+  "street": "211 N Pinecrest Dr, Ste B",
+  "city": "Atlanta",
+  "state": "TX",
+  "zip": "75551",
+  "phone": "(903) 799-5298",
+  "office_number": "039-15",
+  "record": "039-15 | Atlanta WIC Clinic"
+ },
+ {
+  "name": "Daingerfield WIC Clinic",
+  "street": "1402-B Linda Dr",
+  "city": "Daingerfield",
+  "state": "TX",
+  "zip": "75638",
+  "phone": "(903) 645-2005",
+  "office_number": "039-08",
+  "record": "039-08 | Daingerfield WIC Clinic"
+ },
+ {
+  "name": "Jefferson WIC Clinic",
+  "street": "1113 N Walcott St, Ste C",
+  "city": "Jefferson",
+  "state": "TX",
+  "zip": "75657",
+  "phone": "(903) 665-9266",
+  "office_number": "039-17",
+  "record": "039-17 | Jefferson WIC Clinic"
+ },
+ {
+  "name": "Terrell WIC Clinic",
+  "street": "310 E Nash St",
+  "city": "Terrell",
+  "state": "TX",
+  "zip": "75160",
+  "phone": "(972) 551-2121",
+  "office_number": "131-55",
+  "record": "131-55 | Terrell WIC Clinic"
+ },
+ {
+  "name": "Kaufman WIC Clinic",
+  "street": "100 S Old Rail Rd, Suite E",
+  "city": "Kaufman",
+  "state": "TX",
+  "zip": "75142",
+  "phone": "(972) 932-1961",
+  "office_number": "131-50",
+  "record": "131-50 | Kaufman WIC Clinic"
+ },
+ {
+  "name": "Quinlan WIC Clinic",
+  "street": "401 Panther Path",
+  "city": "Quinlan",
+  "state": "TX",
+  "zip": "75474",
+  "phone": "(903) 363-4543",
+  "office_number": "131-78",
+  "record": "131-78 | Quinlan WIC Clinic"
+ },
+ {
+  "name": "Rockwall WIC Clinic",
+  "street": "2305 Ridge Rd, Suite 103",
+  "city": "Rockwall",
+  "state": "TX",
+  "zip": "75087",
+  "phone": "(972) 771-9541",
+  "office_number": "131-67",
+  "record": "131-67 | Rockwall WIC Clinic"
+ },
+ {
+  "name": "Canton WIC Clinic",
+  "street": "301 E State HWY 243, Ste 107",
+  "city": "Canton",
+  "state": "TX",
+  "zip": "75103",
+  "phone": "(903) 567-6732",
+  "office_number": "039-10",
+  "record": "039-10 | Canton WIC Clinic"
+ },
+ {
+  "name": "Rio Grande City WIC Clinic",
+  "street": "5404 Brand St, Suite 5",
+  "city": "Rio Grande City",
+  "state": "TX",
+  "zip": "78582",
+  "phone": "(956) 488-0500",
+  "office_number": "012-43",
+  "record": "012-43 | Rio Grande City WIC Clinic"
+ },
+ {
+  "name": "Roma WIC Clinic",
+  "street": "2891 E Grant St",
+  "city": "Roma",
+  "state": "TX",
+  "zip": "78584",
+  "phone": "(956) 849-1459",
+  "office_number": "012-44",
+  "record": "012-44 | Roma WIC Clinic"
+ },
+ {
+  "name": "Bastrop WIC Clinic",
+  "street": "605 Old Austin Hwy",
+  "city": "Bastrop",
+  "state": "TX",
+  "zip": "78602",
+  "phone": "(512) 972-4942",
+  "office_number": "001-28",
+  "record": "001-28 | Bastrop WIC Clinic"
+ },
+ {
+  "name": "Elgin WIC Clinic",
+  "street": "218 S Main St",
+  "city": "Elgin",
+  "state": "TX",
+  "zip": "78621",
+  "phone": "(512) 972-4942",
+  "office_number": "001-29",
+  "record": "001-29 | Elgin WIC Clinic"
+ },
+ {
+  "name": "Corsicana-Navarro WIC",
+  "street": "219 W 6th Ave",
+  "city": "Corsicana",
+  "state": "TX",
+  "zip": "75110",
+  "phone": "(903) 872-6743",
+  "office_number": "067-01",
+  "record": "067-01 | Corsicana-Navarro WIC"
+ },
+ {
+  "name": "Wilson County WIC Office",
+  "street": "1104 D Street",
+  "city": "Floresville",
+  "state": "TX",
+  "zip": "78114",
+  "phone": "(830) 393-7423",
+  "office_number": "069-03",
+  "record": "069-03 | Wilson County WIC Office"
+ },
+ {
+  "name": "Wharton Clinic",
+  "street": "2015 N Fulton St",
+  "city": "Wharton",
+  "state": "TX",
+  "zip": "77488",
+  "phone": "(979) 532-8755",
+  "office_number": "029-03",
+  "record": "029-03 | Wharton Clinic"
+ },
+ {
+  "name": "Eagle Lake Clinic",
+  "street": "527 N Lake Ave",
+  "city": "Eagle Lake",
+  "state": "TX",
+  "zip": "77434",
+  "phone": "(979) 234-2066",
+  "office_number": "029-14",
+  "record": "029-14 | Eagle Lake Clinic"
+ },
+ {
+  "name": "Bay City Clinic",
+  "street": "3007 Avenue F",
+  "city": "Bay City",
+  "state": "TX",
+  "zip": "77414",
+  "phone": "(979) 245-9848",
+  "office_number": "060-01",
+  "record": "060-01 | Bay City Clinic"
+ },
+ {
+  "name": "Brookshire Clinic",
+  "street": "531 FM 359 S",
+  "city": "Brookshire",
+  "state": "TX",
+  "zip": "77423",
+  "phone": "(281) 822-4242",
+  "office_number": "029-12",
+  "record": "029-12 | Brookshire Clinic"
+ },
+ {
+  "name": "Brazoria WIC Clinic",
+  "street": "203 Nevada St",
+  "city": "Brazoria",
+  "state": "TX",
+  "zip": "77422",
+  "phone": "(979) 864-1576",
+  "office_number": "046-06",
+  "record": "046-06 | Brazoria WIC Clinic"
+ },
+ {
+  "name": "Columbus WIC Clinic",
+  "street": "539 Spring St",
+  "city": "Columbus",
+  "state": "TX",
+  "zip": "78934",
+  "phone": "(979) 732-6635",
+  "office_number": "029-13",
+  "record": "029-13 | Columbus WIC Clinic"
+ },
+ {
+  "name": "Pampa WIC Clinic",
+  "street": "1835 N. Hobart Street",
+  "city": "Pampa",
+  "state": "TX",
+  "zip": "79065",
+  "phone": "(806) 665-1182",
+  "office_number": "130-01",
+  "record": "130-01 | Pampa WIC Clinic"
+ },
+ {
+  "name": "Wheeler WIC Clinic",
+  "street": "7939 HWY 83",
+  "city": "Wheeler",
+  "state": "TX",
+  "zip": "79096",
+  "phone": "(806) 893-3831",
+  "office_number": "130-20",
+  "record": "130-20 | Wheeler WIC Clinic"
+ },
+ {
+  "name": "Clarendon WIC Clinic",
+  "street": "401 W 2nd St",
+  "city": "Clarendon",
+  "state": "TX",
+  "zip": "79226",
+  "phone": "(806) 893-3831",
+  "office_number": "130-25",
+  "record": "130-25 | Clarendon WIC Clinic"
+ },
+ {
+  "name": "Shamrock WIC Clinic",
+  "street": "122 W. 2nd St",
+  "city": "Shamrock",
+  "state": "TX",
+  "zip": "79079",
+  "phone": "(806) 893-3831",
+  "office_number": "130-29",
+  "record": "130-29 | Shamrock WIC Clinic"
  }
 ]

@@ -1,0 +1,1021 @@
+[
+ {
+  "county": "Orleans",
+  "name": "Edna Pillsbury WIC Clinic",
+  "street": "2222 Simon Bolivar Ave., 2nd Floor",
+  "city": "New Orleans",
+  "zip": "70113",
+  "phone": "504-658-2895",
+  "hours": "Mon 8 am to 4 pm; Tue-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Orleans"
+  ],
+  "record": "Orleans | Edna Pillsbury WIC Clinic | 2222 Simon Bolivar Ave., 2nd Floor"
+ },
+ {
+  "county": "Orleans",
+  "name": "New Orleans East WIC Clinic",
+  "street": "10001 Lake Forest Blvd., Suite 508",
+  "city": "New Orleans",
+  "zip": "70126",
+  "phone": "504-658-2760",
+  "hours": "Mon-Fri 8 am to 4 pm (closed noon to 1)",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Orleans"
+  ],
+  "record": "Orleans | New Orleans East WIC Clinic | 10001 Lake Forest Blvd., Suite 508"
+ },
+ {
+  "county": "Orleans",
+  "name": "Ascension DePaul Services WIC Clinic, Carrollton",
+  "street": "3201 South Carrollton Ave.",
+  "city": "New Orleans",
+  "zip": "70118",
+  "phone": "504-212-9545",
+  "hours": "Mon, Wed, Fri 7:30 am to 4:30 pm; Tue, Thu 7:30 am to 6 pm; 1st and 2nd Sat 8 am to noon",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Orleans"
+  ],
+  "record": "Orleans | Ascension DePaul Services WIC Clinic, Carrollton | 3201 South Carrollton Ave."
+ },
+ {
+  "county": "Orleans",
+  "name": "Ascension DePaul Services WIC Clinic, St. Cecilia",
+  "street": "1030 Lesseps Street",
+  "city": "New Orleans",
+  "zip": "70117",
+  "phone": "504-207-6281",
+  "hours": "Mon 7:30 am to 4:30 pm; Tue, Thu 7:30 am to 5 pm; Wed 7:30 am to 5:30 pm; Fri 7:30 am to 2 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Orleans"
+  ],
+  "record": "Orleans | Ascension DePaul Services WIC Clinic, St. Cecilia | 1030 Lesseps Street"
+ },
+ {
+  "county": "Orleans",
+  "name": "Allie Mae WIC Clinic",
+  "street": "FCNO Jackson Ave, Suite 2020",
+  "city": "New Orleans",
+  "zip": "70113",
+  "phone": "504-658-2500",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Orleans"
+  ],
+  "record": "Orleans | Allie Mae WIC Clinic | FCNO Jackson Ave, Suite 2020"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Ultimate Health WIC Clinic, Gretna",
+  "street": "91 Westbank Expressway, Suite 405",
+  "city": "Gretna",
+  "zip": "70053",
+  "phone": "504-363-4899",
+  "hours": "Mon-Fri 8 am to 5 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Ultimate Health WIC Clinic, Gretna | 91 Westbank Expressway, Suite 405"
+ },
+ {
+  "county": "St. Bernard",
+  "name": "Access Health WIC Clinic, St. Bernard",
+  "street": "8050 W. Judge Perez Drive, Suite 1600",
+  "city": "Chalmette",
+  "zip": "70043",
+  "phone": "504-281-2891",
+  "hours": "Mon-Thu 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "St. Bernard"
+  ],
+  "record": "St. Bernard | Access Health WIC Clinic, St. Bernard | 8050 W. Judge Perez Drive, Suite 1600"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Jefferson Parish Health Unit WIC Clinic, Marrero",
+  "street": "1855 Ames Blvd.",
+  "city": "Marrero",
+  "phone": "504-349-8810",
+  "hours": "Wed-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Jefferson Parish Health Unit WIC Clinic, Marrero | 1855 Ames Blvd."
+ },
+ {
+  "county": "Jefferson",
+  "name": "Jefferson Parish Health Unit WIC Clinic, Metairie",
+  "street": "111 North Causeway Blvd.",
+  "city": "Metairie",
+  "phone": "504-838-5108",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Jefferson Parish Health Unit WIC Clinic, Metairie | 111 North Causeway Blvd."
+ },
+ {
+  "county": "Jefferson",
+  "name": "Access Health WIC Clinic, Kenner Community Health",
+  "street": "671 W. Esplanade, 2nd Floor",
+  "city": "Kenner",
+  "zip": "70065",
+  "phone": "504-496-0540",
+  "hours": "Mon-Thu 8 am to 4:30 pm; Fri 8 am to noon",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Access Health WIC Clinic, Kenner Community Health | 671 W. Esplanade, 2nd Floor"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Crescent City WIC Services, Gretna",
+  "street": "429 Wall Blvd.",
+  "city": "Gretna",
+  "zip": "70056",
+  "phone": "504-247-0592",
+  "hours": "Mon-Thu 8 am to 4:30 pm; Fri 8 am to 2 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Crescent City WIC Services, Gretna | 429 Wall Blvd."
+ },
+ {
+  "county": "Plaquemines",
+  "name": "Crescent City WIC Services, Belle Chasse",
+  "street": "3706 Main St.",
+  "city": "Belle Chasse",
+  "phone": "504-394-6690",
+  "hours": "Call for clinic hours",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Plaquemines"
+  ],
+  "record": "Plaquemines | Crescent City WIC Services, Belle Chasse | 3706 Main St."
+ },
+ {
+  "county": "Plaquemines",
+  "name": "Crescent City WIC Services, Port Sulphur",
+  "street": "27136 Hwy 23",
+  "city": "Port Sulphur",
+  "phone": "504-564-3344",
+  "hours": "Call for clinic hours",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Plaquemines"
+  ],
+  "record": "Plaquemines | Crescent City WIC Services, Port Sulphur | 27136 Hwy 23"
+ },
+ {
+  "county": "Plaquemines",
+  "name": "Crescent City WIC Services, Davant",
+  "street": "15535 Hwy 15",
+  "city": "Davant",
+  "phone": "504-247-0592",
+  "hours": "Call for clinic hours",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region1WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Plaquemines"
+  ],
+  "record": "Plaquemines | Crescent City WIC Services, Davant | 15535 Hwy 15"
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "East Baton Rouge WIC Clinic",
+  "street": "3029 S. Sherwood Forest Blvd., Suite 110",
+  "city": "Baton Rouge",
+  "phone": "225-925-3606",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | East Baton Rouge WIC Clinic | 3029 S. Sherwood Forest Blvd., Suite 110"
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "CareSouth WIC Clinic",
+  "street": "3111 Florida Blvd.",
+  "city": "Baton Rouge",
+  "zip": "70806",
+  "phone": "225-650-2093",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | CareSouth WIC Clinic | 3111 Florida Blvd."
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "CareSouth WIC Clinic at MLK",
+  "street": "7855 Howell Blvd.",
+  "city": "Baton Rouge",
+  "zip": "70807",
+  "phone": "225-388-5861",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | CareSouth WIC Clinic at MLK | 7855 Howell Blvd."
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "Southern University School of Nursing WIC Clinic",
+  "street": "Building 170 Swan St.",
+  "city": "Baton Rouge",
+  "zip": "70813",
+  "phone": "225-771-3324",
+  "hours": "Mon-Fri 9 am to 5 pm",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | Southern University School of Nursing WIC Clinic | Building 170 Swan St."
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "Village Kidz WIC Clinic",
+  "street": "4085 Florida Blvd., Suite A",
+  "city": "Baton Rouge",
+  "zip": "70806",
+  "phone": "225-964-5332",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | Village Kidz WIC Clinic | 4085 Florida Blvd., Suite A"
+ },
+ {
+  "county": "East Baton Rouge",
+  "name": "Southeast Community Health Systems WIC Clinic, Zachary",
+  "street": "6351 Main Street",
+  "city": "Zachary",
+  "zip": "70791",
+  "phone": "225-306-2024",
+  "hours": "Mon, Tue, Thu 8 am to 4:30 pm; Wed 8 am to 7 pm; Fri 8 am to 2 pm",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "East Baton Rouge"
+  ],
+  "record": "East Baton Rouge | Southeast Community Health Systems WIC Clinic, Zachary | 6351 Main Street"
+ },
+ {
+  "county": "East Feliciana",
+  "name": "East Feliciana Parish Health Unit WIC Clinic",
+  "street": "12080 Marston Street",
+  "city": "Clinton",
+  "phone": "225-683-8551",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "East Feliciana"
+  ],
+  "record": "East Feliciana | East Feliciana Parish Health Unit WIC Clinic | 12080 Marston Street"
+ },
+ {
+  "county": "Pointe Coupee",
+  "name": "Pointe Coupee Parish Health Unit WIC Clinic",
+  "street": "282 B Hospital Road",
+  "city": "New Roads",
+  "phone": "225-638-7320",
+  "hours": "Mon, Tue, Wed 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Pointe Coupee"
+  ],
+  "record": "Pointe Coupee | Pointe Coupee Parish Health Unit WIC Clinic | 282 B Hospital Road"
+ },
+ {
+  "county": "Ascension",
+  "name": "OLOLPG Healthy Ascension WIC",
+  "street": "1024 SE Ascension Complex Blvd.",
+  "city": "Gonzales",
+  "phone": "225-450-1006",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Ascension"
+  ],
+  "record": "Ascension | OLOLPG Healthy Ascension WIC | 1024 SE Ascension Complex Blvd."
+ },
+ {
+  "county": "Iberville",
+  "name": "Iberville Parish Health Unit WIC Clinic",
+  "street": "24705 Plaza Drive, Suite A",
+  "city": "Plaquemine",
+  "phone": "225-687-9021",
+  "hours": "Mon, Thu 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Iberville"
+  ],
+  "record": "Iberville | Iberville Parish Health Unit WIC Clinic | 24705 Plaza Drive, Suite A"
+ },
+ {
+  "county": "Ascension",
+  "name": "CareSouth Donaldsonville WIC Clinic",
+  "street": "904 Catalpa St.",
+  "city": "Donaldsonville",
+  "zip": "70346",
+  "phone": "225-264-6800",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Ascension"
+  ],
+  "record": "Ascension | CareSouth Donaldsonville WIC Clinic | 904 Catalpa St."
+ },
+ {
+  "county": "West Baton Rouge",
+  "name": "West Baton Rouge Parish Health Unit WIC Clinic",
+  "street": "685 Louisiana Avenue",
+  "city": "Port Allen",
+  "phone": "225-215-5201",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region2WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "West Baton Rouge"
+  ],
+  "record": "West Baton Rouge | West Baton Rouge Parish Health Unit WIC Clinic | 685 Louisiana Avenue"
+ },
+ {
+  "county": "Allen",
+  "name": "Allen Parish Health Unit WIC Clinic",
+  "street": "145 Hospital Drive",
+  "city": "Oakdale",
+  "phone": "318-335-1147",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Allen"
+  ],
+  "record": "Allen | Allen Parish Health Unit WIC Clinic | 145 Hospital Drive"
+ },
+ {
+  "county": "Beauregard",
+  "name": "Beauregard Parish Health Unit WIC Clinic",
+  "street": "216 Evangeline Street",
+  "city": "DeRidder",
+  "phone": "337-463-4486",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Beauregard"
+  ],
+  "record": "Beauregard | Beauregard Parish Health Unit WIC Clinic | 216 Evangeline Street"
+ },
+ {
+  "county": "Calcasieu",
+  "name": "Calcasieu Parish Health Unit WIC Clinic",
+  "street": "3236 Kirkman Street",
+  "city": "Lake Charles",
+  "phone": "337-478-6020",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Calcasieu"
+  ],
+  "record": "Calcasieu | Calcasieu Parish Health Unit WIC Clinic | 3236 Kirkman Street"
+ },
+ {
+  "county": "Calcasieu",
+  "name": "SWLA Center for Health Services WIC",
+  "street": "2000 Opelousas Street",
+  "city": "Lake Charles",
+  "phone": "337-455-2501",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to 2 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Calcasieu"
+  ],
+  "record": "Calcasieu | SWLA Center for Health Services WIC | 2000 Opelousas Street"
+ },
+ {
+  "county": "Calcasieu",
+  "name": "Sulphur Health Unit WIC Clinic",
+  "street": "703 Cypress Street, Suite B",
+  "city": "Sulphur",
+  "phone": "337-527-6361",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Calcasieu"
+  ],
+  "record": "Calcasieu | Sulphur Health Unit WIC Clinic | 703 Cypress Street, Suite B"
+ },
+ {
+  "county": "Jefferson Davis",
+  "name": "Jefferson Davis Parish Health Unit WIC Clinic",
+  "street": "403 Baker Street",
+  "city": "Jennings",
+  "phone": "337-824-2193",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Jefferson Davis"
+  ],
+  "record": "Jefferson Davis | Jefferson Davis Parish Health Unit WIC Clinic | 403 Baker Street"
+ },
+ {
+  "county": "Cameron",
+  "name": "Cameron Parish Health Unit WIC Clinic",
+  "street": "148 Smith Circle Drive",
+  "city": "Cameron",
+  "phone": "337-775-5368",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region5WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Cameron"
+  ],
+  "record": "Cameron | Cameron Parish Health Unit WIC Clinic | 148 Smith Circle Drive"
+ },
+ {
+  "county": "Avoyelles",
+  "name": "Avoyelles Parish Health Unit WIC Clinic, Bunkie",
+  "street": "406 Walnut Street",
+  "city": "Bunkie",
+  "phone": "318-346-2586",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Avoyelles"
+  ],
+  "record": "Avoyelles | Avoyelles Parish Health Unit WIC Clinic, Bunkie | 406 Walnut Street"
+ },
+ {
+  "county": "Catahoula",
+  "name": "Catahoula Parish Health Unit WIC Clinic",
+  "city": "Jonesville",
+  "phone": "318-339-8352",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Catahoula"
+  ],
+  "record": "Catahoula | Catahoula Parish Health Unit WIC Clinic"
+ },
+ {
+  "county": "Concordia",
+  "name": "Concordia Parish Health Unit WIC Clinic",
+  "street": "905 Mickey Gilley Avenue",
+  "city": "Ferriday",
+  "phone": "318-757-8632",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Concordia"
+  ],
+  "record": "Concordia | Concordia Parish Health Unit WIC Clinic | 905 Mickey Gilley Avenue"
+ },
+ {
+  "county": "Grant",
+  "name": "Grant Parish Health Unit WIC Clinic",
+  "street": "340 A Web Smith Drive",
+  "city": "Colfax",
+  "phone": "318-627-3133",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Grant"
+  ],
+  "record": "Grant | Grant Parish Health Unit WIC Clinic | 340 A Web Smith Drive"
+ },
+ {
+  "county": "LaSalle",
+  "name": "LaSalle Parish Health Unit WIC Clinic",
+  "street": "1673 North 2nd Street",
+  "city": "Jena",
+  "phone": "318-992-4842",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "LaSalle"
+  ],
+  "record": "LaSalle | LaSalle Parish Health Unit WIC Clinic | 1673 North 2nd Street"
+ },
+ {
+  "county": "Rapides",
+  "name": "Rapides Parish Health Unit WIC Clinic",
+  "street": "5604 A Coliseum Blvd.",
+  "city": "Alexandria",
+  "phone": "318-487-5282",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Rapides"
+  ],
+  "record": "Rapides | Rapides Parish Health Unit WIC Clinic | 5604 A Coliseum Blvd."
+ },
+ {
+  "county": "Vernon",
+  "name": "Vernon Parish Health Unit WIC Clinic",
+  "street": "406 West Fertitta Blvd.",
+  "city": "Leesville",
+  "phone": "337-238-6410",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Vernon"
+  ],
+  "record": "Vernon | Vernon Parish Health Unit WIC Clinic | 406 West Fertitta Blvd."
+ },
+ {
+  "county": "Winn",
+  "name": "Winn Parish Health Unit WIC Clinic",
+  "street": "301 West Main Street",
+  "city": "Winnfield",
+  "phone": "318-628-2148",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region6WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Winn"
+  ],
+  "record": "Winn | Winn Parish Health Unit WIC Clinic | 301 West Main Street"
+ },
+ {
+  "county": "Bienville",
+  "name": "Bienville Parish Health Unit WIC Clinic, Arcadia",
+  "street": "1285 Pine Street",
+  "city": "Arcadia",
+  "phone": "318-263-2125",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Bienville"
+  ],
+  "record": "Bienville | Bienville Parish Health Unit WIC Clinic, Arcadia | 1285 Pine Street"
+ },
+ {
+  "county": "Bienville",
+  "name": "Bienville Parish Health Unit WIC Clinic, Ringgold",
+  "street": "2145 Mills St.",
+  "city": "Ringgold",
+  "phone": "318-263-2125",
+  "hours": "2nd and 4th Mon 9 am to 3 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Bienville"
+  ],
+  "record": "Bienville | Bienville Parish Health Unit WIC Clinic, Ringgold | 2145 Mills St."
+ },
+ {
+  "county": "Bossier",
+  "name": "Bossier Parish Health Unit WIC Clinic",
+  "street": "3022 Old Minden Road",
+  "city": "Bossier City",
+  "phone": "318-741-7314",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Bossier"
+  ],
+  "record": "Bossier | Bossier Parish Health Unit WIC Clinic | 3022 Old Minden Road"
+ },
+ {
+  "county": "Caddo",
+  "name": "Caddo Parish Health Unit WIC Clinic",
+  "street": "1035 Creswell Avenue",
+  "city": "Shreveport",
+  "phone": "318-676-5222",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Caddo"
+  ],
+  "record": "Caddo | Caddo Parish Health Unit WIC Clinic | 1035 Creswell Avenue"
+ },
+ {
+  "county": "Caddo",
+  "name": "David Raines Community Health Center WIC Clinic",
+  "street": "1625 David Raines Rd.",
+  "city": "Shreveport",
+  "zip": "71107",
+  "phone": "318-227-3360",
+  "hours": "Mon-Fri 8 am to 5 pm",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Caddo"
+  ],
+  "record": "Caddo | David Raines Community Health Center WIC Clinic | 1625 David Raines Rd."
+ },
+ {
+  "county": "DeSoto",
+  "name": "DeSoto Parish Health Unit WIC Clinic",
+  "street": "113 Jefferson Street",
+  "city": "Mansfield",
+  "phone": "318-872-0472",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "DeSoto"
+  ],
+  "record": "DeSoto | DeSoto Parish Health Unit WIC Clinic | 113 Jefferson Street"
+ },
+ {
+  "county": "Claiborne",
+  "name": "Claiborne Parish Health Unit WIC Clinic",
+  "street": "624 West Main Street",
+  "city": "Homer",
+  "phone": "318-927-6127",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Claiborne"
+  ],
+  "record": "Claiborne | Claiborne Parish Health Unit WIC Clinic | 624 West Main Street"
+ },
+ {
+  "county": "Natchitoches",
+  "name": "Natchitoches Parish Health Unit WIC Clinic",
+  "street": "625 Bienville Street",
+  "city": "Natchitoches",
+  "phone": "318-357-3132",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Natchitoches"
+  ],
+  "record": "Natchitoches | Natchitoches Parish Health Unit WIC Clinic | 625 Bienville Street"
+ },
+ {
+  "county": "Caddo",
+  "name": "North Caddo Medical Center WIC Clinic",
+  "street": "102 Industrial Drive",
+  "city": "Vivian",
+  "phone": "318-375-2808",
+  "hours": "Mon-Thu 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Caddo"
+  ],
+  "record": "Caddo | North Caddo Medical Center WIC Clinic | 102 Industrial Drive"
+ },
+ {
+  "county": "Caddo",
+  "name": "LSU Health Sciences Center WIC Clinic, Shreveport",
+  "street": "1531 Wilkinson St.",
+  "city": "Shreveport",
+  "zip": "71103",
+  "phone": "318-813-3330",
+  "hours": "Mon-Fri 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Caddo"
+  ],
+  "record": "Caddo | LSU Health Sciences Center WIC Clinic, Shreveport | 1531 Wilkinson St."
+ },
+ {
+  "county": "Sabine",
+  "name": "Sabine Parish Health Unit WIC Clinic",
+  "street": "1230 West Louisiana Avenue",
+  "city": "Many",
+  "phone": "318-256-4105",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Sabine"
+  ],
+  "record": "Sabine | Sabine Parish Health Unit WIC Clinic | 1230 West Louisiana Avenue"
+ },
+ {
+  "county": "Webster",
+  "name": "Webster Parish Health Unit WIC Clinic, Minden",
+  "street": "1200 Homer Road",
+  "city": "Minden",
+  "phone": "318-371-3030",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Webster"
+  ],
+  "record": "Webster | Webster Parish Health Unit WIC Clinic, Minden | 1200 Homer Road"
+ },
+ {
+  "county": "Red River",
+  "name": "Red River Parish Health Unit WIC Clinic",
+  "street": "2015 Red Oak Road",
+  "city": "Coushatta",
+  "phone": "318-932-4087",
+  "hours": "Mon-Fri 8 am to 3:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Red River"
+  ],
+  "record": "Red River | Red River Parish Health Unit WIC Clinic | 2015 Red Oak Road"
+ },
+ {
+  "county": "Webster",
+  "name": "Webster Parish Health Unit WIC Clinic, Springhill",
+  "street": "110 June Anthony Drive",
+  "city": "Springhill",
+  "phone": "318-539-4314",
+  "hours": "Mon 8 am to 4:30 pm",
+  "source_url": "https://ldh.la.gov/assets/oph/nutrition/wic/Clinics/Region7WICClinicsites.pdf",
+  "state": "LA",
+  "serves_counties": [
+   "Webster"
+  ],
+  "record": "Webster | Webster Parish Health Unit WIC Clinic, Springhill | 110 June Anthony Drive"
+ },
+ {
+  "county": "Acadia",
+  "name": "Acadia Parish Community WIC Clinic, Church Point",
+  "street": "810 S Broadway St.",
+  "city": "Church Point",
+  "zip": "70525",
+  "phone": "337-684-6166",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Acadia"
+  ],
+  "record": "Acadia | Acadia Parish Community WIC Clinic, Church Point | 810 S Broadway St."
+ },
+ {
+  "county": "Acadia",
+  "name": "Acadia Parish Community WIC Clinic, Rayne",
+  "street": "200 Frog Festival Drive",
+  "city": "Rayne",
+  "zip": "70578",
+  "phone": "337-334-2153",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Acadia"
+  ],
+  "record": "Acadia | Acadia Parish Community WIC Clinic, Rayne | 200 Frog Festival Drive"
+ },
+ {
+  "county": "Terrebonne",
+  "name": "Aruna T. Sangisetty WIC Clinic",
+  "street": "1281 West Tunnel Blvd.",
+  "city": "Houma",
+  "zip": "70360",
+  "phone": "985-580-9700",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Terrebonne"
+  ],
+  "record": "Terrebonne | Aruna T. Sangisetty WIC Clinic | 1281 West Tunnel Blvd."
+ },
+ {
+  "county": "Lafayette",
+  "name": "Children's Health Center WIC Clinic",
+  "street": "224 St. Landry St., Suite 1C",
+  "city": "Lafayette",
+  "zip": "70506",
+  "phone": "337-237-3501",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Lafayette"
+  ],
+  "record": "Lafayette | Children's Health Center WIC Clinic | 224 St. Landry St., Suite 1C"
+ },
+ {
+  "county": "Morehouse",
+  "name": "Communihealth WIC Clinic",
+  "street": "314 N. Franklin Street",
+  "city": "Bastrop",
+  "zip": "71220",
+  "phone": "318-283-8887",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Morehouse"
+  ],
+  "record": "Morehouse | Communihealth WIC Clinic | 314 N. Franklin Street"
+ },
+ {
+  "county": "Evangeline",
+  "name": "Evangeline Parish Community Health WIC Clinic, Mamou",
+  "street": "317 2nd Street, Suite B",
+  "city": "Mamou",
+  "zip": "70554",
+  "phone": "337-468-5903",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Evangeline"
+  ],
+  "record": "Evangeline | Evangeline Parish Community Health WIC Clinic, Mamou | 317 2nd Street, Suite B"
+ },
+ {
+  "county": "St. Helena",
+  "name": "Southeast Community Health Systems WIC Clinic, St. Helena",
+  "street": "490 Sitman St.",
+  "city": "Greensburg",
+  "zip": "70441",
+  "phone": "225-306-2070",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Helena"
+  ],
+  "record": "St. Helena | Southeast Community Health Systems WIC Clinic, St. Helena | 490 Sitman St."
+ },
+ {
+  "county": "St. Charles",
+  "name": "St. Charles Community Health Center WIC Clinic, Luling",
+  "street": "853 Milling Ave.",
+  "city": "Luling",
+  "zip": "70070",
+  "phone": "985-785-5841",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Charles"
+  ],
+  "record": "St. Charles | St. Charles Community Health Center WIC Clinic, Luling | 853 Milling Ave."
+ },
+ {
+  "county": "Ouachita",
+  "name": "St. Francis Healthy Kids WIC Clinic",
+  "street": "3510 Magnolia Cove, Suite 100",
+  "city": "Monroe",
+  "zip": "71203",
+  "phone": "318-966-6160",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Ouachita"
+  ],
+  "record": "Ouachita | St. Francis Healthy Kids WIC Clinic | 3510 Magnolia Cove, Suite 100"
+ },
+ {
+  "county": "St. Tammany",
+  "name": "St. Tammany Community Health Center WIC Clinic, Slidell",
+  "street": "501 Robert Blvd.",
+  "city": "Slidell",
+  "zip": "70458",
+  "phone": "985-847-0720",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Tammany"
+  ],
+  "record": "St. Tammany | St. Tammany Community Health Center WIC Clinic, Slidell | 501 Robert Blvd."
+ },
+ {
+  "county": "St. Martin",
+  "name": "St. Martin Parish WIC Clinic, Cecilia",
+  "street": "2347 Cecilia Sr H S Hwy",
+  "city": "Breaux Bridge",
+  "zip": "70517",
+  "phone": "337-667-6435",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Martin"
+  ],
+  "record": "St. Martin | St. Martin Parish WIC Clinic, Cecilia | 2347 Cecilia Sr H S Hwy"
+ },
+ {
+  "county": "St. Tammany",
+  "name": "START Community Health Center WIC Clinic",
+  "street": "1505 N Florida St.",
+  "city": "Covington",
+  "zip": "70433",
+  "phone": "985-900-1626",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Tammany"
+  ],
+  "record": "St. Tammany | START Community Health Center WIC Clinic | 1505 N Florida St."
+ },
+ {
+  "county": "St. Landry",
+  "name": "Sunset Community Health Center WIC Clinic",
+  "street": "178 Sunset Strip, Hwy 93",
+  "city": "Sunset",
+  "zip": "70584",
+  "phone": "337-662-5260",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Landry"
+  ],
+  "record": "St. Landry | Sunset Community Health Center WIC Clinic | 178 Sunset Strip, Hwy 93"
+ },
+ {
+  "county": "Terrebonne",
+  "name": "Teche Action Terrebonne WIC Clinic",
+  "street": "1014 Tunnel Blvd.",
+  "city": "Houma",
+  "zip": "70360",
+  "phone": "985-851-5789",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Terrebonne"
+  ],
+  "record": "Terrebonne | Teche Action Terrebonne WIC Clinic | 1014 Tunnel Blvd."
+ },
+ {
+  "county": "Terrebonne",
+  "name": "Teche Action WIC Clinic, Dulac",
+  "street": "189 Mozart Dr.",
+  "city": "Houma",
+  "zip": "70363",
+  "phone": "985-868-3700",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Terrebonne"
+  ],
+  "record": "Terrebonne | Teche Action WIC Clinic, Dulac | 189 Mozart Dr."
+ },
+ {
+  "county": "St. Mary",
+  "name": "Teche Action WIC Clinic, Franklin",
+  "street": "1113 Weber Street",
+  "city": "Franklin",
+  "zip": "70538",
+  "phone": "337-828-2550",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "St. Mary"
+  ],
+  "record": "St. Mary | Teche Action WIC Clinic, Franklin | 1113 Weber Street"
+ },
+ {
+  "county": "Tensas",
+  "name": "Tensas Community Health Center WIC Clinic",
+  "street": "402 Levee Street",
+  "city": "St. Joseph",
+  "zip": "71366",
+  "phone": "318-766-3513",
+  "source_url": "https://ldh.la.gov/directory/category/486/",
+  "state": "LA",
+  "serves_counties": [
+   "Tensas"
+  ],
+  "record": "Tensas | Tensas Community Health Center WIC Clinic | 402 Levee Street"
+ }
+]

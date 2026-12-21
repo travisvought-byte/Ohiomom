@@ -358,7 +358,8 @@ CHIP_HOSTS = {'www.floridakidcare.org',  # Florida KidCare, run by Florida Healt
               'portal.floridakidcare.org',  # Florida KidCare's application, linked from floridakidcare.org
               'www.accesshealthct.com',  # Connecticut's marketplace and HUSKY application, linked from portal.ct.gov
               'www.yourtexasbenefits.com',  # Texas HHSC's application site, linked from hhs.texas.gov
-              'alaskaconnect.ilinx.com'}  # Alaska's online application, linked from health.alaska.gov
+              'alaskaconnect.ilinx.com',  # Alaska's online application, linked from health.alaska.gov
+              'www.mnsure.org'}  # MNsure, Minnesota's state health insurance marketplace, where Medical Assistance is applied for
 
 
 def check_chip(data, errors):

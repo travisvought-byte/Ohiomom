@@ -1,0 +1,900 @@
+[
+ {
+  "county": "Adams",
+  "name": "South Central Community Action Program WIC Program",
+  "street": "153 N. Stratton St.",
+  "city": "Gettysburg",
+  "zip": "17325",
+  "phone": "717-334-7634",
+  "website": "www.sccap.org",
+  "state": "PA",
+  "serves_counties": [
+   "Adams"
+  ],
+  "record": "Adams | South Central Community Action Program WIC Program | 153 N. Stratton St."
+ },
+ {
+  "county": "Allegheny",
+  "name": "Allegheny County Health Department WIC Program",
+  "org": "Investment Building, 6th Floor",
+  "street": "239 Fourth Ave.",
+  "city": "Pittsburgh",
+  "zip": "15222",
+  "phone": "412-350-5801",
+  "website": "www.achd.net/wic",
+  "state": "PA",
+  "serves_counties": [
+   "Allegheny"
+  ],
+  "record": "Allegheny | Allegheny County Health Department WIC Program | 239 Fourth Ave."
+ },
+ {
+  "county": "Armstrong",
+  "name": "Adagio Health WIC Program, Kittanning",
+  "street": "104 Parkview Drive",
+  "city": "Kittanning",
+  "zip": "16201",
+  "phone": "866-942-2778",
+  "website": "www.adagiohealth.org",
+  "state": "PA",
+  "serves_counties": [
+   "Armstrong"
+  ],
+  "record": "Armstrong | Adagio Health WIC Program, Kittanning | 104 Parkview Drive"
+ },
+ {
+  "county": "Beaver",
+  "name": "Adagio Health WIC Program, Beaver Falls",
+  "street": "1317 7th Ave.",
+  "city": "Beaver Falls",
+  "zip": "15010",
+  "phone": "866-942-2778",
+  "website": "www.adagiohealth.org",
+  "state": "PA",
+  "serves_counties": [
+   "Beaver"
+  ],
+  "record": "Beaver | Adagio Health WIC Program, Beaver Falls | 1317 7th Ave."
+ },
+ {
+  "county": "Bedford",
+  "name": "Broad Top Medical Center WIC Program",
+  "street": "4142 Medical Center Drive",
+  "city": "Broad Top City",
+  "zip": "16621",
+  "phone": "814-635-3942",
+  "state": "PA",
+  "serves_counties": [
+   "Bedford"
+  ],
+  "record": "Bedford | Broad Top Medical Center WIC Program | 4142 Medical Center Drive"
+ },
+ {
+  "county": "Berks",
+  "name": "Maternal and Family Health Services WIC Program, Berks County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Berks"
+  ],
+  "record": "Berks | Maternal and Family Health Services WIC Program, Berks County"
+ },
+ {
+  "county": "Blair",
+  "name": "Home Nursing Agency WIC Program, Altoona",
+  "street": "206 W. Plank Road",
+  "city": "Altoona",
+  "zip": "16602",
+  "phone": "814-943-0481",
+  "state": "PA",
+  "serves_counties": [
+   "Blair"
+  ],
+  "record": "Blair | Home Nursing Agency WIC Program, Altoona | 206 W. Plank Road"
+ },
+ {
+  "county": "Bradford",
+  "name": "Maternal and Family Health Services WIC Program, Bradford County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Bradford"
+  ],
+  "record": "Bradford | Maternal and Family Health Services WIC Program, Bradford County"
+ },
+ {
+  "county": "Bucks",
+  "name": "Bucks County Health Department WIC Program",
+  "street": "1282 Alms House Road",
+  "city": "Doylestown",
+  "zip": "18901",
+  "phone": "215-345-3494",
+  "state": "PA",
+  "serves_counties": [
+   "Bucks"
+  ],
+  "record": "Bucks | Bucks County Health Department WIC Program | 1282 Alms House Road"
+ },
+ {
+  "county": "Butler",
+  "name": "Adagio Health WIC Program, Butler",
+  "street": "323 Sunset Drive, Suite 1",
+  "city": "Butler",
+  "zip": "16001",
+  "phone": "866-942-2778",
+  "website": "www.adagiohealth.org",
+  "state": "PA",
+  "serves_counties": [
+   "Butler"
+  ],
+  "record": "Butler | Adagio Health WIC Program, Butler | 323 Sunset Drive, Suite 1"
+ },
+ {
+  "county": "Cambria",
+  "name": "Community Action Partnership of Cambria County WIC Program",
+  "street": "516 Main St., 6th Floor",
+  "city": "Johnstown",
+  "zip": "15901",
+  "phone": "814-539-7141",
+  "website": "www.capcc.us",
+  "state": "PA",
+  "serves_counties": [
+   "Cambria"
+  ],
+  "record": "Cambria | Community Action Partnership of Cambria County WIC Program | 516 Main St., 6th Floor"
+ },
+ {
+  "county": "Cameron",
+  "name": "North Central PA WIC Program, Emporium",
+  "street": "301 S. Chestnut St., Suite 101",
+  "city": "Emporium",
+  "zip": "15834",
+  "phone": "814-486-3953",
+  "state": "PA",
+  "serves_counties": [
+   "Cameron"
+  ],
+  "record": "Cameron | North Central PA WIC Program, Emporium | 301 S. Chestnut St., Suite 101"
+ },
+ {
+  "county": "Carbon",
+  "name": "Maternal and Family Health Services WIC Program, Carbon County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Carbon"
+  ],
+  "record": "Carbon | Maternal and Family Health Services WIC Program, Carbon County"
+ },
+ {
+  "county": "Centre",
+  "name": "Home Nursing Agency WIC Program, Philipsburg",
+  "street": "200 North Front St.",
+  "city": "Philipsburg",
+  "zip": "16866",
+  "phone": "814-342-6993",
+  "state": "PA",
+  "serves_counties": [
+   "Centre"
+  ],
+  "record": "Centre | Home Nursing Agency WIC Program, Philipsburg | 200 North Front St."
+ },
+ {
+  "county": "Chester",
+  "name": "Chester County Health Department WIC Program",
+  "street": "601 Westtown Road, Suite 180",
+  "city": "West Chester",
+  "zip": "19380",
+  "phone": "610-344-6240",
+  "website": "www.chesco.org/health",
+  "state": "PA",
+  "serves_counties": [
+   "Chester"
+  ],
+  "record": "Chester | Chester County Health Department WIC Program | 601 Westtown Road, Suite 180"
+ },
+ {
+  "county": "Clarion",
+  "name": "Community Health Services WIC Program, Clarion",
+  "street": "1064 B East Main St.",
+  "city": "Clarion",
+  "zip": "16214",
+  "phone": "814-226-8130",
+  "state": "PA",
+  "serves_counties": [
+   "Clarion"
+  ],
+  "record": "Clarion | Community Health Services WIC Program, Clarion | 1064 B East Main St."
+ },
+ {
+  "county": "Clearfield",
+  "name": "North Central PA WIC Program, Clearfield",
+  "street": "801 S. 4th St.",
+  "city": "Clearfield",
+  "zip": "16830",
+  "phone": "814-765-7035",
+  "state": "PA",
+  "serves_counties": [
+   "Clearfield"
+  ],
+  "record": "Clearfield | North Central PA WIC Program, Clearfield | 801 S. 4th St."
+ },
+ {
+  "county": "Clinton",
+  "name": "Bi-County WIC Program, Lock Haven",
+  "street": "738 Bellefonte Ave.",
+  "city": "Lock Haven",
+  "zip": "17745",
+  "phone": "570-748-1087",
+  "state": "PA",
+  "serves_counties": [
+   "Clinton"
+  ],
+  "record": "Clinton | Bi-County WIC Program, Lock Haven | 738 Bellefonte Ave."
+ },
+ {
+  "county": "Columbia",
+  "name": "Columbia/Montour Tapestry of Health WIC Program",
+  "org": "Family Health Council of Central PA",
+  "street": "1257 Columbia Blvd.",
+  "city": "Bloomsburg",
+  "zip": "17815",
+  "phone": "570-245-0090",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Columbia"
+  ],
+  "record": "Columbia | Columbia/Montour Tapestry of Health WIC Program | 1257 Columbia Blvd."
+ },
+ {
+  "county": "Crawford",
+  "name": "Community Health Services WIC Program, Meadville",
+  "street": "747 Terrace St.",
+  "city": "Meadville",
+  "zip": "16335",
+  "phone": "814-333-7080",
+  "state": "PA",
+  "serves_counties": [
+   "Crawford"
+  ],
+  "record": "Crawford | Community Health Services WIC Program, Meadville | 747 Terrace St."
+ },
+ {
+  "county": "Cumberland",
+  "name": "Cumberland/Perry Tapestry of Health WIC Program",
+  "org": "Family Health Council of Central PA",
+  "street": "401 East Louther St., Suite 104",
+  "city": "Carlisle",
+  "zip": "17013",
+  "phone": "717-243-0523",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Cumberland"
+  ],
+  "record": "Cumberland | Cumberland/Perry Tapestry of Health WIC Program | 401 East Louther St., Suite 104"
+ },
+ {
+  "county": "Dauphin",
+  "name": "Hamilton Health Center WIC Program",
+  "org": "Capital Region Health System",
+  "street": "110 South 17th St.",
+  "city": "Harrisburg",
+  "zip": "17104",
+  "phone": "717-230-3979",
+  "website": "www.hamiltonhealthcenter.com",
+  "state": "PA",
+  "serves_counties": [
+   "Dauphin"
+  ],
+  "record": "Dauphin | Hamilton Health Center WIC Program | 110 South 17th St."
+ },
+ {
+  "county": "Delaware",
+  "name": "Delaware County WIC Program",
+  "org": "Crozer-Keystone Community Foundation",
+  "street": "1260 East Woodland Ave., Suite 214",
+  "city": "Springfield",
+  "zip": "19064",
+  "phone": "484-479-3086",
+  "state": "PA",
+  "serves_counties": [
+   "Delaware"
+  ],
+  "record": "Delaware | Delaware County WIC Program | 1260 East Woodland Ave., Suite 214"
+ },
+ {
+  "county": "Elk",
+  "name": "North Central PA WIC Program, Ridgway",
+  "street": "49 Ridgmont Drive",
+  "city": "Ridgway",
+  "zip": "15853",
+  "phone": "814-773-3162",
+  "state": "PA",
+  "serves_counties": [
+   "Elk"
+  ],
+  "record": "Elk | North Central PA WIC Program, Ridgway | 49 Ridgmont Drive"
+ },
+ {
+  "county": "Erie",
+  "name": "Erie County WIC Program",
+  "org": "United Neighborhood Facilities Health Care Corporation",
+  "street": "556 W. Fourth St., Unit 1",
+  "city": "Erie",
+  "zip": "16507",
+  "phone": "814-453-5747",
+  "website": "www.ErieCountyWIC.org",
+  "state": "PA",
+  "serves_counties": [
+   "Erie"
+  ],
+  "record": "Erie | Erie County WIC Program | 556 W. Fourth St., Unit 1"
+ },
+ {
+  "county": "Fayette",
+  "name": "Fayette County Community Action Agency WIC Program",
+  "street": "140 N. Beeson Blvd., 2nd Floor",
+  "city": "Uniontown",
+  "zip": "15401",
+  "phone": "724-437-6050",
+  "state": "PA",
+  "serves_counties": [
+   "Fayette"
+  ],
+  "record": "Fayette | Fayette County Community Action Agency WIC Program | 140 N. Beeson Blvd., 2nd Floor"
+ },
+ {
+  "county": "Forest",
+  "name": "Community Health Services WIC Program, Tionesta",
+  "street": "156 Elm Street",
+  "city": "Tionesta",
+  "zip": "16353",
+  "phone": "814-333-7080",
+  "state": "PA",
+  "serves_counties": [
+   "Forest"
+  ],
+  "record": "Forest | Community Health Services WIC Program, Tionesta | 156 Elm Street"
+ },
+ {
+  "county": "Franklin",
+  "name": "South Central Community Action Program WIC Program, Chambersburg",
+  "street": "533 South Main St.",
+  "city": "Chambersburg",
+  "zip": "17201",
+  "phone": "717-263-0802",
+  "website": "www.sccap.org",
+  "state": "PA",
+  "serves_counties": [
+   "Franklin"
+  ],
+  "record": "Franklin | South Central Community Action Program WIC Program, Chambersburg | 533 South Main St."
+ },
+ {
+  "county": "Fulton",
+  "name": "Broad Top Medical Center WIC Program, for Fulton County",
+  "street": "4142 Medical Center Drive",
+  "city": "Broad Top City",
+  "zip": "16621",
+  "phone": "814-635-3942",
+  "state": "PA",
+  "serves_counties": [
+   "Fulton"
+  ],
+  "record": "Fulton | Broad Top Medical Center WIC Program, for Fulton County | 4142 Medical Center Drive"
+ },
+ {
+  "county": "Greene",
+  "name": "Community Action Southwest WIC Program, for Greene County",
+  "street": "150 West Beau St., Suite 304",
+  "city": "Washington",
+  "zip": "15301",
+  "phone": "724-225-8980",
+  "website": "www.caswg.org",
+  "state": "PA",
+  "serves_counties": [
+   "Greene"
+  ],
+  "record": "Greene | Community Action Southwest WIC Program, for Greene County | 150 West Beau St., Suite 304"
+ },
+ {
+  "county": "Huntingdon",
+  "name": "Broad Top Medical Center WIC Program, for Huntingdon County",
+  "street": "4142 Medical Center Drive",
+  "city": "Broad Top City",
+  "zip": "16621",
+  "phone": "814-635-3942",
+  "state": "PA",
+  "serves_counties": [
+   "Huntingdon"
+  ],
+  "record": "Huntingdon | Broad Top Medical Center WIC Program, for Huntingdon County | 4142 Medical Center Drive"
+ },
+ {
+  "county": "Indiana",
+  "name": "Adagio Health WIC Program, Indiana",
+  "street": "1099 Oak St.",
+  "city": "Indiana",
+  "zip": "15701",
+  "phone": "866-942-2778",
+  "website": "www.adagiohealth.org",
+  "state": "PA",
+  "serves_counties": [
+   "Indiana"
+  ],
+  "record": "Indiana | Adagio Health WIC Program, Indiana | 1099 Oak St."
+ },
+ {
+  "county": "Jefferson",
+  "name": "North Central PA WIC Program, Punxsutawney",
+  "street": "122 East Mahoning St., Suite C",
+  "city": "Punxsutawney",
+  "zip": "15767",
+  "phone": "814-938-7602",
+  "state": "PA",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | North Central PA WIC Program, Punxsutawney | 122 East Mahoning St., Suite C"
+ },
+ {
+  "county": "Juniata",
+  "name": "Family Planning Plus WIC Program, for Juniata County",
+  "org": "Family Health Council of Central PA",
+  "street": "99 North Juniata St.",
+  "city": "Lewistown",
+  "zip": "17044",
+  "phone": "717-248-5339",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Juniata"
+  ],
+  "record": "Juniata | Family Planning Plus WIC Program, for Juniata County | 99 North Juniata St."
+ },
+ {
+  "county": "Lackawanna",
+  "name": "Maternal and Family Health Services WIC Program, Lackawanna County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Lackawanna"
+  ],
+  "record": "Lackawanna | Maternal and Family Health Services WIC Program, Lackawanna County"
+ },
+ {
+  "county": "Lancaster",
+  "name": "Community Action Program of Lancaster County WIC Program",
+  "street": "601 South Queen St.",
+  "city": "Lancaster",
+  "zip": "17603",
+  "phone": "717-509-3686",
+  "website": "www.caplanc.org",
+  "state": "PA",
+  "serves_counties": [
+   "Lancaster"
+  ],
+  "record": "Lancaster | Community Action Program of Lancaster County WIC Program | 601 South Queen St."
+ },
+ {
+  "county": "Lawrence",
+  "name": "Adagio Health WIC Program, New Castle",
+  "street": "200 South Jefferson St.",
+  "city": "New Castle",
+  "zip": "16101",
+  "phone": "866-942-2778",
+  "website": "www.adagiohealth.org",
+  "state": "PA",
+  "serves_counties": [
+   "Lawrence"
+  ],
+  "record": "Lawrence | Adagio Health WIC Program, New Castle | 200 South Jefferson St."
+ },
+ {
+  "county": "Lebanon",
+  "name": "Lebanon Family Health Services WIC Program",
+  "org": "Family Health Council of Central PA",
+  "street": "615 Cumberland St.",
+  "city": "Lebanon",
+  "zip": "17042",
+  "phone": "717-273-6940",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Lebanon"
+  ],
+  "record": "Lebanon | Lebanon Family Health Services WIC Program | 615 Cumberland St."
+ },
+ {
+  "county": "Lehigh",
+  "name": "Maternal and Family Health Services WIC Program, Lehigh County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Lehigh"
+  ],
+  "record": "Lehigh | Maternal and Family Health Services WIC Program, Lehigh County"
+ },
+ {
+  "county": "Luzerne",
+  "name": "Maternal and Family Health Services WIC Program, Luzerne County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Luzerne"
+  ],
+  "record": "Luzerne | Maternal and Family Health Services WIC Program, Luzerne County"
+ },
+ {
+  "county": "Lycoming",
+  "name": "Bi-County WIC Program, Williamsport",
+  "street": "612 West 4th St.",
+  "city": "Williamsport",
+  "zip": "17701",
+  "phone": "570-322-7656",
+  "state": "PA",
+  "serves_counties": [
+   "Lycoming"
+  ],
+  "record": "Lycoming | Bi-County WIC Program, Williamsport | 612 West 4th St."
+ },
+ {
+  "county": "McKean",
+  "name": "Bradford Hospital WIC Program",
+  "street": "222 West Washington St.",
+  "city": "Bradford",
+  "zip": "16701",
+  "phone": "814-362-4346",
+  "state": "PA",
+  "serves_counties": [
+   "McKean"
+  ],
+  "record": "McKean | Bradford Hospital WIC Program | 222 West Washington St."
+ },
+ {
+  "county": "Mercer",
+  "name": "Community Health Services WIC Program, Sharon",
+  "street": "585 E. State Street",
+  "city": "Sharon",
+  "zip": "16146",
+  "phone": "814-333-7080",
+  "state": "PA",
+  "serves_counties": [
+   "Mercer"
+  ],
+  "record": "Mercer | Community Health Services WIC Program, Sharon | 585 E. State Street"
+ },
+ {
+  "county": "Mifflin",
+  "name": "Family Planning Plus WIC Program, Lewistown",
+  "org": "Family Health Council of Central PA",
+  "street": "99 North Juniata St.",
+  "city": "Lewistown",
+  "zip": "17044",
+  "phone": "717-248-5339",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Mifflin"
+  ],
+  "record": "Mifflin | Family Planning Plus WIC Program, Lewistown | 99 North Juniata St."
+ },
+ {
+  "county": "Monroe",
+  "name": "Maternal and Family Health Services WIC Program, Monroe County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe | Maternal and Family Health Services WIC Program, Monroe County"
+ },
+ {
+  "county": "Montgomery",
+  "name": "Maternal and Family Health Services WIC Program, Montgomery County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Montgomery"
+  ],
+  "record": "Montgomery | Maternal and Family Health Services WIC Program, Montgomery County"
+ },
+ {
+  "county": "Montour",
+  "name": "Columbia/Montour Tapestry of Health WIC Program, for Montour County",
+  "org": "Family Health Council of Central PA",
+  "street": "1257 Columbia Blvd.",
+  "city": "Bloomsburg",
+  "zip": "17815",
+  "phone": "570-245-0090",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Montour"
+  ],
+  "record": "Montour | Columbia/Montour Tapestry of Health WIC Program, for Montour County | 1257 Columbia Blvd."
+ },
+ {
+  "county": "Northampton",
+  "name": "Maternal and Family Health Services WIC Program, Northampton County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Northampton"
+  ],
+  "record": "Northampton | Maternal and Family Health Services WIC Program, Northampton County"
+ },
+ {
+  "county": "Northumberland",
+  "name": "SUN WIC Program, Shamokin",
+  "org": "Family Health Council of Central PA",
+  "street": "10 East Independence St.",
+  "city": "Shamokin",
+  "zip": "17872",
+  "phone": "570-648-1521",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Northumberland"
+  ],
+  "record": "Northumberland | SUN WIC Program, Shamokin | 10 East Independence St."
+ },
+ {
+  "county": "Northumberland",
+  "name": "SUN WIC Program, Sunbury",
+  "org": "Family Health Council of Central PA",
+  "street": "153 South Second St.",
+  "city": "Sunbury",
+  "zip": "17801",
+  "phone": "570-988-1945",
+  "state": "PA",
+  "serves_counties": [
+   "Northumberland"
+  ],
+  "record": "Northumberland | SUN WIC Program, Sunbury | 153 South Second St."
+ },
+ {
+  "county": "Perry",
+  "name": "Cumberland/Perry Tapestry of Health WIC Program, for Perry County",
+  "org": "Family Health Council of Central PA",
+  "street": "401 East Louther St., Suite 104",
+  "city": "Carlisle",
+  "zip": "17013",
+  "phone": "717-243-0523",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Perry"
+  ],
+  "record": "Perry | Cumberland/Perry Tapestry of Health WIC Program, for Perry County | 401 East Louther St., Suite 104"
+ },
+ {
+  "county": "Philadelphia",
+  "name": "North, Inc. WIC Program",
+  "org": "North Central Organized Regionally for Total Health",
+  "street": "1300 West Lehigh Ave., Suite 104",
+  "city": "Philadelphia",
+  "zip": "19132",
+  "phone": "215-978-6100",
+  "website": "www.northwic.org",
+  "state": "PA",
+  "serves_counties": [
+   "Philadelphia"
+  ],
+  "record": "Philadelphia | North, Inc. WIC Program | 1300 West Lehigh Ave., Suite 104"
+ },
+ {
+  "county": "Pike",
+  "name": "Maternal and Family Health Services WIC Program, Pike County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Pike"
+  ],
+  "record": "Pike | Maternal and Family Health Services WIC Program, Pike County"
+ },
+ {
+  "county": "Potter",
+  "name": "North Central PA WIC Program, Coudersport",
+  "street": "279 Route 6 West",
+  "city": "Coudersport",
+  "zip": "16915",
+  "phone": "814-274-7172",
+  "state": "PA",
+  "serves_counties": [
+   "Potter"
+  ],
+  "record": "Potter | North Central PA WIC Program, Coudersport | 279 Route 6 West"
+ },
+ {
+  "county": "Schuylkill",
+  "name": "Maternal and Family Health Services WIC Program, Schuylkill County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Schuylkill"
+  ],
+  "record": "Schuylkill | Maternal and Family Health Services WIC Program, Schuylkill County"
+ },
+ {
+  "county": "Snyder",
+  "name": "SUN WIC Program, Selinsgrove",
+  "org": "Family Health Council of Central PA",
+  "street": "713 Bridge St., Suite 7",
+  "city": "Selinsgrove",
+  "zip": "17870",
+  "phone": "570-374-8261",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Snyder"
+  ],
+  "record": "Snyder | SUN WIC Program, Selinsgrove | 713 Bridge St., Suite 7"
+ },
+ {
+  "county": "Somerset",
+  "name": "Somerset Tapestry of Health WIC Program",
+  "org": "Family Health Council of Central PA",
+  "street": "651 South Center Ave.",
+  "city": "Somerset",
+  "zip": "15501",
+  "phone": "814-443-1901",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Somerset"
+  ],
+  "record": "Somerset | Somerset Tapestry of Health WIC Program | 651 South Center Ave."
+ },
+ {
+  "county": "Sullivan",
+  "name": "Maternal and Family Health Services WIC Program, Sullivan County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Sullivan"
+  ],
+  "record": "Sullivan | Maternal and Family Health Services WIC Program, Sullivan County"
+ },
+ {
+  "county": "Susquehanna",
+  "name": "Maternal and Family Health Services WIC Program, Susquehanna County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Susquehanna"
+  ],
+  "record": "Susquehanna | Maternal and Family Health Services WIC Program, Susquehanna County"
+ },
+ {
+  "county": "Tioga",
+  "name": "Maternal and Family Health Services WIC Program, Tioga County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Tioga"
+  ],
+  "record": "Tioga | Maternal and Family Health Services WIC Program, Tioga County"
+ },
+ {
+  "county": "Union",
+  "name": "SUN WIC Program, Lewisburg",
+  "org": "Family Health Council of Central PA",
+  "street": "4612 Westbranch Highway",
+  "city": "Lewisburg",
+  "zip": "17837",
+  "phone": "570-523-6666",
+  "website": "www.fhccp.org",
+  "state": "PA",
+  "serves_counties": [
+   "Union"
+  ],
+  "record": "Union | SUN WIC Program, Lewisburg | 4612 Westbranch Highway"
+ },
+ {
+  "county": "Venango",
+  "name": "Community Health Services WIC Program, Franklin",
+  "street": "631 12th Street",
+  "city": "Franklin",
+  "zip": "16323",
+  "phone": "814-333-7080",
+  "state": "PA",
+  "serves_counties": [
+   "Venango"
+  ],
+  "record": "Venango | Community Health Services WIC Program, Franklin | 631 12th Street"
+ },
+ {
+  "county": "Warren",
+  "name": "Community Health Services WIC Program, Warren",
+  "street": "2025 Pennsylvania Ave. East",
+  "city": "Warren",
+  "zip": "16365",
+  "phone": "814-726-1093",
+  "state": "PA",
+  "serves_counties": [
+   "Warren"
+  ],
+  "record": "Warren | Community Health Services WIC Program, Warren | 2025 Pennsylvania Ave. East"
+ },
+ {
+  "county": "Washington",
+  "name": "Community Action Southwest WIC Program",
+  "street": "150 West Beau St., Suite 304",
+  "city": "Washington",
+  "zip": "15301",
+  "phone": "724-225-8980",
+  "website": "www.caswg.org",
+  "state": "PA",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington | Community Action Southwest WIC Program | 150 West Beau St., Suite 304"
+ },
+ {
+  "county": "Wayne",
+  "name": "Maternal and Family Health Services WIC Program, Wayne County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Maternal and Family Health Services WIC Program, Wayne County"
+ },
+ {
+  "county": "Westmoreland",
+  "name": "Mon Valley Community Health Services WIC Program",
+  "org": "SPHS Family Health Complex",
+  "street": "435 Donner Ave., Suite 330",
+  "city": "Monessen",
+  "zip": "15062",
+  "phone": "724-684-5927",
+  "state": "PA",
+  "serves_counties": [
+   "Westmoreland"
+  ],
+  "record": "Westmoreland | Mon Valley Community Health Services WIC Program | 435 Donner Ave., Suite 330"
+ },
+ {
+  "county": "Wyoming",
+  "name": "Maternal and Family Health Services WIC Program, Wyoming County",
+  "phone": "866-942-8463",
+  "website": "www.mfhs.org",
+  "state": "PA",
+  "serves_counties": [
+   "Wyoming"
+  ],
+  "record": "Wyoming | Maternal and Family Health Services WIC Program, Wyoming County"
+ },
+ {
+  "county": "York",
+  "name": "Community Progress Council WIC Program",
+  "street": "130 West Market St.",
+  "city": "York",
+  "zip": "17401",
+  "phone": "717-843-7942",
+  "website": "www.yorkcpc.org",
+  "state": "PA",
+  "serves_counties": [
+   "York"
+  ],
+  "record": "York | Community Progress Council WIC Program | 130 West Market St."
+ }
+]
