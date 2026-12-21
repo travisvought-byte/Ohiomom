@@ -77,7 +77,11 @@ EPHRAIMS = 'https://travisvought.com/ephraimslaw/'
 EPHRAIMS_HELP = 'https://travisvought.com/ephraimslaw/help.html'
 # Named link targets in data/ymt/topics.json for pages on sister sites that are not a guide's home page.
 SISTER_PAGES = {'aoo-family': AOO_FAMILY, 'aoo-guide': AOO_GUIDE, 'cs-childcare': CS_CHILDCARE, 'cs-builder': CS_BUILDER,
-                'ephraims': EPHRAIMS, 'ephraims-help': EPHRAIMS_HELP}
+                'ephraims': EPHRAIMS, 'ephraims-help': EPHRAIMS_HELP,
+                # The sister guides' own diabetes pages (December 21, 2026), linked from the diabetes guide's routes.
+                'earth-diabetes': 'https://earthrules.org/diabetes.html',
+                'vets-diabetes': 'https://guide.vethomeguard.org/diabetes.html',
+                'mob-diabetes': 'https://mobilitytalk.org/diabetes-disability.html'}
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
 MEN = 'https://earthrules.org/men/index.html'
