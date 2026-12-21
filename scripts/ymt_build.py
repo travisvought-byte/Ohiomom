@@ -1470,8 +1470,183 @@ def chip_es_box(data, s, root='../../'):
             '</details></article></section>')
 
 
+# ---------------------------------------------------------------- diabetes camps, by state
+# Added December 21, 2026: diabetes camps for children and families (data/ymt/diabetes-camps.json), each read on its own
+# page: the American Diabetes Association's page for an ADA camp, the camp's own site for every other camp. They show as
+# a state-by-state list in the camp section of help/diabetes.html and its Spanish twin ("table": "diabetes_camps"), and
+# as one line in the "learns differently or has a disability" row of each state page that has a camp. A session with
+# dates shows only through its last day (scripts/ads.py today); after that the build takes it down.
+DC_KINDS = {'overnight': ('Overnight camp', 'Campamento con pernocta'), 'day': ('Day camp', 'Campamento de día'),
+            'teen': ('Teen weekend', 'Fin de semana para adolescentes'), 'family': ('Family camp', 'Campamento familiar'),
+            'cit': ('Counselors in training', 'Consejeros en formación'), 'lit': ('Leaders in training', 'Líderes en formación'),
+            'leadership': ('Leadership program', 'Programa de liderazgo'), 'friend': ('Bring a friend or sibling', 'Con un amigo o hermano'),
+            'adult': ('Adult weekend', 'Fin de semana para adultos')}
+
+
+def dcamps(data):
+    return data.get('dcamps') or {'camps': []}
+
+
+def dc_open(sess, on):
+    """A session still to come: no dates yet, or its last day is today or later."""
+    return (sess.get('end') or sess.get('start') or '9999') >= on
+
+
+def dc_dates(a, b, es):
+    """June 13 to 19, 2027 / del 13 al 19 de junio de 2027."""
+    ya, ma, da = (int(x) for x in a.split('-'))
+    if not b or b == a:
+        return lib.fecha(a) if es else lib.pretty_date(a)
+    yb, mb, db = (int(x) for x in b.split('-'))
+    if es:
+        if (ya, ma) == (yb, mb):
+            return f'del {da} al {db} de {lib.MESES[ma - 1]} de {yb}'
+        return f'del {da} de {lib.MESES[ma - 1]} al {db} de {lib.MESES[mb - 1]} de {yb}'
+    if (ya, ma) == (yb, mb):
+        return f'{lib.MONTHS[ma - 1]} {da} to {db}, {yb}'
+    return f'{lib.MONTHS[ma - 1]} {da} to {lib.MONTHS[mb - 1]} {db}, {yb}'
+
+
+def dc_ages(ages, es):
+    if not ages:
+        return ''
+    if ages == 'all ages':
+        return 'todas las edades' if es else 'all ages'
+    if ages.endswith(' and up'):
+        return f'{ages[:-7]} años o más' if es else ages
+    if '-' in ages:
+        a, b = ages.split('-')
+        return f'de {a} a {b} años' if es else f'ages {a} to {b}'
+    return f'{ages} años' if es else f'age {ages}'
+
+
+def dc_money(n):
+    return f'${n:,}'
+
+
+def dc_session(sess, es):
+    if sess.get('label'):
+        what = sess['label_es' if es else 'label']
+    else:
+        what = DC_KINDS[sess['kind']][1 if es else 0]
+    if sess.get('where'):
+        what += f' ({sess["where_es" if es else "where"]})'
+    bits = [b for b in (dc_ages(sess.get('ages', ''), es),
+                        dc_dates(sess['start'], sess.get('end'), es) if sess.get('start') else '') if b]
+    text = esc(what) + (', ' + esc(', '.join(bits)) if bits else '')
+    if 'price' in sess:
+        per = {'family': (' por familia', ' a family'), 'week': (' por semana', ' a week')}.get(sess.get('per'), ('', ''))[0 if es else 1]
+        if sess.get('per') == 'week':
+            price = dc_money(sess['price']) + per
+        else:
+            price = (f'precio patrocinado {dc_money(sess["price"])}{per}' if es else f'sponsored price {dc_money(sess["price"])}{per}')
+            if sess.get('price_out'):
+                price += (f' en el estado, {dc_money(sess["price_out"])} fuera del estado' if es
+                          else f' in state, {dc_money(sess["price_out"])} out of state')
+        if sess.get('full'):
+            price += f' (precio completo {dc_money(sess["full"])})' if es else f' (full price {dc_money(sess["full"])})'
+        text += f': <strong>{esc(price)}</strong>'
+    return text
+
+
+def dc_item(c, root, on, es, state_name=''):
+    attrs = '' if (es or not c.get('url_es')) else ' hreflang="es"'
+    if es and not c.get('url_es'):
+        attrs = ' hreflang="en"'
+    eng = ' (en inglés)' if es and not c.get('url_es') else (' (in Spanish)' if c.get('url_es') and not es else '')
+    head = f'<strong><a href="{esc(c["url"])}" rel="noopener"{attrs}>{esc(c["name"])}</a>{eng}</strong>'
+    where = f'{c["city"]}, {c["state"]}' if c.get('city') else state_name
+    site = c.get('site')
+    if site:
+        where += (' (en ' if es else ' (at ') + site + ')'
+    elif c.get('site_tbd'):
+        where += ' (sede por anunciar)' if es else ' (site to be announced)'
+    line = f'{head}: {esc(where)}. {esc(c["org"])}.'
+    if c.get('type'):
+        line += f' Para diabetes tipo {c["type"]}.' if es else f' For type {c["type"]} diabetes.'
+    if c.get('programs'):
+        line += ' ' + esc(c['programs_es' if es else 'programs'])
+    shown = [x for x in c['sessions'] if dc_open(x, on)]
+    dated = [x for x in c['sessions'] if x.get('start')]
+    if shown:
+        line += '<ul>' + ''.join(f'<li>{dc_session(x, es)}</li>' for x in shown) + '</ul>'
+    if c.get('dates_tbd') or (dated and not [x for x in shown if x.get('start')]):
+        line += (' <em>Las fechas de la próxima temporada aún no están publicadas.</em>' if es
+                 else ' <em>Dates for the next season are not posted yet.</em>')
+    if c.get('note'):
+        line += ' ' + esc(c['note_es' if es else 'note'])
+    if c.get('aid'):
+        line += ' Hay ayuda económica.' if es else ' Financial help is available.'
+    contact = []
+    if c.get('address'):
+        contact.append(esc(c['address']))
+    for k in ('phone', 'phone2'):
+        if c.get(k):
+            contact.append(f'<a href="{lib.tel_href(c[k])}">{esc(c[k])}</a>')
+    if c.get('email'):
+        contact.append(f'<a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>')
+    if contact:
+        line += ' ' + ' · '.join(contact) + '.'
+    when = lib.fecha(c['checked_on']) if es else lib.pretty_date(c['checked_on'])
+    line += f' <span class="src">{"Revisado el" if es else "Checked"} {esc(when)}.</span>'
+    return f'<li>{line}</li>'
+
+
+def dc_by_state(data):
+    by = defaultdict(list)
+    for c in dcamps(data)['camps']:
+        by[c['state']].append(c)
+    return by
+
+
+def dc_section(data, root, lang='en'):
+    """Every camp, state by state: each state's camps, each linked to its own page, with its sessions still to come."""
+    es = lang == 'es'
+    on = data.get('today') or ads.today()
+    by = dc_by_state(data)
+    out, jump = '', []
+    for s in data['states']:
+        camps = by.get(s['abbr'])
+        if not camps:
+            continue
+        code = s['abbr'].lower()
+        jump.append(f'<a href="#camps-{code}">{esc(s["name"])}</a>')
+        label = f'Campamentos para la diabetes en {s["name"]}' if es else f'Diabetes camps in {s["name"]}'
+        out += (f'<h3 id="camps-{code}">{icon("pin", root)} {esc(s["name"])}</h3>'
+                f'<ul class="camplist" role="list" aria-label="{esc(label)}">'
+                + ''.join(dc_item(c, root, on, es, s['name']) for c in sorted(camps, key=lambda c: c['name'])) + '</ul>')
+    n, k = len(dcamps(data)['camps']), len(jump)
+    if es:
+        intro = (f'<p id="camps-by-state"><strong>{n} campamentos en {k} estados.</strong> Vaya a su estado: '
+                 + ' · '.join(jump) + '.</p>')
+        note = ('Cada campamento se revisó en su propia página: la de la Asociación Americana de la Diabetes para sus '
+                'campamentos y el sitio del campamento para los demás. Los precios patrocinados son lo que paga la familia '
+                'después del aporte de la Asociación; quitamos cada sesión cuando pasa su fecha. Si su estado no aparece, use '
+                'el buscador de la Asociación o el de la Diabetes Education & Camping Association.')
+    else:
+        intro = (f'<p id="camps-by-state"><strong>{n} camps in {k} states.</strong> Jump to your state: '
+                 + ' · '.join(jump) + '.</p>')
+        note = ("Each camp was checked on its own page: the American Diabetes Association's page for its camps, and the "
+                "camp's own site for the rest. A sponsored price is what a family pays after the Association's share; each "
+                "session comes off this list once its dates pass. Don't see your state? Use the Association's camp finder or "
+                "the Diabetes Education & Camping Association's.")
+    return intro + out + f'<p class="src">{note}</p>'
+
+
+def dc_state_line(data, s, root='../'):
+    """The line in a state page's "learns differently" row: the state's diabetes camps, each linked, and the full list."""
+    camps = dc_by_state(data).get(s['abbr'])
+    if not camps:
+        return ''
+    names = ', '.join(f'<a href="{esc(c["url"])}" rel="noopener">{esc(c["name"])}</a>'
+                      + (f' ({esc(c["city"])})' if c.get('city') else '') for c in sorted(camps, key=lambda c: c['name']))
+    return (f'<strong>Diabetes camp:</strong> in {esc(the_state(s))}, {names}. '
+            f'<a href="{root}{topic_path("diabetes")}#camps-{s["abbr"].lower()}">Ages, dates and prices</a>.')
+
+
 TABLES = {'postpartum': pp_section, 'childcare': cc_section, 'paidleave': pl_section, 'chip': chip_section,
-          'tanf': tanf_section, 'tanf_tribal': tanf_tribal_section}
+          'tanf': tanf_section, 'tanf_tribal': tanf_tribal_section,
+          'diabetes_camps': dc_section}
 
 
 def topic_checked(data, t):
@@ -1917,6 +2092,10 @@ def build_state(data, s):
     notes = state_guide_notes(s)
     # The pregnancy and new baby row also says how long Medicaid lasts in this state after the pregnancy ends.
     notes['pregnancy-baby'] = pp_state_line(data, s) + ' ' + pl_state_line(data, s)
+    # The learns-differently row also names the state's diabetes camps, when it has one (data/ymt/diabetes-camps.json).
+    dc = dc_state_line(data, s)
+    if dc:
+        notes['kids-differently'] = notes.get('kids-differently', GUIDE_NOTES.get('kids-differently', '')) + ' ' + dc
     rows = ''.join(row(secs[sid], everything, '../', campaigns_card(data, s['abbr'], camps) if sid == 'christmas' and camps else '',
                        with_topic_note(notes.get(sid, GUIDE_NOTES.get(sid, '')), data, sid, '../'))
                    for sid in STATE_SECTIONS)

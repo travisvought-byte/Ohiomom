@@ -136,6 +136,8 @@ class SpanishGuideTests(unittest.TestCase):
                    for u in [e.get(k)] if u}
         reused |= {u for e in DATA['tanf']['states'].values() for tr in e.get('tribal', [])
                    for u in [tr['url']] + [x[1] for x in tr.get('programs', [])]}
+        # The diabetes camps list links each camp's own page, which data/ymt/diabetes-camps.json and its checks cover.
+        reused |= {u for c in DATA['dcamps']['camps'] for u in [c['url']] + c['sources']}
         for t in TOPICS:
             path = ymt_build.es_topic_path(t['slug'])
             main = main_of(path)
@@ -160,7 +162,9 @@ class SpanishGuideTests(unittest.TestCase):
                     if href not in reused:
                         self.assertIn(urlparse(href).hostname, ymt_validate.TOPIC_HOSTS_ES)
                         self.assertIn(href, listed)
-                    if href not in spanish and 'class="btn' not in attrs and not re.fullmatch(r'\d+', label):
+                    # A diabetes camp whose own page is in Spanish (data/ymt/diabetes-camps.json url_es) needs no "(en inglés)".
+                    in_spanish = href in {c['url'] for c in DATA['dcamps']['camps'] if c.get('url_es')}
+                    if href not in spanish and not in_spanish and 'class="btn' not in attrs and not re.fullmatch(r'\d+', label):
                         self.assertIn('(en inglés)', after + label, f'{path}: {label}')
                     if 'class="btn' in attrs and href not in spanish:
                         self.assertIn('(en inglés)', label)
