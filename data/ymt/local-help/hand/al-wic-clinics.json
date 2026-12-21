@@ -1,0 +1,1040 @@
+[
+ {
+  "county": "Autauga",
+  "name": "Autauga County Health Department WIC Clinic",
+  "street": "219 North Court Street",
+  "city": "Prattville",
+  "zip": "36067",
+  "phone": "334-361-3743",
+  "fax": "334-777-1400",
+  "state": "AL",
+  "serves_counties": [
+   "Autauga"
+  ],
+  "record": "Autauga | Autauga County Health Department WIC Clinic | 219 North Court Street"
+ },
+ {
+  "county": "Baldwin",
+  "name": "Baldwin County WIC Clinic, Robertsdale",
+  "street": "23280 Gilbert Drive",
+  "city": "Robertsdale",
+  "zip": "36567",
+  "phone": "(251) 946-8040",
+  "fax": "(251) 947-8080",
+  "state": "AL",
+  "serves_counties": [
+   "Baldwin"
+  ],
+  "record": "Baldwin | Baldwin County WIC Clinic, Robertsdale | 23280 Gilbert Drive"
+ },
+ {
+  "county": "Baldwin",
+  "name": "Baldwin County WIC Clinic, South Baldwin",
+  "street": "8158 Highway 59 Unit 108",
+  "city": "Foley",
+  "zip": "36535",
+  "phone": "251-943-7260",
+  "fax": "251-250-5018",
+  "state": "AL",
+  "serves_counties": [
+   "Baldwin"
+  ],
+  "record": "Baldwin | Baldwin County WIC Clinic, South Baldwin | 8158 Highway 59 Unit 108"
+ },
+ {
+  "county": "Baldwin",
+  "name": "Baldwin County Health Department, Bay Minette Branch",
+  "street": "212 Courthouse Square",
+  "city": "Bay Minette",
+  "zip": "36507",
+  "phone": "251-937-6935",
+  "fax": "251-580-4767",
+  "state": "AL",
+  "serves_counties": [
+   "Baldwin"
+  ],
+  "record": "Baldwin | Baldwin County Health Department, Bay Minette Branch | 212 Courthouse Square"
+ },
+ {
+  "county": "Barbour",
+  "name": "Barbour County Health Department, Eufaula Office",
+  "street": "634 School Street",
+  "city": "Eufaula",
+  "zip": "36027",
+  "phone": "334-687-4808",
+  "fax": "334-777-1434",
+  "state": "AL",
+  "serves_counties": [
+   "Barbour"
+  ],
+  "record": "Barbour | Barbour County Health Department, Eufaula Office | 634 School Street"
+ },
+ {
+  "county": "Barbour",
+  "name": "Barbour County Health Department, Clayton Branch",
+  "street": "39 Browder Street",
+  "city": "Clayton",
+  "zip": "36016",
+  "phone": "334-755-8324",
+  "fax": "334-777-1434",
+  "state": "AL",
+  "serves_counties": [
+   "Barbour"
+  ],
+  "record": "Barbour | Barbour County Health Department, Clayton Branch | 39 Browder Street"
+ },
+ {
+  "county": "Bibb",
+  "name": "Bibb County Health Department WIC Clinic",
+  "street": "281 Alexander Avenue",
+  "city": "Centreville",
+  "zip": "35042",
+  "phone": "205-926-9702",
+  "fax": "205-926-6536",
+  "state": "AL",
+  "serves_counties": [
+   "Bibb"
+  ],
+  "record": "Bibb | Bibb County Health Department WIC Clinic | 281 Alexander Avenue"
+ },
+ {
+  "county": "Blount",
+  "name": "Blount County Health Department WIC Clinic",
+  "street": "1001 Lincoln Avenue",
+  "city": "Oneonta",
+  "zip": "35121",
+  "phone": "205-922-0751",
+  "fax": "205-238-6210",
+  "state": "AL",
+  "serves_counties": [
+   "Blount"
+  ],
+  "record": "Blount | Blount County Health Department WIC Clinic | 1001 Lincoln Avenue"
+ },
+ {
+  "county": "Bullock",
+  "name": "Bullock County Health Department WIC Clinic",
+  "street": "674 Hicks Industrial Boulevard",
+  "city": "Union Springs",
+  "zip": "36089",
+  "phone": "334-730-4306",
+  "fax": "334-777-1407",
+  "state": "AL",
+  "serves_counties": [
+   "Bullock"
+  ],
+  "record": "Bullock | Bullock County Health Department WIC Clinic | 674 Hicks Industrial Boulevard"
+ },
+ {
+  "county": "Butler",
+  "name": "Butler County Environmental and WIC Office",
+  "street": "300 North College Street",
+  "city": "Greenville",
+  "zip": "36037",
+  "phone": "334-382-3154",
+  "fax": "334-382-3530",
+  "state": "AL",
+  "serves_counties": [
+   "Butler"
+  ],
+  "record": "Butler | Butler County Environmental and WIC Office | 300 North College Street"
+ },
+ {
+  "county": "Calhoun",
+  "name": "Calhoun County Health Department WIC Clinic",
+  "street": "3400 McClellan Boulevard",
+  "city": "Anniston",
+  "zip": "36201",
+  "phone": "256-237-7523",
+  "fax": "256-238-0851",
+  "state": "AL",
+  "serves_counties": [
+   "Calhoun"
+  ],
+  "record": "Calhoun | Calhoun County Health Department WIC Clinic | 3400 McClellan Boulevard"
+ },
+ {
+  "county": "Chambers",
+  "name": "Chambers County Health Department WIC Clinic",
+  "street": "5 North Medical Park Drive",
+  "city": "Valley",
+  "zip": "36854",
+  "phone": "334-756-0758",
+  "fax": "334-777-1390",
+  "state": "AL",
+  "serves_counties": [
+   "Chambers"
+  ],
+  "record": "Chambers | Chambers County Health Department WIC Clinic | 5 North Medical Park Drive"
+ },
+ {
+  "county": "Cherokee",
+  "name": "Cherokee County Health Department WIC Clinic",
+  "street": "833 Cedar Bluff Road",
+  "city": "Centre",
+  "zip": "35960",
+  "phone": "256-926-0726",
+  "fax": "938-218-2207",
+  "state": "AL",
+  "serves_counties": [
+   "Cherokee"
+  ],
+  "record": "Cherokee | Cherokee County Health Department WIC Clinic | 833 Cedar Bluff Road"
+ },
+ {
+  "county": "Chilton",
+  "name": "Chilton County Health Department WIC Clinic",
+  "street": "301 Health Center Drive",
+  "city": "Clanton",
+  "zip": "35045",
+  "phone": "205-755-1287",
+  "fax": "205-755-2027",
+  "state": "AL",
+  "serves_counties": [
+   "Chilton"
+  ],
+  "record": "Chilton | Chilton County Health Department WIC Clinic | 301 Health Center Drive"
+ },
+ {
+  "county": "Choctaw",
+  "name": "Choctaw County Health Department WIC Clinic",
+  "street": "1001 South Mulberry Avenue",
+  "city": "Butler",
+  "zip": "36904",
+  "phone": "659-213-4561",
+  "fax": "205-459-4027",
+  "state": "AL",
+  "serves_counties": [
+   "Choctaw"
+  ],
+  "record": "Choctaw | Choctaw County Health Department WIC Clinic | 1001 South Mulberry Avenue"
+ },
+ {
+  "county": "Clarke",
+  "name": "Clarke County Health Department WIC Clinic",
+  "street": "22600 Highway 84 East",
+  "city": "Grove Hill",
+  "zip": "36451",
+  "phone": "251-275-3772",
+  "fax": "251-293-8742",
+  "state": "AL",
+  "serves_counties": [
+   "Clarke"
+  ],
+  "record": "Clarke | Clarke County Health Department WIC Clinic | 22600 Highway 84 East"
+ },
+ {
+  "county": "Clay",
+  "name": "Clay County Health Department WIC Clinic",
+  "street": "86892 Highway 9",
+  "city": "Lineville",
+  "zip": "36266",
+  "phone": "256-396-6421",
+  "fax": "256-396-9172",
+  "state": "AL",
+  "serves_counties": [
+   "Clay"
+  ],
+  "record": "Clay | Clay County Health Department WIC Clinic | 86892 Highway 9"
+ },
+ {
+  "county": "Cleburne",
+  "name": "Cleburne County Health Department WIC Clinic",
+  "street": "90 Brockford Road",
+  "city": "Heflin",
+  "zip": "36264",
+  "phone": "256-463-2296",
+  "fax": "256-463-2772",
+  "state": "AL",
+  "serves_counties": [
+   "Cleburne"
+  ],
+  "record": "Cleburne | Cleburne County Health Department WIC Clinic | 90 Brockford Road"
+ },
+ {
+  "county": "Coffee",
+  "name": "Coffee County Health Department WIC Clinic",
+  "street": "2841 Neal Metcalf Road",
+  "city": "Enterprise",
+  "zip": "36330",
+  "phone": "334-347-9574",
+  "fax": "334-649-3381",
+  "state": "AL",
+  "serves_counties": [
+   "Coffee"
+  ],
+  "record": "Coffee | Coffee County Health Department WIC Clinic | 2841 Neal Metcalf Road"
+ },
+ {
+  "county": "Colbert",
+  "name": "Colbert County Health Department WIC Clinic",
+  "street": "1000 S. Jackson Highway",
+  "city": "Sheffield",
+  "zip": "35660",
+  "phone": "256-383-1231",
+  "fax": "256-383-8843",
+  "state": "AL",
+  "serves_counties": [
+   "Colbert"
+  ],
+  "record": "Colbert | Colbert County Health Department WIC Clinic | 1000 S. Jackson Highway"
+ },
+ {
+  "county": "Conecuh",
+  "name": "Conecuh County Health Department WIC Clinic",
+  "street": "102 Wild Avenue",
+  "city": "Evergreen",
+  "zip": "36401",
+  "phone": "251-578-1952",
+  "fax": "251-578-5566",
+  "state": "AL",
+  "serves_counties": [
+   "Conecuh"
+  ],
+  "record": "Conecuh | Conecuh County Health Department WIC Clinic | 102 Wild Avenue"
+ },
+ {
+  "county": "Coosa",
+  "name": "Coosa County Health Department WIC Clinic",
+  "street": "9518-C US Hwy. 231 N",
+  "city": "Rockford",
+  "zip": "35136",
+  "phone": "256-377-1068",
+  "fax": "334-777-1386",
+  "state": "AL",
+  "serves_counties": [
+   "Coosa"
+  ],
+  "record": "Coosa | Coosa County Health Department WIC Clinic | 9518-C US Hwy. 231 N"
+ },
+ {
+  "county": "Covington",
+  "name": "Covington County Health Department WIC Clinic",
+  "street": "23989 Alabama Highway 55",
+  "city": "Andalusia",
+  "zip": "36420",
+  "phone": "334-222-1175",
+  "fax": "334-357-4586",
+  "state": "AL",
+  "serves_counties": [
+   "Covington"
+  ],
+  "record": "Covington | Covington County Health Department WIC Clinic | 23989 Alabama Highway 55"
+ },
+ {
+  "county": "Crenshaw",
+  "name": "Crenshaw County Health Department WIC Clinic",
+  "street": "15 Hospital Drive",
+  "city": "Luverne",
+  "zip": "36049",
+  "phone": "334-335-2471",
+  "fax": "334-649-3382",
+  "state": "AL",
+  "serves_counties": [
+   "Crenshaw"
+  ],
+  "record": "Crenshaw | Crenshaw County Health Department WIC Clinic | 15 Hospital Drive"
+ },
+ {
+  "county": "Cullman",
+  "name": "Cullman County Health Department WIC Clinic",
+  "street": "601 Logan Avenue SW",
+  "city": "Cullman",
+  "zip": "35055",
+  "phone": "256-734-1030",
+  "fax": "256-737-9646",
+  "state": "AL",
+  "serves_counties": [
+   "Cullman"
+  ],
+  "record": "Cullman | Cullman County Health Department WIC Clinic | 601 Logan Avenue SW"
+ },
+ {
+  "county": "Dale",
+  "name": "Dale County Health Department WIC Clinic",
+  "street": "532 W. Roy Parker Road",
+  "city": "Ozark",
+  "zip": "36360",
+  "phone": "334-774-5146",
+  "fax": "334-774-2333",
+  "state": "AL",
+  "serves_counties": [
+   "Dale"
+  ],
+  "record": "Dale | Dale County Health Department WIC Clinic | 532 W. Roy Parker Road"
+ },
+ {
+  "county": "Dallas",
+  "name": "Dallas County Health Department WIC Clinic",
+  "street": "100 Samuel O. Moseley Drive",
+  "city": "Selma",
+  "zip": "36701",
+  "phone": "334-874-2550",
+  "fax": "334-777-1366",
+  "state": "AL",
+  "serves_counties": [
+   "Dallas"
+  ],
+  "record": "Dallas | Dallas County Health Department WIC Clinic | 100 Samuel O. Moseley Drive"
+ },
+ {
+  "county": "DeKalb",
+  "name": "DeKalb County Health Department WIC Clinic",
+  "street": "2401 Calvin Drive SW",
+  "city": "Fort Payne",
+  "zip": "35967",
+  "phone": "256-845-1931",
+  "fax": "938-232-2424",
+  "state": "AL",
+  "serves_counties": [
+   "DeKalb"
+  ],
+  "record": "DeKalb | DeKalb County Health Department WIC Clinic | 2401 Calvin Drive SW"
+ },
+ {
+  "county": "Elmore",
+  "name": "Elmore County Health Department WIC Clinic",
+  "street": "6501 Hwy. 231",
+  "city": "Wetumpka",
+  "zip": "36092",
+  "phone": "334-567-1171",
+  "fax": "334-777-1378",
+  "state": "AL",
+  "serves_counties": [
+   "Elmore"
+  ],
+  "record": "Elmore | Elmore County Health Department WIC Clinic | 6501 Hwy. 231"
+ },
+ {
+  "county": "Escambia",
+  "name": "Escambia County Health Department, Atmore Branch",
+  "street": "8600 Highway 31 North",
+  "city": "Atmore",
+  "zip": "36502",
+  "phone": "251-368-9188",
+  "fax": "251-368-9189",
+  "state": "AL",
+  "serves_counties": [
+   "Escambia"
+  ],
+  "record": "Escambia | Escambia County Health Department, Atmore Branch | 8600 Highway 31 North"
+ },
+ {
+  "county": "Escambia",
+  "name": "Escambia County Health Department, Brewton Branch",
+  "street": "1115 Azalea Place",
+  "city": "Brewton",
+  "zip": "36426",
+  "phone": "251-867-5765",
+  "fax": "251-867-5179",
+  "state": "AL",
+  "serves_counties": [
+   "Escambia"
+  ],
+  "record": "Escambia | Escambia County Health Department, Brewton Branch | 1115 Azalea Place"
+ },
+ {
+  "county": "Etowah",
+  "name": "Etowah County Health Department WIC Clinic",
+  "street": "709 East Broad Street",
+  "city": "Gadsden",
+  "zip": "35903",
+  "phone": "256-547-6311",
+  "state": "AL",
+  "serves_counties": [
+   "Etowah"
+  ],
+  "record": "Etowah | Etowah County Health Department WIC Clinic | 709 East Broad Street"
+ },
+ {
+  "county": "Fayette",
+  "name": "Fayette County Health Department WIC Clinic",
+  "street": "215 1st Avenue NW",
+  "city": "Fayette",
+  "zip": "35555",
+  "phone": "205-932-5260",
+  "fax": "205-932-3532",
+  "state": "AL",
+  "serves_counties": [
+   "Fayette"
+  ],
+  "record": "Fayette | Fayette County Health Department WIC Clinic | 215 1st Avenue NW"
+ },
+ {
+  "county": "Franklin",
+  "name": "Franklin County Health Department WIC Clinic",
+  "street": "801 Highway 48",
+  "city": "Russellville",
+  "zip": "35654",
+  "phone": "256-332-2700",
+  "fax": "938-232-2405",
+  "state": "AL",
+  "serves_counties": [
+   "Franklin"
+  ],
+  "record": "Franklin | Franklin County Health Department WIC Clinic | 801 Highway 48"
+ },
+ {
+  "county": "Geneva",
+  "name": "Geneva County Health Department WIC Clinic",
+  "street": "300 County Road 41",
+  "city": "Hartford",
+  "zip": "36344",
+  "phone": "334-684-2256",
+  "fax": "334-269-8551",
+  "state": "AL",
+  "serves_counties": [
+   "Geneva"
+  ],
+  "record": "Geneva | Geneva County Health Department WIC Clinic | 300 County Road 41"
+ },
+ {
+  "county": "Greene",
+  "name": "Greene County Health Department WIC Clinic",
+  "street": "412 Morrow Avenue",
+  "city": "Eutaw",
+  "zip": "35462",
+  "phone": "205-372-9361",
+  "fax": "205-372-9283",
+  "state": "AL",
+  "serves_counties": [
+   "Greene"
+  ],
+  "record": "Greene | Greene County Health Department WIC Clinic | 412 Morrow Avenue"
+ },
+ {
+  "county": "Hale",
+  "name": "Hale County Health Department WIC Clinic",
+  "street": "670 Hall Street",
+  "city": "Greensboro",
+  "zip": "36744",
+  "phone": "334-624-3018",
+  "fax": "334-624-4721",
+  "state": "AL",
+  "serves_counties": [
+   "Hale"
+  ],
+  "record": "Hale | Hale County Health Department WIC Clinic | 670 Hall Street"
+ },
+ {
+  "county": "Henry",
+  "name": "Henry County Health Department WIC Clinic",
+  "street": "505 Kirkland Street",
+  "city": "Abbeville",
+  "zip": "36310",
+  "phone": "334-585-2660",
+  "fax": "334-394-3392",
+  "state": "AL",
+  "serves_counties": [
+   "Henry"
+  ],
+  "record": "Henry | Henry County Health Department WIC Clinic | 505 Kirkland Street"
+ },
+ {
+  "county": "Houston",
+  "name": "Houston County Health Department WIC Clinic",
+  "street": "1781 East Cottonwood Road",
+  "city": "Dothan",
+  "zip": "36301",
+  "phone": "334-678-2800",
+  "fax": "334-239-3813",
+  "state": "AL",
+  "serves_counties": [
+   "Houston"
+  ],
+  "record": "Houston | Houston County Health Department WIC Clinic | 1781 East Cottonwood Road"
+ },
+ {
+  "county": "Jackson",
+  "name": "Jackson County Health Department WIC Clinic",
+  "street": "204 Liberty Lane",
+  "city": "Scottsboro",
+  "zip": "35769",
+  "phone": "256-575-0220",
+  "fax": "256-259-1330",
+  "state": "AL",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson | Jackson County Health Department WIC Clinic | 204 Liberty Lane"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Jefferson County Department of Health, Central Health Center WIC",
+  "street": "1400 Sixth Avenue South",
+  "city": "Birmingham",
+  "zip": "35233",
+  "phone": "205-930-1119",
+  "website": "https://www.jcdh.org/SitePages/Programs-Services/Clinics/Clinics.aspx",
+  "note": "The ADPH WIC clinic directory gives JCDH's Central, Western and Eastern WIC lines (205-930-1119, 205-715-6130, 205-510-3404); ADPH's locations page gives JCDH's main street.",
+  "state": "AL",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Jefferson County Department of Health, Central Health Center WIC | 1400 Sixth Avenue South"
+ },
+ {
+  "county": "Lamar",
+  "name": "Lamar County Health Department WIC Clinic",
+  "street": "300 Springfield Road",
+  "city": "Vernon",
+  "zip": "35592",
+  "phone": "205-695-9195",
+  "fax": "205-695-9214",
+  "state": "AL",
+  "serves_counties": [
+   "Lamar"
+  ],
+  "record": "Lamar | Lamar County Health Department WIC Clinic | 300 Springfield Road"
+ },
+ {
+  "county": "Lauderdale",
+  "name": "Lauderdale County Health Department WIC Clinic",
+  "street": "4112 Chisholm Road",
+  "city": "Florence",
+  "zip": "35630",
+  "phone": "256-764-7453",
+  "fax": "256-764-4185",
+  "state": "AL",
+  "serves_counties": [
+   "Lauderdale"
+  ],
+  "record": "Lauderdale | Lauderdale County Health Department WIC Clinic | 4112 Chisholm Road"
+ },
+ {
+  "county": "Lawrence",
+  "name": "Lawrence County Health Department WIC Clinic",
+  "street": "13299 Alabama Highway 157",
+  "city": "Moulton",
+  "zip": "35650",
+  "phone": "256-560-6409",
+  "fax": "256-974-5587",
+  "state": "AL",
+  "serves_counties": [
+   "Lawrence"
+  ],
+  "record": "Lawrence | Lawrence County Health Department WIC Clinic | 13299 Alabama Highway 157"
+ },
+ {
+  "county": "Lee",
+  "name": "Lee County Health Department WIC Clinic",
+  "street": "1801 Corporate Drive",
+  "city": "Opelika",
+  "zip": "36801",
+  "phone": "334-745-5765",
+  "fax": "334-851-8517",
+  "state": "AL",
+  "serves_counties": [
+   "Lee"
+  ],
+  "record": "Lee | Lee County Health Department WIC Clinic | 1801 Corporate Drive"
+ },
+ {
+  "county": "Limestone",
+  "name": "Limestone County Health Department WIC Clinic",
+  "street": "20371 Clyde Mabry Drive",
+  "city": "Athens",
+  "zip": "35611",
+  "phone": "256-232-3200",
+  "fax": "256-232-6632",
+  "state": "AL",
+  "serves_counties": [
+   "Limestone"
+  ],
+  "record": "Limestone | Limestone County Health Department WIC Clinic | 20371 Clyde Mabry Drive"
+ },
+ {
+  "county": "Lowndes",
+  "name": "Lowndes County Health Department WIC Clinic",
+  "street": "507 East Tuskeena Street",
+  "city": "Hayneville",
+  "zip": "36040",
+  "phone": "334-548-2564",
+  "fax": "334-851-8516",
+  "state": "AL",
+  "serves_counties": [
+   "Lowndes"
+  ],
+  "record": "Lowndes | Lowndes County Health Department WIC Clinic | 507 East Tuskeena Street"
+ },
+ {
+  "county": "Macon",
+  "name": "Macon County Health Department WIC Clinic",
+  "street": "812 Hospital Road",
+  "city": "Tuskegee",
+  "zip": "36083",
+  "phone": "334-727-1800",
+  "state": "AL",
+  "serves_counties": [
+   "Macon"
+  ],
+  "record": "Macon | Macon County Health Department WIC Clinic | 812 Hospital Road"
+ },
+ {
+  "county": "Madison",
+  "name": "Madison County Health Department WIC Clinic",
+  "street": "301 Max Luther Drive NW",
+  "city": "Huntsville",
+  "zip": "35811",
+  "phone": "256-539-3711",
+  "fax": "256-536-2084",
+  "state": "AL",
+  "serves_counties": [
+   "Madison"
+  ],
+  "record": "Madison | Madison County Health Department WIC Clinic | 301 Max Luther Drive NW"
+ },
+ {
+  "county": "Marengo",
+  "name": "Marengo County Health Department WIC Clinic",
+  "street": "303 Industrial Drive",
+  "city": "Linden",
+  "zip": "36748",
+  "phone": "334-295-4205",
+  "fax": "334-295-0124",
+  "state": "AL",
+  "serves_counties": [
+   "Marengo"
+  ],
+  "record": "Marengo | Marengo County Health Department WIC Clinic | 303 Industrial Drive"
+ },
+ {
+  "county": "Marion",
+  "name": "Marion County Health Department WIC Clinic",
+  "street": "2448 Military Street South",
+  "city": "Hamilton",
+  "zip": "35570",
+  "phone": "205-921-3118",
+  "fax": "205-921-7954",
+  "state": "AL",
+  "serves_counties": [
+   "Marion"
+  ],
+  "record": "Marion | Marion County Health Department WIC Clinic | 2448 Military Street South"
+ },
+ {
+  "county": "Marshall",
+  "name": "Marshall County Health Department WIC Clinic",
+  "street": "150 Judy Smith Drive",
+  "city": "Guntersville",
+  "zip": "35976",
+  "phone": "256-533-0826",
+  "fax": "256-582-3548",
+  "state": "AL",
+  "serves_counties": [
+   "Marshall"
+  ],
+  "record": "Marshall | Marshall County Health Department WIC Clinic | 150 Judy Smith Drive"
+ },
+ {
+  "county": "Mobile",
+  "name": "Mobile County Health Department WIC",
+  "street": "251 North Bayou St.",
+  "city": "Mobile",
+  "zip": "36603",
+  "phone": "251-690-8158",
+  "website": "https://mchd.org/wic/",
+  "note": "The ADPH WIC clinic directory sends Mobile County families to the Mobile County Health Department's own WIC page for its clinic sites.",
+  "state": "AL",
+  "serves_counties": [
+   "Mobile"
+  ],
+  "record": "Mobile | Mobile County Health Department WIC | 251 North Bayou St."
+ },
+ {
+  "county": "Monroe",
+  "name": "Monroe County Health Department WIC Clinic",
+  "street": "416 Agriculture Drive",
+  "city": "Monroeville",
+  "zip": "36460",
+  "phone": "251-575-3109",
+  "fax": "251-575-7935",
+  "hours": "Mon-Fri 8 am to 5 pm",
+  "state": "AL",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe | Monroe County Health Department WIC Clinic | 416 Agriculture Drive"
+ },
+ {
+  "county": "Montgomery",
+  "name": "Montgomery County Health Department WIC Clinic",
+  "street": "3060 Mobile Hwy.",
+  "city": "Montgomery",
+  "zip": "36108",
+  "phone": "334-293-6400",
+  "fax": "334-293-6410",
+  "state": "AL",
+  "serves_counties": [
+   "Montgomery"
+  ],
+  "record": "Montgomery | Montgomery County Health Department WIC Clinic | 3060 Mobile Hwy."
+ },
+ {
+  "county": "Morgan",
+  "name": "Morgan County Health Department WIC Clinic",
+  "street": "3821 Hwy. 31 South",
+  "city": "Decatur",
+  "zip": "35603",
+  "phone": "256-560-6574",
+  "fax": "256-355-0345",
+  "state": "AL",
+  "serves_counties": [
+   "Morgan"
+  ],
+  "record": "Morgan | Morgan County Health Department WIC Clinic | 3821 Hwy. 31 South"
+ },
+ {
+  "county": "Perry",
+  "name": "Perry County Health Department WIC Clinic",
+  "street": "1748 South Washington St.",
+  "city": "Marion",
+  "zip": "36756",
+  "phone": "334-683-6153",
+  "fax": "334-683-4509",
+  "state": "AL",
+  "serves_counties": [
+   "Perry"
+  ],
+  "record": "Perry | Perry County Health Department WIC Clinic | 1748 South Washington St."
+ },
+ {
+  "county": "Pickens",
+  "name": "Pickens County Health Department WIC Clinic",
+  "street": "80 William E. Hill Drive",
+  "city": "Carrollton",
+  "zip": "35447",
+  "phone": "205-367-8157",
+  "fax": "205-367-8376",
+  "state": "AL",
+  "serves_counties": [
+   "Pickens"
+  ],
+  "record": "Pickens | Pickens County Health Department WIC Clinic | 80 William E. Hill Drive"
+ },
+ {
+  "county": "Pike",
+  "name": "Pike County Health Department WIC Clinic",
+  "street": "900 South Franklin Drive",
+  "city": "Troy",
+  "zip": "36081",
+  "phone": "334-566-2860",
+  "fax": "334-513-1799",
+  "state": "AL",
+  "serves_counties": [
+   "Pike"
+  ],
+  "record": "Pike | Pike County Health Department WIC Clinic | 900 South Franklin Drive"
+ },
+ {
+  "county": "Randolph",
+  "name": "Randolph County Health Department WIC Clinic",
+  "street": "320 Main Street",
+  "city": "Roanoke",
+  "zip": "36274",
+  "phone": "334-870-0002",
+  "fax": "334-863-8975",
+  "state": "AL",
+  "serves_counties": [
+   "Randolph"
+  ],
+  "record": "Randolph | Randolph County Health Department WIC Clinic | 320 Main Street"
+ },
+ {
+  "county": "Russell",
+  "name": "Russell County Health Department WIC Clinic",
+  "street": "1850 Crawford Road",
+  "city": "Phenix City",
+  "zip": "36867",
+  "phone": "334-297-0251",
+  "fax": "334-291-5478",
+  "state": "AL",
+  "serves_counties": [
+   "Russell"
+  ],
+  "record": "Russell | Russell County Health Department WIC Clinic | 1850 Crawford Road"
+ },
+ {
+  "county": "Shelby",
+  "name": "Shelby County Health Department WIC Clinic",
+  "street": "2000 County Services Drive",
+  "city": "Pelham",
+  "zip": "35124",
+  "phone": "205-664-2470",
+  "fax": "205-664-4148",
+  "state": "AL",
+  "serves_counties": [
+   "Shelby"
+  ],
+  "record": "Shelby | Shelby County Health Department WIC Clinic | 2000 County Services Drive"
+ },
+ {
+  "county": "St. Clair",
+  "name": "St. Clair County Health Department WIC Clinic, Pell City",
+  "street": "1175 23rd Street North",
+  "city": "Pell City",
+  "zip": "35125",
+  "phone": "659-500-4490",
+  "fax": "205-338-4863",
+  "state": "AL",
+  "serves_counties": [
+   "St. Clair"
+  ],
+  "record": "St. Clair | St. Clair County Health Department WIC Clinic, Pell City | 1175 23rd Street North"
+ },
+ {
+  "county": "St. Clair",
+  "name": "St. Clair County Health Department Satellite Clinic, Ashville",
+  "street": "31675 U.S. Highway 411",
+  "city": "Ashville",
+  "zip": "35953",
+  "phone": "205-883-3656",
+  "fax": "205-238-6098",
+  "hours": "Thursdays (WIC)",
+  "state": "AL",
+  "serves_counties": [
+   "St. Clair"
+  ],
+  "record": "St. Clair | St. Clair County Health Department Satellite Clinic, Ashville | 31675 U.S. Highway 411"
+ },
+ {
+  "county": "Sumter",
+  "name": "Sumter County Health Department WIC Clinic",
+  "street": "1121 North Washington Street",
+  "city": "Livingston",
+  "zip": "35470",
+  "phone": "205-652-7972",
+  "fax": "205-652-4331",
+  "state": "AL",
+  "serves_counties": [
+   "Sumter"
+  ],
+  "record": "Sumter | Sumter County Health Department WIC Clinic | 1121 North Washington Street"
+ },
+ {
+  "county": "Talladega",
+  "name": "Talladega County Health Department, Talladega Branch",
+  "street": "1004 South Street E",
+  "city": "Talladega",
+  "zip": "35160",
+  "phone": "256-362-2593",
+  "fax": "256-362-0529",
+  "state": "AL",
+  "serves_counties": [
+   "Talladega"
+  ],
+  "record": "Talladega | Talladega County Health Department, Talladega Branch | 1004 South Street E"
+ },
+ {
+  "county": "Talladega",
+  "name": "Talladega County Health Department, Sylacauga Branch",
+  "street": "311 North Elm Street",
+  "city": "Sylacauga",
+  "zip": "35150",
+  "phone": "256-207-4071",
+  "fax": "256-245-0169",
+  "state": "AL",
+  "serves_counties": [
+   "Talladega"
+  ],
+  "record": "Talladega | Talladega County Health Department, Sylacauga Branch | 311 North Elm Street"
+ },
+ {
+  "county": "Tallapoosa",
+  "name": "Tallapoosa County Health Department, Alexander City Branch",
+  "street": "2078 Sportplex Boulevard",
+  "city": "Alexander City",
+  "zip": "35010",
+  "phone": "256-329-0531",
+  "fax": "256-329-1798",
+  "state": "AL",
+  "serves_counties": [
+   "Tallapoosa"
+  ],
+  "record": "Tallapoosa | Tallapoosa County Health Department, Alexander City Branch | 2078 Sportplex Boulevard"
+ },
+ {
+  "county": "Tallapoosa",
+  "name": "Tallapoosa County Health Department, Dadeville Branch",
+  "street": "220 W. LaFayette Street",
+  "city": "Dadeville",
+  "zip": "36853",
+  "phone": "256-825-9203",
+  "fax": "938-232-2406",
+  "state": "AL",
+  "serves_counties": [
+   "Tallapoosa"
+  ],
+  "record": "Tallapoosa | Tallapoosa County Health Department, Dadeville Branch | 220 W. LaFayette Street"
+ },
+ {
+  "county": "Tuscaloosa",
+  "name": "Tuscaloosa County Health Department WIC Clinic",
+  "street": "2350 Hargrove Road East",
+  "city": "Tuscaloosa",
+  "zip": "35405",
+  "phone": "205-562-6900",
+  "fax": "205-556-2701",
+  "state": "AL",
+  "serves_counties": [
+   "Tuscaloosa"
+  ],
+  "record": "Tuscaloosa | Tuscaloosa County Health Department WIC Clinic | 2350 Hargrove Road East"
+ },
+ {
+  "county": "Walker",
+  "name": "Walker County Health Department WIC Clinic",
+  "street": "705 20th Avenue East",
+  "city": "Jasper",
+  "zip": "35501",
+  "phone": "205-221-9775",
+  "fax": "205-221-8810",
+  "state": "AL",
+  "serves_counties": [
+   "Walker"
+  ],
+  "record": "Walker | Walker County Health Department WIC Clinic | 705 20th Avenue East"
+ },
+ {
+  "county": "Washington",
+  "name": "Washington County Health Department WIC Clinic",
+  "street": "14900 St. Stephens Avenue",
+  "city": "Chatom",
+  "zip": "36518",
+  "phone": "251-286-3055",
+  "fax": "251-206-6089",
+  "state": "AL",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington | Washington County Health Department WIC Clinic | 14900 St. Stephens Avenue"
+ },
+ {
+  "county": "Wilcox",
+  "name": "Wilcox County Health Department WIC Clinic",
+  "street": "107 Union Street",
+  "city": "Camden",
+  "zip": "36726",
+  "phone": "334-682-4515",
+  "fax": "334-682-4796",
+  "state": "AL",
+  "serves_counties": [
+   "Wilcox"
+  ],
+  "record": "Wilcox | Wilcox County Health Department WIC Clinic | 107 Union Street"
+ },
+ {
+  "county": "Winston",
+  "name": "Winston County Health Department WIC Clinic",
+  "street": "110 Legion Road",
+  "city": "Double Springs",
+  "zip": "35553",
+  "phone": "659-247-8300",
+  "fax": "205-973-9154",
+  "state": "AL",
+  "serves_counties": [
+   "Winston"
+  ],
+  "record": "Winston | Winston County Health Department WIC Clinic | 110 Legion Road"
+ }
+]

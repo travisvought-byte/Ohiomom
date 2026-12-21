@@ -1,0 +1,332 @@
+[
+ {
+  "agency_area": "Big Horn",
+  "name": "Hardin WIC Clinic",
+  "street": "809 N Custer Ave",
+  "city": "Hardin",
+  "zip": "59034",
+  "phone": "406-665-8726",
+  "state": "MT",
+  "record": "Hardin WIC Clinic | 809 N Custer Ave"
+ },
+ {
+  "agency_area": "Blackfeet",
+  "name": "Browning WIC Clinic (Blackfeet)",
+  "street": "Old Person St #6",
+  "city": "Browning",
+  "zip": "59417",
+  "phone": "406-338-5311",
+  "state": "MT",
+  "record": "Browning WIC Clinic (Blackfeet) | Old Person St #6"
+ },
+ {
+  "agency_area": "Carter",
+  "name": "Ekalaka WIC Clinic",
+  "street": "106 E Park St.",
+  "city": "Ekalaka",
+  "zip": "59324",
+  "phone": "406-775-6332",
+  "state": "MT",
+  "record": "Ekalaka WIC Clinic | 106 E Park St."
+ },
+ {
+  "agency_area": "Cascade",
+  "name": "Great Falls WIC Clinic",
+  "street": "115 4th St S",
+  "city": "Great Falls",
+  "zip": "59401",
+  "phone": "406-454-6950",
+  "state": "MT",
+  "record": "Great Falls WIC Clinic | 115 4th St S"
+ },
+ {
+  "agency_area": "Chouteau",
+  "name": "Fort Benton WIC Clinic",
+  "street": "1020 13th St",
+  "city": "Fort Benton",
+  "zip": "59442",
+  "phone": "406-622-3771",
+  "state": "MT",
+  "record": "Fort Benton WIC Clinic | 1020 13th St"
+ },
+ {
+  "agency_area": "Crow",
+  "name": "Crow Agency WIC Clinic (Crow Tribe)",
+  "street": "129 Bacheeitche Ave",
+  "city": "Crow Agency",
+  "zip": "59022",
+  "phone": "406-679-5398",
+  "state": "MT",
+  "record": "Crow Agency WIC Clinic (Crow Tribe) | 129 Bacheeitche Ave"
+ },
+ {
+  "agency_area": "Custer",
+  "name": "Miles City WIC Clinic",
+  "street": "2811 Comstock",
+  "city": "Miles City",
+  "zip": "59301",
+  "phone": "406-851-5050",
+  "state": "MT",
+  "record": "Miles City WIC Clinic | 2811 Comstock"
+ },
+ {
+  "agency_area": "Dawson",
+  "name": "Glendive WIC Clinic",
+  "street": "207 West Bell",
+  "city": "Glendive",
+  "zip": "59330",
+  "phone": "406-377-2022",
+  "state": "MT",
+  "record": "Glendive WIC Clinic | 207 West Bell"
+ },
+ {
+  "agency_area": "Deer Lodge",
+  "name": "Anaconda WIC Clinic",
+  "street": "118 E 7th Street, Suite 1E",
+  "city": "Anaconda",
+  "zip": "59711",
+  "phone": "406-563-2387",
+  "state": "MT",
+  "record": "Anaconda WIC Clinic | 118 E 7th Street, Suite 1E"
+ },
+ {
+  "agency_area": "Fergus",
+  "name": "Lewistown WIC Clinic",
+  "street": "300 1st Ave North",
+  "city": "Lewistown",
+  "zip": "59457",
+  "phone": "406-535-2843",
+  "state": "MT",
+  "record": "Lewistown WIC Clinic | 300 1st Ave North"
+ },
+ {
+  "agency_area": "Flathead",
+  "name": "Kalispell WIC Clinic",
+  "street": "1035 1st Ave West",
+  "city": "Kalispell",
+  "zip": "59901",
+  "phone": "406-751-8170",
+  "state": "MT",
+  "record": "Kalispell WIC Clinic | 1035 1st Ave West"
+ },
+ {
+  "agency_area": "Fort Belknap",
+  "name": "Harlem WIC Clinic (Fort Belknap)",
+  "street": "656 Agency Main St",
+  "city": "Harlem",
+  "zip": "59526",
+  "phone": "406-353-3157",
+  "state": "MT",
+  "record": "Harlem WIC Clinic (Fort Belknap) | 656 Agency Main St"
+ },
+ {
+  "agency_area": "Fort Peck",
+  "name": "Poplar WIC Clinic (Fort Peck Tribes)",
+  "street": "107 H St W",
+  "city": "Poplar",
+  "zip": "59255",
+  "phone": "406-768-5790",
+  "state": "MT",
+  "record": "Poplar WIC Clinic (Fort Peck Tribes) | 107 H St W"
+ },
+ {
+  "agency_area": "Gallatin",
+  "name": "Bozeman WIC Clinic",
+  "street": "215 W Mendenhall",
+  "city": "Bozeman",
+  "zip": "59715",
+  "phone": "406-582-3115",
+  "state": "MT",
+  "record": "Bozeman WIC Clinic | 215 W Mendenhall"
+ },
+ {
+  "agency_area": "Glacier",
+  "name": "Cut Bank WIC Clinic",
+  "street": "1210 E Main",
+  "city": "Cut Bank",
+  "zip": "59427",
+  "phone": "406-873-2924",
+  "state": "MT",
+  "record": "Cut Bank WIC Clinic | 1210 E Main"
+ },
+ {
+  "agency_area": "Hill",
+  "name": "Havre WIC Clinic",
+  "street": "302 4th Ave",
+  "city": "Havre",
+  "zip": "59501",
+  "phone": "406-400-2421",
+  "state": "MT",
+  "record": "Havre WIC Clinic | 302 4th Ave"
+ },
+ {
+  "agency_area": "Lake",
+  "name": "Polson WIC Clinic",
+  "street": "802 Main St, Suite B",
+  "city": "Polson",
+  "zip": "59860",
+  "phone": "406-883-7307",
+  "state": "MT",
+  "record": "Polson WIC Clinic | 802 Main St, Suite B"
+ },
+ {
+  "agency_area": "Lewis and Clark",
+  "name": "Helena WIC Clinic",
+  "street": "1930 9th Ave",
+  "city": "Helena",
+  "zip": "59601",
+  "phone": "406-457-8990",
+  "state": "MT",
+  "record": "Helena WIC Clinic | 1930 9th Ave"
+ },
+ {
+  "agency_area": "Lincoln",
+  "name": "Libby WIC Clinic",
+  "street": "320 E 2nd St",
+  "city": "Libby",
+  "zip": "59923",
+  "phone": "406-283-6900",
+  "state": "MT",
+  "record": "Libby WIC Clinic | 320 E 2nd St"
+ },
+ {
+  "agency_area": "Missoula",
+  "name": "Missoula WIC Clinic",
+  "street": "301 West Alder St",
+  "city": "Missoula",
+  "zip": "59802",
+  "phone": "406-258-4906",
+  "state": "MT",
+  "record": "Missoula WIC Clinic | 301 West Alder St"
+ },
+ {
+  "agency_area": "Northern Cheyenne",
+  "name": "Lame Deer WIC Clinic (Northern Cheyenne)",
+  "street": "100 Cheyenne Ave",
+  "city": "Lame Deer",
+  "zip": "59043",
+  "phone": "406-477-4527",
+  "state": "MT",
+  "record": "Lame Deer WIC Clinic (Northern Cheyenne) | 100 Cheyenne Ave"
+ },
+ {
+  "agency_area": "Park",
+  "name": "Livingston WIC Clinic",
+  "street": "414 E Callender St",
+  "city": "Livingston",
+  "zip": "59047",
+  "phone": "406-222-4138",
+  "state": "MT",
+  "record": "Livingston WIC Clinic | 414 E Callender St"
+ },
+ {
+  "agency_area": "Pondera",
+  "name": "Conrad WIC Clinic",
+  "street": "311 S Virginia St",
+  "city": "Conrad",
+  "zip": "59452",
+  "phone": "406-271-3247",
+  "state": "MT",
+  "record": "Conrad WIC Clinic | 311 S Virginia St"
+ },
+ {
+  "agency_area": "Ravalli",
+  "name": "Hamilton WIC Clinic",
+  "street": "205 Bedford, Suite P",
+  "city": "Hamilton",
+  "zip": "59840",
+  "phone": "406-802-7185",
+  "state": "MT",
+  "record": "Hamilton WIC Clinic | 205 Bedford, Suite P"
+ },
+ {
+  "agency_area": "Richland",
+  "name": "Sidney WIC Clinic",
+  "street": "1201 West Holly St",
+  "city": "Sidney",
+  "zip": "59270",
+  "phone": "406-433-2207",
+  "state": "MT",
+  "record": "Sidney WIC Clinic | 1201 West Holly St"
+ },
+ {
+  "agency_area": "Yellowstone",
+  "name": "Billings WIC Clinic (RiverStone Health)",
+  "street": "123 S. 27th St.",
+  "city": "Billings",
+  "zip": "59101",
+  "phone": "406-247-3340",
+  "state": "MT",
+  "record": "Billings WIC Clinic (RiverStone Health) | 123 S. 27th St."
+ },
+ {
+  "agency_area": "Rocky Boy's",
+  "name": "Rocky Boy WIC Clinic (Chippewa Cree)",
+  "street": "6850 Upper Box Elder",
+  "city": "Box Elder",
+  "zip": "59521",
+  "phone": "406-395-4486",
+  "state": "MT",
+  "record": "Rocky Boy WIC Clinic (Chippewa Cree) | 6850 Upper Box Elder"
+ },
+ {
+  "agency_area": "Salish and Kootenai",
+  "name": "St. Ignatius WIC Clinic (CSKT)",
+  "street": "880 Mission Drive",
+  "city": "St. Ignatius",
+  "zip": "59865",
+  "phone": "406-745-4091",
+  "state": "MT",
+  "record": "St. Ignatius WIC Clinic (CSKT) | 880 Mission Drive"
+ },
+ {
+  "agency_area": "Sanders",
+  "name": "Thompson Falls WIC Clinic",
+  "street": "1111 Main St, Room 120",
+  "city": "Thompson Falls",
+  "zip": "59873",
+  "phone": "406-827-6988",
+  "state": "MT",
+  "record": "Thompson Falls WIC Clinic | 1111 Main St, Room 120"
+ },
+ {
+  "agency_area": "Silver Bow",
+  "name": "Butte WIC Clinic",
+  "street": "25 West Front St",
+  "city": "Butte",
+  "zip": "59701",
+  "phone": "406-497-5060",
+  "state": "MT",
+  "record": "Butte WIC Clinic | 25 West Front St"
+ },
+ {
+  "agency_area": "Teton",
+  "name": "Choteau WIC Clinic",
+  "street": "905 4th St NW",
+  "city": "Choteau",
+  "zip": "59422",
+  "phone": "406-466-5292",
+  "state": "MT",
+  "record": "Choteau WIC Clinic | 905 4th St NW"
+ },
+ {
+  "agency_area": "Toole",
+  "name": "Shelby WIC Clinic",
+  "street": "402 1st St S",
+  "city": "Shelby",
+  "zip": "59474",
+  "phone": "406-424-5169",
+  "state": "MT",
+  "record": "Shelby WIC Clinic | 402 1st St S"
+ },
+ {
+  "agency_area": "Valley",
+  "name": "Glasgow WIC Clinic",
+  "street": "621 Third St S",
+  "city": "Glasgow",
+  "zip": "59230",
+  "phone": "406-228-3626",
+  "state": "MT",
+  "record": "Glasgow WIC Clinic | 621 Third St S"
+ }
+]

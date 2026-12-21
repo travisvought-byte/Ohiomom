@@ -1597,7 +1597,8 @@
           "county": "county",
           "phone": "phone",
           "hours": "hours",
-          "record": "record"
+          "record": "record",
+          "serves_counties": "serves_counties"
         }
       },
       "fetch": {
@@ -1607,6 +1608,264 @@
       "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
       "next": "Call to make a WIC appointment: many small clinics are open only a day or two a week. Ask what to bring: usually proof of who you are, where you live and your income.",
       "notes": "IDOH's WIC Clients page (modified June 8, 2026) has a table for each county with every WIC clinic's name, street, town, ZIP, phone, fax and hours, and no data file. It was copied by hand into hand/in-wic-clinics.json on December 21, 2026 (fax numbers and the building a clinic meets in are kept). Hours are shortened to one line. Left out: the Owen County office the page marks temporarily closed, the Marion County mobile unit (no fixed address) and the breastfeeding drop-in center (breastfeeding help only, not WIC sign-up). The page lists no clinic in Spencer County. Kosciusko's office is the street the page gave as a temporary location through July 31, 2026; check it at the next copy. Mailing boxes are left out of the street."
+    },
+    {
+      "id": "al-adph-wic",
+      "need": "wic",
+      "name": "Alabama WIC clinic directory",
+      "publisher": "Alabama Department of Public Health",
+      "homepage": "https://www.alabamapublichealth.gov/WIC/clinic-directory.html",
+      "cite_url": "https://www.alabamapublichealth.gov/WIC/clinic-directory.html",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "phone": "phone",
+          "hours": "hours",
+          "website": "website",
+          "note": "note",
+          "record": "record",
+          "serves_counties": "serves_counties"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/al-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "ADPH's WIC Clinic Directory (updated December 1, 2026) names the WIC clinic in every one of the 67 counties: the county health department, or for some counties its branch offices (Baldwin, Barbour, Escambia, St. Clair, Talladega, Tallapoosa), and JCDH and the Mobile County Health Department for those two counties. The directory links to each county's page and gives no street. Each clinic's street, phone and fax were copied from ADPH's Locations page (updated October 23, 2026) into hand/al-wic-clinics.json on December 21, 2026, using the WIC line where that page gives one (Madison, Marshall, Morgan, Monroe's clinic line, Baldwin's two WIC clinics). Mailing boxes are left out. Left out because neither page gives their street: the Montgomery Eastbrook training clinic, Madison's New Hope site, Tuscaloosa's Maude Whatley site, Perry's Uniontown site and the Poarch site in Escambia."
+    },
+    {
+      "id": "wv-ons-wic",
+      "need": "wic",
+      "name": "West Virginia WIC clinic contact list",
+      "publisher": "West Virginia Office of Nutrition Services (WIC)",
+      "homepage": "https://dhhr.wv.gov/WIC/Pages/WIC-Clinics.aspx",
+      "cite_url": "https://dhhr.wv.gov/WIC/policyprocedure/SiteAssets/Pages/West-Virginia-WIC-State-Plan-FY-2025/Appendix%20XX%20FY2025-%20Local%20Agency%20Clinic%20Contact%20Information%20-%20Sheet1.pdf",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "keep_note": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "hours": "hours",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/wv-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment: many county clinics are open only one or two days a week. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The WIC state plan's Local Agency Clinic Contact Information (FY2025 appendix) lists every county clinic with street, town, ZIP, phone, fax and hours. It was copied by hand into hand/wv-wic-clinics.json on December 21, 2026; staff names are left out. The WIC Clinics page's eight regional office lists (the participant pages) were read the same day to check streets; their phone columns do not line up with their offices, so phones come from the appendix. Fixed from the regional lists: town spellings (Grantsville, Moorefield, Fort Gay), Back Valley Road, Blue Prince Road, Fortune Street, and the Summers County phone (304-466-5900). Five streets differ between the two lists and the appendix's is used: Barbour (regional list: 109 Wabash Ave), Pendleton (209 Confederate Rd), Taylor (101 Beech St), Tucker (206 1/2 Third St), Webster (80 North Main St); check these at the next copy. Hancock County's program meets at the Brooke County office; Tyler and Wetzel share the Paden City office. Mailing boxes are left out."
+    },
+    {
+      "id": "la-ldh-wic",
+      "need": "wic",
+      "name": "Louisiana WIC clinics",
+      "publisher": "Louisiana Department of Health, Bureau of Nutrition Services",
+      "homepage": "https://ldh.la.gov/directory/category/486/",
+      "cite_url": "https://ldh.la.gov/directory/category/486/",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "hours": "hours",
+          "source_url": "source_url",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/la-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment, or call Louisiana WIC at 1-800-251-BABY for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "Two LDH lists, copied by hand into hand/la-wic-clinics.json on December 21, 2026, each row citing the page it came from. LDH's statewide directory, category WIC Clinics (two pages, 36 clinics run by health centers and community groups, with ZIP codes), and the 'Find a WIC Clinic Near You' sheets for Regions 1 (updated 2-2025), 2 (5-2025), 5 (4-2023), 6 (3-2024) and 7 (9-2024), which add the parish health unit WIC clinics and opening hours but no ZIP codes; those rows are placed by the parish they are listed under, or the parish their town is in. The sheets for Regions 3, 4, 8 and 9 would not load from LDH's site, so the parish health unit clinics there (Acadiana, Bayou, Northeast and Northshore regions) are not listed yet; the health centers there that the directory lists are. Left out: the A P Sanchez and Ida Hymel clinics in New Orleans (marked temporarily closed on the Region 1 sheet), Willis Knighton's mobile clinic, the Marksville office (no street) and an unnamed entry marked permanently closed. Catahoula's sheet gives two streets, so its street is left blank."
+    },
+    {
+      "id": "co-cdphe-wic-clinics",
+      "need": "wic",
+      "name": "Colorado WIC clinic finder",
+      "publisher": "Colorado Department of Public Health and Environment",
+      "homepage": "https://www.coloradowic.gov/find-wic-clinic",
+      "cite_url": "https://www.coloradowic.gov/find-wic-clinic",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "hours": "hours",
+          "website": "website",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/co-wic-clinics.json"
+      },
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "next": "Call to make a WIC appointment: many small clinics meet only a day or two a month, and some serve by phone. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "CDPHE's Find a WIC Clinic pages (coloradowic.gov, 11 pages, 101 clinics) give each clinic's name, street, town, ZIP, phone, hours and its local agency's web page, and offer no data file. All 101 were copied by hand into hand/co-wic-clinics.json on December 21, 2026. Hours are shortened to one line. Two web links are left out: Durango's is wrapped in an e-mail security redirect and Walden's points to a site that is not the agency's. This replaces the queued 2017 map layer (co-wic) as Colorado's WIC list. Offices are placed by ZIP code."
+    },
+    {
+      "need": "wic",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "id": "pa-doh-wic",
+      "name": "Pennsylvania WIC local agencies",
+      "publisher": "Pennsylvania Department of Health",
+      "homepage": "https://pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/agencies",
+      "cite_url": "https://pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/agencies",
+      "dedupe_by_record": true,
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "org": "org",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/pa-wic-agencies.json"
+      },
+      "next": "Call the WIC agency for your county to make an appointment and ask for the clinic nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The Department of Health's WIC Agencies page lists the WIC agency for each of the 67 counties with its office street, phone and website, and has no data file. It was copied by hand into hand/pa-wic-agencies.json on December 21, 2026, one row per county (Northumberland has two offices). Maternal and Family Health Services covers 16 northeastern and southeastern counties through one toll-free line and website and the page gives no street for them, so those rows have a phone and website but no street and are placed by their county. An agency listed under a county it serves from another county's office (Broad Top Medical Center for Bedford, Fulton and Huntingdon) is listed on each county it serves. Each row is kept on its own (dedupe_by_record), because one agency's counties share a phone line. Mailing boxes are left out. Toll-free second numbers on the page are not kept."
+    },
+    {
+      "need": "wic",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "id": "fl-doh-wic",
+      "name": "Florida WIC county contacts",
+      "publisher": "Florida Department of Health",
+      "homepage": "https://floridahealth.gov/programs-and-services/wic/contact-info.html",
+      "cite_url": "https://floridahealth.gov/programs-and-services/wic/contact-info.html",
+      "dedupe_by_record": true,
+      "keep_note": true,
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "state": "state",
+          "county": "county",
+          "serves_counties": "serves_counties",
+          "phone": "phone",
+          "website": "website",
+          "note": "note",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/fl-wic-counties.json"
+      },
+      "next": "Call to make a WIC appointment and ask which clinic in your county is nearest you. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The WIC Contact Information page (modified November 17, 2026) gives the WIC phone line and the WIC page of the Florida Department of Health office in each of the 67 counties. It gives no streets: each county's own WIC page lists its clinic sites. It was copied by hand into hand/fl-wic-counties.json on December 21, 2026, one row per county, placed by its county. Where the page gives two numbers the first is used, and counties with several sites (Monroe, St. Lucie, Sumter) keep the others in a note. Menu extensions on the page (ext. 5 and the like) are dropped. Each row is kept on its own (dedupe_by_record), because several counties share one regional line."
+    },
+    {
+      "need": "wic",
+      "evidence": "government",
+      "status": "active",
+      "recheck_days": 120,
+      "priority": 0,
+      "read_on": "2026-12-21",
+      "offices_share_phones": true,
+      "parser": "generic",
+      "what": "WIC gives healthy food, breastfeeding help and nutrition advice to pregnant women, new moms, babies and children under 5 in families with low to moderate incomes.",
+      "id": "mt-dphhs-wic",
+      "name": "Montana WIC local agency clinics",
+      "publisher": "Montana Department of Public Health and Human Services",
+      "homepage": "https://dphhs.mt.gov/ecfsd/WIC/wicstateplan",
+      "cite_url": "https://www.dphhs.mt.gov/assets/ecfsd/WIC/StatePlan/Attachments/localagencyphonelist.pdf",
+      "parser_options": {
+        "columns": {
+          "name": "name",
+          "street": "street",
+          "city": "city",
+          "state": "state",
+          "zip": "zip",
+          "phone": "phone",
+          "record": "record"
+        }
+      },
+      "fetch": {
+        "kind": "file",
+        "path": "data/ymt/local-help/hand/mt-wic-clinics.json"
+      },
+      "next": "Call to make a WIC appointment: many Montana agencies also hold clinics in smaller towns a day or two a month, so ask where and when the nearest one meets. Ask what to bring: usually proof of who you are, where you live and your income.",
+      "notes": "The WIC Local Agency Phone List attached to Montana's WIC state plan gives each county and tribal WIC agency's main clinic (street, town, ZIP, phone) and the smaller towns it visits, and is undated. Its main clinics were copied by hand into hand/mt-wic-clinics.json on December 21, 2026, with the state's 406 area code added (the list prints seven digits). Satellite clinics are left out because the list gives them no street, and opening hours are left out because the list's layout does not tie them to a clinic clearly. Staff names are left out. Offices are placed by ZIP code, so a tribal clinic shows on the county it sits in."
     },
     {
       "id": "dc-wic",
@@ -1783,7 +2042,7 @@
       "homepage": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_wic_program/MapServer/0",
       "evidence": "government",
       "status": "queued",
-      "why": "The open layer was last geocoded in 2017. Use only if the state confirms it is current.",
+      "why": "The open layer was last geocoded in 2017. Use only if the state confirms it is current. Colorado clinics now come from CDPHE's current clinic finder (co-cdphe-wic-clinics), so this layer is no longer needed.",
       "recheck_days": 60,
       "fetch": {
         "kind": "arcgis",

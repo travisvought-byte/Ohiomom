@@ -1,0 +1,741 @@
+[
+ {
+  "county": "Alachua",
+  "name": "Alachua County WIC, Florida Department of Health in Alachua",
+  "phone": "800-494-2543",
+  "website": "https://alachua.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Alachua"
+  ],
+  "record": "Alachua | Alachua County WIC, Florida Department of Health in Alachua"
+ },
+ {
+  "county": "Baker",
+  "name": "Baker County WIC, Florida Department of Health in Baker",
+  "phone": "877-580-4784",
+  "website": "https://baker.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Baker"
+  ],
+  "record": "Baker | Baker County WIC, Florida Department of Health in Baker"
+ },
+ {
+  "county": "Bay",
+  "name": "Bay County WIC, Florida Department of Health in Bay",
+  "phone": "850-872-4666",
+  "website": "https://bay.floridahealth.gov/programs-and-services/clinical-services/women-infants-and-children-wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Bay"
+  ],
+  "record": "Bay | Bay County WIC, Florida Department of Health in Bay"
+ },
+ {
+  "county": "Bradford",
+  "name": "Bradford County WIC, Florida Department of Health in Bradford",
+  "phone": "800-494-2543",
+  "website": "https://bradford.floridahealth.gov/programs-and-services/clinical-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Bradford"
+  ],
+  "record": "Bradford | Bradford County WIC, Florida Department of Health in Bradford"
+ },
+ {
+  "county": "Brevard",
+  "name": "Brevard County WIC, Florida Department of Health in Brevard",
+  "phone": "321-639-5793",
+  "website": "https://brevard.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Brevard"
+  ],
+  "record": "Brevard | Brevard County WIC, Florida Department of Health in Brevard"
+ },
+ {
+  "county": "Broward",
+  "name": "Broward County WIC, Florida Department of Health in Broward",
+  "phone": "954-767-5110",
+  "website": "https://broward.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Broward"
+  ],
+  "record": "Broward | Broward County WIC, Florida Department of Health in Broward"
+ },
+ {
+  "county": "Calhoun",
+  "name": "Calhoun County WIC, Florida Department of Health in Calhoun",
+  "phone": "850-674-3806",
+  "website": "https://calhoun.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Calhoun"
+  ],
+  "record": "Calhoun | Calhoun County WIC, Florida Department of Health in Calhoun"
+ },
+ {
+  "county": "Charlotte",
+  "name": "Charlotte County WIC, Florida Department of Health in Charlotte",
+  "phone": "941-624-7200",
+  "website": "https://charlotte.floridahealth.gov/programs-and-services/clinical-dental-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Charlotte"
+  ],
+  "record": "Charlotte | Charlotte County WIC, Florida Department of Health in Charlotte"
+ },
+ {
+  "county": "Citrus",
+  "name": "Citrus County WIC, Florida Department of Health in Citrus",
+  "phone": "352-726-5222",
+  "website": "https://citrus.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic-and-nutrition/",
+  "state": "FL",
+  "serves_counties": [
+   "Citrus"
+  ],
+  "record": "Citrus | Citrus County WIC, Florida Department of Health in Citrus"
+ },
+ {
+  "county": "Clay",
+  "name": "Clay County WIC, Florida Department of Health in Clay",
+  "phone": "904-272-3177",
+  "state": "FL",
+  "serves_counties": [
+   "Clay"
+  ],
+  "record": "Clay | Clay County WIC, Florida Department of Health in Clay"
+ },
+ {
+  "county": "Collier",
+  "name": "Collier County WIC, Florida Department of Health in Collier",
+  "phone": "239-252-8208",
+  "website": "https://collier.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Collier"
+  ],
+  "record": "Collier | Collier County WIC, Florida Department of Health in Collier"
+ },
+ {
+  "county": "Columbia",
+  "name": "Columbia County WIC, Florida Department of Health in Columbia",
+  "phone": "800-494-2543",
+  "website": "https://columbia.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Columbia"
+  ],
+  "record": "Columbia | Columbia County WIC, Florida Department of Health in Columbia"
+ },
+ {
+  "county": "DeSoto",
+  "name": "DeSoto County WIC, Florida Department of Health in DeSoto",
+  "phone": "863-231-6510",
+  "website": "https://desoto.floridahealth.gov/programs-and-services/clinical-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "DeSoto"
+  ],
+  "record": "DeSoto | DeSoto County WIC, Florida Department of Health in DeSoto"
+ },
+ {
+  "county": "Dixie",
+  "name": "Dixie County WIC, Florida Department of Health in Dixie",
+  "phone": "800-494-2543",
+  "website": "https://dixie.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Dixie"
+  ],
+  "record": "Dixie | Dixie County WIC, Florida Department of Health in Dixie"
+ },
+ {
+  "county": "Duval",
+  "name": "Duval County WIC, Florida Department of Health in Duval",
+  "phone": "904-253-1500",
+  "website": "https://duval.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic-program/",
+  "state": "FL",
+  "serves_counties": [
+   "Duval"
+  ],
+  "record": "Duval | Duval County WIC, Florida Department of Health in Duval"
+ },
+ {
+  "county": "Escambia",
+  "name": "Escambia County WIC, Florida Department of Health in Escambia",
+  "phone": "850-595-6670",
+  "website": "https://escambia.floridahealth.gov/programs-and-services/clinical-health/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Escambia"
+  ],
+  "record": "Escambia | Escambia County WIC, Florida Department of Health in Escambia"
+ },
+ {
+  "county": "Flagler",
+  "name": "Flagler County WIC, Florida Department of Health in Flagler",
+  "phone": "386-437-7294",
+  "website": "https://flagler.floridahealth.gov/programs-and-services/clinical-services/women-infants-and-children-wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Flagler"
+  ],
+  "record": "Flagler | Flagler County WIC, Florida Department of Health in Flagler"
+ },
+ {
+  "county": "Franklin",
+  "name": "Franklin County WIC, Florida Department of Health in Franklin",
+  "phone": "850-404-6350",
+  "website": "https://franklin.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Franklin"
+  ],
+  "record": "Franklin | Franklin County WIC, Florida Department of Health in Franklin"
+ },
+ {
+  "county": "Gadsden",
+  "name": "Gadsden County WIC, Florida Department of Health in Gadsden",
+  "phone": "850-875-7200",
+  "website": "https://gadsden.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Gadsden"
+  ],
+  "record": "Gadsden | Gadsden County WIC, Florida Department of Health in Gadsden"
+ },
+ {
+  "county": "Gilchrist",
+  "name": "Gilchrist County WIC, Florida Department of Health in Gilchrist",
+  "phone": "800-494-2543",
+  "website": "https://gilchrist.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Gilchrist"
+  ],
+  "record": "Gilchrist | Gilchrist County WIC, Florida Department of Health in Gilchrist"
+ },
+ {
+  "county": "Glades",
+  "name": "Glades County WIC, Florida Department of Health in Glades",
+  "phone": "863-983-1494",
+  "website": "https://glades.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Glades"
+  ],
+  "record": "Glades | Glades County WIC, Florida Department of Health in Glades"
+ },
+ {
+  "county": "Gulf",
+  "name": "Gulf County WIC, Florida Department of Health in Gulf",
+  "phone": "850-872-4666",
+  "website": "https://gulf.floridahealth.gov/programs-and-services/clinical-and-nutritional-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Gulf"
+  ],
+  "record": "Gulf | Gulf County WIC, Florida Department of Health in Gulf"
+ },
+ {
+  "county": "Hamilton",
+  "name": "Hamilton County WIC, Florida Department of Health in Hamilton",
+  "phone": "800-494-2543",
+  "website": "https://hamilton.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Hamilton"
+  ],
+  "record": "Hamilton | Hamilton County WIC, Florida Department of Health in Hamilton"
+ },
+ {
+  "county": "Hardee",
+  "name": "Hardee County WIC, Florida Department of Health in Hardee",
+  "phone": "863-519-7542",
+  "website": "https://hardee.floridahealth.gov/programs-and-services/clinical-and-nutritional-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Hardee"
+  ],
+  "record": "Hardee | Hardee County WIC, Florida Department of Health in Hardee"
+ },
+ {
+  "county": "Hendry",
+  "name": "Hendry County WIC, Florida Department of Health in Hendry",
+  "phone": "863-674-4078",
+  "website": "https://hendry.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Hendry"
+  ],
+  "record": "Hendry | Hendry County WIC, Florida Department of Health in Hendry"
+ },
+ {
+  "county": "Hernando",
+  "name": "Hernando County WIC, Florida Department of Health in Hernando",
+  "phone": "352-540-6800",
+  "website": "https://hernando.floridahealth.gov/programs-and-services/clinical-and-nutritional-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Hernando"
+  ],
+  "record": "Hernando | Hernando County WIC, Florida Department of Health in Hernando"
+ },
+ {
+  "county": "Highlands",
+  "name": "Highlands County WIC, Florida Department of Health in Highlands",
+  "phone": "863-382-7216",
+  "website": "https://highlands.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Highlands"
+  ],
+  "record": "Highlands | Highlands County WIC, Florida Department of Health in Highlands"
+ },
+ {
+  "county": "Hillsborough County",
+  "name": "Hillsborough County WIC, Florida Department of Health in Hillsborough",
+  "phone": "813-307-8074",
+  "website": "https://hillsborough.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic-nutrition/",
+  "state": "FL",
+  "serves_counties": [
+   "Hillsborough County"
+  ],
+  "record": "Hillsborough County | Hillsborough County WIC, Florida Department of Health in Hillsborough"
+ },
+ {
+  "county": "Holmes",
+  "name": "Holmes County WIC, Florida Department of Health in Holmes",
+  "phone": "850-845-5111",
+  "website": "https://holmes.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Holmes"
+  ],
+  "record": "Holmes | Holmes County WIC, Florida Department of Health in Holmes"
+ },
+ {
+  "county": "Indian River",
+  "name": "Indian River County WIC, Florida Department of Health in Indian River",
+  "phone": "772-794-7430",
+  "website": "https://indianriver.floridahealth.gov/programs-and-services/clinical-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Indian River"
+  ],
+  "record": "Indian River | Indian River County WIC, Florida Department of Health in Indian River"
+ },
+ {
+  "county": "Jackson",
+  "name": "Jackson County WIC, Florida Department of Health in Jackson",
+  "phone": "850-526-2412",
+  "website": "https://jackson.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson | Jackson County WIC, Florida Department of Health in Jackson"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Jefferson County WIC, Florida Department of Health in Jefferson",
+  "phone": "850-342-0170",
+  "website": "https://jefferson.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Jefferson County WIC, Florida Department of Health in Jefferson"
+ },
+ {
+  "county": "Lafayette",
+  "name": "Lafayette County WIC, Florida Department of Health in Lafayette",
+  "phone": "800-494-2543",
+  "website": "https://lafayette.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Lafayette"
+  ],
+  "record": "Lafayette | Lafayette County WIC, Florida Department of Health in Lafayette"
+ },
+ {
+  "county": "Lake",
+  "name": "Lake County WIC, Florida Department of Health in Lake",
+  "phone": "352-771-5559",
+  "website": "https://lake.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Lake"
+  ],
+  "record": "Lake | Lake County WIC, Florida Department of Health in Lake"
+ },
+ {
+  "county": "Lee",
+  "name": "Lee County WIC, Florida Department of Health in Lee",
+  "phone": "239-344-2000",
+  "website": "https://lee.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Lee"
+  ],
+  "record": "Lee | Lee County WIC, Florida Department of Health in Lee"
+ },
+ {
+  "county": "Leon",
+  "name": "Leon County WIC, Florida Department of Health in Leon",
+  "phone": "850-404-6350",
+  "website": "https://leon.floridahealth.gov/programs-services/clinical-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Leon"
+  ],
+  "record": "Leon | Leon County WIC, Florida Department of Health in Leon"
+ },
+ {
+  "county": "Levy",
+  "name": "Levy County WIC, Florida Department of Health in Levy",
+  "phone": "800-494-2543",
+  "website": "https://levy.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Levy"
+  ],
+  "record": "Levy | Levy County WIC, Florida Department of Health in Levy"
+ },
+ {
+  "county": "Liberty",
+  "name": "Liberty County WIC, Florida Department of Health in Liberty",
+  "phone": "850-643-2415",
+  "website": "https://liberty.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Liberty"
+  ],
+  "record": "Liberty | Liberty County WIC, Florida Department of Health in Liberty"
+ },
+ {
+  "county": "Madison",
+  "name": "Madison County WIC, Florida Department of Health in Madison",
+  "phone": "850-973-5000",
+  "website": "https://madison.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Madison"
+  ],
+  "record": "Madison | Madison County WIC, Florida Department of Health in Madison"
+ },
+ {
+  "county": "Manatee",
+  "name": "Manatee County WIC, Florida Department of Health in Manatee",
+  "phone": "941-741-3400",
+  "website": "https://manatee.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Manatee"
+  ],
+  "record": "Manatee | Manatee County WIC, Florida Department of Health in Manatee"
+ },
+ {
+  "county": "Marion",
+  "name": "Marion County WIC, Florida Department of Health in Marion",
+  "phone": "352-622-1161",
+  "website": "https://marion.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Marion"
+  ],
+  "record": "Marion | Marion County WIC, Florida Department of Health in Marion"
+ },
+ {
+  "county": "Martin",
+  "name": "Martin County WIC, Florida Department of Health in Martin",
+  "phone": "772-221-4986",
+  "website": "https://martin.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Martin"
+  ],
+  "record": "Martin | Martin County WIC, Florida Department of Health in Martin"
+ },
+ {
+  "county": "Miami-Dade",
+  "name": "Miami-Dade County WIC, Florida Department of Health in Miami-Dade",
+  "phone": "786-336-1300",
+  "website": "https://miamidade.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Miami-Dade"
+  ],
+  "record": "Miami-Dade | Miami-Dade County WIC, Florida Department of Health in Miami-Dade"
+ },
+ {
+  "county": "Monroe",
+  "name": "Monroe County WIC, Florida Department of Health in Monroe",
+  "phone": "305-676-3852",
+  "website": "https://monroe.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/women-infants-and-children-wic-2/",
+  "note": "Key West 305-676-3852; Marathon and Tavernier 305-676-3933.",
+  "state": "FL",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe | Monroe County WIC, Florida Department of Health in Monroe"
+ },
+ {
+  "county": "Nassau",
+  "name": "Nassau County WIC, Florida Department of Health in Nassau",
+  "phone": "904-875-6100",
+  "website": "https://nassau.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Nassau"
+  ],
+  "record": "Nassau | Nassau County WIC, Florida Department of Health in Nassau"
+ },
+ {
+  "county": "Okaloosa",
+  "name": "Okaloosa County WIC, Florida Department of Health in Okaloosa",
+  "phone": "850-833-9254",
+  "website": "https://okaloosa.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Okaloosa"
+  ],
+  "record": "Okaloosa | Okaloosa County WIC, Florida Department of Health in Okaloosa"
+ },
+ {
+  "county": "Okeechobee",
+  "name": "Okeechobee County WIC, Florida Department of Health in Okeechobee",
+  "phone": "863-462-5795",
+  "website": "https://okeechobee.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Okeechobee"
+  ],
+  "record": "Okeechobee | Okeechobee County WIC, Florida Department of Health in Okeechobee"
+ },
+ {
+  "county": "Orange",
+  "name": "Orange County WIC, Florida Department of Health in Orange",
+  "phone": "407-858-1494",
+  "website": "https://orange.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Orange"
+  ],
+  "record": "Orange | Orange County WIC, Florida Department of Health in Orange"
+ },
+ {
+  "county": "Osceola",
+  "name": "Osceola County WIC, Florida Department of Health in Osceola",
+  "phone": "407-343-2085",
+  "website": "https://osceola.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Osceola"
+  ],
+  "record": "Osceola | Osceola County WIC, Florida Department of Health in Osceola"
+ },
+ {
+  "county": "Palm Beach",
+  "name": "Palm Beach County WIC, Florida Department of Health in Palm Beach",
+  "phone": "561-357-6007",
+  "website": "https://palmbeach.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Palm Beach"
+  ],
+  "record": "Palm Beach | Palm Beach County WIC, Florida Department of Health in Palm Beach"
+ },
+ {
+  "county": "Pasco",
+  "name": "Pasco County WIC, Florida Department of Health in Pasco",
+  "phone": "877-942-2329",
+  "website": "https://pasco.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Pasco"
+  ],
+  "record": "Pasco | Pasco County WIC, Florida Department of Health in Pasco"
+ },
+ {
+  "county": "Pinellas",
+  "name": "Pinellas County WIC, Florida Department of Health in Pinellas",
+  "phone": "727-824-6913",
+  "website": "https://pinellas.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/healthy-start-healthy-families/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Pinellas"
+  ],
+  "record": "Pinellas | Pinellas County WIC, Florida Department of Health in Pinellas"
+ },
+ {
+  "county": "Polk",
+  "name": "Polk County WIC, Florida Department of Health in Polk",
+  "phone": "863-519-7542",
+  "website": "https://polk.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Polk"
+  ],
+  "record": "Polk | Polk County WIC, Florida Department of Health in Polk"
+ },
+ {
+  "county": "Putnam",
+  "name": "Putnam County WIC, Florida Department of Health in Putnam",
+  "phone": "386-326-3216",
+  "website": "https://putnam.floridahealth.gov/programs-services/clinical-and-nutrition-services/women-infants-and-children-wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Putnam"
+  ],
+  "record": "Putnam | Putnam County WIC, Florida Department of Health in Putnam"
+ },
+ {
+  "county": "St. Johns",
+  "name": "St. Johns County WIC, Florida Department of Health in St. Johns",
+  "phone": "904-506-6081",
+  "website": "https://stjohns.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "St. Johns"
+  ],
+  "record": "St. Johns | St. Johns County WIC, Florida Department of Health in St. Johns"
+ },
+ {
+  "county": "St. Lucie",
+  "name": "St. Lucie County WIC, Florida Department of Health in St. Lucie",
+  "phone": "772-462-3900",
+  "website": "https://stlucie.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/women-infants-and-children-wic/",
+  "note": "Fort Pierce 772-462-3900; Port St. Lucie 772-785-6124.",
+  "state": "FL",
+  "serves_counties": [
+   "St. Lucie"
+  ],
+  "record": "St. Lucie | St. Lucie County WIC, Florida Department of Health in St. Lucie"
+ },
+ {
+  "county": "Santa Rosa",
+  "name": "Santa Rosa County WIC, Florida Department of Health in Santa Rosa",
+  "phone": "850-983-5250",
+  "website": "https://santarosa.floridahealth.gov/programs-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Santa Rosa"
+  ],
+  "record": "Santa Rosa | Santa Rosa County WIC, Florida Department of Health in Santa Rosa"
+ },
+ {
+  "county": "Sarasota",
+  "name": "Sarasota County WIC, Florida Department of Health in Sarasota",
+  "phone": "941-861-2929",
+  "website": "https://sarasota.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Sarasota"
+  ],
+  "record": "Sarasota | Sarasota County WIC, Florida Department of Health in Sarasota"
+ },
+ {
+  "county": "Seminole",
+  "name": "Seminole County WIC, Florida Department of Health in Seminole",
+  "phone": "407-665-3705",
+  "website": "https://seminole.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Seminole"
+  ],
+  "record": "Seminole | Seminole County WIC, Florida Department of Health in Seminole"
+ },
+ {
+  "county": "Sumter",
+  "name": "Sumter County WIC, Florida Department of Health in Sumter",
+  "phone": "352-421-6490",
+  "website": "https://sumter.floridahealth.gov/programs-services/clinical-and-nutrition-services/wic/",
+  "note": "Bushnell 352-421-6490; Wildwood 352-421-6486.",
+  "state": "FL",
+  "serves_counties": [
+   "Sumter"
+  ],
+  "record": "Sumter | Sumter County WIC, Florida Department of Health in Sumter"
+ },
+ {
+  "county": "Suwannee",
+  "name": "Suwannee County WIC, Florida Department of Health in Suwannee",
+  "phone": "800-494-2543",
+  "website": "https://suwannee.floridahealth.gov/programs-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Suwannee"
+  ],
+  "record": "Suwannee | Suwannee County WIC, Florida Department of Health in Suwannee"
+ },
+ {
+  "county": "Taylor",
+  "name": "Taylor County WIC, Florida Department of Health in Taylor",
+  "phone": "850-584-5087",
+  "website": "https://taylor.floridahealth.gov/programs-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Taylor"
+  ],
+  "record": "Taylor | Taylor County WIC, Florida Department of Health in Taylor"
+ },
+ {
+  "county": "Union",
+  "name": "Union County WIC, Florida Department of Health in Union",
+  "phone": "800-494-2543",
+  "website": "https://union.floridahealth.gov/programs-services/clinical-and-nutrition-services/women-infants-and-children-wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Union"
+  ],
+  "record": "Union | Union County WIC, Florida Department of Health in Union"
+ },
+ {
+  "county": "Volusia",
+  "name": "Volusia County WIC, Florida Department of Health in Volusia",
+  "phone": "386-274-0530",
+  "website": "https://volusia.floridahealth.gov/programs-services/community-health/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Volusia"
+  ],
+  "record": "Volusia | Volusia County WIC, Florida Department of Health in Volusia"
+ },
+ {
+  "county": "Wakulla",
+  "name": "Wakulla County WIC, Florida Department of Health in Wakulla",
+  "phone": "850-404-6350",
+  "website": "https://wakulla.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Wakulla"
+  ],
+  "record": "Wakulla | Wakulla County WIC, Florida Department of Health in Wakulla"
+ },
+ {
+  "county": "Walton",
+  "name": "Walton County WIC, Florida Department of Health in Walton",
+  "phone": "850-892-8020",
+  "website": "https://walton.floridahealth.gov/programs-services/clinical-and-nutrition-services/women-infants-and-children-wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Walton"
+  ],
+  "record": "Walton | Walton County WIC, Florida Department of Health in Walton"
+ },
+ {
+  "county": "Washington",
+  "name": "Washington County WIC, Florida Department of Health in Washington",
+  "phone": "850-845-5111",
+  "website": "https://washington.floridahealth.gov/programs-services/clinical-and-nutrition-services/wic/",
+  "state": "FL",
+  "serves_counties": [
+   "Washington"
+  ],
+  "record": "Washington | Washington County WIC, Florida Department of Health in Washington"
+ }
+]

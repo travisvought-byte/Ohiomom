@@ -1,0 +1,827 @@
+[
+ {
+  "county": "Barbour",
+  "name": "Barbour County WIC Nutrition Program",
+  "org": "Burbick Hall",
+  "street": "101 College Hill Road, Suite G3",
+  "city": "Philippi",
+  "zip": "26416",
+  "phone": "304-457-3362",
+  "fax": "304-636-8101",
+  "hours": "Wed 9 am to 3 pm; 2nd Thu 9 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Barbour"
+  ],
+  "record": "Barbour | Barbour County WIC Nutrition Program | 101 College Hill Road, Suite G3"
+ },
+ {
+  "county": "Berkeley",
+  "name": "Berkeley County WIC Program",
+  "street": "35 Veronica Drive",
+  "city": "Martinsburg",
+  "zip": "25401",
+  "phone": "304-267-5477",
+  "fax": "304-263-8394",
+  "hours": "Mon, Tue, Thu 8:30 am to 6:30 pm; Wed 8:30 am to 5 pm; Fri 8:30 am to noon",
+  "state": "WV",
+  "serves_counties": [
+   "Berkeley"
+  ],
+  "record": "Berkeley | Berkeley County WIC Program | 35 Veronica Drive"
+ },
+ {
+  "county": "Boone",
+  "name": "Boone County WIC Program",
+  "street": "213 Kenmore Drive",
+  "city": "Danville",
+  "zip": "25053",
+  "phone": "304-369-7967",
+  "fax": "304-369-2832",
+  "hours": "Wed, Thu 8:30 am to 3:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Boone"
+  ],
+  "record": "Boone | Boone County WIC Program | 213 Kenmore Drive"
+ },
+ {
+  "county": "Braxton",
+  "name": "Braxton County WIC Program",
+  "street": "537 Enterprise Drive",
+  "city": "Gassaway",
+  "zip": "26624",
+  "phone": "304-364-8778",
+  "fax": "304-364-8776",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Braxton"
+  ],
+  "record": "Braxton | Braxton County WIC Program | 537 Enterprise Drive"
+ },
+ {
+  "county": "Brooke",
+  "name": "Brooke County WIC Program",
+  "street": "192 Industrial Park Lane",
+  "city": "Beech Bottom",
+  "zip": "26030",
+  "phone": "304-394-5090",
+  "fax": "304-394-5091",
+  "hours": "Mon, Tue 8 am to 4:30 pm",
+  "serves_counties": [
+   "Brooke",
+   "Hancock"
+  ],
+  "note": "The state plan lists the Brooke County and Hancock County WIC programs at this office (Hancock: Mon-Thu 8 am to 5 pm, phone 304-394-5090).",
+  "state": "WV",
+  "record": "Brooke | Brooke County WIC Program | 192 Industrial Park Lane"
+ },
+ {
+  "county": "Cabell",
+  "name": "Cabell County WIC Program",
+  "street": "3246 US Route 60, Suite 12",
+  "city": "Huntington",
+  "zip": "25705",
+  "phone": "304-302-2013",
+  "fax": "304-302-2074",
+  "hours": "Mon-Fri 8 am to 4:30 pm; 2nd and 4th Tue 10 am to 6:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Cabell"
+  ],
+  "record": "Cabell | Cabell County WIC Program | 3246 US Route 60, Suite 12"
+ },
+ {
+  "county": "Calhoun",
+  "name": "Calhoun County WIC",
+  "street": "300 Mill Street",
+  "city": "Grantsville",
+  "zip": "26147",
+  "phone": "304-354-6898",
+  "fax": "304-354-6654",
+  "hours": "Wed 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Calhoun"
+  ],
+  "record": "Calhoun | Calhoun County WIC | 300 Mill Street"
+ },
+ {
+  "county": "Clay",
+  "name": "Clay County WIC Program",
+  "street": "452 Main Street",
+  "city": "Clay",
+  "zip": "25043",
+  "phone": "304-587-2323",
+  "fax": "304-587-7415",
+  "hours": "Mon, Wed 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Clay"
+  ],
+  "record": "Clay | Clay County WIC Program | 452 Main Street"
+ },
+ {
+  "county": "Doddridge",
+  "name": "Doddridge County Nutrition Services",
+  "street": "60 Pennsylvania Street",
+  "city": "West Union",
+  "zip": "26456",
+  "phone": "304-873-1173",
+  "fax": "304-848-9684",
+  "hours": "2nd and 4th Wed 9:30 am to 3:15 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Doddridge"
+  ],
+  "record": "Doddridge | Doddridge County Nutrition Services | 60 Pennsylvania Street"
+ },
+ {
+  "county": "Fayette",
+  "name": "Fayette County WIC Program",
+  "street": "1822 East Main Street",
+  "city": "Oak Hill",
+  "zip": "25901",
+  "phone": "304-465-5314",
+  "fax": "304-465-5316",
+  "hours": "Mon-Thu 8 am to 6 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Fayette"
+  ],
+  "record": "Fayette | Fayette County WIC Program | 1822 East Main Street"
+ },
+ {
+  "county": "Gilmer",
+  "name": "Gilmer County WIC",
+  "street": "1471 West Virginia Highway 5 East",
+  "city": "Glenville",
+  "zip": "26351",
+  "phone": "304-462-8290",
+  "fax": "304-462-5750",
+  "hours": "Thu 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Gilmer"
+  ],
+  "record": "Gilmer | Gilmer County WIC | 1471 West Virginia Highway 5 East"
+ },
+ {
+  "county": "Grant",
+  "name": "Grant County WIC Nutrition Program",
+  "street": "23 Hospital Drive",
+  "city": "Petersburg",
+  "zip": "26847",
+  "phone": "304-257-4936",
+  "fax": "304-257-2034",
+  "hours": "Mon 8 am to 8 pm; Tue, Wed, Fri 8 am to 4 pm; Thu 9 am to 6 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Grant"
+  ],
+  "record": "Grant | Grant County WIC Nutrition Program | 23 Hospital Drive"
+ },
+ {
+  "county": "Greenbrier",
+  "name": "Greenbrier County WIC Program",
+  "street": "170 Coleman Drive, Suite 7",
+  "city": "Lewisburg",
+  "zip": "24901",
+  "phone": "304-647-7430",
+  "fax": "304-647-7431",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Greenbrier"
+  ],
+  "record": "Greenbrier | Greenbrier County WIC Program | 170 Coleman Drive, Suite 7"
+ },
+ {
+  "county": "Hampshire",
+  "name": "Hampshire County WIC Program",
+  "street": "24940 Northwestern Pike",
+  "city": "Romney",
+  "zip": "26757",
+  "phone": "304-882-5703",
+  "fax": "304-882-5656",
+  "hours": "Mon-Thu 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Hampshire"
+  ],
+  "record": "Hampshire | Hampshire County WIC Program | 24940 Northwestern Pike"
+ },
+ {
+  "county": "Hardy",
+  "name": "Hardy County WIC Nutrition Program",
+  "street": "712 North Main Street, Suite 105",
+  "city": "Moorefield",
+  "zip": "26836",
+  "phone": "304-538-3382",
+  "hours": "Tue, Fri 9 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Hardy"
+  ],
+  "record": "Hardy | Hardy County WIC Nutrition Program | 712 North Main Street, Suite 105"
+ },
+ {
+  "county": "Harrison",
+  "name": "Harrison County Nutrition Services",
+  "street": "103 East Main Street",
+  "city": "Bridgeport",
+  "zip": "26330",
+  "phone": "304-848-9680",
+  "fax": "304-848-9684",
+  "hours": "Mon-Fri 8:30 am to 4:30 pm; 4th Thu 11 am to 7 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Harrison"
+  ],
+  "record": "Harrison | Harrison County Nutrition Services | 103 East Main Street"
+ },
+ {
+  "county": "Jackson",
+  "name": "Jackson County WIC",
+  "street": "600 South Church Street, Suite 2",
+  "city": "Ripley",
+  "zip": "25271",
+  "phone": "304-372-8525",
+  "fax": "304-372-5767",
+  "hours": "Mon-Thu 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Jackson"
+  ],
+  "record": "Jackson | Jackson County WIC | 600 South Church Street, Suite 2"
+ },
+ {
+  "county": "Jefferson",
+  "name": "Jefferson County WIC Program",
+  "street": "211 East 5th Avenue",
+  "city": "Ranson",
+  "zip": "25438",
+  "phone": "304-725-2028",
+  "fax": "304-725-9354",
+  "hours": "Mon, Tue 8 am to 6:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Jefferson"
+  ],
+  "record": "Jefferson | Jefferson County WIC Program | 211 East 5th Avenue"
+ },
+ {
+  "county": "Kanawha",
+  "name": "Kanawha County WIC Program, Cedar Grove",
+  "street": "408 Alexander Street",
+  "city": "Cedar Grove",
+  "zip": "25039",
+  "phone": "304-595-3283",
+  "fax": "304-595-6466",
+  "hours": "Wed 8 am to 4:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Kanawha"
+  ],
+  "record": "Kanawha | Kanawha County WIC Program, Cedar Grove | 408 Alexander Street"
+ },
+ {
+  "county": "Kanawha",
+  "name": "Kanawha County WIC Program",
+  "street": "4188 West Washington Street",
+  "city": "Charleston",
+  "zip": "25313",
+  "phone": "304-746-7880",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Kanawha"
+  ],
+  "record": "Kanawha | Kanawha County WIC Program | 4188 West Washington Street"
+ },
+ {
+  "county": "Lewis",
+  "name": "Lewis County WIC Nutrition Program",
+  "street": "2 Brown Avenue",
+  "city": "Weston",
+  "zip": "26452",
+  "phone": "304-269-1318",
+  "fax": "304-472-0630",
+  "hours": "Tue, Thu 9 am to 3 pm; 1st Thu 9 am to 5 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Lewis"
+  ],
+  "record": "Lewis | Lewis County WIC Nutrition Program | 2 Brown Avenue"
+ },
+ {
+  "county": "Lincoln",
+  "name": "Lincoln County WIC Program",
+  "street": "357 Walnut Street",
+  "city": "Hamlin",
+  "zip": "25523",
+  "phone": "304-824-4008",
+  "fax": "304-824-4007",
+  "hours": "Wed and 1st Fri 8:30 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Lincoln"
+  ],
+  "record": "Lincoln | Lincoln County WIC Program | 357 Walnut Street"
+ },
+ {
+  "county": "Logan",
+  "name": "Logan County WIC Program",
+  "street": "20 Fortune Street",
+  "city": "Logan",
+  "zip": "25601",
+  "phone": "304-752-5400",
+  "fax": "304-752-9102",
+  "hours": "Mon-Thu 7:30 am to 5:30 pm; Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Logan"
+  ],
+  "record": "Logan | Logan County WIC Program | 20 Fortune Street"
+ },
+ {
+  "county": "Marion",
+  "name": "Marion County Nutrition Services",
+  "street": "532 Pennsylvania Avenue",
+  "city": "Fairmont",
+  "zip": "26554",
+  "phone": "304-366-2387",
+  "fax": "304-366-2393",
+  "hours": "Mon-Fri 8:30 am to 4:30 pm; 2nd Wed 11 am to 7 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Marion"
+  ],
+  "record": "Marion | Marion County Nutrition Services | 532 Pennsylvania Avenue"
+ },
+ {
+  "county": "Marshall",
+  "name": "Marshall County WIC Program",
+  "street": "500 Tele Tech Drive",
+  "city": "Moundsville",
+  "zip": "26040",
+  "phone": "304-845-7426",
+  "fax": "304-845-1800",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "state": "WV",
+  "serves_counties": [
+   "Marshall"
+  ],
+  "record": "Marshall | Marshall County WIC Program | 500 Tele Tech Drive"
+ },
+ {
+  "county": "Mason",
+  "name": "Mason County WIC",
+  "street": "701 22nd Street",
+  "city": "Point Pleasant",
+  "zip": "25550",
+  "phone": "304-675-5279",
+  "fax": "304-675-5337",
+  "hours": "Tue-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Mason"
+  ],
+  "record": "Mason | Mason County WIC | 701 22nd Street"
+ },
+ {
+  "county": "McDowell",
+  "name": "McDowell County WIC Program",
+  "street": "17 McDowell Street",
+  "city": "Welch",
+  "zip": "24801",
+  "phone": "304-436-6122",
+  "fax": "304-436-6125",
+  "hours": "Mon-Thu 7:30 am to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "McDowell"
+  ],
+  "record": "McDowell | McDowell County WIC Program | 17 McDowell Street"
+ },
+ {
+  "county": "Mercer",
+  "name": "Mercer County WIC Program",
+  "street": "286 Blue Prince Road",
+  "city": "Bluefield",
+  "zip": "24701",
+  "phone": "304-325-3922",
+  "fax": "304-325-3935",
+  "hours": "Mon-Thu 8 am to 6 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Mercer"
+  ],
+  "record": "Mercer | Mercer County WIC Program | 286 Blue Prince Road"
+ },
+ {
+  "county": "Mineral",
+  "name": "Mineral County WIC Program",
+  "street": "541 Harley O. Staggers Drive, Suite 3",
+  "city": "Keyser",
+  "zip": "26726",
+  "phone": "304-788-1693",
+  "fax": "304-788-6476",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Mineral"
+  ],
+  "record": "Mineral | Mineral County WIC Program | 541 Harley O. Staggers Drive, Suite 3"
+ },
+ {
+  "county": "Mingo",
+  "name": "Mingo County WIC Program",
+  "street": "114 Grace Street",
+  "city": "Delbarton",
+  "zip": "25670",
+  "phone": "304-475-2295",
+  "fax": "304-475-2853",
+  "hours": "Mon-Thu 7:30 am to 3:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Mingo"
+  ],
+  "record": "Mingo | Mingo County WIC Program | 114 Grace Street"
+ },
+ {
+  "county": "Monongalia",
+  "name": "Monongalia County Nutrition Services",
+  "street": "1000 Elmer Prince Drive",
+  "city": "Morgantown",
+  "zip": "26505",
+  "phone": "304-598-5181",
+  "fax": "304-598-5585",
+  "hours": "Mon, Tue, Fri 8:30 am to 4:30 pm; 4th Tue 10 am to 6 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Monongalia"
+  ],
+  "record": "Monongalia | Monongalia County Nutrition Services | 1000 Elmer Prince Drive"
+ },
+ {
+  "county": "Monroe",
+  "name": "Monroe County WIC Program",
+  "street": "108 Back Valley Road",
+  "city": "Lindside",
+  "zip": "24951",
+  "phone": "304-753-5582",
+  "fax": "304-753-5584",
+  "hours": "Tue, Thu 7:30 am to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Monroe"
+  ],
+  "record": "Monroe | Monroe County WIC Program | 108 Back Valley Road"
+ },
+ {
+  "county": "Morgan",
+  "name": "Morgan County WIC Program",
+  "street": "106 Sand Mine Road, Suite 3",
+  "city": "Berkeley Springs",
+  "zip": "25411",
+  "phone": "304-258-6074",
+  "fax": "304-258-7565",
+  "hours": "Wed, Thu 8:30 am to 5 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Morgan"
+  ],
+  "record": "Morgan | Morgan County WIC Program | 106 Sand Mine Road, Suite 3"
+ },
+ {
+  "county": "Nicholas",
+  "name": "Nicholas County WIC Program",
+  "street": "852 Northside Drive, Suite 22",
+  "city": "Summersville",
+  "zip": "26651",
+  "phone": "304-872-0826",
+  "fax": "304-872-0815",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Nicholas"
+  ],
+  "record": "Nicholas | Nicholas County WIC Program | 852 Northside Drive, Suite 22"
+ },
+ {
+  "county": "Ohio",
+  "name": "Ohio County WIC Program",
+  "street": "45 18th Street",
+  "city": "Wheeling",
+  "zip": "26003",
+  "phone": "304-234-3888",
+  "fax": "304-234-3889",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "state": "WV",
+  "serves_counties": [
+   "Ohio"
+  ],
+  "record": "Ohio | Ohio County WIC Program | 45 18th Street"
+ },
+ {
+  "county": "Pendleton",
+  "name": "Pendleton County WIC Nutrition Program",
+  "org": "Pendleton Community Care",
+  "street": "299 Confederate Road",
+  "city": "Franklin",
+  "zip": "26807",
+  "phone": "304-358-3088",
+  "hours": "1st, 3rd and 4th Wed 9 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Pendleton"
+  ],
+  "record": "Pendleton | Pendleton County WIC Nutrition Program | 299 Confederate Road"
+ },
+ {
+  "county": "Pleasants",
+  "name": "Pleasants County WIC",
+  "street": "605 Cherry Street",
+  "city": "St. Marys",
+  "zip": "26170",
+  "phone": "304-684-2217",
+  "fax": "304-684-2845",
+  "hours": "Tue 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Pleasants"
+  ],
+  "record": "Pleasants | Pleasants County WIC | 605 Cherry Street"
+ },
+ {
+  "county": "Pocahontas",
+  "name": "Pocahontas County WIC Program",
+  "street": "819 Third Avenue, Suite 100",
+  "city": "Marlinton",
+  "zip": "24954",
+  "phone": "304-799-6550",
+  "hours": "Mon, Tue 8:30 am to 2:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Pocahontas"
+  ],
+  "record": "Pocahontas | Pocahontas County WIC Program | 819 Third Avenue, Suite 100"
+ },
+ {
+  "county": "Preston",
+  "name": "Preston County Nutrition Services",
+  "street": "1343 North Preston Highway, Suite 2",
+  "city": "Kingwood",
+  "zip": "26537",
+  "phone": "304-329-1957",
+  "fax": "304-329-1958",
+  "hours": "Tue-Thu 8:30 am to 4:30 pm; 1st Wed 11 am to 7 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Preston"
+  ],
+  "record": "Preston | Preston County Nutrition Services | 1343 North Preston Highway, Suite 2"
+ },
+ {
+  "county": "Putnam",
+  "name": "Putnam County WIC Program",
+  "street": "12535 Winfield Road",
+  "city": "Winfield",
+  "zip": "25213",
+  "phone": "304-757-4200",
+  "fax": "304-757-3429",
+  "hours": "Mon, Tue 8:30 am to 4:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Putnam"
+  ],
+  "record": "Putnam | Putnam County WIC Program | 12535 Winfield Road"
+ },
+ {
+  "county": "Raleigh",
+  "name": "Raleigh County WIC Program",
+  "street": "1600 Harper Road",
+  "city": "Beckley",
+  "zip": "25801",
+  "phone": "304-255-9034",
+  "hours": "Mon-Thu 7:30 am to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Raleigh"
+  ],
+  "record": "Raleigh | Raleigh County WIC Program | 1600 Harper Road"
+ },
+ {
+  "county": "Randolph",
+  "name": "Randolph County WIC Nutrition Program",
+  "street": "107 Davis Street",
+  "city": "Elkins",
+  "zip": "26241",
+  "phone": "304-636-8100",
+  "fax": "304-636-8101",
+  "hours": "Mon-Fri 8 am to 4 pm; last Mon to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Randolph"
+  ],
+  "record": "Randolph | Randolph County WIC Nutrition Program | 107 Davis Street"
+ },
+ {
+  "county": "Ritchie",
+  "name": "Ritchie County WIC",
+  "street": "125 West Main Street",
+  "city": "Harrisville",
+  "zip": "26362",
+  "phone": "304-643-4082",
+  "fax": "304-643-4092",
+  "hours": "Mon 8:30 am to 2:45 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Ritchie"
+  ],
+  "record": "Ritchie | Ritchie County WIC | 125 West Main Street"
+ },
+ {
+  "county": "Roane",
+  "name": "Roane County WIC",
+  "street": "200 East Main Street",
+  "city": "Spencer",
+  "zip": "25276",
+  "phone": "304-927-4977",
+  "fax": "304-927-6043",
+  "hours": "Mon, Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Roane"
+  ],
+  "record": "Roane | Roane County WIC | 200 East Main Street"
+ },
+ {
+  "county": "Summers",
+  "name": "Summers County WIC Program",
+  "street": "312 3rd Avenue",
+  "city": "Hinton",
+  "zip": "25951",
+  "phone": "304-466-5900",
+  "fax": "304-466-6470",
+  "hours": "Mon, Wed 7:30 am to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Summers"
+  ],
+  "record": "Summers | Summers County WIC Program | 312 3rd Avenue"
+ },
+ {
+  "county": "Taylor",
+  "name": "Taylor County Nutrition Services",
+  "street": "718 W Main Street",
+  "city": "Grafton",
+  "zip": "26354",
+  "phone": "304-265-1288",
+  "fax": "304-265-2892",
+  "hours": "Mon 8 am to 4 pm; 2nd and 4th Fri; 3rd Mon 11 am to 7 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Taylor"
+  ],
+  "record": "Taylor | Taylor County Nutrition Services | 718 W Main Street"
+ },
+ {
+  "county": "Tucker",
+  "name": "Tucker County WIC Nutrition Program",
+  "street": "206 Senior Lane",
+  "city": "Parsons",
+  "zip": "26287",
+  "phone": "304-478-3096",
+  "fax": "304-636-8101",
+  "hours": "1st and 3rd Tue 9 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Tucker"
+  ],
+  "record": "Tucker | Tucker County WIC Nutrition Program | 206 Senior Lane"
+ },
+ {
+  "county": "Wetzel",
+  "name": "Tyler/Wetzel County WIC Program",
+  "street": "430 South 2nd Avenue",
+  "city": "Paden City",
+  "zip": "26159",
+  "phone": "304-337-2011",
+  "fax": "304-337-2012",
+  "hours": "Mon-Thu 8 am to 5 pm; Fri 8 am to noon",
+  "serves_counties": [
+   "Wetzel",
+   "Tyler"
+  ],
+  "state": "WV",
+  "record": "Wetzel | Tyler/Wetzel County WIC Program | 430 South 2nd Avenue"
+ },
+ {
+  "county": "Upshur",
+  "name": "Upshur County WIC Nutrition Program",
+  "street": "33 Southfork Plaza Drive",
+  "city": "Buckhannon",
+  "zip": "26201",
+  "phone": "304-472-4714",
+  "fax": "304-472-0630",
+  "hours": "Mon 8 am to 6 pm; Tue-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Upshur"
+  ],
+  "record": "Upshur | Upshur County WIC Nutrition Program | 33 Southfork Plaza Drive"
+ },
+ {
+  "county": "Wayne",
+  "name": "Wayne County WIC Program, Fort Gay",
+  "org": "Fort Gay Family Health Center",
+  "street": "71 Wayne Street",
+  "city": "Fort Gay",
+  "zip": "25514",
+  "phone": "304-548-5300",
+  "fax": "304-648-5989",
+  "hours": "Mon 8:30 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Wayne County WIC Program, Fort Gay | 71 Wayne Street"
+ },
+ {
+  "county": "Wayne",
+  "name": "Wayne County WIC Program",
+  "street": "42 McGinnis Drive",
+  "city": "Wayne",
+  "zip": "25570",
+  "phone": "304-272-3951",
+  "fax": "304-272-3963",
+  "hours": "Tue, Thu 8 am to 4:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Wayne"
+  ],
+  "record": "Wayne | Wayne County WIC Program | 42 McGinnis Drive"
+ },
+ {
+  "county": "Webster",
+  "name": "Webster County WIC Program",
+  "street": "65 Main Street, Suite 102",
+  "city": "Webster Springs",
+  "zip": "26288",
+  "phone": "304-847-2601",
+  "hours": "Wed 9 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Webster"
+  ],
+  "record": "Webster | Webster County WIC Program | 65 Main Street, Suite 102"
+ },
+ {
+  "county": "Wirt",
+  "name": "Wirt County WIC",
+  "street": "88 Senior Circle",
+  "city": "Elizabeth",
+  "zip": "26143",
+  "phone": "304-275-3150",
+  "fax": "304-275-6590",
+  "hours": "Wed 8:30 am to 3 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Wirt"
+  ],
+  "record": "Wirt | Wirt County WIC | 88 Senior Circle"
+ },
+ {
+  "county": "Wood",
+  "name": "Wood County WIC",
+  "street": "211 Sixth Street",
+  "city": "Parkersburg",
+  "zip": "26101",
+  "phone": "304-428-3688",
+  "fax": "304-485-7434",
+  "hours": "Mon-Fri 8 am to 4 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Wood"
+  ],
+  "record": "Wood | Wood County WIC | 211 Sixth Street"
+ },
+ {
+  "county": "Wyoming",
+  "name": "Wyoming County WIC Program",
+  "street": "Route 10, Main Street",
+  "city": "Oceana",
+  "zip": "24870",
+  "phone": "304-682-0475",
+  "fax": "304-682-0477",
+  "hours": "Mon-Thu 7:30 am to 5:30 pm",
+  "state": "WV",
+  "serves_counties": [
+   "Wyoming"
+  ],
+  "record": "Wyoming | Wyoming County WIC Program | Route 10, Main Street"
+ }
+]
