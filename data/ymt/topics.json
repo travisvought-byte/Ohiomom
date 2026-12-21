@@ -1749,8 +1749,10 @@
           "id": "camp",
           "h2": "Diabetes camps",
           "paras": [
-            "At a diabetes camp, kids with diabetes can just be kids, with medical staff who know diabetes. The [American Diabetes Association](https://diabetes.org/camp) has run camps since 1949: day and overnight camps and family weekends, searchable by ZIP code or state, each listing its dates, rates and financial help. The [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) has a Find A Camp tool for camps across North America, and says most camps offer scholarships to families who need them."
-          ]
+            "At a diabetes camp, kids with diabetes can just be kids, with medical staff who know diabetes. The [American Diabetes Association](https://diabetes.org/camp) has run camps since 1949: day and overnight camps and family weekends, searchable by ZIP code or state, each listing its dates, rates and financial help. The [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) has a Find A Camp tool for camps across North America, and says most camps offer scholarships to families who need them.",
+            "Below are the camps we found in each state, from the Association's camp pages and the camps' own websites, with the sessions still to come. Each camp sets its own ages and prices, and most offer financial help, so ask before you rule one out."
+          ],
+          "table": "diabetes_camps"
         },
         {
           "id": "pregnancy",

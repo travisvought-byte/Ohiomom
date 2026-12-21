@@ -357,6 +357,11 @@ li .closedtag{margin:0 0 0 .3rem}
 .countyfilter input{font:inherit;color:var(--ink);background:#fff;border:1.5px solid #877a90;border-radius:.8rem;padding:.6rem .8rem}
 .countyfilter input:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
 @media print{.countyfilter,.statezip{display:none!important}}
+/* Diabetes camps, state by state (help/diabetes.html#camps-by-state), December 21, 2026: one camp a row, its sessions under it. */
+.camplist{list-style:none;padding:0;margin:.5rem 0 1rem}
+.camplist>li{padding:.55rem 0;border-bottom:1px dashed var(--line)}
+.camplist ul{margin:.3rem 0 .3rem 1.1rem;padding:0}
+.camplist .src{display:inline}
 /* home-extras:start. Front-page picture and affirmations. Copied from templates/home-extras.css by scripts/home_extras.py; edit the template. */
 .herotop{display:flex;align-items:center;gap:1rem 2.2rem}
 .herotext{flex:1 1 0;min-width:0}

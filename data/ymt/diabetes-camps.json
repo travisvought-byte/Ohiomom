@@ -1,0 +1,1585 @@
+{
+ "_how": "Diabetes camps for children and families, by state, shown in the camp section of help/diabetes.html and its Spanish twin (\"table\": \"diabetes_camps\"), as a line on each state page that has a camp, and on the Ohio page. Every camp comes from its own page: the American Diabetes Association's camp page for an ADA camp (each read on the checked_on day, from the Association's camp list at diabetes.org/camp), and the camp's own website for every other camp. Keep every field the page gives: operator, city, host site, address, ages, each session and its dates, the sponsored price (price) and full price (full) where the page lists them, financial help, and the organization's own phone and email. No staff names. A session with dates is shown only until its last day: the build takes it down the day after (scripts/ads.py today, Eastern time), so rebuild after a session ends. Leave a field out when the page does not give it. DECA's Find A Camp tool would not load (it fills in by script), so it is linked, not copied.",
+ "checked_on": "2026-12-21",
+ "camps": [
+  {
+   "id": "camp-180",
+   "name": "Camp 180",
+   "org": "American Diabetes Association",
+   "state": "NM",
+   "city": "Torreon",
+   "site": "Manzano Mountain Retreat",
+   "url": "https://diabetes.org/camp/camp-180",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-13",
+     "end": "2027-06-19",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "start": "2027-06-13",
+     "end": "2027-06-19",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-180",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "camp-aldersgate",
+   "name": "Camp Aldersgate",
+   "org": "American Diabetes Association",
+   "state": "AR",
+   "city": "Little Rock",
+   "site": "Camp Aldersgate",
+   "url": "https://diabetes.org/camp/camp-aldersgate",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-14",
+     "start": "2027-06-20",
+     "end": "2027-06-25",
+     "price": 825,
+     "full": 1650
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-aldersgate",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-19"
+  },
+  {
+   "id": "camp-all-stars",
+   "name": "Camp All-Stars",
+   "org": "American Diabetes Association",
+   "state": "FL",
+   "city": "Fort Lauderdale",
+   "site": "Nova Southeastern University",
+   "url": "https://diabetes.org/camp/camp-all-stars",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-13",
+     "start": "2027-06-21",
+     "end": "2027-06-25",
+     "price": 375
+    },
+    {
+     "kind": "cit",
+     "ages": "14-17",
+     "start": "2027-06-21",
+     "end": "2027-06-25",
+     "price": 175
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-all-stars",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "type": "1"
+  },
+  {
+   "id": "camp-aspire",
+   "name": "Camp Aspire",
+   "org": "American Diabetes Association",
+   "state": "NY",
+   "city": "Rush",
+   "site": "Rochester Rotary Sunshine Camp",
+   "url": "https://diabetes.org/camp/camp-aspire",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-08-08",
+     "end": "2027-08-13",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "lit",
+     "ages": "16",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-aspire",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-08"
+  },
+  {
+   "id": "camp-aspire-teen-weekend",
+   "name": "Camp Aspire Teen Weekend",
+   "org": "American Diabetes Association",
+   "state": "NY",
+   "city": "Rush",
+   "site": "Rochester Rotary Sunshine Camp",
+   "url": "https://diabetes.org/camp/camp-aspire-teen-weekend",
+   "sessions": [
+    {
+     "kind": "teen",
+     "ages": "13-17",
+     "start": "2027-10-22",
+     "end": "2027-10-24",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-aspire-teen-weekend",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-azda",
+   "name": "Camp AZDA",
+   "org": "American Diabetes Association",
+   "state": "AZ",
+   "city": "Oracle",
+   "site": "Triangle Y Ranch YMCA",
+   "url": "https://diabetes.org/camp/camp-azda",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-06-27",
+     "end": "2027-07-02",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-azda",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-azda-teen",
+   "name": "Camp AZDA Teen Weekend",
+   "org": "American Diabetes Association",
+   "state": "AZ",
+   "city": "Oracle",
+   "site": "Triangle Y Ranch YMCA",
+   "url": "https://diabetes.org/camp/camp-azda-teen",
+   "sessions": [
+    {
+     "kind": "teen",
+     "ages": "13-17",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-azda-teen",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true
+  },
+  {
+   "id": "camp-carefree",
+   "name": "Camp Carefree",
+   "org": "American Diabetes Association",
+   "state": "NH",
+   "city": "New Durham",
+   "site": "Lions Camp Pride",
+   "url": "https://diabetes.org/camp/camp-carefree",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-07-18",
+     "end": "2027-07-24",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "start": "2027-07-16",
+     "end": "2027-07-24",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-carefree",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-carolina-trails",
+   "name": "Camp Carolina Trails",
+   "org": "American Diabetes Association",
+   "state": "NC",
+   "city": "Climax",
+   "site": "Quaker Lake Camp",
+   "url": "https://diabetes.org/camp/camp-carolina-trails",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-15",
+     "start": "2027-08-01",
+     "end": "2027-08-05",
+     "price": 250,
+     "full": 1600,
+     "price_out": 500
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-carolina-trails",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-09",
+   "type": "1"
+  },
+  {
+   "id": "camp-charm-city",
+   "name": "Camp Charm City",
+   "org": "American Diabetes Association",
+   "state": "MD",
+   "city": "Baltimore",
+   "site": "Johns Hopkins University",
+   "url": "https://diabetes.org/camp/camp-charm-city",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "6-12",
+     "start": "2027-07-26",
+     "end": "2027-07-30",
+     "price": 275
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-charm-city",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-20"
+  },
+  {
+   "id": "camp-colorado",
+   "name": "Camp Colorado",
+   "org": "American Diabetes Association",
+   "state": "CO",
+   "city": "Deckers",
+   "site": "Shady Brook YMCA",
+   "url": "https://diabetes.org/camp/camp-colorado",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-27",
+     "end": "2027-07-02",
+     "price": 825,
+     "full": 1650
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-colorado",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-20"
+  },
+  {
+   "id": "camp-confidence",
+   "name": "Camp Confidence",
+   "org": "American Diabetes Association",
+   "state": "IL",
+   "city": "Chicago",
+   "site": "",
+   "url": "https://diabetes.org/camp/camp-confidence",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-12",
+     "start": "2027-08-02",
+     "end": "2027-08-06",
+     "price": 375
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-confidence",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-14",
+   "site_tbd": true
+  },
+  {
+   "id": "camp-connection",
+   "name": "Camp Connection",
+   "org": "American Diabetes Association",
+   "state": "WA",
+   "city": "Seattle",
+   "site": "Magnuson Park",
+   "url": "https://diabetes.org/camp/camp-connection",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "6-12",
+     "start": "2027-06-27",
+     "end": "2027-07-02",
+     "price": 375
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-connection",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-courage",
+   "name": "Camp Courage",
+   "org": "American Diabetes Association",
+   "state": "PA",
+   "city": "Rockwood",
+   "site": "YMCA Camp T. Frank Soles",
+   "url": "https://diabetes.org/camp/camp-courage",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-06-20",
+     "end": "2027-06-25",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-courage",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-discovery-kansas",
+   "name": "Camp Discovery Kansas",
+   "org": "American Diabetes Association",
+   "state": "KS",
+   "city": "Augusta",
+   "site": "Camp Tawakoni",
+   "url": "https://diabetes.org/camp/camp-discovery-kansas",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-06-06",
+     "end": "2027-06-11",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-discovery-kansas",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-edi",
+   "name": "Camp EDI",
+   "org": "American Diabetes Association",
+   "state": "MO",
+   "city": "Potosi",
+   "site": "YMCA Camp Lakewood",
+   "url": "https://diabetes.org/camp/camp-edi",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-05-29",
+     "end": "2027-06-04",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "lit",
+     "ages": "16-17",
+     "price": 825,
+     "full": 1650
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-edi",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "note": "Optional transportation to and from University City, Missouri.",
+   "note_es": "Transporte opcional desde y hasta University City, Missouri."
+  },
+  {
+   "id": "camp-freedom",
+   "name": "Camp Freedom",
+   "org": "American Diabetes Association",
+   "state": "PA",
+   "city": "Schwenksville",
+   "site": "Camp Kweebec",
+   "url": "https://diabetes.org/camp/camp-freedom",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-17",
+     "start": "2027-06-19",
+     "end": "2027-06-25",
+     "price": 875,
+     "full": 1750
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 500
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-freedom",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "note": "Optional transportation from the CHOP Roberts Center in Philadelphia.",
+   "note_es": "Transporte opcional desde el CHOP Roberts Center, en Filadelfia."
+  },
+  {
+   "id": "camp-granada",
+   "name": "Camp GranADA",
+   "org": "American Diabetes Association",
+   "state": "IL",
+   "city": "Monticello",
+   "site": "4-H Memorial Camp",
+   "url": "https://diabetes.org/camp/camp-granada",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-15",
+     "start": "2027-07-11",
+     "end": "2027-07-16",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "price": 425
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-granada",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-he-ola-ke-keiki",
+   "name": "Camp He Ola Ke Keiki",
+   "org": "American Diabetes Association",
+   "state": "HI",
+   "city": "Waialua",
+   "site": "Camp Erdman",
+   "url": "https://diabetes.org/camp/camp-he-ola-ke-keiki",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16"
+    },
+    {
+     "kind": "cit",
+     "ages": "17"
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-he-ola-ke-keiki",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-10",
+   "dates_tbd": true
+  },
+  {
+   "id": "camp-icando",
+   "name": "Camp ICANDO",
+   "org": "American Diabetes Association",
+   "state": "UT",
+   "city": "Park City",
+   "site": "National Ability Center",
+   "url": "https://diabetes.org/camp/camp-icando",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-12",
+     "start": "2027-07-12",
+     "end": "2027-07-16",
+     "price": 325
+    },
+    {
+     "kind": "overnight",
+     "ages": "13-16",
+     "start": "2027-07-13",
+     "end": "2027-07-16",
+     "price": 425
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "start": "2027-07-12",
+     "end": "2027-07-16",
+     "price": 175
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-icando",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-11"
+  },
+  {
+   "id": "camp-john-warvel",
+   "name": "Camp John Warvel",
+   "org": "American Diabetes Association",
+   "state": "IN",
+   "city": "Indianapolis",
+   "site": "Jameson Camp",
+   "url": "https://diabetes.org/camp/camp-john-warvel",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-16",
+     "start": "2027-06-06",
+     "end": "2027-06-11",
+     "price": 800,
+     "full": 1600
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 400
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-john-warvel",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-22"
+  },
+  {
+   "id": "camp-journey",
+   "name": "Camp Journey",
+   "org": "American Diabetes Association",
+   "state": "LA",
+   "city": "St. Francisville",
+   "site": "Camp Marydale",
+   "url": "https://diabetes.org/camp/camp-journey",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "price": 300,
+     "full": 1000
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-journey",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-07",
+   "dates_tbd": true
+  },
+  {
+   "id": "camp-k",
+   "name": "Camp K",
+   "org": "American Diabetes Association",
+   "state": "AK",
+   "city": "Cooper Landing",
+   "site": "Camp Fire Alaska, on Kenai Lake",
+   "url": "https://diabetes.org/camp/camp-k",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-06-07",
+     "end": "2027-06-11",
+     "price": 800,
+     "full": 1600
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-k",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-14"
+  },
+  {
+   "id": "camp-korelitz",
+   "name": "Camp Korelitz",
+   "org": "American Diabetes Association",
+   "state": "OH",
+   "city": "Clarksville",
+   "site": "Camp Joy",
+   "url": "https://diabetes.org/camp/camp-korelitz",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-10",
+     "start": "2027-07-26",
+     "end": "2027-07-29",
+     "price": 300
+    },
+    {
+     "kind": "overnight",
+     "ages": "9-17",
+     "start": "2027-07-25",
+     "end": "2027-07-30",
+     "price": 800,
+     "full": 1600
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "price": 400
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-korelitz",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-korelitz-teen",
+   "name": "Camp Korelitz Teen Weekend",
+   "org": "American Diabetes Association",
+   "state": "OH",
+   "city": "Clarksville",
+   "site": "Camp Joy",
+   "url": "https://diabetes.org/camp/camp-korelitz-teen",
+   "sessions": [
+    {
+     "kind": "teen",
+     "ages": "13-17",
+     "start": "2027-03-05",
+     "end": "2027-03-07",
+     "price": 200,
+     "full": 1600
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-korelitz-teen",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-limitless",
+   "name": "Camp Limitless",
+   "org": "American Diabetes Association",
+   "state": "MO",
+   "city": "High Ridge",
+   "site": "Discovery Base at Beaumont",
+   "url": "https://diabetes.org/es/campamento/campamento-sinl%C3%ADmites",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-12",
+     "start": "2027-08-02",
+     "end": "2027-08-06",
+     "price": 375
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/es/campamento/campamento-sinl%C3%ADmites",
+    "https://diabetes.org/es/acampar"
+   ],
+   "checked_on": "2026-12-21",
+   "url_es": true
+  },
+  {
+   "id": "camp-maverick",
+   "name": "Camp Maverick",
+   "org": "American Diabetes Association",
+   "state": "MN",
+   "city": "Lake Park",
+   "site": "YMCA Camp Cormorant",
+   "url": "https://diabetes.org/camp/camp-maverick",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-06",
+     "end": "2027-06-11",
+     "price": 700,
+     "full": 1400
+    },
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-13",
+     "end": "2027-06-18",
+     "price": 700,
+     "full": 1400
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "start": "2027-06-06",
+     "end": "2027-06-18",
+     "price": 350
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-maverick",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21"
+  },
+  {
+   "id": "camp-midicha",
+   "name": "Camp Midicha",
+   "org": "American Diabetes Association",
+   "state": "MI",
+   "city": "Fenton",
+   "site": "YMCA Camp Copneconic",
+   "url": "https://diabetes.org/camp/camp-midicha",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-13",
+     "end": "2027-06-18",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "overnight",
+     "ages": "8-17",
+     "start": "2027-06-20",
+     "end": "2027-06-25",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "day",
+     "ages": "5-9",
+     "start": "2027-06-21",
+     "end": "2027-06-25",
+     "price": 375
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 850
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-midicha",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-23"
+  },
+  {
+   "id": "camp-needlepoint-daypoint",
+   "name": "Camp Needlepoint & Daypoint",
+   "org": "American Diabetes Association",
+   "state": "WI",
+   "city": "Hudson",
+   "site": "YMCA Camp St. Croix",
+   "url": "https://diabetes.org/camp/camp-needlepoint-daypoint",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-08-08",
+     "end": "2027-08-13",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "overnight",
+     "ages": "8-16",
+     "start": "2027-08-15",
+     "end": "2027-08-20",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "day",
+     "ages": "5-9",
+     "start": "2027-08-09",
+     "end": "2027-08-13",
+     "price": 375
+    },
+    {
+     "kind": "leadership",
+     "ages": "",
+     "start": "2027-08-10",
+     "end": "2027-08-22"
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-needlepoint-daypoint",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-16",
+   "note": "Optional transportation for day camp.",
+   "note_es": "Transporte opcional para el campamento de día."
+  },
+  {
+   "id": "camp-new-england-teen-winter-weekend",
+   "name": "Camp New England Teen Winter Weekend",
+   "org": "American Diabetes Association",
+   "state": "VT",
+   "city": "Fairlee",
+   "site": "Hulbert Outdoor Center",
+   "url": "https://diabetes.org/camp/camp-new-england-teen-winter-weekend",
+   "sessions": [
+    {
+     "kind": "teen",
+     "ages": "13-17",
+     "start": "2027-03-05",
+     "end": "2027-03-07",
+     "price": 200
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-new-england-teen-winter-weekend",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "note": "Siblings are welcome.",
+   "note_es": "Los hermanos son bienvenidos."
+  },
+  {
+   "id": "camp-new-horizons",
+   "name": "Camp New Horizons",
+   "org": "American Diabetes Association",
+   "state": "TX",
+   "city": "Dallas",
+   "site": "",
+   "url": "https://diabetes.org/camp/camp-new-horizons",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-13",
+     "start": "2027-06-01",
+     "end": "2027-06-04",
+     "price": 325
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-new-horizons",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-16",
+   "site_tbd": true
+  },
+  {
+   "id": "camp-planet-d",
+   "name": "Camp Planet D",
+   "org": "American Diabetes Association",
+   "state": "MO",
+   "city": "Lawson",
+   "site": "Wilderness Center",
+   "url": "https://diabetes.org/camp/camp-planet-d",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-16",
+     "start": "2027-07-11",
+     "end": "2027-07-16",
+     "price": 700,
+     "full": 1400
+    },
+    {
+     "kind": "cit",
+     "ages": "17",
+     "price": 350
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-planet-d",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-14"
+  },
+  {
+   "id": "camp-rainbow",
+   "name": "Camp Rainbow",
+   "org": "American Diabetes Association",
+   "state": "TX",
+   "city": "Tomball",
+   "site": "Camp Lone Star",
+   "url": "https://diabetes.org/camp/camp-rainbow",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-13",
+     "start": "2027-07-26",
+     "end": "2027-07-29",
+     "price": 325
+    },
+    {
+     "kind": "cit",
+     "ages": "14-17",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-rainbow",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-16",
+   "note": "Brothers and sisters ages 8 to 13 can come too.",
+   "note_es": "Pueden venir hermanos de 8 a 13 años."
+  },
+  {
+   "id": "camp-sandcastle-family-weekend",
+   "name": "Camp Sandcastle Family Weekend",
+   "org": "American Diabetes Association",
+   "state": "TX",
+   "city": "Rockport",
+   "site": "Camp Aranzazu",
+   "url": "https://diabetes.org/camp/camp-sandcastle-family-weekend",
+   "sessions": [
+    {
+     "kind": "family",
+     "ages": "5-17"
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-sandcastle-family-weekend",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-10-18",
+   "dates_tbd": true,
+   "note": "The last weekend was free for families, through a sponsor.",
+   "note_es": "El último fin de semana fue gratis para las familias, gracias a un patrocinador."
+  },
+  {
+   "id": "camp-sugar-falls",
+   "name": "Camp Sugar Falls",
+   "org": "American Diabetes Association",
+   "state": "TN",
+   "city": "Antioch",
+   "site": "YMCA Camp Widjiwagan",
+   "url": "https://diabetes.org/camp/camp-sugar-falls",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "8-15",
+     "start": "2027-06-13",
+     "end": "2027-06-18",
+     "price": 825,
+     "full": 1650
+    },
+    {
+     "kind": "day",
+     "ages": "5-15",
+     "start": "2027-06-14",
+     "end": "2027-06-16",
+     "price": 375
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "start": "2027-06-13",
+     "end": "2027-06-18",
+     "price": 150
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-sugar-falls",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-21",
+   "type": "1"
+  },
+  {
+   "id": "camp-bay-area",
+   "name": "Camp Trailblazers (type 2 diabetes family camp)",
+   "org": "American Diabetes Association",
+   "state": "CA",
+   "city": "La Honda",
+   "site": "YMCA Camp Jones Gulch",
+   "url": "https://diabetes.org/camp/camp-bay-area",
+   "sessions": [
+    {
+     "kind": "family",
+     "ages": "all ages",
+     "price": 200,
+     "per": "family"
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-bay-area",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-11-23",
+   "type": "2",
+   "dates_tbd": true,
+   "note": "Up to 2 adults and 3 children per family, at least one child with type 2 diabetes.",
+   "note_es": "Hasta 2 adultos y 3 niños por familia; al menos un niño con diabetes tipo 2."
+  },
+  {
+   "id": "camp-triangle-adventure",
+   "name": "Camp Triangle Adventure",
+   "org": "American Diabetes Association",
+   "state": "IL",
+   "city": "Ingleside",
+   "site": "YMCA Camp Duncan",
+   "url": "https://diabetes.org/camp/camp-triangle-adventure",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "9-17",
+     "price": 825,
+     "full": 1650
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-triangle-adventure",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-02",
+   "dates_tbd": true,
+   "note": "Transportation from Chicago; add it when you register.",
+   "note_es": "Transporte desde Chicago; agréguelo al inscribirse."
+  },
+  {
+   "id": "camp-victory",
+   "name": "Camp Victory",
+   "org": "American Diabetes Association",
+   "state": "NY",
+   "city": "Bronx",
+   "site": "Lehman College",
+   "url": "https://diabetes.org/camp/camp-victory",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "6-12",
+     "start": "2027-08-09",
+     "end": "2027-08-13",
+     "price": 375
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-victory",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-07"
+  },
+  {
+   "id": "camp-wana-kura",
+   "name": "Camp Wana Kura",
+   "org": "American Diabetes Association",
+   "state": "CA",
+   "city": "Spring Valley",
+   "site": "Camp McGrath YMCA",
+   "url": "https://diabetes.org/camp/camp-wana-kura",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "5-12",
+     "start": "2027-07-12",
+     "end": "2027-07-16",
+     "price": 350
+    },
+    {
+     "kind": "lit",
+     "ages": "13-15",
+     "start": "2027-07-12",
+     "end": "2027-07-16",
+     "price": 350
+    },
+    {
+     "kind": "cit",
+     "ages": "16-17",
+     "start": "2027-07-12",
+     "end": "2027-07-16",
+     "price": 350
+    }
+   ],
+   "sources": [
+    "https://diabetes.org/camp/camp-wana-kura",
+    "https://diabetes.org/camp"
+   ],
+   "checked_on": "2026-12-20",
+   "note": "A bus option from San Diego.",
+   "note_es": "Opción de autobús desde San Diego."
+  },
+  {
+   "id": "ou-cat-camp",
+   "name": "Diabetes CAT Camp",
+   "org": "Ohio University Diabetes Institute, Heritage College of Osteopathic Medicine",
+   "state": "OH",
+   "city": "Athens",
+   "url": "https://www.ohio.edu/medicine/diabetes-cat-camp",
+   "sessions": [
+    {
+     "kind": "day",
+     "ages": "8-17",
+     "start": "2027-06-07",
+     "end": "2027-06-11",
+     "price": 50,
+     "per": "week"
+    }
+   ],
+   "sources": [
+    "https://www.ohio.edu/medicine/diabetes-cat-camp"
+   ],
+   "checked_on": "2026-12-21",
+   "site": "Ohio University's Athens campus",
+   "address": "Heritage Hall, Athens, OH 45701",
+   "email": "diabetesinstitute@ohio.edu",
+   "aid": true,
+   "note": "Families who live far away can book a room in an Ohio University residence hall; camp staff do not supervise campers outside camp hours. Registration for 2027 opens in spring 2027.",
+   "note_es": "Las familias que viven lejos pueden reservar una habitación en una residencia de la universidad; el personal no cuida a los campistas fuera del horario del campamento. La inscripción para 2027 abre en la primavera de 2027."
+  },
+  {
+   "id": "camp-kno-koma",
+   "name": "Camp Kno-Koma",
+   "org": "Diabetes Camp of West Virginia",
+   "state": "WV",
+   "city": "Anthony",
+   "url": "https://campknokoma.com/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "",
+     "start": "2027-07-11",
+     "end": "2027-07-17"
+    }
+   ],
+   "sources": [
+    "https://campknokoma.com/"
+   ],
+   "checked_on": "2026-12-21",
+   "site": "Greenbrier County Youth Camp, north of Lewisburg",
+   "address": "Office: 364 Patteson Dr. #284, Morgantown, WV 26505",
+   "phone": "304-559-7351",
+   "email": "havingfun@campknokoma.com",
+   "note": "For children with diabetes in and around West Virginia. The office address is not the camp address.",
+   "note_es": "Para niños con diabetes de West Virginia y sus alrededores. La dirección de la oficina no es la del campamento."
+  },
+  {
+   "id": "clara-barton-camp",
+   "name": "Clara Barton Camp (girls)",
+   "org": "The Barton Center for Diabetes Education",
+   "state": "MA",
+   "city": "North Oxford",
+   "url": "https://www.bartoncenter.org/programs/resident-camps/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "6-16"
+    }
+   ],
+   "sources": [
+    "https://www.bartoncenter.org/programs/resident-camps/"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true,
+   "address": "Mailing: 30 Ennis Road, PO Box 356, North Oxford, MA 01537-0356",
+   "phone": "508-987-2056",
+   "aid": true
+  },
+  {
+   "id": "camp-joslin",
+   "name": "Camp Joslin (boys)",
+   "org": "The Barton Center for Diabetes Education",
+   "state": "MA",
+   "city": "Charlton",
+   "url": "https://www.bartoncenter.org/programs/resident-camps/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "6-16"
+    }
+   ],
+   "sources": [
+    "https://www.bartoncenter.org/programs/resident-camps/"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true,
+   "phone": "508-987-2056",
+   "aid": true
+  },
+  {
+   "id": "barton-vermont",
+   "name": "Vermont Overnight Diabetes Camp",
+   "org": "The Barton Center for Diabetes Education",
+   "state": "VT",
+   "city": "",
+   "url": "https://www.bartoncenter.org/programs/resident-camps/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "6-16"
+    }
+   ],
+   "sources": [
+    "https://www.bartoncenter.org/programs/resident-camps/"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true,
+   "site": "Camp Wachusett",
+   "phone": "508-987-2056"
+  },
+  {
+   "id": "camp-hendon",
+   "name": "Camp Hendon",
+   "org": "Kentucky Diabetes Camp for Children, Inc.",
+   "state": "KY",
+   "city": "",
+   "url": "https://www.camphendon.org/",
+   "sessions": [],
+   "sources": [
+    "https://www.camphendon.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true,
+   "programs": "Two week-long overnight summer camps, family camp, teen camp, bring-a-buddy camp and day camp, plus programs for parents.",
+   "programs_es": "Dos campamentos de verano con pernocta de una semana, campamento familiar, campamento para adolescentes, campamento con un amigo y campamento de día, además de programas para padres."
+  },
+  {
+   "id": "camp-kudzu",
+   "name": "Camp Kudzu",
+   "org": "Camp Kudzu",
+   "state": "GA",
+   "city": "Atlanta",
+   "url": "https://www.campkudzu.org/",
+   "sessions": [],
+   "sources": [
+    "https://www.campkudzu.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "type": "1",
+   "dates_tbd": true,
+   "programs": "Summer camp, weekend retreats, day camp and family camp for children, teens and families living with type 1 diabetes.",
+   "programs_es": "Campamento de verano, retiros de fin de semana, campamento de día y campamento familiar para niños, adolescentes y familias con diabetes tipo 1.",
+   "address": "Office: 1145 Hightower Trail, Suite 200, Atlanta, GA 30350",
+   "phone": "833-995-8398",
+   "email": "LetsTalk@campkudzu.org",
+   "ein": "58-2449646"
+  },
+  {
+   "id": "camp-sweeney",
+   "name": "Camp Sweeney",
+   "org": "Southwestern Diabetic Foundation, Inc.",
+   "state": "TX",
+   "city": "Gainesville",
+   "url": "https://www.campsweeney.org/",
+   "sessions": [],
+   "sources": [
+    "https://www.campsweeney.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "type": "1",
+   "dates_tbd": true,
+   "address": "P.O. Box 918, Gainesville, TX 76241; office: 8355 Walnut Hill Lane #205, Dallas, TX 75231",
+   "phone": "940-665-2011",
+   "phone2": "469-665-8818",
+   "email": "info@campsweeney.org",
+   "programs": "Summer camp for children with type 1 diabetes, which it has run for over 75 years. Sessions are on its Camper Sessions page.",
+   "programs_es": "Campamento de verano para niños con diabetes tipo 1, que organiza desde hace más de 75 años. Las sesiones están en su página Camper Sessions."
+  },
+  {
+   "id": "camp-nejeda",
+   "name": "Camp Nejeda",
+   "org": "Camp Nejeda Foundation, Inc.",
+   "state": "NJ",
+   "city": "Stillwater",
+   "url": "https://www.campnejeda.org/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-16"
+    },
+    {
+     "kind": "day",
+     "ages": "6-15"
+    },
+    {
+     "kind": "family",
+     "ages": "all ages"
+    },
+    {
+     "kind": "friend",
+     "ages": "6-16"
+    },
+    {
+     "kind": "lit",
+     "ages": "16"
+    },
+    {
+     "kind": "adult",
+     "ages": "21 and up"
+    }
+   ],
+   "sources": [
+    "https://www.campnejeda.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "dates_tbd": true,
+   "address": "910 Saddleback Road, Stillwater, NJ 07875 (mail: P.O. Box 156, Stillwater, NJ 07875)",
+   "phone": "973-383-2611",
+   "email": "information@campnejeda.org",
+   "note": "Overnight sessions of one or two weeks. Day camp is at Riverwinds Community Center in West Deptford, New Jersey. 2027 registration is open; dates and rates are on the camp's site.",
+   "note_es": "Sesiones con pernocta de una o dos semanas. El campamento de día es en el Riverwinds Community Center, en West Deptford, Nueva Jersey. La inscripción para 2027 está abierta; las fechas y los precios están en el sitio del campamento."
+  },
+  {
+   "id": "hdyc",
+   "name": "Harrisburg Diabetic Youth Camp",
+   "org": "Setebaid Services, Inc.",
+   "state": "PA",
+   "city": "",
+   "url": "https://www.setebaidservices.org/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "7-13",
+     "start": "2027-07-11",
+     "end": "2027-07-17"
+    }
+   ],
+   "sources": [
+    "https://www.setebaidservices.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "address": "1157 Westbranch Highway, Winfield, PA 17889",
+   "phone": "570-524-9090",
+   "email": "info@setebaidservices.org",
+   "note": "2027 prices per week, chosen by the family: $3,700 (the full cost), $1,300 or $1,050, or $50 through a campership application, the only tier that asks about income (first come, first served). A $200 deposit is part of every fee, and a $50 late fee applies after May 15.",
+   "note_es": "Precios de 2027 por semana, que elige la familia: $3,700 (el costo completo), $1,300 o $1,050, o $50 con una solicitud de beca, la única opción que pregunta por los ingresos (por orden de llegada). Cada precio incluye un depósito de $200 y hay un cargo de $50 por inscribirse después del 15 de mayo."
+  },
+  {
+   "id": "camp-setebaid",
+   "name": "Camp Setebaid at Mount Luther",
+   "org": "Setebaid Services, Inc.",
+   "state": "PA",
+   "city": "",
+   "url": "https://www.setebaidservices.org/",
+   "sessions": [
+    {
+     "kind": "overnight",
+     "ages": "13-17",
+     "start": "2027-07-11",
+     "end": "2027-07-17"
+    }
+   ],
+   "sources": [
+    "https://www.setebaidservices.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "address": "1157 Westbranch Highway, Winfield, PA 17889",
+   "phone": "570-524-9090",
+   "email": "info@setebaidservices.org",
+   "note": "2027 prices per week, chosen by the family: $3,700 (the full cost), $1,300 or $1,050, or $50 through a campership application, the only tier that asks about income (first come, first served). A $200 deposit is part of every fee, and a $50 late fee applies after May 15.",
+   "note_es": "Precios de 2027 por semana, que elige la familia: $3,700 (el costo completo), $1,300 o $1,050, o $50 con una solicitud de beca, la única opción que pregunta por los ingresos (por orden de llegada). Cada precio incluye un depósito de $200 y hay un cargo de $50 por inscribirse después del 15 de mayo."
+  },
+  {
+   "id": "dyf",
+   "name": "Bearskin Meadow Camp and Camp de los Niños",
+   "org": "Diabetes Youth Families",
+   "state": "CA",
+   "city": "Concord",
+   "url": "https://www.dyf.org/",
+   "sessions": [],
+   "sources": [
+    "https://www.dyf.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "type": "1",
+   "dates_tbd": true,
+   "aid": true,
+   "programs": "Week-long summer camps for kids and teens with type 1 diabetes, family camps and weekend retreats (one family camp is in Spanish), and adventure trips for teens and adults.",
+   "programs_es": "Campamentos de verano de una semana para niños y adolescentes con diabetes tipo 1, campamentos familiares y retiros de fin de semana (uno de los campamentos familiares es en español) y excursiones de aventura para adolescentes y adultos.",
+   "address": "Office: 5167 Clayton Road, Suite F, Concord, CA 94521",
+   "phone": "925-680-4994",
+   "email": "info@dyf.org",
+   "note": "The group says 80% of campers come at a lower, subsidized rate.",
+   "note_es": "El grupo dice que el 80% de los campistas paga una tarifa reducida."
+  },
+  {
+   "id": "florida-diabetes-camp",
+   "name": "Florida Diabetes Camp",
+   "org": "Florida Camp for Children and Youth With Diabetes, Inc.",
+   "state": "FL",
+   "city": "Gainesville",
+   "url": "https://www.floridadiabetescamp.org/",
+   "sessions": [
+    {
+     "kind": "teen",
+     "ages": "",
+     "start": "2027-01-15",
+     "end": "2027-01-17"
+    },
+    {
+     "kind": "other",
+     "ages": "",
+     "start": "2027-02-19",
+     "end": "2027-02-21",
+     "label": "Sam Fuld T1D Weekend",
+     "label_es": "Fin de semana Sam Fuld T1D"
+    },
+    {
+     "kind": "friend",
+     "ages": "",
+     "start": "2027-04-02",
+     "end": "2027-04-04"
+    },
+    {
+     "kind": "overnight",
+     "ages": "7-12",
+     "start": "2027-06-08",
+     "end": "2027-06-12",
+     "where": "Dogwood Acres, near Tallahassee",
+     "where_es": "Dogwood Acres, cerca de Tallahassee"
+    },
+    {
+     "kind": "other",
+     "ages": "",
+     "start": "2027-06-08",
+     "end": "2027-06-13",
+     "label": "Adventure Camp",
+     "label_es": "Campamento de aventura"
+    },
+    {
+     "kind": "overnight",
+     "ages": "5-9",
+     "start": "2027-06-20",
+     "end": "2027-06-25",
+     "where": "PeeWee Camp, Rotary's Camp Florida, Brandon",
+     "where_es": "PeeWee Camp, en Rotary's Camp Florida, Brandon"
+    },
+    {
+     "kind": "overnight",
+     "ages": "15-18",
+     "start": "2027-06-27",
+     "end": "2027-07-02",
+     "where": "Fun Sports Camp, Rotary's Camp Florida, Brandon",
+     "where_es": "Fun Sports Camp, en Rotary's Camp Florida, Brandon"
+    },
+    {
+     "kind": "overnight",
+     "ages": "9-14",
+     "start": "2027-07-25",
+     "end": "2027-07-31",
+     "where": "Camp Winona, near the Ocala National Forest",
+     "where_es": "Camp Winona, cerca del Bosque Nacional de Ocala"
+    },
+    {
+     "kind": "overnight",
+     "ages": "9-14",
+     "start": "2027-08-01",
+     "end": "2027-08-07",
+     "where": "Camp Winona, near the Ocala National Forest",
+     "where_es": "Camp Winona, cerca del Bosque Nacional de Ocala"
+    },
+    {
+     "kind": "family",
+     "ages": "",
+     "start": "2027-10-01",
+     "end": "2027-10-03"
+    }
+   ],
+   "sources": [
+    "https://www.floridadiabetescamp.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "address": "PO Box 140008, Gainesville, FL 32614",
+   "phone": "352-334-1470",
+   "email": "info@floridadiabetescamp.org",
+   "ein": "23-7098099"
+  },
+  {
+   "id": "camp-seale-harris",
+   "name": "Camp Seale Harris",
+   "org": "Southeastern Diabetes Education Services",
+   "state": "AL",
+   "city": "Birmingham",
+   "url": "https://www.campsealeharris.org/",
+   "sessions": [
+    {
+     "kind": "other",
+     "ages": "",
+     "start": "2027-02-26",
+     "label": "Winter Retreat",
+     "label_es": "Retiro de invierno"
+    }
+   ],
+   "sources": [
+    "https://www.campsealeharris.org/"
+   ],
+   "checked_on": "2026-12-21",
+   "programs": "Family camps, overnight camps, day camps, one-day family events and a counselors in training program.",
+   "programs_es": "Campamentos familiares, campamentos con pernocta, campamentos de día, eventos familiares de un día y un programa de consejeros en formación.",
+   "address": "Office: 500 Chase Park South, Suite 104, Birmingham, AL 35244",
+   "phone": "205-402-0415",
+   "email": "info@campsealeharris.org",
+   "note": "The camp says no child or family is turned away.",
+   "note_es": "El campamento dice que no rechaza a ningún niño ni a ninguna familia."
+  },
+  {
+   "id": "hodia",
+   "name": "Hodia",
+   "org": "Idaho Diabetes Youth Programs",
+   "state": "ID",
+   "city": "",
+   "url": "https://www.hodia.org/",
+   "sessions": [
+    {
+     "kind": "other",
+     "ages": "",
+     "start": "2027-01-15",
+     "end": "2027-01-18",
+     "label": "Winter Camp",
+     "label_es": "Campamento de invierno"
+    }
+   ],
+   "sources": [
+    "https://www.hodia.org/"
+   ],
+   "checked_on": "2026-12-20",
+   "type": "1",
+   "programs": "Winter camp, Shooting Stars day camp, junior, kids, teen and wilderness camps, for children with type 1 diabetes in Idaho, western Wyoming and eastern Oregon.",
+   "programs_es": "Campamento de invierno, campamento de día Shooting Stars y campamentos junior, para niños, para adolescentes y en la naturaleza, para niños con diabetes tipo 1 de Idaho, el oeste de Wyoming y el este de Oregón."
+  }
+ ]
+}

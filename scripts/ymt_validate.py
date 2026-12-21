@@ -321,6 +321,71 @@ def check_liheap(data, errors):
 PL_HOSTS = {'www.ctpaidleave.org'}
 
 
+# Diabetes camps (data/ymt/diabetes-camps.json): each camp from its own page, the ADA's for an ADA camp.
+DC_HOSTS = {'diabetes.org', 'www.ohio.edu', 'campknokoma.com', 'www.bartoncenter.org', 'www.camphendon.org', 'www.campkudzu.org',
+            'www.campsweeney.org', 'www.campnejeda.org', 'www.setebaidservices.org', 'www.dyf.org', 'www.floridadiabetescamp.org',
+            'www.campsealeharris.org', 'www.hodia.org'}
+
+
+def check_dcamps(data, errors):
+    """Problems with data/ymt/diabetes-camps.json: a state that is not one of the 50 and D.C., a camp page that is not one
+    named in DC_HOSTS, a page that is not among the camp's sources, a session kind the build does not know, a date that
+    is not YYYY-MM-DD or ends before it starts, a phone that is not NNN-NNN-NNNN, English text with no Spanish."""
+    import ymt_build  # noqa: E402
+    from urllib.parse import urlparse
+    dc = data.get('dcamps') or {}
+    if not dc.get('camps'):
+        return
+    guide = next((t for t in data['topics']['topics'] if t['slug'] == 'diabetes'), None)
+    if guide and not any(s.get('table') == 'diabetes_camps' for s in guide['sections']):
+        errors.append('diabetes camps: help/diabetes has no section with "table": "diabetes_camps"')
+    codes = {s['abbr'] for s in data['states']}
+    ids = [c.get('id') for c in dc['camps']]
+    if len(set(ids)) != len(ids):
+        errors.append('diabetes camps: duplicate id')
+    for c in dc['camps']:
+        who = f"diabetes camp {c.get('id', '?')}"
+        for key in ('id', 'name', 'org', 'state', 'url', 'sources', 'checked_on'):
+            if not c.get(key):
+                errors.append(f'{who}: missing {key}')
+        if c.get('state') not in codes:
+            errors.append(f'{who}: not a state code')
+        try:
+            if date.fromisoformat(c.get('checked_on', '')) > date.today():
+                errors.append(f'{who}: checked_on is in the future')
+        except ValueError:
+            errors.append(f'{who}: checked_on is YYYY-MM-DD')
+        if c.get('url') not in c.get('sources', []):
+            errors.append(f'{who}: url is not among its sources')
+        for u in c.get('sources', []):
+            check_url(who, u, errors)
+            if urlparse(u).hostname not in DC_HOSTS:
+                errors.append(f"{who}: {u} is not the ADA's or the camp's own page (DC_HOSTS)")
+        for k in ('phone', 'phone2'):
+            if c.get(k) and not lib.PHONE.match(c[k]):
+                errors.append(f'{who}: {k} must be NNN-NNN-NNNN')
+        for k in ('note', 'programs'):
+            if bool(c.get(k)) != bool(c.get(k + '_es')):
+                errors.append(f'{who}: {k} and {k}_es go together')
+        if not c.get('sessions') and not c.get('programs'):
+            errors.append(f'{who}: needs sessions or programs')
+        for x in c.get('sessions', []):
+            if x.get('label'):
+                if not x.get('label_es'):
+                    errors.append(f'{who}: label and label_es go together')
+            elif x.get('kind') not in ymt_build.DC_KINDS:
+                errors.append(f"{who}: no session kind {x.get('kind')!r}")
+            if bool(x.get('where')) != bool(x.get('where_es')):
+                errors.append(f'{who}: where and where_es go together')
+            for k in ('start', 'end'):
+                if k in x and not lib.ISO_DAY.match(str(x[k])):
+                    errors.append(f'{who}: {k} is YYYY-MM-DD')
+            if x.get('end') and x.get('start', '') > x['end']:
+                errors.append(f'{who}: a session ends before it starts')
+            if 'end' in x and 'start' not in x:
+                errors.append(f'{who}: a session with an end needs a start')
+
+
 def check_paidleave(data, errors):
     """Problems with data/ymt/paidleave.json: a state that is not one of the 50 and D.C., a page that is not the
     program's own government site, weeks that are not a whole number, a note with no Spanish."""
@@ -703,6 +768,7 @@ def main():
     check_tanf(data, errors)
     check_liheap(data, errors)
     check_paidleave(data, errors)
+    check_dcamps(data, errors)
     check_chip(data, errors)
 
     # Highlighted local nonprofits (data/featured-nonprofits.json).

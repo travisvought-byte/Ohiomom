@@ -115,6 +115,8 @@ class TopicPageTests(unittest.TestCase):
                            for u in [e.get(k)] if u}
             reused |= {u for e in DATA['tanf']['states'].values() for tr in e.get('tribal', [])
                            for u in [tr['url']] + [x[1] for x in tr.get('programs', [])]}
+            # The diabetes camps list links each camp's own page, which data/ymt/diabetes-camps.json and its checks cover.
+            reused |= {u for c in DATA['dcamps']['camps'] for u in [c['url']] + c['sources']}
             for href in re.findall(r'href="(https://[^"]+)"', main):
                 with self.subTest(page=path, href=href):
                     if href in guides or href in reused:

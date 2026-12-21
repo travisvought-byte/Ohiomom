@@ -2,6 +2,7 @@
   "_how": "The Spanish layer of the plain guides (data/ymt/topics.json), built into es/help/<slug>.html and the landing page es/help.html by scripts/ymt_build.py (build_topic_es, build_es_home). Each topic here has the same slug, the same sections (same ids, same order) and as many glance points, steps and routes as its English twin; icons, phone numbers and the order of things come from the English data. Every figure (dollar amounts, percentages, ages, dates) is copied from the English data, which cites the agencies' pages; never add a figure that is not there. Links work as in topics.json, with two differences: a link to another plain guide is es/help/<slug>.html, and an outside link may also go to the agency's own page in Spanish. spanish_pages lists every agency page confirmed to be in Spanish, each with the English page it stands for (null when it is an extra, such as a Spanish home page); any outside link not listed there is shown with \"(en inglés)\". cards hold the Spanish words for the English cards, by id; listings hold the Spanish words for the national listings a guide reuses ({\"use\": id}). After a change: python3 scripts/ymt_validate.py, then python3 scripts/ymt_build.py.",
   "checked_on": "2026-11-30",
   "spanish_pages": {
+    "https://diabetes.org/es/acampar": "https://diabetes.org/camp",
     "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit-eitc": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
     "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant",
     "https://www.irs.gov/es/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
@@ -1094,8 +1095,10 @@
           "id": "camp",
           "h2": "Campamentos para niños con diabetes",
           "paras": [
-            "En un campamento para la diabetes, los niños con diabetes pueden ser simplemente niños, con personal médico que conoce la diabetes. La [Asociación Americana de la Diabetes](https://diabetes.org/camp) tiene campamentos desde 1949: de día, de noche y fines de semana en familia, que se pueden buscar por código postal o estado, cada uno con sus fechas, precios y ayuda económica. La [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) tiene una herramienta, Find A Camp, para buscar campamentos en toda Norteamérica, y dice que la mayoría ofrece becas a las familias que las necesitan."
-          ]
+            "En un campamento para la diabetes, los niños con diabetes pueden ser simplemente niños, con personal médico que conoce la diabetes. La [Asociación Americana de la Diabetes](https://diabetes.org/es/acampar) tiene campamentos desde 1949: de día, de noche y fines de semana en familia, que se pueden buscar por código postal o estado, cada uno con sus fechas, precios y ayuda económica. La [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) tiene una herramienta, Find A Camp, para buscar campamentos en toda Norteamérica, y dice que la mayoría ofrece becas a las familias que las necesitan.",
+            "Abajo están los campamentos que encontramos en cada estado, de las páginas de la Asociación y de los sitios de los propios campamentos, con las sesiones que aún vienen. Cada campamento fija sus edades y precios, y la mayoría ofrece ayuda económica, así que pregunte antes de descartar uno."
+          ],
+          "table": "diabetes_camps"
         },
         {
           "id": "pregnancy",
@@ -1312,6 +1315,10 @@
         [
           "https://www.ada.gov/resources/child-care-centers/",
           "Preguntas comunes sobre las guarderías y la Ley de Estadounidenses con Discapacidades (Departamento de Justicia de EE. UU.)"
+        ],
+        [
+          "https://diabetes.org/es/acampar",
+          "Buscar un campamento (Asociación Americana de la Diabetes)"
         ],
         [
           "https://diabetes.org/camp",

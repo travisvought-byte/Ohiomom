@@ -103,6 +103,8 @@ def load():
         'liheap': read_json('liheap.json') if (DATA / 'liheap.json').exists() else {'states': {}},
         # The 13 states and D.C. with a paid family leave program, each read on the program's own page (paidleave.json "_how").
         'paidleave': read_json('paidleave.json') if (DATA / 'paidleave.json').exists() else {'states': {}},
+        # Diabetes camps for children and families, by state, each read on its own page (diabetes-camps.json "_how").
+        'dcamps': read_json('diabetes-camps.json') if (DATA / 'diabetes-camps.json').exists() else {'camps': []},
         # Health coverage for kids, by state: the state's own name for its children's Medicaid and CHIP coverage, the agency,
         # its page for families, where to apply, the phone and the income limit where the state's page states one (chip.json "_how").
         'chip': read_json('chip.json') if (DATA / 'chip.json').exists() else {'states': {}},
