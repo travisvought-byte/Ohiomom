@@ -1659,6 +1659,457 @@
           "Help for Families: State and Tribal TANF Program Contact Information (Administration for Children and Families)"
         ]
       ]
+    },
+    {
+      "slug": "diabetes",
+      "checked_on": "2026-12-21",
+      "nav": "Diabetes in the family",
+      "icon": "heart",
+      "h1": "Diabetes in the family: help for parents and caregivers",
+      "title": "Diabetes help for families: type 1 in kids, school rights, pregnancy and paying for insulin",
+      "desc": "Signs of type 1 in kids, school and child care rights, gestational diabetes, caring for a parent or partner, and how to pay for insulin.",
+      "lede": "Whether your child was just diagnosed, you were told you have gestational diabetes, or you help a parent or partner manage it, here is what to watch for, what the law says, and where to get help paying for insulin.",
+      "glance": [
+        [
+          "clinic",
+          "Type 1 diabetes can come on in a few weeks. Thirst, peeing a lot, weight loss and new bed-wetting are common signs in children."
+        ],
+        [
+          "book",
+          "Federal law protects students with diabetes. Ask the school for a 504 plan and give it your child's Diabetes Medical Management Plan."
+        ],
+        [
+          "bottle",
+          "Gestational diabetes is usually tested for between 24 and 28 weeks, and you should be tested again 4 to 12 weeks after the birth."
+        ],
+        [
+          "coins",
+          "Insulin makers sell their insulins for $35 a month to many people, and Medicare caps each insulin at $35 a month."
+        ]
+      ],
+      "sections": [
+        {
+          "id": "signs",
+          "h2": "Signs of type 1 diabetes in children",
+          "paras": [
+            "Type 1 diabetes often starts in children, teens and young adults, but it can begin at any age. It is not caused by diet or lifestyle. The body stops making insulin, so a person with type 1 needs insulin every day, by shots or a pump. In children, symptoms usually come on quickly, over a few days or weeks, according to the [CDC](https://www.cdc.gov/diabetes/about/about-type-1-diabetes.html) and the [National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes)."
+          ],
+          "list_intro": "Signs the [CDC lists](https://www.cdc.gov/diabetes/signs-symptoms/index.html) for diabetes:",
+          "list": [
+            "Peeing often, and in children, unexplained bed-wetting or more accidents.",
+            "Being very thirsty and hungry.",
+            "Losing weight without trying.",
+            "Being tired, irritable or moody.",
+            "Blurry vision."
+          ],
+          "paras_after": [
+            "If you see these signs, see your child's doctor for a blood sugar test. Diabetic ketoacidosis (DKA), an emergency, is sometimes the first sign of type 1, especially in children (see [emergencies](#emergency)).",
+            "Brothers, sisters and other relatives of someone with type 1 are more likely to get it. The CDC says [TrialNet offers free screening](https://www.cdc.gov/diabetes/diabetes-testing/screening-type-1-diabetes.html) to people who have a relative with type 1, and a simple blood test for autoantibodies can find type 1 years before symptoms and before DKA."
+          ]
+        },
+        {
+          "id": "emergency",
+          "h2": "Emergencies: low blood sugar and DKA",
+          "paras": [
+            "This is general information, not medical advice. Your child's own care plan from the doctor comes first."
+          ],
+          "list_intro": "From the CDC's pages on [low blood sugar](https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html), [treating it](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) and [diabetic ketoacidosis](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html):",
+          "list": [
+            "Low blood sugar can look like shaking, sweating, a fast heartbeat, being nervous, cranky or confused, dizziness or hunger. A teacher may notice it before the child does.",
+            "Treat a low right away with fast sugar, such as juice or glucose tablets, as the child's plan says. Wait 15 minutes, check again, and repeat until blood sugar is back in range. Young children may need less than older ones, so ask the doctor how much.",
+            "A severe low can make someone weak, confused, unable to walk or see clearly, pass out or have a seizure. Glucagon is the best treatment; make sure everyone who cares for your child knows where it is and how to use it. After glucagon, get emergency medical care right away (call 911).",
+            "DKA starts with being very thirsty and peeing a lot, and can quickly bring fast, deep breathing, fruity-smelling breath, nausea, vomiting and stomach pain.",
+            "Go to the emergency room or call 911 right away if blood sugar stays at 300 mg/dL or above, breath smells fruity, the person is vomiting and can't keep food or drinks down, or has trouble breathing."
+          ]
+        },
+        {
+          "id": "new-diagnosis",
+          "h2": "The first weeks after your child's diagnosis",
+          "paras": [
+            "The CDC's advice for parents comes down to three things: learn everything you can, expect change, and stay connected. Ask your child's doctor for a referral to diabetes self-management education; a diabetes care and education specialist can help fit care into your family's day. As children grow they want to take over more of their own care, and puberty can make blood sugar harder to manage ([CDC](https://www.cdc.gov/diabetes/caring/3-ways-help-manage-childs-type-1.html)).",
+            "[Breakthrough T1D](https://www.breakthrought1d.org/newly-diagnosed/), the type 1 research and support group founded as the Juvenile Diabetes Foundation and known as JDRF until it took its new name in June 2024 ([its history](https://www.breakthrought1d.org/about/our-history/)), gives newly diagnosed children and their caregivers a free Bag of Hope and has guides to parenting, pregnancy and health insurance with type 1, plus local chapters and events.",
+            "The [American Diabetes Association](https://diabetes.org/tools-resources/for-caregivers) suggests talking with other parents, planning ahead for birthday parties, holidays and trips, and choosing babysitters who know diabetes. Its Center for Information answers questions at 1-800-DIABETES."
+          ]
+        },
+        {
+          "id": "school",
+          "h2": "School and child care: your child's rights",
+          "paras": [
+            "Before school starts, work with your child's health care team on a Diabetes Medical Management Plan (DMMP). It sets out your child's target blood sugar, insulin or other medicine, meals and physical activity, and your child's own signs of low blood sugar. Update it every year, or sooner if treatment changes. The school nurse is usually in charge of diabetes care at school, with other staff trained as backup ([CDC](https://www.cdc.gov/diabetes/caring/managing-diabetes-at-school.html)).",
+            "Section 504 of the Rehabilitation Act names diabetes among the conditions that can be a disability, and a public school must give a student with a disability a free appropriate public education: regular or special education and the related aids and services that meet the student's own needs ([U.S. Department of Education](https://www.ed.gov/laws-and-policy/individuals-disabilities/section-504/civil-rights-of-students-hidden-disabilities-and-section-504)). A 504 plan, set up with the school each year, puts in writing what the school will do so your child is safe and has the same chances as other students. You can ask the school to evaluate your child for one."
+          ],
+          "list_intro": "Where to go when it isn't working:",
+          "list": [
+            "The American Diabetes Association's [Safe at School](https://diabetes.org/advocacy/safe-at-school-state-laws) program covers school, child care, field trips, testing, lockdowns and college. Call 1-800-DIABETES about a care problem at school, and the call can go to its Legal Advocate Program.",
+            "The U.S. Department of Education's Office for Civil Rights takes [disability discrimination complaints](https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr) under Section 504 and the Americans with Disabilities Act, usually within 180 days of what happened.",
+            "Child care: the Justice Department's [guide to child care centers and the ADA](https://www.ada.gov/resources/child-care-centers/) says children with diabetes generally should not be turned away, that centers should do finger-prick blood sugar checks with written permission from the parents and doctor, and that they can't charge extra for it. Small home-based centers are covered; centers run by religious groups are not."
+          ]
+        },
+        {
+          "id": "camp",
+          "h2": "Diabetes camps",
+          "paras": [
+            "At a diabetes camp, kids with diabetes can just be kids, with medical staff who know diabetes. The [American Diabetes Association](https://diabetes.org/camp) has run camps since 1949: day and overnight camps and family weekends, searchable by ZIP code or state, each listing its dates, rates and financial help. The [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) has a Find A Camp tool for camps across North America, and says most camps offer scholarships to families who need them."
+          ]
+        },
+        {
+          "id": "pregnancy",
+          "h2": "Gestational diabetes, and pregnancy with diabetes",
+          "paras": [
+            "Gestational diabetes is diabetes that first shows up during pregnancy. Most women are tested between 24 and 28 weeks, sooner if they are at higher risk. If you had it, get tested for diabetes 4 to 12 weeks after your baby is born, and then every 1 to 3 years even when the results are normal: having gestational diabetes makes type 2 diabetes more likely later in life, and raises your child's chance of obesity or type 2 too ([CDC](https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html), [NIDDK](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational)).",
+            "If you already have type 1 or type 2 diabetes, see your doctor before you get pregnant, because high blood sugar early in pregnancy raises the risk of birth defects and other problems. During pregnancy, see a team that knows diabetes and pregnancy. Blood sugar can drop fast after delivery, and breastfeeding can bring lows at night, so ask your team whether your medicine needs to change after the birth ([NIDDK](https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy)).",
+            "For coverage and food: [health coverage in pregnancy](help/pregnancy-coverage.html), including how long Medicaid lasts after the birth in each state, and [WIC](help/wic.html), healthy food and breastfeeding help through your child's fifth birthday."
+          ]
+        },
+        {
+          "id": "caregiving",
+          "h2": "Helping a parent or partner with diabetes",
+          "paras": [
+            "Most of the work of diabetes is done by the person who has it, every day. The CDC's advice for family and friends:"
+          ],
+          "list": [
+            "Learn about diabetes, and know their signs of low blood sugar and what to do.",
+            "Ask how you can help, then listen. Go with them to appointments if they want you there.",
+            "Make room in the day for checking blood sugar, cooking and a walk, and do the healthy changes with them.",
+            "Don't blame. Blood sugar can be hard to control even when someone does everything right.",
+            "Respect their privacy, and encourage them to tell their care team if they feel sad most days.",
+            "From far away: keep a list of their medicines, doctors and emergency contacts, pick one person to talk with the doctors, and get written permission to receive medical information if they agree."
+          ],
+          "paras_after": [
+            "Sources: [helping friends and family](https://www.cdc.gov/diabetes/caring/) and [helping from far away](https://www.cdc.gov/diabetes/caring/help-diabetes-when-you-live-apart.html) (CDC). If the person you care for is 60 or older, the [National Family Caregiver Support Program](https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program) offers caregivers information, counseling, support groups, training and a break (respite) through the local Area Agency on Aging; the Eldercare Locator, below, finds yours."
+          ]
+        },
+        {
+          "id": "costs",
+          "h2": "Paying for insulin and supplies",
+          "list_intro": "Programs checked on each maker's own page:",
+          "list": [
+            "Lilly sells all its insulins for $35 a month to people with commercial insurance or no insurance, with a savings card shown at the pharmacy. People in federal insurance programs such as Medicare can't use it; Medicare has its own $35 limit, below ([Lilly](https://insulinaffordability.lilly.com/)).",
+            "Novo Nordisk's MyInsulinRx: as little as $35 for a month's supply of its covered insulins. Its Patient Assistance Program gives insulin at no cost to people who are uninsured or on Medicare and qualify, and its Immediate Supply is a one-time free short-term supply (up to 3 vials or 2 packs of pens) for urgent need ([NovoCare](https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html)).",
+            "Medicare: a month's supply of each Part D-covered insulin, and of Part B insulin used with a pump, costs no more than $35, with no deductible ([Medicare](https://www.medicare.gov/coverage/insulin)).",
+            "Children: Medicaid and CHIP give free or low-cost coverage to many children; choose your state at Insure Kids Now or call 1-877-KIDS-NOW. See [health coverage for kids](help/kids-health-coverage.html)."
+          ],
+          "paras_after": [
+            "[Ephraim's Law: Get insulin now](ephraims-help) lists the insulin makers' programs, Sanofi's included, free patient assistance, and the states that cap what insured people pay for insulin, each with the law and its source. A state cap reaches state-regulated plans, not self-funded employer plans. Ohio has no cap yet. [Ephraim's Law](ephraims) also follows insulin prices and the votes on them."
+          ]
+        }
+      ],
+      "steps_h2": "Where to start",
+      "steps": [
+        [
+          "clinic",
+          "Know the [signs of type 1](#signs) and the [emergencies](#emergency), and keep glucagon where caregivers can find it."
+        ],
+        [
+          "book",
+          "Get the Diabetes Medical Management Plan from the doctor, then ask the school for a [504 plan](#school)."
+        ],
+        [
+          "people",
+          "Reach out to other families: Breakthrough T1D, the American Diabetes Association, and a [diabetes camp](#camp)."
+        ],
+        [
+          "coins",
+          "If insulin costs too much, check [the makers' programs and your state's cap](#costs) before you ration."
+        ]
+      ],
+      "cards": [
+        {
+          "id": "dm-ada-help",
+          "name": "American Diabetes Association: 1-800-DIABETES",
+          "org": "American Diabetes Association, Center for Information",
+          "what": "Questions about diabetes, help with care problems at school or child care, and questions about discrimination. School care problems can go to the Association's Legal Advocate Program for review.",
+          "how": "Call weekdays, 9:00 a.m. to 5:30 p.m. Eastern. Say what is happening and in which school or program.",
+          "phone": "800-342-2383",
+          "phone_label": "1-800-DIABETES",
+          "url": "https://diabetes.org/advocacy/safe-at-school-state-laws",
+          "sources": [
+            "https://diabetes.org/advocacy/safe-at-school-state-laws",
+            "https://diabetes.org/tools-resources/for-caregivers"
+          ]
+        },
+        {
+          "id": "dm-bt1d",
+          "name": "Breakthrough T1D: help for newly diagnosed families",
+          "org": "Breakthrough T1D (formerly JDRF)",
+          "what": "A free Bag of Hope for children with type 1 and their caregivers, guides to parenting, pregnancy and health insurance with type 1, and local chapters and events.",
+          "how": "Open the newly diagnosed page and pick the resources for a child, a teen or an adult.",
+          "url": "https://www.breakthrought1d.org/newly-diagnosed/",
+          "sources": [
+            "https://www.breakthrought1d.org/newly-diagnosed/",
+            "https://www.breakthrought1d.org/support-children/",
+            "https://www.breakthrought1d.org/about/our-history/"
+          ]
+        },
+        {
+          "id": "dm-ocr",
+          "name": "File a complaint with the Office for Civil Rights",
+          "org": "Office for Civil Rights, U.S. Department of Education",
+          "what": "If a school treated your child unfairly because of diabetes, the Office for Civil Rights takes disability complaints. Section 504 and the Americans with Disabilities Act apply, and you can file by its online form, by email to ocr@ed.gov, by mail or by fax.",
+          "how": "File within 180 days of the last thing that happened. Open the page for the steps.",
+          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr",
+          "sources": [
+            "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+          ]
+        },
+        {
+          "id": "dm-ada-line",
+          "name": "Child care and the ADA: the ADA Information Line",
+          "org": "U.S. Department of Justice",
+          "what": "Questions about a child care center that won't take your child with diabetes, or won't check blood sugar. The Justice Department's guide answers the common questions.",
+          "how": "Read the guide's diabetes question, then call the line weekdays. The guide's site also has a way to file a complaint.",
+          "phone": "800-514-0301",
+          "url": "https://www.ada.gov/resources/child-care-centers/",
+          "sources": [
+            "https://www.ada.gov/resources/child-care-centers/"
+          ]
+        },
+        {
+          "id": "dm-camp",
+          "name": "Find a diabetes camp (American Diabetes Association)",
+          "org": "American Diabetes Association",
+          "what": "Day camps, overnight camps and family weekends for children with diabetes, run with licensed medical staff. Search by ZIP code, state or type of camp; each listing gives its dates, rates and financial help.",
+          "how": "Search near you, open a camp, and ask about financial assistance before you register.",
+          "url": "https://diabetes.org/camp",
+          "sources": [
+            "https://diabetes.org/camp"
+          ]
+        },
+        {
+          "id": "dm-deca",
+          "name": "Find A Camp (Diabetes Education & Camping Association)",
+          "org": "Diabetes Education & Camping Association",
+          "what": "A finder for diabetes camps across North America: overnight and day camps, family weekends, teen retreats and sports camps. Most camps offer scholarships to families who need them.",
+          "how": "Open the page for camper families and choose Find A Camp.",
+          "url": "https://www.diabetescamps.org/camper-families/",
+          "sources": [
+            "https://www.diabetescamps.org/camper-families/"
+          ]
+        },
+        {
+          "id": "dm-lilly",
+          "name": "Lilly insulins for $35 a month",
+          "org": "Eli Lilly and Company",
+          "what": "All Lilly insulins for $35 a month at retail pharmacies, for people with commercial insurance or no insurance. People in federal insurance programs such as Medicare can't use it.",
+          "how": "Download the savings card, then print it or show it on your phone at the pharmacy.",
+          "url": "https://insulinaffordability.lilly.com/",
+          "sources": [
+            "https://insulinaffordability.lilly.com/"
+          ]
+        },
+        {
+          "id": "dm-novo",
+          "name": "Novo Nordisk insulin help (NovoCare)",
+          "org": "Novo Nordisk",
+          "what": "MyInsulinRx: as little as $35 for a month's supply of covered Novo Nordisk insulins. Free insulin through the Patient Assistance Program for people who are uninsured or on Medicare and qualify, and a one-time free short-term supply for urgent need.",
+          "how": "Open the page and choose the program that fits your insurance.",
+          "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+          "sources": [
+            "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html"
+          ]
+        },
+        {
+          "id": "dm-medicare",
+          "name": "Insulin with Medicare: $35 a month",
+          "org": "Medicare",
+          "what": "A month's supply of each Part D-covered insulin, and of Part B insulin used with a covered pump, costs no more than $35, with no deductible.",
+          "how": "If you are charged more, ask your plan or call Medicare.",
+          "url": "https://www.medicare.gov/coverage/insulin",
+          "sources": [
+            "https://www.medicare.gov/coverage/insulin"
+          ]
+        },
+        {
+          "use": "us-insure-kids"
+        },
+        {
+          "use": "us-wic"
+        },
+        {
+          "id": "dm-eldercare",
+          "name": "Help for caregivers of a parent 60 or older",
+          "org": "Administration for Community Living (Eldercare Locator)",
+          "what": "Family caregivers of someone 60 or older can get information, counseling, support groups, training and a break (respite) through their local Area Agency on Aging.",
+          "how": "Call or text the Eldercare Locator, or search by ZIP code, and ask for caregiver support.",
+          "phone": "800-677-1116",
+          "phone_label": "Call or text",
+          "url": "https://eldercare.acl.gov/",
+          "sources": [
+            "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program",
+            "https://eldercare.acl.gov/"
+          ]
+        }
+      ],
+      "routes": [
+        [
+          "doc",
+          "Adults managing diabetes day to day",
+          "[Earth Rules](guide:earth) covers everyday adult know-how, from checkups and health coverage to cooking on a budget."
+        ],
+        [
+          "coins",
+          "Insulin prices, votes and every way to get insulin now",
+          "[Ephraim's Law](ephraims) follows insulin and drug prices in America, and its [Get insulin now](ephraims-help) page lists the programs."
+        ],
+        [
+          "star",
+          "Military and veteran families",
+          "The [Veteran Resource Guide](guide:vets) covers health care for military and veteran families."
+        ],
+        [
+          "blocks",
+          "Children or parents with disabilities",
+          "[Mobility Talk](guide:mob) covers disability programs, equipment and school rights in every state."
+        ],
+        [
+          "pin",
+          "Native families",
+          "[Nina's Map](guide:nina) lists Indian health clinics and tribal help state by state."
+        ],
+        [
+          "people",
+          "Black families and communities",
+          "[Afromaps](guide:afro) gathers help, organizing and funding for Black communities."
+        ],
+        [
+          "people",
+          "Latino and Hispanic families",
+          "[Latino and Hispanic community groups](latino/index.html) in every state."
+        ],
+        [
+          "people",
+          "Asian American and Pacific Islander families",
+          "[AAPI community groups](aapi/index.html) in every state."
+        ]
+      ],
+      "related": [
+        "kids-health-coverage",
+        "pregnancy-coverage",
+        "wic",
+        "teen-parents"
+      ],
+      "sources": [
+        [
+          "https://www.cdc.gov/diabetes/about/about-type-1-diabetes.html",
+          "Type 1 Diabetes (CDC)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes",
+          "Type 1 Diabetes (NIDDK, National Institutes of Health)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/signs-symptoms/index.html",
+          "Symptoms of Diabetes (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/diabetes-testing/screening-type-1-diabetes.html",
+          "Screening for Type 1 Diabetes (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+          "Low Blood Sugar (Hypoglycemia) (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "Treatment of Low Blood Sugar (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+          "Diabetic Ketoacidosis (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/3-ways-help-manage-childs-type-1.html",
+          "3 Ways to Help Manage Your Child's Type 1 Diabetes (CDC)"
+        ],
+        [
+          "https://www.breakthrought1d.org/newly-diagnosed/",
+          "Newly Diagnosed with Type 1 Diabetes (Breakthrough T1D)"
+        ],
+        [
+          "https://www.breakthrought1d.org/support-children/",
+          "Support for Children With Type 1 Diabetes (Breakthrough T1D)"
+        ],
+        [
+          "https://www.breakthrought1d.org/about/our-history/",
+          "Our History (Breakthrough T1D)"
+        ],
+        [
+          "https://diabetes.org/tools-resources/for-caregivers",
+          "For Caregivers (American Diabetes Association)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/managing-diabetes-at-school.html",
+          "Managing Diabetes at School (CDC)"
+        ],
+        [
+          "https://www.ed.gov/laws-and-policy/individuals-disabilities/section-504/civil-rights-of-students-hidden-disabilities-and-section-504",
+          "The Civil Rights of Students With Hidden Disabilities and Section 504 (U.S. Department of Education)"
+        ],
+        [
+          "https://diabetes.org/advocacy/safe-at-school-state-laws",
+          "Safe at School (American Diabetes Association)"
+        ],
+        [
+          "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr",
+          "How to File a Discrimination Complaint with OCR (U.S. Department of Education)"
+        ],
+        [
+          "https://www.ada.gov/resources/child-care-centers/",
+          "Commonly Asked Questions about Child Care Centers and the Americans with Disabilities Act (U.S. Department of Justice)"
+        ],
+        [
+          "https://diabetes.org/camp",
+          "ADA Camp (American Diabetes Association)"
+        ],
+        [
+          "https://www.diabetescamps.org/camper-families/",
+          "Camper Families (Diabetes Education & Camping Association)"
+        ],
+        [
+          "https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html",
+          "Diabetes During Pregnancy (CDC)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational",
+          "Gestational Diabetes (NIDDK)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy",
+          "Pregnancy if You Have Diabetes (NIDDK)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/",
+          "Helping Friends and Family With Diabetes (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/help-diabetes-when-you-live-apart.html",
+          "Helping a Loved One With Diabetes When You Live Far Apart (CDC)"
+        ],
+        [
+          "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program",
+          "National Family Caregiver Support Program (Administration for Community Living)"
+        ],
+        [
+          "https://eldercare.acl.gov/",
+          "Eldercare Locator (Administration for Community Living)"
+        ],
+        [
+          "https://insulinaffordability.lilly.com/",
+          "Lilly insulin for $35 a month (Eli Lilly and Company)"
+        ],
+        [
+          "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+          "Find help with insulin costs (NovoCare, Novo Nordisk)"
+        ],
+        [
+          "https://www.medicare.gov/coverage/insulin",
+          "Insulin (Medicare.gov)"
+        ],
+        [
+          "https://www.insurekidsnow.gov/",
+          "Insure Kids Now (U.S. Department of Health and Human Services)"
+        ]
+      ]
     }
   ]
 }

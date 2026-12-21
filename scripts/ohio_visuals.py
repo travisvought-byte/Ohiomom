@@ -5,7 +5,7 @@ visuals everywhere, at least for the US side").
 The pages under ohio/ are hand-kept source, so this script writes each picture into its page between
 <!-- visuals --> and <!-- /visuals --> markers, and --check fails when a page is out of step. What it draws:
 
-- At a glance (housing, pregnancy and baby, kinship, Taking care of you, a loved one inside, Christmas): one tile per
+- At a glance (housing, pregnancy and baby, kinship, diabetes, Taking care of you, a loved one inside, Christmas): one tile per
   row or part of the page, with the line icon of the national site (assets/icons.svg), the row's own name and the count
   its own row shows, and a link that opens it. Read from the page itself, so the two can never disagree.
 - Who to call (food and bills, parenting on my own): the page's own listings by name, each beside an icon.
@@ -44,6 +44,8 @@ ROW_ICONS = {
     'help/pregnancy-baby.html': {'coverage-and-prenatal-care': 'clinic', 'support-at-home': 'house-heart',
                                  'food-diapers-and-a-safe-place-to-sleep': 'bottle'},
     'help/kinship.html': {'start-here': 'phone', 'money': 'coins', 'health': 'clinic', 'papers': 'court', 'support': 'people'},
+    'help/diabetes.html': {'emergency': 'phone', 'school': 'book', 'insulin': 'coins', 'camp': 'star', 'pregnancy': 'bottle',
+                           'caregiving': 'people'},
     'wellbeing.html': {'someone-to-talk-to': 'cup', 'safe': 'phone', 'survivors': 'heart'},
 }
 PART_ICONS = {
@@ -302,6 +304,7 @@ PLAN = {
     'help/housing.html': [(hero_end, glance_rows)],
     'help/pregnancy-baby.html': [(hero_end, glance_rows)],
     'help/kinship.html': [(hero_end, glance_rows)],
+    'help/diabetes.html': [(hero_end, glance_rows)],
     'wellbeing.html': [(hero_end, glance_rows)],
     'help/family-inside.html': [(hero_end, glance_parts)],
     'holidays.html': [(hero_end, glance_parts)],

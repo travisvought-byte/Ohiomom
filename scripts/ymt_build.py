@@ -70,8 +70,14 @@ NINA_ICWA = 'https://ninas-map.com/help.html#r-icwa-rights'
 # its policy templates. Linked from the child care guide for parents who run or are starting a child care business.
 CS_CHILDCARE = 'https://travisvought.com/compliance/childcare/'
 CS_BUILDER = 'https://travisvought.com/compliance/builder/?courses=childcare'
+# Ephraim's Law on travisvought.com (December 21, 2026): insulin and drug prices in America, and its "Get insulin now"
+# page, which lists the insulin makers' programs, free patient assistance and each state's insulin cap with its source.
+# Linked from the diabetes guide.
+EPHRAIMS = 'https://travisvought.com/ephraimslaw/'
+EPHRAIMS_HELP = 'https://travisvought.com/ephraimslaw/help.html'
 # Named link targets in data/ymt/topics.json for pages on sister sites that are not a guide's home page.
-SISTER_PAGES = {'aoo-family': AOO_FAMILY, 'aoo-guide': AOO_GUIDE, 'cs-childcare': CS_CHILDCARE, 'cs-builder': CS_BUILDER}
+SISTER_PAGES = {'aoo-family': AOO_FAMILY, 'aoo-guide': AOO_GUIDE, 'cs-childcare': CS_CHILDCARE, 'cs-builder': CS_BUILDER,
+                'ephraims': EPHRAIMS, 'ephraims-help': EPHRAIMS_HELP}
 # Tardy School, Earth Rules' section for neurodivergent minds and anyone who missed what school should have taught.
 TARDY = 'https://earthrules.org/tardy-school/index.html'
 MEN = 'https://earthrules.org/men/index.html'
@@ -108,6 +114,7 @@ IAM = [
     ('in family court or dealing with children services in Ohio (Abuse of Office)', AOO_FAMILY),
     ('a teen mom or dad', 'help/teen-parents.html'),
     ('an immigrant family', 'help/immigrant-families.html'),
+    ('raising a child with diabetes, or caring for someone who has it', 'help/diabetes.html'),
     ('missing someone in jail or prison', 'inside.html'),
     ('facing an arrest or jail in Ohio (Abuse of Office)', AOO_RIGHTS),
     ('having a really hard time', 'help.html#take-care'),
@@ -982,7 +989,8 @@ TOPIC_LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
 # Which guides are offered under which need, on the help page and every state page.
 TOPIC_NOTES = {
     'food-bills': ['cash-help', 'wic', 'school-meals', 'immigrant-families'],
-    'pregnancy-baby': ['pregnancy-coverage', 'kids-health-coverage', 'wic', 'leave-at-work'],
+    'pregnancy-baby': ['pregnancy-coverage', 'kids-health-coverage', 'wic', 'leave-at-work', 'diabetes'],
+    'kids-differently': ['diabetes'],
     'single-parent': ['child-care-help', 'child-support', 'tax-credits', 'teen-parents'],
 }
 

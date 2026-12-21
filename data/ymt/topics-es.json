@@ -15,7 +15,8 @@
     "https://www.medicaid.gov/about-us/downloads/cmcs-get-help-spanish-trans.pdf": null,
     "https://espanol.insurekidsnow.gov/coverage": "https://www.insurekidsnow.gov/coverage",
     "https://espanol.insurekidsnow.gov/": "https://www.insurekidsnow.gov/",
-    "https://headstart.gov/es": null
+    "https://headstart.gov/es": null,
+    "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/que-es/diabetes-tipo-1": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
   },
   "landing": {
     "nav": "Guías en español",
@@ -35,6 +36,7 @@
     "afro": "organización, tierras, fondos y ayuda para comunidades negras"
   },
   "listings": {
+    "us-wic": {"name": "WIC: comida para el embarazo, los bebés y los niños menores de 5 años", "org": "Departamento de Agricultura de EE. UU., Food and Nutrition Administration", "what": "WIC da comida sana, consejos de nutrición, apoyo para amamantar y referencias sin costo. Es para mujeres embarazadas, que estuvieron embarazadas hace poco o que amamantan, y para bebés y niños menores de 5 años.", "how": "Elija su estado en la página para solicitar y luego llame o solicite en línea con una agencia de WIC cerca de usted. Lleve una identificación de cada persona, prueba de domicilio y prueba de que recibe SNAP, Medicaid o TANF, o prueba de ingresos."},
     "us-tanf-child-only": {"name": "Ayuda en efectivo para el niño (TANF \"solo para el niño\")", "org": "El programa TANF de su estado, supervisado por la Administración para Niños y Familias de EE. UU.", "what": "TANF, el programa de ayuda en efectivo para familias, puede ayudar a niños que viven con familiares. Una ayuda solo para el niño a menudo se llama un caso \"child-only\".", "how": "Solicite donde su estado recibe solicitudes de ayuda en efectivo y pregunte por una ayuda solo para los niños a su cuidado. La hoja GrandFacts de su estado lista sus beneficios públicos."},
     "us-childcare": {
       "name": "Ayuda con el cuidado de niños, licencias y manutención: la página de su estado",
@@ -1014,6 +1016,354 @@
         [
           "https://acf.gov/ofa/data/map/about/help-for-families",
           "Ayuda para familias: información de contacto de los programas TANF estatales y tribales (Administración para Niños y Familias)"
+        ]
+      ]
+    },
+    {
+      "slug": "diabetes",
+      "nav": "Diabetes en la familia",
+      "h1": "Diabetes en la familia: ayuda para padres y cuidadores",
+      "title": "Ayuda con la diabetes: tipo 1 en niños, derechos en la escuela, embarazo e insulina",
+      "desc": "Señales de la diabetes tipo 1 en niños, derechos en la escuela y la guardería, diabetes gestacional, cuidar a un familiar y cómo pagar la insulina.",
+      "lede": "Si a su hijo le acaban de diagnosticar diabetes, si le dijeron que tiene diabetes gestacional o si ayuda a su mamá, su papá o su pareja a manejarla, aquí está qué vigilar, qué dice la ley y dónde conseguir ayuda para pagar la insulina.",
+      "glance": [
+        "La diabetes tipo 1 puede aparecer en pocas semanas. La sed, orinar mucho, bajar de peso y volver a mojar la cama son señales comunes en los niños.",
+        "La ley federal protege a los estudiantes con diabetes. Pida a la escuela un plan 504 y entréguele el Plan de Manejo Médico de la Diabetes de su hijo.",
+        "La prueba de diabetes gestacional suele hacerse entre las semanas 24 y 28, y debe repetirse de 4 a 12 semanas después del parto.",
+        "Los fabricantes de insulina venden sus insulinas a $35 al mes a muchas personas, y Medicare limita cada insulina a $35 al mes."
+      ],
+      "sections": [
+        {
+          "id": "signs",
+          "h2": "Señales de la diabetes tipo 1 en los niños",
+          "paras": [
+            "La diabetes tipo 1 suele empezar en niños, adolescentes y adultos jóvenes, pero puede empezar a cualquier edad. No la causan la dieta ni el estilo de vida. El cuerpo deja de producir insulina, así que una persona con tipo 1 necesita insulina todos los días, con inyecciones o una bomba. En los niños, los síntomas suelen aparecer rápido, en unos días o semanas, según los [CDC](https://www.cdc.gov/diabetes/about/about-type-1-diabetes.html) y el [Instituto Nacional de la Diabetes y las Enfermedades Digestivas y Renales (NIDDK)](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/que-es/diabetes-tipo-1)."
+          ],
+          "list_intro": "Señales de la diabetes que [enumeran los CDC](https://www.cdc.gov/diabetes/signs-symptoms/index.html):",
+          "list": [
+            "Orinar seguido y, en los niños, mojar la cama sin explicación o tener más accidentes.",
+            "Tener mucha sed y mucha hambre.",
+            "Bajar de peso sin intentarlo.",
+            "Estar cansado, irritable o de mal humor.",
+            "Visión borrosa."
+          ],
+          "paras_after": [
+            "Si ve estas señales, lleve a su hijo al médico para una prueba de azúcar en la sangre. La cetoacidosis diabética (CAD), una emergencia, a veces es la primera señal de la diabetes tipo 1, sobre todo en los niños (vea [emergencias](#emergency)).",
+            "Los hermanos y otros familiares de una persona con tipo 1 tienen más probabilidad de tenerla. Los CDC dicen que [TrialNet ofrece pruebas gratis](https://www.cdc.gov/diabetes/diabetes-testing/screening-type-1-diabetes.html) a quienes tienen un familiar con tipo 1, y un simple análisis de sangre de autoanticuerpos puede encontrar la tipo 1 años antes de los síntomas y antes de la CAD."
+          ]
+        },
+        {
+          "id": "emergency",
+          "h2": "Emergencias: azúcar baja y cetoacidosis",
+          "paras": [
+            "Esta es información general, no consejo médico. El plan de cuidado que el médico le dio a su hijo va primero."
+          ],
+          "list_intro": "De las páginas de los CDC sobre el [azúcar baja en la sangre](https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html), [cómo tratarla](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html) y la [cetoacidosis diabética](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html):",
+          "list": [
+            "El azúcar baja puede verse como temblor, sudor, latidos rápidos, nervios, mal humor o confusión, mareo o hambre. Un maestro puede notarlo antes que el niño.",
+            "Trate el azúcar baja de inmediato con azúcar rápida, como jugo o tabletas de glucosa, según el plan del niño. Espere 15 minutos, vuelva a medir y repita hasta que el azúcar vuelva a su rango. Los niños pequeños pueden necesitar menos que los mayores, así que pregunte al médico cuánto.",
+            "Un azúcar muy baja puede causar debilidad, confusión, no poder caminar o ver bien, desmayo o una convulsión. El glucagón es el mejor tratamiento; asegúrese de que todos los que cuidan a su hijo sepan dónde está y cómo usarlo. Después del glucagón, busque atención médica de emergencia de inmediato (llame al 911).",
+            "La cetoacidosis empieza con mucha sed y orinar mucho, y pronto puede traer respiración rápida y profunda, aliento con olor a fruta, náuseas, vómito y dolor de estómago.",
+            "Vaya a la sala de emergencias o llame al 911 de inmediato si el azúcar se queda en 300 mg/dL o más, si el aliento huele a fruta, si la persona vomita y no puede retener comida ni líquidos, o si le cuesta respirar."
+          ]
+        },
+        {
+          "id": "new-diagnosis",
+          "h2": "Las primeras semanas después del diagnóstico de su hijo",
+          "paras": [
+            "Los consejos de los CDC para los padres se resumen en tres cosas: aprenda todo lo que pueda, espere cambios y manténgase en contacto. Pida al médico de su hijo que lo refiera a educación para el automanejo de la diabetes; un especialista en cuidado y educación de la diabetes puede ayudar a que el cuidado quepa en el día de su familia. Al crecer, los niños quieren encargarse de más de su propio cuidado, y la pubertad puede hacer más difícil controlar el azúcar ([CDC](https://www.cdc.gov/diabetes/caring/3-ways-help-manage-childs-type-1.html)).",
+            "[Breakthrough T1D](https://www.breakthrought1d.org/newly-diagnosed/), el grupo de investigación y apoyo para la diabetes tipo 1 fundado como Juvenile Diabetes Foundation y conocido como JDRF hasta que tomó su nuevo nombre en junio de 2024 ([su historia](https://www.breakthrought1d.org/about/our-history/)), da gratis una Bag of Hope (bolsa de esperanza) a los niños recién diagnosticados y a quienes los cuidan, y tiene guías sobre crianza, embarazo y seguro médico con tipo 1, además de capítulos y eventos locales.",
+            "La [Asociación Americana de la Diabetes](https://diabetes.org/tools-resources/for-caregivers) sugiere hablar con otros padres, planear con tiempo las fiestas de cumpleaños, los días festivos y los viajes, y escoger niñeras que conozcan la diabetes. Su Centro de Información responde preguntas en el 1-800-DIABETES."
+          ]
+        },
+        {
+          "id": "school",
+          "h2": "La escuela y la guardería: los derechos de su hijo",
+          "paras": [
+            "Antes de que empiecen las clases, prepare con el equipo médico de su hijo un Plan de Manejo Médico de la Diabetes (DMMP, por sus siglas en inglés). Indica el nivel de azúcar que se busca, la insulina u otra medicina, las comidas y la actividad física, y las señales propias de su hijo cuando tiene el azúcar baja. Actualícelo cada año, o antes si cambia el tratamiento. La enfermera escolar suele estar a cargo del cuidado de la diabetes en la escuela, con otro personal capacitado como respaldo ([CDC](https://www.cdc.gov/diabetes/caring/managing-diabetes-at-school.html)).",
+            "La Sección 504 de la Ley de Rehabilitación nombra la diabetes entre las condiciones que pueden ser una discapacidad, y una escuela pública debe dar a un estudiante con discapacidad una educación pública gratuita y apropiada: educación regular o especial y las ayudas y servicios relacionados que respondan a sus propias necesidades ([Departamento de Educación de EE. UU.](https://www.ed.gov/laws-and-policy/individuals-disabilities/section-504/civil-rights-of-students-hidden-disabilities-and-section-504)). Un plan 504, que se hace con la escuela cada año, pone por escrito lo que la escuela hará para que su hijo esté seguro y tenga las mismas oportunidades que los demás estudiantes. Usted puede pedir a la escuela que evalúe a su hijo para un plan así."
+          ],
+          "list_intro": "Adónde acudir cuando las cosas no funcionan:",
+          "list": [
+            "El programa [Safe at School](https://diabetes.org/advocacy/safe-at-school-state-laws) de la Asociación Americana de la Diabetes abarca la escuela, la guardería, las excursiones, los exámenes, los encierros de emergencia y la universidad. Llame al 1-800-DIABETES por un problema con el cuidado en la escuela; la llamada puede pasar a su Programa de Defensa Legal.",
+            "La Oficina de Derechos Civiles del Departamento de Educación de EE. UU. recibe [quejas por discriminación por discapacidad](https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr) bajo la Sección 504 y la Ley de Estadounidenses con Discapacidades (ADA), normalmente dentro de los 180 días después de lo que pasó.",
+            "Guarderías: la [guía del Departamento de Justicia sobre guarderías y la ADA](https://www.ada.gov/resources/child-care-centers/) dice que, en general, no se debe rechazar a los niños con diabetes, que las guarderías deben hacer las pruebas de azúcar con un pinchazo en el dedo con permiso escrito de los padres y del médico, y que no pueden cobrar más por eso. Las guarderías pequeñas en casa están cubiertas; las que dirigen grupos religiosos no."
+          ]
+        },
+        {
+          "id": "camp",
+          "h2": "Campamentos para niños con diabetes",
+          "paras": [
+            "En un campamento para la diabetes, los niños con diabetes pueden ser simplemente niños, con personal médico que conoce la diabetes. La [Asociación Americana de la Diabetes](https://diabetes.org/camp) tiene campamentos desde 1949: de día, de noche y fines de semana en familia, que se pueden buscar por código postal o estado, cada uno con sus fechas, precios y ayuda económica. La [Diabetes Education & Camping Association](https://www.diabetescamps.org/camper-families/) tiene una herramienta, Find A Camp, para buscar campamentos en toda Norteamérica, y dice que la mayoría ofrece becas a las familias que las necesitan."
+          ]
+        },
+        {
+          "id": "pregnancy",
+          "h2": "Diabetes gestacional y embarazo con diabetes",
+          "paras": [
+            "La diabetes gestacional es la diabetes que aparece por primera vez durante el embarazo. A la mayoría de las mujeres se les hace la prueba entre las semanas 24 y 28, antes si tienen más riesgo. Si la tuvo, hágase la prueba de diabetes de 4 a 12 semanas después del nacimiento de su bebé, y luego cada 1 a 3 años aunque los resultados sean normales: haber tenido diabetes gestacional hace más probable la diabetes tipo 2 más adelante, y también aumenta la probabilidad de obesidad o tipo 2 en su hijo ([CDC](https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html), [NIDDK](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational)).",
+            "Si ya tiene diabetes tipo 1 o tipo 2, vea a su médico antes de embarazarse, porque el azúcar alta al principio del embarazo aumenta el riesgo de defectos de nacimiento y otros problemas. Durante el embarazo, atiéndase con un equipo que conozca la diabetes y el embarazo. El azúcar puede bajar rápido después del parto, y amamantar puede causar bajas de azúcar por la noche, así que pregunte a su equipo si su medicina debe cambiar después del nacimiento ([NIDDK](https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy)).",
+            "Para seguro médico y comida: [seguro médico en el embarazo](es/help/pregnancy-coverage.html), incluido cuánto dura Medicaid después del parto en cada estado, y [WIC](es/help/wic.html), comida sana y apoyo para amamantar hasta que su hijo cumple 5 años."
+          ]
+        },
+        {
+          "id": "caregiving",
+          "h2": "Ayudar a su mamá, su papá o su pareja con diabetes",
+          "paras": [
+            "La mayor parte del trabajo de la diabetes lo hace, cada día, la persona que la tiene. Los consejos de los CDC para familiares y amigos:"
+          ],
+          "list": [
+            "Aprenda sobre la diabetes, y conozca sus señales de azúcar baja y qué hacer.",
+            "Pregunte cómo puede ayudar y escuche. Acompáñela a sus citas si quiere que vaya.",
+            "Deje tiempo en el día para medir el azúcar, cocinar y caminar, y haga los cambios sanos con ella.",
+            "No la culpe. El azúcar puede ser difícil de controlar aunque la persona haga todo bien.",
+            "Respete su privacidad, y anímela a decirle a su equipo médico si se siente triste casi todos los días.",
+            "Desde lejos: guarde una lista de sus medicinas, médicos y contactos de emergencia, escojan a una sola persona para hablar con los médicos y, si está de acuerdo, consiga un permiso escrito para recibir su información médica."
+          ],
+          "paras_after": [
+            "Fuentes: [cómo ayudar a familiares y amigos](https://www.cdc.gov/diabetes/caring/) y [cómo ayudar desde lejos](https://www.cdc.gov/diabetes/caring/help-diabetes-when-you-live-apart.html) (CDC). Si la persona que cuida tiene 60 años o más, el [Programa Nacional de Apoyo a Cuidadores Familiares](https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program) ofrece a los cuidadores información, consejería, grupos de apoyo, capacitación y un descanso (relevo) a través de la Agencia Local para Personas Mayores (Area Agency on Aging); el Eldercare Locator, más abajo, encuentra la suya."
+          ]
+        },
+        {
+          "id": "costs",
+          "h2": "Cómo pagar la insulina y los suministros",
+          "list_intro": "Programas revisados en la página de cada fabricante:",
+          "list": [
+            "Lilly vende todas sus insulinas a $35 al mes a personas con seguro comercial o sin seguro, con una tarjeta de ahorro que se muestra en la farmacia. Las personas en programas federales de seguro, como Medicare, no pueden usarla; Medicare tiene su propio límite de $35, más abajo ([Lilly](https://insulinaffordability.lilly.com/)).",
+            "MyInsulinRx de Novo Nordisk: desde $35 por el suministro de un mes de sus insulinas cubiertas. Su Programa de Asistencia al Paciente da insulina sin costo a personas sin seguro o con Medicare que califican, y su Immediate Supply es un suministro gratis, una sola vez y por poco tiempo (hasta 3 frascos o 2 paquetes de plumas), para una necesidad urgente ([NovoCare](https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html)).",
+            "Medicare: el suministro de un mes de cada insulina cubierta por la Parte D, y de la insulina de la Parte B que se usa con bomba, cuesta $35 o menos, sin deducible ([Medicare](https://www.medicare.gov/coverage/insulin)).",
+            "Niños: Medicaid y CHIP dan seguro gratis o de bajo costo a muchos niños; elija su estado en Insure Kids Now o llame al 1-877-KIDS-NOW. Vea [seguro médico para niños](es/help/kids-health-coverage.html)."
+          ],
+          "paras_after": [
+            "[Ephraim's Law: Get insulin now](ephraims-help) enumera los programas de los fabricantes de insulina, incluido el de Sanofi, la asistencia gratuita al paciente y los estados que limitan lo que pagan por la insulina las personas con seguro, cada uno con la ley y su fuente. El límite de un estado alcanza a los planes regulados por el estado, no a los planes de empleadores autofinanciados. Ohio todavía no tiene límite. [Ephraim's Law](ephraims) también sigue los precios de la insulina y las votaciones sobre ellos."
+          ]
+        }
+      ],
+      "steps_h2": "Por dónde empezar",
+      "steps": [
+        "Conozca las [señales de la tipo 1](#signs) y las [emergencias](#emergency), y guarde el glucagón donde los cuidadores lo encuentren.",
+        "Pida al médico el Plan de Manejo Médico de la Diabetes y luego pida a la escuela un [plan 504](#school).",
+        "Busque a otras familias: Breakthrough T1D, la Asociación Americana de la Diabetes y un [campamento](#camp).",
+        "Si la insulina cuesta demasiado, revise [los programas de los fabricantes y el límite de su estado](#costs) antes de racionarla."
+      ],
+      "cards": {
+        "dm-ada-help": {
+          "name": "Asociación Americana de la Diabetes: 1-800-DIABETES",
+          "org": "American Diabetes Association, Centro de Información",
+          "what": "Preguntas sobre la diabetes, ayuda con problemas de cuidado en la escuela o la guardería, y preguntas sobre discriminación. Los problemas en la escuela pueden pasar al Programa de Defensa Legal de la Asociación para que los revise.",
+          "how": "Llame de lunes a viernes, de 9:00 a.m. a 5:30 p.m., hora del Este. Diga qué está pasando y en qué escuela o programa.",
+          "phone_label": "1-800-DIABETES"
+        },
+        "dm-bt1d": {
+          "name": "Breakthrough T1D: ayuda para familias con un diagnóstico nuevo",
+          "org": "Breakthrough T1D (antes JDRF)",
+          "what": "Una Bag of Hope gratis para niños con tipo 1 y quienes los cuidan, guías sobre crianza, embarazo y seguro médico con tipo 1, y capítulos y eventos locales.",
+          "how": "Abra la página para recién diagnosticados (en inglés) y escoja lo que es para un niño, un adolescente o un adulto."
+        },
+        "dm-ocr": {
+          "name": "Presente una queja ante la Oficina de Derechos Civiles",
+          "org": "Oficina de Derechos Civiles, Departamento de Educación de EE. UU.",
+          "what": "Si una escuela trató injustamente a su hijo por la diabetes, la Oficina de Derechos Civiles recibe quejas por discapacidad. Se aplican la Sección 504 y la Ley de Estadounidenses con Discapacidades, y la queja se presenta por su formulario en línea, por correo electrónico a ocr@ed.gov, por correo postal o por fax.",
+          "how": "Preséntela dentro de los 180 días después de lo último que pasó. Abra la página para ver los pasos."
+        },
+        "dm-ada-line": {
+          "name": "Las guarderías y la ADA: la Línea de Información de la ADA",
+          "org": "Departamento de Justicia de EE. UU.",
+          "what": "Preguntas sobre una guardería que no acepta a su hijo con diabetes o no le mide el azúcar. La guía del Departamento de Justicia responde las preguntas más comunes.",
+          "how": "Lea la pregunta de la guía sobre la diabetes y llame a la línea de lunes a viernes. El sitio de la guía también tiene una forma de presentar una queja."
+        },
+        "dm-camp": {
+          "name": "Busque un campamento para la diabetes (Asociación Americana de la Diabetes)",
+          "org": "American Diabetes Association",
+          "what": "Campamentos de día, de noche y fines de semana en familia para niños con diabetes, con personal médico con licencia. Busque por código postal, estado o tipo de campamento; cada uno indica sus fechas, precios y ayuda económica.",
+          "how": "Busque cerca de usted, abra un campamento y pregunte por la ayuda económica antes de inscribirse."
+        },
+        "dm-deca": {
+          "name": "Find A Camp (Diabetes Education & Camping Association)",
+          "org": "Diabetes Education & Camping Association",
+          "what": "Un buscador de campamentos para la diabetes en toda Norteamérica: de noche y de día, fines de semana en familia, retiros para adolescentes y campamentos deportivos. La mayoría ofrece becas a las familias que las necesitan.",
+          "how": "Abra la página para familias de campistas (en inglés) y elija Find A Camp."
+        },
+        "dm-lilly": {
+          "name": "Insulinas de Lilly por $35 al mes",
+          "org": "Eli Lilly and Company",
+          "what": "Todas las insulinas de Lilly por $35 al mes en farmacias, para personas con seguro comercial o sin seguro. Las personas en programas federales de seguro, como Medicare, no pueden usarla.",
+          "how": "Descargue la tarjeta de ahorro, imprímala o muéstrela en su teléfono en la farmacia."
+        },
+        "dm-novo": {
+          "name": "Ayuda de Novo Nordisk con la insulina (NovoCare)",
+          "org": "Novo Nordisk",
+          "what": "MyInsulinRx: desde $35 por el suministro de un mes de las insulinas cubiertas de Novo Nordisk. Insulina gratis por el Programa de Asistencia al Paciente para personas sin seguro o con Medicare que califican, y un suministro gratis, una sola vez y por poco tiempo, para una necesidad urgente.",
+          "how": "Abra la página (en inglés) y elija el programa que va con su seguro."
+        },
+        "dm-medicare": {
+          "name": "La insulina con Medicare: $35 al mes",
+          "org": "Medicare",
+          "what": "El suministro de un mes de cada insulina cubierta por la Parte D, y de la insulina de la Parte B que se usa con una bomba cubierta, no cuesta más de $35, sin deducible.",
+          "how": "Si le cobran más, pregunte a su plan o llame a Medicare."
+        },
+        "dm-eldercare": {
+          "name": "Ayuda para quienes cuidan a su mamá o su papá de 60 años o más",
+          "org": "Administración para la Vida Comunitaria (Eldercare Locator)",
+          "what": "Los cuidadores familiares de una persona de 60 años o más pueden recibir información, consejería, grupos de apoyo, capacitación y un descanso (relevo) a través de su Agencia Local para Personas Mayores.",
+          "how": "Llame o mande un mensaje de texto al Eldercare Locator, o busque por código postal, y pida apoyo para cuidadores.",
+          "phone_label": "Llame o mande un texto"
+        }
+      },
+      "routes": [
+        [
+          "Adultos que manejan la diabetes día a día",
+          "[Earth Rules](guide:earth) explica lo básico de la vida adulta, desde los chequeos y el seguro médico hasta cocinar con poco dinero."
+        ],
+        [
+          "Precios de la insulina, votaciones y todas las formas de conseguir insulina ya",
+          "[Ephraim's Law](ephraims) sigue los precios de la insulina y los medicamentos en Estados Unidos, y su página [Get insulin now](ephraims-help) enumera los programas."
+        ],
+        [
+          "Familias militares y de veteranos",
+          "La [Veteran Resource Guide](guide:vets) cubre la atención médica para familias militares y de veteranos."
+        ],
+        [
+          "Niños o padres con discapacidad",
+          "[Mobility Talk](guide:mob) explica programas, equipo y derechos en la escuela para personas con discapacidad en cada estado."
+        ],
+        [
+          "Familias nativas",
+          "[Nina's Map](guide:nina) reúne clínicas de salud indígena y ayuda tribal, estado por estado."
+        ],
+        [
+          "Familias y comunidades negras",
+          "[Afromaps](guide:afro) reúne ayuda, organización y fondos para las comunidades negras."
+        ],
+        [
+          "Familias latinas e hispanas",
+          "[Grupos comunitarios latinos e hispanos](es/latino/index.html) en todos los estados."
+        ],
+        [
+          "Familias asiático-americanas y de las islas del Pacífico",
+          "[Grupos comunitarios AAPI](aapi/index.html) en todos los estados."
+        ]
+      ],
+      "sources": [
+        [
+          "https://www.cdc.gov/diabetes/about/about-type-1-diabetes.html",
+          "Diabetes tipo 1 (CDC)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/que-es/diabetes-tipo-1",
+          "Diabetes tipo 1 (NIDDK, Institutos Nacionales de la Salud)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/signs-symptoms/index.html",
+          "Síntomas de la diabetes (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/diabetes-testing/screening-type-1-diabetes.html",
+          "Pruebas de detección de la diabetes tipo 1 (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+          "Azúcar baja en la sangre (hipoglucemia) (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "Tratamiento del azúcar baja en la sangre (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+          "Cetoacidosis diabética (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/3-ways-help-manage-childs-type-1.html",
+          "3 maneras de ayudar a manejar la diabetes tipo 1 de su hijo (CDC)"
+        ],
+        [
+          "https://www.breakthrought1d.org/newly-diagnosed/",
+          "Recién diagnosticados con diabetes tipo 1 (Breakthrough T1D)"
+        ],
+        [
+          "https://www.breakthrought1d.org/support-children/",
+          "Apoyo para niños con diabetes tipo 1 (Breakthrough T1D)"
+        ],
+        [
+          "https://www.breakthrought1d.org/about/our-history/",
+          "Nuestra historia (Breakthrough T1D)"
+        ],
+        [
+          "https://diabetes.org/tools-resources/for-caregivers",
+          "Para cuidadores (Asociación Americana de la Diabetes)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/managing-diabetes-at-school.html",
+          "El manejo de la diabetes en la escuela (CDC)"
+        ],
+        [
+          "https://www.ed.gov/laws-and-policy/individuals-disabilities/section-504/civil-rights-of-students-hidden-disabilities-and-section-504",
+          "Los derechos civiles de los estudiantes con discapacidades ocultas y la Sección 504 (Departamento de Educación de EE. UU.)"
+        ],
+        [
+          "https://diabetes.org/advocacy/safe-at-school-state-laws",
+          "Safe at School (Asociación Americana de la Diabetes)"
+        ],
+        [
+          "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr",
+          "Cómo presentar una queja por discriminación ante la OCR (Departamento de Educación de EE. UU.)"
+        ],
+        [
+          "https://www.ada.gov/resources/child-care-centers/",
+          "Preguntas comunes sobre las guarderías y la Ley de Estadounidenses con Discapacidades (Departamento de Justicia de EE. UU.)"
+        ],
+        [
+          "https://diabetes.org/camp",
+          "ADA Camp (Asociación Americana de la Diabetes)"
+        ],
+        [
+          "https://www.diabetescamps.org/camper-families/",
+          "Familias de campistas (Diabetes Education & Camping Association)"
+        ],
+        [
+          "https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html",
+          "La diabetes durante el embarazo (CDC)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational",
+          "Diabetes gestacional (NIDDK)"
+        ],
+        [
+          "https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy",
+          "El embarazo si tiene diabetes (NIDDK)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/",
+          "Cómo ayudar a familiares y amigos con diabetes (CDC)"
+        ],
+        [
+          "https://www.cdc.gov/diabetes/caring/help-diabetes-when-you-live-apart.html",
+          "Cómo ayudar a un ser querido con diabetes cuando viven lejos (CDC)"
+        ],
+        [
+          "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program",
+          "Programa Nacional de Apoyo a Cuidadores Familiares (Administración para la Vida Comunitaria)"
+        ],
+        [
+          "https://eldercare.acl.gov/",
+          "Eldercare Locator (Administración para la Vida Comunitaria)"
+        ],
+        [
+          "https://insulinaffordability.lilly.com/",
+          "Insulina de Lilly por $35 al mes (Eli Lilly and Company)"
+        ],
+        [
+          "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+          "Ayuda con el costo de la insulina (NovoCare, Novo Nordisk)"
+        ],
+        [
+          "https://www.medicare.gov/coverage/insulin",
+          "Insulina (Medicare.gov)"
+        ],
+        [
+          "https://www.insurekidsnow.gov/",
+          "Insure Kids Now (Departamento de Salud y Servicios Humanos de EE. UU.)"
         ]
       ]
     }
