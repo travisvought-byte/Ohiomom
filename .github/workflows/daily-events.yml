@@ -1,0 +1,44 @@
+name: Daily take-down of passed events
+# The OhioMom events, holidays and groups pages carry their lists written into the HTML
+# (scripts/prerender_ohio.py) so they read complete without scripts. Those written lists only drop an event
+# when the script runs again, so this runs it each night just after midnight in Ohio. An event whose last
+# day has passed comes off the pages on its own (owner direction, December 19, 2026: "take down everything
+# that's passed"); its record stays in ohio/assets/data.json. Commits to main only when the lists changed and
+# every check passed.
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-events
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Write the lists as of today in Ohio
+        run: python3 scripts/prerender_ohio.py
+      - name: Checks
+        run: |
+          python3 scripts/prerender_ohio.py --check
+          python3 scripts/validate.py
+      - name: Commit to main when anything changed
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Take passed events off the OhioMom pages ($(TZ=America/New_York date +%F))"
+          git pull --rebase origin main
+          git push origin HEAD:main
